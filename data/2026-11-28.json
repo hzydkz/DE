@@ -1,0 +1,502 @@
+{
+ "date": "2026-11-28",
+ "generated_at": "2026-11-29T01:36:38.685548+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c4~c7 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c4~c7 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c8~c11 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 627,
+   "issues": [
+    {
+     "title": "USC 마칭 밴드, 기물 파손 장난으로 UCLA전 출전 정지",
+     "summary": "USC 마칭 밴드가 UCLA와의 경기에 참여하지 못하고 벤치에 머무르게 되었습니다. 관계자들에 따르면 이번 조치는 브루인스(Bruins) 캠퍼스에서 벌어진 기물 파손 장난에 따른 것입니다. 해당 장난이 역효과를 내면서 밴드의 경기 참여가 제한되었습니다. 구체적인 징계 수위나 후속 일정에 대해서는 추가적인 세부 내용이 공개되지 않았습니다.",
+     "ai": true,
+     "article_count": 62,
+     "source_count": 61,
+     "links": [
+      {
+       "title": "USC marching band benched for UCLA game after vandalism prank, officials say",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT2t4UW1fSkcwakxZZWpIakRpZGRBVTNJakppbzJ4MU45TTlQT3YxbV9za3VnTFhtdUJCNnpWenBTWFF0ekNUTDZZcVlLS1ZjMkV4aEFVT290VjRXRlVTZndLc0RFczZ6U3Jsa0tyNTVUbVY2Wlp4bDBrbHpjaHFXaV90dDhPZGI4LTAwZ0dRTFdEbHdMTGkxX1lfQUFOaVlhWnBDdjZzRjlCRzRyVDVjWG5vemJYckhIYy0xaFBMYm9DTm1hdURUMTN5UVJBOERKUnVfalZCU29HTE5QU2VNcmJudXJKZXJIOXBEVjln?oc=5",
+       "source": "The Killeen Daily Herald"
+      },
+      {
+       "title": "USC marching band benched for UCLA game after vandalism prank, officials say",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQekdwZFJEbjljWXE0WmtTdURTbGZiTWpBVTBKcTQzWGNPdWlyNlkzZHB5ZEhDampMMGVQcDRFRDl6Q1JlRVk5UkpZd0s2UmdDQzlhVnpLVFNYeWFDejNZNUFLdnBWckw2eDZYOGtOcDFTaXhnNjhaLUZTbE9hZkI1QlB2eTJGanRNMW5YR3hDVVBrVzFBeGVjV3NuZ3pEanB0Y3ZfSFhmdTA1Zi12Q1lDcm9hSlR5WDlMREZGemRMY0NtRU9uZS1WYmdLeHNRem5OOUptSUMyU2k3SVdIRmh5VU5zV0RGa05lX0xjSGY0N3F5WkFTM1oySDJn?oc=5",
+       "source": "The Daily Review"
+      },
+      {
+       "title": "USC marching band benched for UCLA game after vandalism prank, officials say",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNlRmWDd2bkFBOVQyOWVNWTVvaGh5emlVYS1BQXR6d2lTQzNCQktmeTk3NGtkSzRGXzhyMjEtdXVuRzZXOERaRFJzcV8yRVpHeGVRNWdOMzI2M0tlY1d0MUFwREczOVN1d2I2V2VmSV9xYmZfbXFITHJnTjhqYkdvM21GenB3Yk81Ny1GalQ0elVGbzQzWk84MzRZU0haNVloNWJmcDdYeGFaekptMVRxWXZldURmWFBtSVUzTXNpcWozWlY1SktTVmNVTlpzUXBsM1ZxZHdaTTRvM01SSmx2Umh6RzBnc1M4SFhITENNdWRlYlkzdHplQTZEV2E?oc=5",
+       "source": "Richmond Register"
+      },
+      {
+       "title": "USC marching band benched for UCLA game after vandalism prank, officials say",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeVQ4c2gtOEdHWlFQMzdvdG9GaENRc3J0a1BPQ2pTMFZ2cXdFeG80R2p0aXNYc2NGVlpLYWk3TW1KRTVCZGVXM2U1QnBrcnhuU2IySFMyaDhWVi1pc3ZhdzlJekE5QnJWZ0ZJTDllUzB6Z0Zqak1RR2JaNjdRbGQ0UEEybzJKYXctc1FJZGtrWUVleDZhcS1Rd1R3?oc=5",
+       "source": "ABC News - Breaking News, Latest News and Videos"
+      },
+      {
+       "title": "USC Marching Band Benched For UCLA Game After Prank On Bruins Campus",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnBsczU3Ulp6OUxMYVhRNHZ4bDR0QTh3TWllelk4WjlVTldoWnljZUk0SUIyWGNVcDRhMFYtYTJ0Y3o3VlhHMTIyOUpkVWRreWdWbk5VNUxYOWZwQVZxZXZJa3dSTmM4aTBfRmVVMkQya2tOVzdJclo4OVphanNMTl9fZU1CQ0cwZGdZSWx6UGgxa2RWcmE3LdIBmAFBVV95cUxNSnBsczU3Ulp6OUxMYVhRNHZ4bDR0QTh3TWllelk4WjlVTldoWnljZUk0SUIyWGNVcDRhMFYtYTJ0Y3o3VlhHMTIyOUpkVWRreWdWbk5VNUxYOWZwQVZxZXZJa3dSTmM4aTBfRmVVMkQya2tOVzdJclo4OVphanNMTl9fZU1CQ0cwZGdZSWx6UGgxa2RWcmE3LQ?oc=5",
+       "source": "FOX Sports"
+      }
+     ]
+    },
+    {
+     "title": "트와이스 지효, 칠레 비냐 델 마르 페스티벌에 K팝 솔로 최초 초청",
+     "summary": "그룹 트와이스의 지효가 칠레 '비냐 델 마르 페스티벌' 무대에 오릅니다. 지효는 K팝 솔로 가수로는 최초로 해당 남미 대표 페스티벌에 초청받아 입성하게 되었습니다. 이번 출연을 통해 라틴아메리카 무대에 나서며 관객들을 만날 예정입니다. 구체적인 공연 일정 및 세부 진행 사항에 대해서는 추가로 확인된 바 없습니다.",
+     "ai": true,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "지효, 칠레 '비냐 델 마르 페스티벌' K팝 솔로 첫 초청",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tbG9xS3RHbHM0R1hRNWxKTkdzSTN4Q3J3U3FncjVOeUVJWGhqQmtINS1uaE95bi16QkhSa2xJek5xVE5vUGc1ekUtMk9VX1pXTVI1M0l6ek1RLWFYTlFBd3Q5NUFlZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "트와이스 지효, 칠레 '비냐 델 마르 페스티벌' 출격…K-팝 솔로 최초",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JWHpYa3JpYWJoNkZVMnhMbWZFRnZjR1gzSVAtZC1yQ28zbmpmNWdJLXV4YVdIbF9TNnFnM3VKZHJZQ2xQSGlvZThlOUNidGU2Q1MxbVV6UEF5SW5JS1hfU9IBeEFVX3lxTE8zVE51V1NuamM2ZXI4ZFF6SWhLSWp6bU5vTDRrZ25hcjNvZ1ExcjlTeVlaOVprcUlGb3JzV0NxSFloOUZocjNncXJic0dkZV9jejJRUW5EM2ZQQ0U2NmZUU0pVRHA2aDViTktBLVAwOTNGQWRvU0Fybw?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "트와이스 지효, ‘비냐 델 마르 페스티벌’ K팝 솔로 첫 입성…라틴아메리카 홀린다",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RcVFTbjhqT1QtbmpNSFhUOERuRWV6TXBGR0Z3YzNkMGU4bnI1Q19aZVV2d2JCMlVqN19ENnM3MGpWUXN1UGYyLTROaW15VUxKTVEyZlEwOTBUeUVzYjNWTGVraWVETDNVaG9PWS13?oc=5",
+       "source": "https://www.frame-less.co.kr/"
+      },
+      {
+       "title": "지효, 칠레 페스티벌 무대…K팝 솔로 최초",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HaEQ2WEpMcG5ITmxRUUY4MDVEV3dQYVJTcDdFMVpNQzcxMk95d3BPZ0FmeEZ2WlA5by04YVhQQTV5SjJqcURMTWVCU21WQTJtVVZJTWp6SG90U01EMnfSAWNBVV95cUxQYWxONjdZU0swdERIZlkyODlja1dNakVfVFZqVUh4ekpRSGQ3Zl90TGlxTmdVbzcxXzZLVnlQMEZXai11VGVMeHkwZTRFME1DTnlweC1YVC10dlo1azlMc0VZLTQ?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "트와이스 지효, 칠레 '비냐 델 마르 페스티벌' 출격…K-팝 솔로 최초",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84VXBXVGNRajZueG9ieEQ4dFBUemdQdjBvc1BuRnU0Y2dTWG1fQTJGNm5zOGFvYUFGSGhOci1HZFVXMjVTa2ZJb2Qtb3hjX0l3MGVFRVZ1QXTSAVRBVV95cUxPRGNZRXl0RjdXUlZWRnhBaGhreks0dDJKeUZzcnViRDRrQy1NLXdUemxBOTA3dG1ZYWJOTENsRXBmTGIzeWVGbGtyTGpWYWxfUzQwRy0?oc=5",
+       "source": "세계일보"
+      }
+     ]
+    },
+    {
+     "title": "현지 매체들, '2026년 베스트' 이번 주의 밴드 소개",
+     "summary": "여러 지역 방송 및 언론 매체들이 '2026년 베스트'를 주제로 '이번 주의 밴드(Band of the Week)'를 다루었습니다. FOX Carolina News, WECT, fox10tv.com, KTTC 등 복수 매체에서 동일한 주제의 소식이 보도되었습니다. 다만 각 보도에서 다룬 구체적인 선정 밴드 명단이나 상세 내용은 제시되지 않았습니다. 관련 선정 기준 및 세부 내용 역시 확인되지 않았습니다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Band of the Week: Best of 2026",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrRVA2c2gwQTVXNGZ3SU1FaHVaVEs3RXdvWXpkM0NSLS1sNDN5STdlTG9NWFdUc0xXcWFPTEJSYUhsR3V3TkpfLWhQdDdQeHFibnNJMTVhUVFhNk9ZM0ZpTHhqdFFrZjN1MFl0YW9QeHF0bGs?oc=5",
+       "source": "FOX Carolina News"
+      },
+      {
+       "title": "Band of the Week: Best of 2026",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWW10OVNubVJZVE1QQkZlNjBTV1o0eEJWR0JsT0I5aklPSnRocUVGTWlKYWVjN25FT3JidGphMVVYdTVJdWRpcGtPeUp1dXlwTGptZzU5YWhBeUVvZl9PVk54TWZGd2c4QWc?oc=5",
+       "source": "WECT"
+      },
+      {
+       "title": "Band of the Week: Best of 2026",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrN09vZ090Nk8wUUFfX1AwNTdFVlcyY2hpUFZ6NjJ2UXlkTm4xWUtEbThZNXZtRjNIbHg3a05VcExvRlpiNmZ3V0I4SlN1RHFubkZoY2pCTjRXOWRYTFlNMjBrZk1yV09uaXpZUWdB?oc=5",
+       "source": "fox10tv.com"
+      },
+      {
+       "title": "Band of the Week: Best of 2026",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1naG5Ga3hSNDZNa0c2dnhRWDRIYjM0R0xfcHJVbGJjNnlSbDlGNG00YVpEVHNOT09RdEh0R2JlY3lWZzhDSEk2UjFJT3JkQzJ3MUdQS2tFcFNfUC1TaU9kOFM5WVh0TDRTalE?oc=5",
+       "source": "KTTC"
+      },
+      {
+       "title": "Band of the Week: Best of 2026",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPNXNpdmVBdEt3SmdQc3h4OTMwVDQzOC01TXU2OXNhZk9CZl9NSEoyX0lMZW1UcDg4QjYySzhSMUttMHdpUWZmLXRBQUktWDQwcEJ6Y0NWbFVyQ05ZTDhVcnpwMW5UdGtuYWc?oc=5",
+       "source": "KCRG"
+      }
+     ]
+    },
+    {
+     "title": "트와이스 지효, 2027 비냐 델 마르 페스티벌에 K팝 솔로 최초 출연",
+     "summary": "트와이스 지효가 칠레에서 열리는 '비냐 델 마르 국제 송 페스티벌(Viña del Mar International Song Festival)'에 K팝 솔로 아티스트 최초로 초청되어 무대에 섭니다. 지효는 주요 라틴 아메리카 음악 축제 중 하나인 2027 비냐 델 마르 페스티벌에 출연할 예정입니다. 다수 외신과 영문 매체들은 지효의 이번 초청 및 공연 결정을 주요하게 전했습니다. 상세한 공연 프로그램과 일정은 공개된 내용 외에 확인되지 않았습니다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "TWICE Jihyo — First K-pop Soloist to Perform at 2027 Vina del Mar Festival",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55eGJwdEdpdzhTUzB2US1TdkVuQU53N3FGN1djTlNJNGtIVEFfc2tXX2hINEdoVFVQbU8wMnhLTTVUYVFyQ0pERTNyUHlZVDZOYW5SN3Vrbm5WVlpwQjVzaEF6YW93WDRPQk1YWA?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "TWICE’s Jihyo to become first K-pop soloist at Viña del Mar Festival",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkhKQ3FhclNMeTNCSDNYaWRfbko0cVB3TlBrNlB0Z1NxaGM1V1k1UGtZTVAwT1Rqd0RrVm1Xc2J5NzdiQmZTSWNVd1R4Zzh6QUFmVDNsRF96Tl8tbUZuWkVuRDh2aFN4REd6cWJBSmFTS2YxbGtEWmVUR3FZbS0wVENWVHQ1LWIy0gGcAUFVX3lxTE83MDVoMkZOcWo5TEVHM191UDlTWFhFN1pPOEI0R001aFU0OFBwTkhxM0R4Z3NZU1ZweTRmb1kzc2UyT2RMS2NTVDFtZ1JDWmhQQmgtRUpicm1oeWpPdjAzSXZOaXhjcGNfeUQ4TzJLdHZuWTdMR3U0eWpsNi1OWjdlMkg4SmpWVS1lbmJrNVZVNDlURWY2WjlRWkZuRw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "TWICE's Jihyo First K-pop Solo Artist at Viña del Mar Festival",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzZObmw5Mm54WUxSREdYVjZQQU5UOE1vYmJoeXZEa0w0SkVTUS1WblhFV0dka1RJRzRQOHNlMU1JUVBYMDR0akFBR2g1ZVRKQzA5b05SZWxLa0JyekxwZXB4YkdFQWFZeXE2S25uSGM2QWJNaDRjRlpJQnVQSjZkWjRSa1NzM01OU1NLQXh3?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "TWICE's Jihyo to perform at major Latin American music festival",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcm1wVGx2a0trQlZUTWg1TDhCazgtUFFsclZSaDVMWDlfMVdyMjBob3pIOU1sZTlmdWtMcmVoWmUtanlWbkVEbmJMVUlaNEtyaFhVcVZ3R1B6VFNBUXVzVGZLcWYzX1Zod2h3dG9yZlNFbkpOV1Q2d05tU0FFTmFSaVVNa2FvQ2FDNFNKaFFoZmNyQ01YOVYyUnI3VThZdHRzS3o0OU1NTWpmZlZFd3dUbXp6enLSAboBQVVfeXFMUGcyTVdLVXdoRDd3RGY4dmRTZ2Q3MFFTakpneDZsbEJKVE8teVJlcmlITDRzcXVWcUJnUkswX0xWVmhHcUwwUnRqdnFod3p3X2hkWkxwREZTc3pJZ1FvQ2wzR29LY0tnUl9PX0phbUZJc0xNc1d4alV0ZmwzNVNrMl9pWllXTXFSTFVyeGxMaVpwVHV4NHY4MWlDNE1oVm1uNHczT0ZQazJtZDhfNWlPVFBVR2hGWjFwcTdB?oc=5",
+       "source": "The Korea Times"
+      },
+      {
+       "title": "TWICE’s Jihyo to become first K-pop soloist invited to Viña del Mar festival",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXdrQV9IaXBmclc2c3NXYy1Lb1Y5dk1MbDFOMFZyRkp5Sk9YMG90bzhlY0RkY01KLUZrckZCRm5aMXZ6bEhIeDBMTHgwMmMyUkRQZ1VydXRpYzJXOG5qRWIyTFdvV2JCWWU3VnFUcXpORXVVZGh1WEkyUk56UzNaeEJWdWd3SVkwVV8yLU5XMUZjS21JcUx3TWlqcnB0TWx2WEN3ZFBBTElyNV9XemtjbXVvSWY?oc=5",
+       "source": "allkpop"
+      }
+     ]
+    },
+    {
+     "title": "Texas high school band raises $350K to keep Macy's parade dream alive",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Texas high school band raises $350K to keep Macy's parade dream alive",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOTQwc09qb0ZSZDJKWXBJbUV1WVdqdkFCYXlic1VhNTVCWmZ3TVdBVktVa1VZdnJwblB6UklKek1lb19WZ1Itazd2S0RrbmlfSUxzZURVWXhYTjc1cHlXVzBsX0JSRGtXVWk1ZUE3NEgwTDZOSHZEc1gtaEQ4emxaT1ZjODg1aGhsVWF5RlJfTmRxeFNsSGtxMzZ4ZzVMRWxaUFYyXzJPY25HNmtuam1MXzR2aFJielB4N1JHcnptcXhLazczclVQN3Npaw?oc=5",
+       "source": "USA Today"
+      },
+      {
+       "title": "Texas Marching Band Raises $350,000 to Stay in New York for Postponed Macy’s Parade",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUJGZ1FfRzJZNFAxQ2RHR0huR2IxakxtSzVEUUFSY3JrcmQ3alpQb2xJVTdnbGI5ckVtYjhOV284bHJoT1RhSF9KbkQzN0V6Vm83SG9Hb3U2ZkktZ3NDVUxSVEhGSDRZcVlKdE1KYnlhc2JqU0NUb29uVXlZNWFnT0FIcHNqQnZiakFhRjlmRzdvd3lLejRCUkxuVlpkaFZQMGdfTXExX0hvdEFnczBSXzJfa0xiaW85aEpTVFNB?oc=5",
+       "source": "TheWrap"
+      },
+      {
+       "title": "Texas Marching Band Raises $350,000 to Stay in New York for Postponed Macy’s Parade",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GUFRwY29odmlvNFRXTnlEUkt4cURsclA4R0pUelBoZ016YmNpbjk0RTZ4R0xndlRVY0pFeUU1eVl5bTAzZnR3bmlYS2NtR2doQjdxTl9XQWVuLVAwUnJwS0JvQU9GSDd1YnJkQk1TdVdRal9PUU51NTlyaw?oc=5",
+       "source": "Yahoo News UK"
+      },
+      {
+       "title": "Support pours in for Texas marching band after Macy's Thanksgiving Day Parade postponed",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzBfSTNtMEhxQXFubEM0ZW9Vc1J4amlqckx4a01zenNzZ0FHZTNPa0VhanFXeDI0cWRpQkltZFJBZzVLeU5Mb2Y2SDN4OG9QTVAyZTg5WVpfZV9ERTgwMjM5UWRJMWJvOTVSSGdwYlBOdkpwSFpzRkIwSmc5djFCSFAyR3lUN0xtZjJyLTRHaU10eDBtYVFCMENtZ2Rta2FxaFRRd0NHS3ROZ0VqRnNGUHNUbUhiSHc5dWk2MS1yeVc?oc=5",
+       "source": "CBS News"
+      },
+      {
+       "title": "Marching band raises $350k to stay in NYC for postponed Macy’s parade",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbC1qREJUQ3RURFFvRnJVZ2ZzZThCWWJTWDE0UjI1U0hOOUctNlphSlRETlMwZWpTS3ZJLU5pREpvd2puSHVBX090Sm95SmFPQ2VOUjJJNDR0NzFUSEZBZE9NcVY1aEw0djV6OUhlNUk2ZHRGUElId2xuSklJNkpZVjdEalJGTFNqZjU5allrYWEwYmhGX2dPaUJfZDctYzdoWEZUWUN1bWc2OVBycG1pRElVTUhYX21neGdR?oc=5",
+       "source": "CNN"
+      }
+     ]
+    },
+    {
+     "title": "'연애남매2' 아이들 미연, 2년만 MC 컴백…\"긴장돼서 몸살 날 듯\" 솔직 리액션",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'연애남매2' 아이들 미연, 2년만 MC 컴백…\"긴장돼서 몸살 날 듯\" 솔직 리액션",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEcDl1M05MdkFCN2hVR2lKZVpSa01oZ2R0V3FiaG1tSDZNcmNUM0xmX2RwTHFHMjgwdVFjWmJBaHBfNjVjUHRHVVJrTGcxRFpPRG14bS1PRFFaWjUtV3ZCa3dWc0VJQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "아이들 미연, '연애남매2' MC로 유쾌한 컴백…추리력·입담 다 잡았다",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YX1o0VXNWMTNBU2ItNWl4WFpVbjRRcjVXNWlnREEwVGx6VEh0MVdmWlFXTDRsMVEzbm5zLTgzMEtyTWhGV2k5cjlLanVVMkViZnhGa2dhQTlkTWdYdU00aE50Qi1GM2t2?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "아이들 미연, 2년 만 ‘연애남매2’ MC 컴백…“긴장돼 몸살 날 듯”",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15TVZvR1NZUU4tZklLUUdCTlNlWVp0ZTJBMW1IdjZHYXRZdjhpY2xiVldpaHVrQng5SEtJUzBWT3ZwY0RBUkpaY1B4WW80UHVfbFNJS3VCcG5laGpBRlN0S3dOSVk0dw?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "아이들 미연, ‘연애남매2’로 2년 만에 MC 컴백..“긴장돼서 몸살 날 것 같다”",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BckFpQ2VfY2lYYWNYMVNJeUJlbHRsM0ttRG1oYTRIMl9EaEZza0VoUHFGWlJtZzBfalFwMHFCb1NqMTUxNVJv?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "‘공감요정’ 아이들 미연, 2년 만에 ‘연애남매2’ MC 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56Uml6X1FPdjNfajFTMTZHRElCNTRwVlhKWWs4Mmh5endUNmdxOXhWOEd5QjVIRDdBZE83dlE1TzY3cmk1Z1FNUUcxaUdmYjQxazdJRQ?oc=5",
+       "source": "iMBC 연예"
+      }
+     ]
+    },
+    {
+     "title": "ENHYPEN to headline Mad Cool 2027 as first K-pop group",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "ENHYPEN to headline Mad Cool 2027 as first K-pop group",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeURVbmJfNVFNX1BvcmszU3dIMzVvaDdDbUpPNzZDUG9IOVQ3cmhDSndMMVVJSzhPcFBaWFAxc0FINkZXSmtzSDY0YkNRYWpRVDBvSWpUQkZ0cmcwTjdhdnl2Z1NLcGZuRVl1dTJpcUJnLXNjQ0R5b3JPdGdwTXJmVUhMYTJrWFBw0gGcAUFVX3lxTE5Yd2ZPSi0zeDdDNDkyOXBvY1I0eU5vcjFaQlY5eDkxMEtzWWFIQ3ZLTktQNm01bEJuWlB3Z3FNSHhmOHF3UG5xOW5ZNUNNOENvQ0JZb2RrSVJ1WEJWd0F1ZXNTWlM1Z3BmY3NmVHZYMGVwOGxuWXUwYXBxYXJQNFh4dExzdjRYbmNEQ0lZanBJUEllb2JjTDNHSFJWNg?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "ENHYPEN Mad Cool 2027 — K-Pop Group Makes History as Festival Headliner",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYWY3NzlwU3VrVlVlVVdtZF9nSTdjMnFzWFZWQ1FXUDhyZ3NZTlpNeGZycWh1MDhReTQzWWpjRXdLbGJCRUExcWdOcWlHeDRVTU1oNUk3a0R2LTR4?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "ENHYPEN Headlines Madrid's Mad Cool 2027 Festival",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHVOdF80WW83S29odmNlS2ZmZGMyRHpFcXNMckFJLXJfZmh1NUxNSWs4SG9aaGNtbU1tZjJpNl9rS2pRUnR4VXlYUnBYV041ZmxjdTE5ZDE3Q2tIYzQycURRa3owbnBWZUNkWTVYLUJDVjUyQVpyVGZUZWhXR2J2Vm1zZXM3WWpIbWhGYTNR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "ENHYPEN becomes the first K-pop group to make headlines at Mad Cool 2027",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDhlSXdOU3B5VmR2U2l3QUpkZlZhUlQyZEVuYkc2eWxnaVlWcFZZN1dlOG9kVFItSTFaVi1vYjZxck1JMF9XU19PQXpCdE4xa2g1eVBNVGJyeU1YQkxWdnlHUUE5a0F4U0FtSVMtZTliMW13dU5lVGdTb0t3TkRJZ0VDb2YwcUVpMEtkQ2JMVjRRTVFUeVoyXzFEYVJ6NkZGa1R5ckJEa1MzblFXZ0dwYVBZTGU?oc=5",
+       "source": "Laodong.vn"
+      },
+      {
+       "title": "ENHYPEN to become first K-pop group to headline Spain’s Mad Cool festival",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnZ0VmN5R2szOW5iNWRjb0xJZ2hha28zbFRsakc0R2tPNHozTUVCNm9UY1YyZUljUnpiTWxvLVdPNThhYXM3NXZJamhGZnhYSE8zcVFnZzd0VEx2dEItRUoyaWplQUp3T3BHX3dEUTdxQWw3TnIzWWlGVG9yUHB5RGZ5alZaalZfNy1lS0xLOWhSeTdKeGRubW5HS1pkU3UzZGM4TUtQYllPQWQtbktSdVdB?oc=5",
+       "source": "allkpop"
+      }
+     ]
+    },
+    {
+     "title": "엔하이픈, 유럽 페스티벌 ‘매드 쿨’ 헤드라이너...유일 케이팝 아티스트",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "엔하이픈, 유럽 페스티벌 ‘매드 쿨’ 헤드라이너...유일 케이팝 아티스트",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91RDZ3Y2NZTnFqZkFEVmFHdWx1X0dWZzhiOGpfdHoyS1piQXlaZW5CeXN4cmRGcVg3eWZla3BETllkTEhQdzZnS3JBakZDVkJlV1R0ZXM3YW8yVXJ3OXlMSzlyV3ZUQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "엔하이픈, 유럽 페스티벌 헤드라이너…'매드 쿨 2027' 출격",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxbnBqTVI3NElhams5NGlBclV0RmxPODdyc2FYQkdMd0NBUW9WTmx6VmZoZFpIanVDRVZUN3lDeVQ0dWZHYnNWVE04UkdsUQ?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "[가요소식] 엔하이픈, 스페인 음악 축제 '매드 쿨' 헤드라이너",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdlJ1Y05sVE05NTB0ckVGb1AyczhKaC1wSzRHN2NVVGJHRzBBUzRlZkZfXzVZN0ppSEsweDliQngySTkwdmE4U0dqQS10ajREdWZ5THd0REhsZjDSAWBBVV95cUxNeFRVTGlOSW5xX21BV25vUTk1dzFhdGpKSnJLQ0tHODEwcXNoSExlaVFycU5rQjlNOGJWR2R4S3ZxWTVfZ0hRWVJvY08xZmhHbEwtZ2wxaDUwS1U4YTNncnc?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 엔하이픈, 스페인 음악 축제 '매드 쿨' 헤드라이너",
+       "url": "https://www.yna.co.kr/view/AKR20261128032300005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "엔하이픈, K팝 그룹 최초 유럽 ‘매드 쿨’ 헤드라이너 발탁",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DVXBBOTZlcnZ3VnBTNFVxRjVjNTNvbGgxQV9nbXk3djZuaGpuT1ppNU1Cay1sbl8xRmNNMEtZVm1tR1pOVWpPUTU0UkJjejRYSDZNd1NhM1RQTE5zME5ZWGxqcVRvanpS?oc=5",
+       "source": "뉴스엔"
+      }
+     ]
+    },
+    {
+     "title": "엔하이픈이 신곡 'I Want You'로 활동에 나섰다",
+     "summary": "엔하이픈이 신곡 ‘I Want You’를 발표하며 컴백했다. 멤버들은 무대뿐만 아니라 무대 밖에서도 팬들과의 만남을 이어가고 있다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "엔하이픈, 신곡 ‘I Want You’로 컴백…무대 밖에서도 이어진 팬들과의 만남",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BaWItWXUwc1lQa2premJ4UGZwWjE0VE5iWUZ6TzZ4T1VLcnFGbnpWUnhuWDBjbHZmNjVOSGRmNUNUVlJIVHdINUQ5RWs?oc=5",
+       "source": "한국IT산업뉴스"
+      },
+      {
+       "title": "엔하이픈, 신곡 ‘I Want You’로 컴백…무대 밖에서도 이어진 팬들과의 만남",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lbVBZMW5NUFVORlAtRWV4TGRtc1hXY08tYUk3Q3p4aDJuUFBUbmxrclhmRGtHRTJyUXAxWDNaVXVBQ1ZvUmdodC1jelZSNmgtem1N?oc=5",
+       "source": "유스연합"
+      },
+      {
+       "title": "엔하이픈, 신곡 ‘I Want You’로 컴백…무대 밖에서도 이어진 팬들과의 만남",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sd2p5MVcwVm80T3IzTDhHQ2xlSENyZHJtS3JxS1Q0NlhaNXpBVG9PaEJrSlhGTXkxeHVkWFN1Q1NJWkxoOUllVF94RmxqbHZiUGVr?oc=5",
+       "source": "패트론타임스"
+      },
+      {
+       "title": "엔하이픈, 신곡 ‘I Want You’로 컴백…무대 밖에서도 이어진 팬들과의 만남",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWlItVXhKWWNaZDUtMEZyai00dXFWLWdPLU5oa214TjRXTFdoMWl4MnFmcTNpZWY1UHlra1g0N1dIaWFDbVF6Y056ZWx3U00?oc=5",
+       "source": "https://www.didimkorea.net/"
+      }
+     ]
+    },
+    {
+     "title": "SF9 휘영이 내년 1월 14일 솔로 앨범을 발매한다",
+     "summary": "SF9 휘영이 내년 1월 14일 솔로 미니 1집으로 컴백한다. 휘영은 이번 컴백을 앞두고 'Sunset'을 통해 활동 예열에 나섰다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "SF9 휘영, 내년 1월 미니 1집 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zVXg0S3RHdHc0cmE0QnZqcDNTR0NobVM1d2NjQ3M2akR2R2lMQy1nVGF3bzhmRXBXOUdkRTN6Z29kZFlGMVVCSkw1Z0lMV0JOeENGX3NJQ0FlMnBmVGl0QlNQLWg1YUJQNVNtRXVNVzBHZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "SF9 휘영, 내년 1월 14일 솔로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6OVhBakpHUEVpb204VUpBSW54TVV0NFpWcnd6a2pZWU9VakJtdFJIdEFqWVBOOXRLNW4wMWwtWHJTbkZ3c2k3Tk9wMVdoSU1oS3A2b2dmeUNDNzV3UkFKczMzQmE?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "SF9 휘영, 내년 1월 14일 솔로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUWkyVThjWHNzYmlVYU81dW1WbmNSeE00VHBKUVBWUXBxcU9BMXotME1oUnA5Yl9lQzZSMlZFNlN3SlkxNUNsbERBQTVRQl81QmNCUA?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "SF9 휘영, 내년 1월 솔로 미니 1집 컴백…'Sunset' 예열",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yZ0o4eVlZcVVyTnE4QzFOdm51cTN1QmR3eE5KREhzSVNsUXR0MXlnbzFiUmMzd2VhU1lidGpOc0V0VXRLdnZESlJOYmZySEliZ0pUQkRTc01QNkM2OVdvbGtiLWU1Zw?oc=5",
+       "source": "뉴스컬처"
+      }
+     ]
+    },
+    {
+     "title": "에스파가 'KISS N TELL' 영어 버전을 공개했다",
+     "summary": "그룹 에스파(aespa)가 싱글 ‘KISS N TELL’의 영어 버전을 발매했다. 이번 음원은 ABC 홀리데이 스페셜 방송을 앞두고 공개되었다. 'KISS N TELL'은 팬들의 호응과 함께 바이럴 인기를 얻은 곡이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "aespa Drops English Version of Fan-Favorite Single \"KISS N TELL\"",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVhJSjZsUExPRXc1Mmhkb2xCNjVnakxVRkFSODBvSmZMcmNwS0FZLUV3ZFY2b1FZZjZhTUs0N0FQSEZfRnliQXhQUWhyYTdSQlpmNnlhNTUzNzNqRDF3ekd3SVVtTm4wZExWa1F2TGJxQkdvaHhYVkJONExEX1Bxdg?oc=5",
+       "source": "Complex"
+      },
+      {
+       "title": "aespa Releases English Version of Viral Hit “KISS N TELL”",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ib1k5TEFlRjBaS0lkSWE3VTRYTFh4ekJyZUdjcDFDcm9zZ1o1QmFtb3gzNUZ4bk5ucWVFNUxqQ0xDbGVseUo3d05oSGIzcWNSRnRNZGVZVzgzRi1rVTNnd0gxaXRYU2oyYTFuR1hodF9VZw?oc=5",
+       "source": "InMusic Blog"
+      },
+      {
+       "title": "aespa releases English version of KISS N TELL ahead of ABC holiday special",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3RJOUhlamN1cWsxS0FaS201X0lxRjNsWmNhc2VTc2gtUUNXelk1OEFYOHdsQnhYYV80VC0yZ20wRVBubHY0clBLd0VfU3JGZnc3MnZIWEdNWHNaMXd3YjBsek8yNVVHVURLMW9GeVBUbGFDRFRVRE5TVktMMVBXWkNtWFdLSUFIMkh1dG1nRjczb3A1YkpkeW56YjFWakdVTHFiZkRn?oc=5",
+       "source": "Music Mundial"
+      },
+      {
+       "title": "aespa releases English version of 'Kiss N Tell'",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56Tk5iVVJMbkJSMl9IajBxQk1tV1NOQk5OSnQ0TElWZEYwOWZIQ3g3aS1DYUU3dVdBc0RMS2dEWFAtemVxenQxVEk5VTNNQk90LThrd1pDZ1hvaTA?oc=5",
+       "source": "Aju Press"
+      }
+     ]
+    },
+    {
+     "title": "가수 셰헤라자드가 데뷔 앨범을 발매했다",
+     "summary": "가수 셰헤라자드(Sheherazaad)가 데뷔 앨범을 발표했다. 이번 앨범은 10명의 '이기적인 여성들(selfish women)'에 관한 이야기를 다룬다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Singer Sheherazaad's debut album tells of 10 'selfish women'",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90b2I3ck1PbHB0TWZKVXpxS3NOT2JIQXlyMERPOHV4a2gwSklpX250OG5NYjEtV3JITXpaQ1publZkcExyeWNDV3dVU1A2UGNrZFowdXhucjlGNndJdllCN2stRjFjTk9sbmRIag?oc=5",
+       "source": "WBUR"
+      },
+      {
+       "title": "Singer Sheherazaad's debut album tells of 10 'selfish women'",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWdRbG1OeVVueDRBRFhUWV9VajZaWXR3WlB4ZXoxM1JaSFQxYkJoTklzdWVGTGZZNS1IWkFtRTBWUmRuVnc2R2dQTW84LTdsT1ptaFNraWY5ZEV3U2I1YmZoeGJhOF9oVXFaNWwtc1IwVnBfc1BHa1BDRWxBNkt5b2JWN3RyR0VQNU1ybWxadEE1cnc?oc=5",
+       "source": "KGOU"
+      },
+      {
+       "title": "Singer Sheherazaad's debut album tells of 10 'selfish women'",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUU51ZnNwWUtEdmpXR0k1ZHFVOFBMQm5SaXE2aDBSZGtnczZjN3BiSWhwWS11RVdaZXhKY3g1Y2FGcTVtUWlpYlVLbzE1Sko5SDYzSjdXeDAwQkgzakVmbnkwdTlsRVFsSkVoN2U2OXZEV0VMc1BLZjV6aWxlejhBQVhFaW9nRWMwU2c1UGZpeVdyRklwcXhRNGdVbkxGM1haY2VfdGZmX2ZUWTVZTXNF?oc=5",
+       "source": "Little Rock Public Radio"
+      },
+      {
+       "title": "Singer Sheherazaad's debut album tells of 10 'selfish women'",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVVvTm5RNjN2UXl5MTlReGpvWm4tU2d1QlJmalM5dzAwdzl5OTMzOV9rVC16cmZHUGNNRVVSRXVYLVJRVXNweHJiMGpBamhhZ3ptMjhVOHJPQ0lLS052bE1vRzl3cEtkRnhRQnFMeFN6TDY3MWd2eGFDVUF4WnRtczdWaGRrRVdvZWxyaDBudktBUFdkQXRibFBMbTFLR1diUDNKRFBlR25yUUV1YVo0SVhZTkg?oc=5",
+       "source": "KUAF Public Radio"
+      }
+     ]
+    },
+    {
+     "title": "Hawaii high school marching band to raise $700K to stay for postponed Macy’s Thanksgiving Parade",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Hawaii high school marching band to raise $700K to stay for postponed Macy’s Thanksgiving Parade",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzVkMnhRcFF0aG1neHc3Z1U2ZDUwS0IxY2UyWG8tVnpEa2x5ajQ4YWJwdnl3bEJ1c1MxR2RiMnF3ZXVxYk1RR2FLQ19rRzZWWlJVbDl0bzJweTZ2TE1rUGJILTVKd0dObkpzdURjTTlzY19XNzVnSkZPRGxBRWVPZVBZejMyQU8zb21Db05jekZ3cUlwZXRiVkNzcHpiaE5oLVA3Wm5SSW5xMVFlX3Zj?oc=5",
+       "source": "The American Bazaar"
+      },
+      {
+       "title": "Four high school marching bands raise $1.2M to stay in NYC and perform at Macy’s Thanksgiving Parade",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaV9MLVZBdTRRc01pRGxSVHJEVGlsZGt6MXNoZ2ZBaGVsT1BIenNaRkdMSFVXby16UndieUZuZ3F2SWdTWWRwTXptV1VCX1B4VDJaclRJRGZLWHl0S2N1V3IxUUxtWGF2NEwtWk9FY2tHd3ZtRVBuMWtnQlZvQ1VmbDdYU2dhejkyMWZNRkxic2V5S1VsVU9JMjVB?oc=5",
+       "source": "New York Post"
+      },
+      {
+       "title": "Hawaii high school band raising $700,000 to stay in NYC to perform in delayed Macy's Parade",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnFfcTVYbjZ1VWNCWHFTS2loRU5ybXhJcVFlQWQyY2l3X1hLR2lyY01fYjBTbDc4a0VsODJjQXRNTkZnQVdXM1hRZklCSTF2RXFkQmhjNVBTZHVwSGlwbFU3Uy1BUUwyR2NqYTFRaURSemN4cTBoVjdOTF9JcVJtanlmazU1N2VIQ0Z0NFlzSXJSdDV6RnNYQnVvMWMtOThMRGl0LXRUaW41aHl3NUU2a0JyekR6aDQ1NHNGMWlKUWx0cS1TZ3k2d011Nm5IdmVkUkE0aUVMUU8zRV92VExz?oc=5",
+       "source": "Lakeshore Public Media"
+      },
+      {
+       "title": "Fundraiser Helps Band Stay for Postponed Macy's Parade",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYW1NVnN4WEVKaUdlZG81TDRwbExrUjM5d0NzTTJVN3BDckZXZGx1Q08xMXRCTlB2OFFmX0RXTUFna2czVVc4d05NektKQTYxd2VhaG5TMndMQU1tbF9Edkp2a090alAzTTM0N05WclA0aDM3QzZPODVlcldZT1N6UFo3UWczVnpxNVZyRWNydV8tN1FEMXNXSzIzd1JwQm9vOEYxSW5lQjNsMlVibU54ekhhZFNidm1uT3BJVTduRXdtbWZyeFhhLTM3Yw?oc=5",
+       "source": "news8000.com"
+      }
+     ]
+    },
+    {
+     "title": "‘불후의 명곡’ 잔나비 “‘인디 밴드계의 시조새’ 크라잉넛 없었다면 인디 음악 제대로 된 기반 잡지 못했을 것” 존경심 표현!",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "‘불후의 명곡’ 잔나비 “‘인디 밴드계의 시조새’ 크라잉넛 없었다면 인디 음악 제대로 된 기반 잡지 못했을 것” 존경심 표현!",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tbHlBQ0JHbWtwQTl5aWVxMVJCcXVDajlGdE1DTzVCSWJaVXdEQXg4YUZxTEZXNGl2WG8zVUQ3MXN5OFc2VHh5Z29lTUNVa1lnSDFRWGhhQzNuMTUzTmdmNXJR?oc=5",
+       "source": "RNX뉴스"
+      },
+      {
+       "title": "‘불후’ 잔나비 “크라잉넛 없었다면 인디음악 제대로 터를 잡지 못했을 것”",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yam4wQTFISjJ5WWRza0pyZGxwTkx6SjZUam5BcHVPTE1PYnVlN3NZVUR6dzVJUldQNXktVktmM2pTZTNsaVJZdGh4UF9zdXdSeExvTQ?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "잔나비가 바라본 크라잉넛 “인디 밴드의 시조, 그들 없었으면 터 잡지 못 했을 우리”(불후)",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjBHRHg0TjFidFJLOGdDU1NRbWNWWWJzR0pXdWdnVTA5UXVDNTJfYXZGUE9aV1pVeVdJLUJTdXJPSlNNbjBVa2pVWGVHYnFNYWpPU19FNW83allIa25sNEhsYTlwamhS?oc=5",
+       "source": "뉴스엔"
+      }
+     ]
+    },
+    {
+     "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "title": "Iran’s flogging of singer was warning from anxious hardliners, insiders say By Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYnNjY3BFNXNkdEtOOWpqanlMZFZlM0swaFhWcE54WFlwc3U0NVBHNWtvTkswcDEyb0VidzZ0Q0VWUGJyWXFxRVZaVUI4Y1BfMUhRQW5adXRrUlFRVXlKREtNUU41VDNSZm1WY2tkOWJ3MVdON1J0R0VaSklsczBiaDA0MnFlYk1oaGpiNC1SX3BpLTBsNkk5TVJ0WUY2aXVzU0NaVGRlLWtFalk3RXFaZXVEd2piQzg3djY2aGp1MzM?oc=5",
+       "source": "Investing.com"
+      },
+      {
+       "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUwweEFmZ2R1Tl9DYWVRX0Z1MV9JX2FNcjZCX2hpdXJsNlYxOXRnMWZMVU01LThadGs2b21pLVpuX0lfcmJENmc4VDhiZHdfeHVFNVNNQ2FfSXZvNktWbk5QMC1CWkVPdExOQWJpblJCVnF5SkJGT014ei1PNnMyX2NoV3R3WmU4UkltcjhJWjFkU0tkRVJ4WWpvbHA5cUpGWkg2MVJyMFpscnFOLWkw?oc=5",
+       "source": "Al-Monitor"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
