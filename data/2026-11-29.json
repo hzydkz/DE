@@ -1,0 +1,534 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-30T02:08:16.655804+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c12~c14 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 657,
+   "issues": [
+    {
+     "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
+     "summary": null,
+     "ai": false,
+     "article_count": 44,
+     "source_count": 42,
+     "links": [
+      {
+       "title": "Beach Boys singer and co-founder Mike Love dies in Malibu",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUXBCNWVjb1dEMGhERV90SU0zQmF1RkZDYXJadFZzVFFjQnEzaWpoRDBYNGVEUHF3VC0zMmhJYlpnLW81a1ZHRHdQMzRrYm85Wng2bk1MQjluTWh4VlduWldYTElWeDZJLUpXRXBfZU5Hck1aZ0hVT3FGWXA2aElUadIBiAFBVV95cUxPbWM2U1BQdG1zcmNldWFhcnJEcHUtdWw2STkyU0ZnQ05aYldiTDVpSlY2YnV6MXVvX2M5MFpndTRRZlNWNEdKcDdVUkNYa05Kb0Z3Qk81bnI4dHdmMTBfTVlCU1FpR2JnYTU4Nk5YM0hKNGFVc3VSdkx5RVdOaDN3MzRycXRFWmh6?oc=5",
+       "source": "NBC Los Angeles"
+      },
+      {
+       "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44X0pnQWxYQ1VSTXN0TTNvZVZFT2RuSWRoVXFEU3VXSFpsaTF5Mk5Xc2tXNWFYa24xX0QyRHJZX2xGV19YR0IwSWdrdWNkdEs2ejF5Nldlcjh2b2ZSc3dqaVdEU2xKaXRYMmFnSEduV0x2dVk2UVZ5bmk2U0Rtdw?oc=5",
+       "source": "Variety"
+      },
+      {
+       "title": "Mike Love, Beach Boys Co-Founder And Singer, Dies At 85",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTF8zLU4yeDVhTVQwTzBqUnptN0FRcUdUcUZXYWl1cThLMnBsUkRRQXJBMWROVVJyazhDQXE0MTVhY1ZpRE5CUzhQWE1YM1YtTC1VcGZ3T1ZUOU56Mzc4NW5PSDYyX1dlWlEzajlOTDd1ZlV0LTZfSEpOSFEzT3A3ajVZZGRSSkhveU5oQTF2Z2VndEpkSTdXbTdyWHgyZm5jUzFleGl0NUNUbWlueF9aMQ?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93UWNvVnZ5LTZIQVVlaS1RUFlaZmE1OE0zQng3V2tUY2ctaF9ERVMzbTFpY0R5RWpQQXFlV3lIMFloUHJiMTdwYVpFZ3JwWVZlMEY5Q1FzdDFReWhsdG96MUxCOFVpOWIwc2hDYjVUUHdnRDhaZ0Mxa2c1aTNnUQ?oc=5",
+       "source": "Billboard"
+      },
+      {
+       "title": "Beach Boys singer and co-founder Mike Love dies at 85",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zWlVQYnhrMEJCU0tHMF9GSHJ3Z29XaTVKWTVMRlhwazBidUFyWlVxU0d5ekROT0N1a0Vpa0g1V2dTTUotLWlDOFFVQ1BZTkVQbVI4bkFQT3NtNXliRkh4QnUxY3hXcFdmUDhwNnM3NXhLRFg1TWfSAXtBVV95cUxQeGxZeURWUFJtZk1EMmRJYTg5a1dOcWhFcF9veV96MjAwUGFBWmd4S293M1EyMF9nNEtXOEVwWTFBZ1dsWkVGQkswNHI0d1pRcVFHN1FHRHlKX3YxMmZTRjVSUXlHd3o1d2NyYWtDcnhoaEJ6NzVHQThDOU0?oc=5",
+       "source": "KTLA"
+      }
+     ]
+    },
+    {
+     "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance",
+     "summary": null,
+     "ai": false,
+     "article_count": 21,
+     "source_count": 21,
+     "links": [
+      {
+       "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT2RjbUhWcHYwNUlVdWZ4RjA4THZlUkFvdXhTUjFkSGZiSGlWM3pYS1BCdVBjZWNXZEUwZVJxQmNnWjBNaVRwd2laQTloSHZMUUZmTXJWMTVBZ19aZlVWemJSZjRXOWlucmlEWGkzUkNLVVdZNEwxcGlpLURYOUs5ZF9fYmx6UlF0cWRzVzE1Q1Y1WHZwWE5Uc05vM29GQ2I3UlZfNnlTcXlrRmQ4eEtWdWN5NUhwNmVIZ3RiTGNWVXRkZEdRQWI0eHRZYVk?oc=5",
+       "source": "Cleveland 19 News"
+      },
+      {
+       "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVMxazV1cFZ5bXE4UHdlZHRzVThXUG9Wa2tMQktaRVYydjAzQVRoeXJZQk1udFJoUEt4STZWT2NJNGNaZ0w3YTVOZjRiNFJrNnduYWFrczBBdEdXODl6b19jczJpcFRKNmZobXJHWk5YLWN0S1dLRVhoYmdzM0xlNk05UmcyNFhVV3JQSmlhS1NhM0NFUWt3WEJFTTBLX0xKaTQ0ZF9uenFZTy1tdWszSWZFQ19RVDVHWVNubFFxZWRINzg?oc=5",
+       "source": "WSFA"
+      },
+      {
+       "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVk1N3c4NFo0b1lDaS1YUWpMMEExRXlzTi15ZWtnTU1WQjQ0VUNnbkprT1UzbEZMZUxjVklSOTdmdTlCSDBCS2ZZQjd4UWlZNHBIQXEyNjZRcHlGcFpaQTBweTlQSGw4Qy1SczFGd1g4dVBRYmREUjNNOUtUa0w0ejhJZHZRNkY3c1o4RGhmT3E4dFFYY3hDaFRlcVYxd3Z1aXFHWGswY3NRLTFVVEhMTlZJZlZnNjNHQUxsVzB2OVI5QXM?oc=5",
+       "source": "WLBT"
+      },
+      {
+       "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTRfLUZPZUhYVnA2LS1tTUxYcy1tekpwaURqbTBCcmlhRmZEOUJuTC1WVGtvTGpTQjVsUjNJWXBWakRjUGJtSVZkWW5SX25yMmdTdEJxSUJSN296XzR5SlRGbjI0dFNnd2pkVmdIRWRwX2VDRXNEUno3azVHX3RLaGdOM1NWb3NYZE1wOU9kalpPVFFlNGtkOUFjNGVJbGNlSEM0Vm94MTdMZG5OekNoaWxvb0xkWW8yNTRnQWVfY3lGQ2s?oc=5",
+       "source": "KCRG"
+      },
+      {
+       "title": "Northeast Ohio students head home after Macy’s marching band cancels parade performance",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEN2Wl9hVGxndnZoMTJxX2tIMndVVXJFVkowY2gwWlQzdkY3WThhVHBUdE9WTXVBNzdzZVhPN3Rmc3l1d3VDTmV0cU1BZDJXOTJGbHFNbXdELWpVX19GV184TUdUSHd3cC1iTkJiSG44cFZaUnVZX2R6eEJNMFg1UkkzY0NFTjdUczlVVlJfV1IyelpkcVpvaU5vdlZuMnNzNlpLVndBQWJubHpfT0wteE40VnZIVmwxVjFjaXotX2pEeWRRLVRjdmI2X05Jdjg?oc=5",
+       "source": "KFDA | NewsChannel 10"
+      }
+     ]
+    },
+    {
+     "title": "The Beach Boys’ Mike Love Dead At 85",
+     "summary": null,
+     "ai": false,
+     "article_count": 17,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "The Beach Boys’ Mike Love Dead At 85",
+       "url": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Mike Love, The Beach Boys Singer and Lyricist, Dies at 85",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BOGhjRU1vTS04eFRYRnVJQU1ZT09fX2dUUlhkTEdQNEs4UEVjbUVRVzNjbzNENEpZU3c4VEJxX2ZHSTI1Q2kwd0MzZXJpcFg0aXRxLUZnazFiVGZJTDFrY0ZR?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+       "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Beach Boys’ Co-Founder & Musician Mike Love Passes Away at 85",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjZxX2tGLXFKSm9FZmFsZkN5eElqRDgzTDZCWm5OVnF6VzBKNVNHWVQ5UmhDVTlzZjJ0aFJUanM4ZlByeVFpWTFYdEx0WFpNYURfZGhyZzJ1eVBNcVl2TndPRnRJWFk0Ni0wRkNkV3V5QmUwcGRGVnJCb3JOSnVvWlFWSTU3SEVUcWR5NVh5aVJRSmVhbXduUzdnalM2TzV2ZnpYZjVmNlZnQlVzUHI4WmV0c3NhTUp4dnc?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Mike Love, Beach Boys Co-Founder And Longtime Member, Dead At 85",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xY2Z1VXZXRDZfSTJLdFBETDEtQnh3bDREaXBPbnFLYWpNOWdnRHlrZnJ4cHBjN0FWdGdVa0NUYVUwM1dfNVc1QXFIQ3Nfb3dHbjUwbGtYeFRqaHdVdHVtZ3QwZW5wSXhOeWI1RUpLWVhuMTZn?oc=5",
+       "source": "TVLine"
+      }
+     ]
+    },
+    {
+     "title": "Riize, Ejae take the stage at Macy’s Thanksgiving Day Parade",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Riize, Ejae take the stage at Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MNXhCenQtcW9nX1dHZy1kdm9lQVVXZFJaSjE5RFhVcEljU2RoeThUaWRuVG9JUVpKMGQ4enlHY1BVcElNMHA1bHpRUGUtTkRSZUxVczZoSQ?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "K-pop stars Riize, Ejae take the stage at Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOay0yVkFEeXd6SW9oOENSMkpETVI4bEhieGRPYVdzNno5eVE3N0FtT1NwYzdmb2pKVFlxdVJqYTN4MGtVeHdoSGgtaWdHNTFiY1F1S0FvQ0lTa2x4WVZZRDhSWmNzRU02eTl3bFpObFhlb2hKT212YkFidG9wX0dRVjVYWTlzYlhTMHRhdTg1Zk5sVUVQd21wekRGX2lZVmxPVlFPYXZKRjFZUmQxcW5uWDNOZy05c1N3ZFE?oc=5",
+       "source": "The Straits Times"
+      },
+      {
+       "title": "RIIZE performs as only K-pop act at 100th Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGdpbjZIWUcySGFNTXRBd2I3VnNvMWxLeHVvaE9HRjNVQUxDT28ydks3c0ZrWXFUakJtY2tMTlJad1JrUVJPOXlRck5VOFJLcU14ZWNvNmNTcEJlVmxaeFZLV1RMWkRpajU0ZS1nckdaYXY4TmVCNC12TmQtY0toaFMyWDNlMGpRRzE4Zm1nY0Fad2pmWS1Va0NYZlrSAZwBQVVfeXFMUFRnaW42SFlHMkhhTU10QXdiN1ZzbzFsS3h1b2hPR0YzVUFMQ09vMnZLN3NGa1lxVGpCbWNrTE5SWndSa1FSTzl5UXJOVThSS3FNeGVjbzZjU3BCZVZsWnhWS1dUTFpEaWo1NGUtZ3JHWmF2OE5lQjQtdk5kLWNLaGhTMlgzZTBqUUcxOGZtZ2NBWndqZlktVWtDWGZa?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "RIIZE Macy’s Thanksgiving Day Parade — K-Pop Group Shines at 100th Event",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVUJsQ3U3aEd2Tl95clU2d3VpdG9RYU9qbEEydmJGd254dDlqeGROdE1KeUN4UDVQTFA1RXQ3T0tVX1MxcnFKZ091RFlBbVFFNlphM1cwNHhVaFdqZlJEVm5scEdVYXJjaG1GYWdaMA?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "K-Pop Captivates Manhattan, New York... RIIZE Lights Up the 100th Macy’s Thanksgiving Day Parade in the U.S.",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0RmdZd2xqYWtDN2FnNGk1bUk5eW9ZekVxUnlwRFhsb0h6UmRIcUc3UjBwSm5Cd3I2ZG14R3dGNmZQQkNaMXI1Q1NGNXk3cnZkZEE?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "AI 가수 머무르, '인기가요' 1위 논란…\"상은 누가 가져가\" [Oh!쎈 이슈]",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "AI 가수 머무르, '인기가요' 1위 논란…\"상은 누가 가져가\" [Oh!쎈 이슈]",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFIzNVhrRHJ6djZmeEFzRkppYURCSFgyTEdXbnJJb21lQXc5elFFcjROQVRjYjk3TlQ1NGpWWUQyMW5rMHBlanViTGM2MEZLb3ZubXh2VjNYY1pweFRlY2pzVjhYa2pNZ3ZHQXNnV3hkUUg3dHdGakRYQkRNM1JueTJ0SGVIQnFPcVRUdk94REtJV0FGckFUZ0JNU19zTVJBZFpmVDRqSdIBpwFBVV95cUxPMFIzNVhrRHJ6djZmeEFzRkppYURCSFgyTEdXbnJJb21lQXc5elFFcjROQVRjYjk3TlQ1NGpWWUQyMW5rMHBlanViTGM2MEZLb3ZubXh2VjNYY1pweFRlY2pzVjhYa2pNZ3ZHQXNnV3hkUUg3dHdGakRYQkRNM1JueTJ0SGVIQnFPcVRUdk94REtJV0FGckFUZ0JNU19zTVJBZFpmVDRqSQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "AI 가수 머무르, '인기가요' 1위 논란…\"상은 누가 가져가\" [Oh!쎈 이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aN19aWTBySWFRbVZtSzJlbWk4azlPWGxselZ1UXNkUzZqb2hzakVCUFozRVpsaTFoaXJTYUQ1eGlGeU9vQ1pGR0tCYVVldm5JbkJ5bQ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "AI 가수 머무르, '인기가요' 1위 논란…\"상은 누가 가져가\" [Oh!쎈 이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlcxZ1p5U3d4M3lLcmt1WUJTT0c4bkhZSVd6SldWNGtGU2dldmxla1JFLXpBUlZINHllU2JERnJramt6Qlp1N3V1RTJOT1BockY5QjlmS1c0Y2VWRmQzd0hIMFhxSmp3ajRJNHduNXNUalhLUExYcXZpTzBmZkJqb0Vfc0F3ZGZqSnc?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "AI 가수 머무르, 결국 음악방송까지 장악…'인기가요' 이례적인 1위",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1samxkdE5kNjhhSE95MFdzQTFEdnVlSkJSTzN6OEtqVjhvWWcxWERPZWZ0cWVFRmMybXJ6cm43dnVRTUQxbFZ4NVpPSUdBRXJVcnRDNGxzQ0YxWWdObTFFc1FGSEc?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "AI 가수 머무르, ‘인기가요’ 정상…음원 점수로 아이돌 제쳤다",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TSDA4RndxeV93SS12eGEwd0Vyc1MwVUZIU0pOcHQzS0F3ZVBCWjh6VW4yQjFmSXpmbWxfYmJ3XzFwallQV2pIQnBjMWRtR1FEdGw5QmZkaGdjU3c2eUNtb1ZxeXZXYlJxalE?oc=5",
+       "source": "한국연예스포츠신문"
+      }
+     ]
+    },
+    {
+     "title": "Wethersfield High School Marching Band performs in Macy's Thanksgiving Day Parade",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "Wethersfield High School Marching Band performs in Macy's Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX0FRc2lEUF9sbDVqMkdXb3ZOTlNNdHR3MEE3T1BkN3VUU1BUeW9ZRlM1VlFsTUxwVkhJTFl3SlctRXN0ajZmcjh6QmFUN1pkVlFia3U1dWstWEVPcjhpRFZpc3pOT2pkQjlRX0R4aVRTczJjSWdLdHBocVVtcFVlZXBLaXB6aXdtbmYwVUlGd2tmLWJ5OHdUOGNVbDhLS3VUSXNaTHhrN3hJTFpqb2lGbVFsVDVqODRGUTJqbHIxdUpTSFZ5UWhrTzFLZ9IB0wFBVV95cUxPZlY5b2F6QzdfQ3VQUW81b0RIeXpaNGtrNG1sejl4RUtOVzhNVF9zYUZiMWdUYXBoSlFTU3VkanAzOWdUbDhlaExBeFZTbkhJWTN5ckloUHdjRWptWHl6c1pTTDZid052M1NheTNhRTJnbmx1VncxVDZkYVJRSy0yUnVsM2NwZ3ZLZkZ0SWdjNzVFTnFDSE1lUUNvT2RuWUx6ZVlhcHFEcmJ6U2cyMFA5NUtnRWlRVm03RVR0UDVDQkVRcVJNeHRQWnNLeEVVTmxLbVlF?oc=5",
+       "source": "NBC Connecticut"
+      },
+      {
+       "title": "The Show Goes On for an Indiana High School Band in Macy’s Parade",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWFnazFsRGxDVVVjSHBrV0tSQ0k3V1hOOHVvQUw1T3g4V2FOZEN4OTFOSDRsQmkwamxWSGZEM0tFakYxWkJRMWRqczkxekRXLXo4ZFhGb01MWW1jM3ZKOHIwMG1pUlptLUo3eG56UlR1bmN0aU1HUERlV0xIempTNGdSbjJoZzJXUk9UclVjOA?oc=5",
+       "source": "The New York Times"
+      },
+      {
+       "title": "After delays, UConn marching band appears in Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1BCa2VNWGZFWEE3d3BYQU5VLXZQMWxSbUtIaC1ELWpXbjE2NjViQUlTdmU0ZXpFeFRHb1NXanhfclFBVkJuRXpTMml4V3JXa2JBS1lSdGhaOUZOdjJ1LUlldDJDY185anNwVU9yNk1RWklmRkFLb1E1dFhCT2c0U3VUWGNxY3RvbW9EUUp4OVRYRjZuMzF3Nk9FWDZLby13dHk1bUJKQUh4YTZiNG5faERTYWVfUG8zX2Z1Z9IBvAFBVV95cUxOZ1BCa2VNWGZFWEE3d3BYQU5VLXZQMWxSbUtIaC1ELWpXbjE2NjViQUlTdmU0ZXpFeFRHb1NXanhfclFBVkJuRXpTMml4V3JXa2JBS1lSdGhaOUZOdjJ1LUlldDJDY185anNwVU9yNk1RWklmRkFLb1E1dFhCT2c0U3VUWGNxY3RvbW9EUUp4OVRYRjZuMzF3Nk9FWDZLby13dHk1bUJKQUh4YTZiNG5faERTYWVfUG8zX2Z1Zw?oc=5",
+       "source": "WTNH.com"
+      },
+      {
+       "title": "After delays, UConn marching band appears in Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUttbmpibGcyMFJ1ZHhDOXE3VExNX1BsWVpBbm8yVTJUanY4cVU1TVJ1Y3pJbzNVS2FUbm5WcWFnRXNudnlkNG1mRXI3TzlidmJKZERHQmZPYmhPQjhCR0NiVFNJT2tiTWlHUmlNVWFFaGZlQ0h0b0JYb1pja3RzWmM5Y184bzJfTG5pXzc5UVZKdw?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "East Tennessee band performs in the Macy's Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX3VsX2hJREI2WlNuRFctNmxGRzhlVkxEZFZ3WkJ5a0NOVUdSQzN2WFFOSDhfWlpkZnp4TUotVVFrX0x4ZnNVdWlqaTBsSHl2V202Wk90aGh4dUFDejBMU29Vb1JtU0Fva0RFZGIxY2x2Q1N5dUdrYWNPNElKbGxMNkhXY2x0SkxGUzQ0RGZZQ1ZjME8yNkZBM3JVSzlGZ3dmTnVCT2VmZTROY2R2MjQ4aEh6X2ljTDBfaDRQNkl5SUpMSmRPNkdEeUVaU0ZEVU81S0x6RHlUeUZHeGlHRDhWbnp0VnM1SXg0?oc=5",
+       "source": "WBIR"
+      }
+     ]
+    },
+    {
+     "title": "'살림남' 박서진, 'ABU 송 페스티벌' 출격→비밀병기 '통장구' 제작",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "'살림남' 박서진, 'ABU 송 페스티벌' 출격→비밀병기 '통장구' 제작",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzQlNkOWFsNkpWUUcxazZJa0VHdV9pVVV4NWNXV3RTYk5jS2pRTFd1X1VSai1yN3h3N2RmZkJfUzk5WDh6Tzh3bTFqVlBEVERidHRCc0pHV3ZtZ29WczlRU2JhRDJFQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "‘살림남’ 박서진, ‘ABU 송 페스티벌’ 앞두고 장구 제작 준비 완료",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVTI4cE92THY3UExJUW85TzVUcEs1WmgwUWhtTFRENG9WeTdlRUNQYnVJelhDWUNiSkl1ZF9vQzNQRzBoTVpJVThJY3FDYTJiNTVlWUZR?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "박서진, 트로트 가수 첫 ABU 송 페스티벌 초청…장구 제작 도전",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4UjNNQm1EQ05pbXZZZERmb1hZQW9LeDhlcGZvQ3JwRDA2cXN4aHpVelpZWERyZkZ4SUwtbHZvLXZzNzlNajRFOUk5VTU5aHNDT2RKUHB3S2lWN3A5RFg2Slh1UURVSEMycWFVZg?oc=5",
+       "source": "한국사회복지저널"
+      },
+      {
+       "title": "살림남 박서진 장구 국가대표, ABU 송 페스티벌 방송",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRTFJMLVVCWndISlJPT0tMVXhOM3BqN0tWaWd3RHpBMkxGNGkzcUwxWDNSR0RHazh2RnFCSzU1S0Zwc1VibGFaWUswU3lmbUpScURVZEgtRFRXSzJCdFZCczBfUm4?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "박서진, 트로트 가수 최초…'ABU 송 페스티벌' 한국 대표 출격→\"학교 이후 제일 많이 혼났다\" (살림남)",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LUDd3Vi1IQlB4XzB4VjhqS19rdTRNTWROWnU3dzc0dUFfeWQ4SmtPQnhXOFd1MzBDWFpuWjZwaGUwMmJyRk5VQnYzVTk2OXQ3WE9hOGUzWnI4Zks3ZUFHc1FCcw?oc=5",
+       "source": "MHN스포츠"
+      }
+     ]
+    },
+    {
+     "title": "USC marching band benched for UCLA game after vandalism prank",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "USC marching band benched for UCLA game after vandalism prank",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11RFg3bEh0Vi1ZdnNPY0NxSF9aeDYtVXlaUEFYWVNOY2RhNjRmcTZ6b0hmbWVsbUplTkViOUYtU1ZhRHhaOWljTDJaQ2xKUTJiU1VwekFPMTRMY2dlOXV2a0Y0TkJWZWpidGh0bkJSR01vLTBreWRyTQ?oc=5",
+       "source": "CNN"
+      },
+      {
+       "title": "A UCLA Rivalry Prank Got USC’s Marching Band Pulled From the Field",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXBJTUdSLTJxeU1nbWg5VXp3djZySGZoMWsxRXF1Nk9DUTM2QlFZbFpjOWIyMXRxYTJVdWFzSjVORXdVYXhNSzJrdDFPSDBSekhZS0pDN2VMWDJIb1BPNmM0NmN1eDduZm13REpLTmdlc2txQ1pWUjJSS3Z3UVBYQ2p1R25HeUZGb2VlZ1NwNmhrT1lPZFBV?oc=5",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "USC marching band benched for UCLA game after vandalism, officials say",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUo2VE1fOGFacjJKZFZXUWQwNUtUY0tpaEpSdktOVXhvZm9COThTXzRCVHRuNWJfX2dtYkY3UURZbVJJRlZlSTl3akJaZ2FOMUZGUzV2Zk5VcVdRaVB6U0o3ckwtR0V0Zi1fSlpSc2ZZQlI3SUV5aG81WHc2eFN2ZzRrWERfdW03UWdJME1WUTZ0UndZcTZzREFldFBaMHp0clhRWWpFQ1hBdTM2aGh0S1EzWEllQQ?oc=5",
+       "source": "The Washington Post"
+      },
+      {
+       "title": "3 USC band members arrested after alleged vandalism at UCLA campus",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMUI4SHJGNlZ2Y2g1S3JYR0x1TERfZG82LWtIM3pxV1hQNi1ublp3T1hRY2x5YU1NQWoxTlRfUEZ5QVJwOEVyMjdpQ1VmNk5hS1hpdncwVUlZV194S2dHTGl6X044NUo4bThOTDFuZDM5M1dCWkFXUmswMzRRVDczWUxXUXlJV1ZhVzNjM3dvLVp1UmvSAZgBQVVfeXFMUGFHTW9oTEE5WnMtWXZPR0t4aHNXazBFLS0zaGk1a2lGZUJkdWd3dlVwV01KS3pjeTlKTUJhVEN5RWREdEV2YXkxdnpZQ21VakhTU1Y2UmhVT1pSRm9lTGVfckIxRTR5ZGRBMzFCd1lwRV9mT0pLc1BPdGgzRUdnMnhsZ0V0ZUd6NEt6aUFPalZ0OC1WMUYyLVo?oc=5",
+       "source": "ABC7 Los Angeles"
+      },
+      {
+       "title": "USC marching band benched for UCLA game after vandalism prank, officials say",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVl0V1FSNC0tS1VxVVYtYkNZRjVjUExrQ2Y1M0xTb1ZpdURwZVRrbG1ad2hmNVRsSGZWdzhfaVU1NlJYd1c1bV8ycHpwMzN2aFdBclJsWXpEWlZGTEhWbWI0WGtxM1hfc3lJZ2txaFJuM2tMSWg2Slc4RGxzaWNRdll6MXpmVk9SSGdEaWtpTEhlYkVmMFFEM1Fqd0NfX3AxOE81TzJKTGUySkgyRHZGMVRZRGVTOTE0cW8yUFRVdlJHUTg?oc=5",
+       "source": "WJHG"
+      }
+     ]
+    },
+    {
+     "title": "와타나베 켄 ‘글로벌 프로듀서 대상’ [MK포토]",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "와타나베 켄 ‘글로벌 프로듀서 대상’ [MK포토]",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tRDdDdFUxenE1dV9UWTBKbkU5dmRiSWd4d21HTExJN1VWcTV1WENCLVJzaEhmTF9BNk9pX19raEpGMW1pZ29YTUxTY0FxNUJTU2ZRMTFJbw?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "[S포토] 와타나베 켄, '글로벌 프로듀서 대상 수상'",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMUlKUmEtd0FFLW51YlAtbGthc3V0YXBNMG9ObEI3MW9CSDE3YkJFNUVRem1ULU9wa0dTUU1adlV0bHdJWkxuUG9JVl9LdDAxbVJRTHB6cjdwX3ZJTDlZbUdiWV84TkNqYkxlXy0xM1o4bkFB?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "와타나베 켄, 글로벌 프로듀서상 수상[포토엔HD]",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LbXdTWDBRNWdXb1VIazZZUDctREpFMWxsVWJtbE5NUDRZd2JZSnB4RjhkR2gtSzk1VFJ3aDFhT1VzNklwTVpWVDlzT2ljZmRlQzRlTGRMQ0IyQUdDRnhfWnh5aGdOVG5Z?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "[HD포토] 와타나베 켄, ‘글로벌 프로듀서 대상 수상’ (대한민국 한류연예대상)",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjQUltSXN0TnZjUWxSaFo5cERKTFRaMkk0OEoxc202VVBqRHZJM1NFdmJyNGR0eTlmd09JcVVsb2Q1RzVRRkVSTkstTnptdkYxcWgxdEhiek8wM0VUQ0lFQUFVN0M4MVN1ekdNV1MyOEp1Zw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "[Et포토] 와타나베 켄, '글로벌 프로듀서 대상 수상'",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HVlZGeEQyNVR6QzRSTEhlaEEtb1drRHZ3NVJJV1FiRUduMHNYdTBuVVZVR3poaVJrOTNobXlTREhiU3F4R1pnOUt2YnBVUQ?oc=5",
+       "source": "전자신문"
+      }
+     ]
+    },
+    {
+     "title": "Marvel Rivals teams up with K-pop group ATEEZ for Doomsday",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Marvel Rivals teams up with K-pop group ATEEZ for Doomsday",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTzFrd1RhaDFtMkl5Ni13U1drM05hTnpfaU11NG9uY194NW1uYkpCTjktSTFyd2hHcF93aWp4NnpJQUlJdFdGQWY1Qmc3c0RPc3ZHSGVOSFg1RjdOMDBNMzVubTdjS3hwTzNFOXNtMA?oc=5",
+       "source": "GGRecon"
+      },
+      {
+       "title": "Marvel Rivals teams up with ATEEZ for K-pop collaboration",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZ3JCTjJHSjVpMHUtWDY1a1lRTUNhX3VWQ1R0bzdIdlBMNldlNUFOUEJiWTZsTnZtLUtWX0d5eDFZOEs5MXdvdWpmSGljNG9jZ1BfOTBROWRMUGI3U0gyMHg0cll3N0U?oc=5",
+       "source": "games.gg"
+      },
+      {
+       "title": "Marvel Rivals Announces ATEEZ K-Pop Collab for ‘Doomsday’ Single",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyX2kwdFNTQUhCNnV6NnlUekt2WEZXLWotaEV0clB1Wldldm5ndE92S2loVUNUTkNtUTRrLVZlemJIdk0tcVFkeS1GLVp1VWtuM2drNEpVMDdmXzlBSmRrUkloLXVOTkxRX2xkRTdsdkw5Zw?oc=5",
+       "source": "Insider Gaming"
+      },
+      {
+       "title": "ATEEZ Announce ‘DOOMSDAY’ Collaboration With Marvel Rivals",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PMHk5SHNVcHNVc0U0elgxaDA0MUgyZEJ1SWtyZzl4R3JDMllvZVQ2dTI5SzFKUk44bGVleERneXExWWZTYTNuVzhMV2YwYWkyNU5XMHk4V2o4NERuOWdfTzhFaV93NXFHdldlRUlUSkd6a0VaQS1PUzhSdXhnQQ?oc=5",
+       "source": "InMusic Blog"
+      },
+      {
+       "title": "Marvel Rivals announces ATEEZ K-pop collaboration for Season 11",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDdFYi1IU2hjeXBvNFg3TF9IM0Zka043SWFhb2lTaTN2WHFtRzVQY0FEajh2UHJYX2ZmeGFpNEhlODMyOXlURG5oeUwtaDRqUVRyckozaUFRZE15MHdvVnJVR1hIY0N2WmFvTXNXM2Z6TDV0a0YxUjlYak5SbmNZYkhpQ0I4R08tZEQ3cjA3RQ?oc=5",
+       "source": "Khel Now"
+      }
+     ]
+    },
+    {
+     "title": "SK온, 헝가리서 발달장애인 음악축제 3년째 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "SK온, 헝가리서 발달장애인 음악축제 3년째 개최",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCemJLTDVtaGtfd3JYQ2FyV1dWZ1BYMU5HdGFOUWtLN1JPUzl2VEhMd0Z3d25sNTZwZzdNYXI4Z3FyZ1UwbkpRSTNPRURHMjBzVlRiaXczaG15QTFrY0dmN0lZYWJOUF9ueEVDaW1fWFZBVm_SAXdBVV95cUxQNEh2VnhrZmZvMlNfUmJfSndnZnZRSXF4cWY5UEdQQzhxSjkwNEVPSDF0Y2ZkRW1wckZwRkRjdDdzQXltODFEY2hxT1pJWEFXanFMQm1ScUQxTlVNWUFRT2pXOEhsbkozTWxqdVRZV21JNHV4UEc3Zw?oc=5",
+       "source": "스트레이트뉴스"
+      },
+      {
+       "title": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXMlBKVW96UGRVeUV4cVgxa01HR1g4UmVtbzl1bHFrcU5HT1ZIbWFRTUl6NWdSeHpTUU04Y09kYlVwNHRnRTd3ZWVZc3ZOeHdmRmN3aGZ6b192d2RYX3B2R9IBYEFVX3lxTFBXMlBKVW96UGRVeUV4cVgxa01HR1g4UmVtbzl1bHFrcU5HT1ZIbWFRTUl6NWdSeHpTUU04Y09kYlVwNHRnRTd3ZWVZc3ZOeHdmRmN3aGZ6b192d2RYX3B2Rw?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "SK온, '유럽 거점' 헝가리서 발달장애인 음악 축제 개최",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LUGRMLUhZSElBQTFzaFBzZnk3dTdabTNjbHVrN0tGQVFDTlgtdGJma3BqQ0tXOHNNNmxOQzB3NGJTVzVmNkhvUUFjUndKRGZJeHZqRkpR?oc=5",
+       "source": "지디넷코리아"
+      },
+      {
+       "title": "SK온, 헝가리서 3년째 발달장애인 음악축제 개최",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqN05aU0toMWh0WGp0MUUyMkN3dXBXRHBTVDk5cXh0NGVPT3NHTUlZY0w3T2lVTkJ2cEVQWFBvQkVsdG9xM3I5SFRsUGtXbEExbFBDcWdwbVlnSTd4bDNTaXZIUmxYTjlFSFFsZUpST2JnbzNU?oc=5",
+       "source": "파이낸셜포스트"
+      },
+      {
+       "title": "SK온·SK이노베이션 \"지역사회와 함께 성장\"···헝가리 공장 지역서 발달장애인 음악축제",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByTWRYWmpiUV96UzJHSnl1YkkteDRudmdVNER6TG4zQ0E4UVlzeXN3NTEwaDViRUdQNHJMbnJnMWNPUmt5NDZDcGtqTFVZZEV3cW1tTmhGbmRVVURrNThWWm1nV2hic25y?oc=5",
+       "source": "팍스경제TV"
+      }
+     ]
+    },
+    {
+     "title": "Pearland band heads home after Macy’s parade performance, community raises $350,000",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Pearland band heads home after Macy’s parade performance, community raises $350,000",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeFptelJ2TUJUbjR4S0hPdjFxakdyYTN4OFd6bjI5eUJwQk5YVzdQSElPVmdWd3RGZE9FT040X2lHYTRMZzRjN3M0MmUtOFBWQmxBM2tIa3Fjdk1mRG5jQmdLR25OdmZyeHFVLUwwczRHaElLUC1KbklYY0s4MUp6RXplV1kzQ1RaMTkzZEs4RzJaNWZBb1BVQWJ3QnRfcDhNUms2N2R5ZndSVzVnek1tVlRodmhuMlE3LS1aYzJ0ZXBxeWJIamF2R0JiSnJPWTdDMWRKRkJ6Y2hEQ2FVZ3FUdG1DUDVwcTdKQnBqbmtaZFVUUTA?oc=5",
+       "source": "KHOU"
+      },
+      {
+       "title": "Pearland band returns home after first Macy’s Thanksgiving Day Parade performance",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzdYZU01RERpYU9UVHBJRmJiaVZLdnB6dllJekstRnRNV2RLU0d4VEZtTmdyd29XdGNkaFRYRUNVaXEyNkVhd1NEYm1ncldMOXZTWEJxZWtPckpSOFNXeDhMTUg5ZlloRFltSjhvUDc1SkFqOGtCc0lhbU5HSmtoa00yWXc4OHVISjJB?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Pearland band performs in Macy's parade after $350,000 fundraising effort",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYndPYUlycl9nYkZpQUU0Q2tsYjVqUE1BdWdGVGJyeE1QWWpTU0t5VHYybWtuUWVGaFkwSzcwVkt4ek1XRWl5S0tfRHlad0dNRUl5SW5pVHM1dk1iQ3JGMEx3dmJTVDJ2S1Q5WFVnX2c1VWg4eXZqbENMQXphVU9WQXJlVlFDT29rZ2Y0Y29TSWczNkt6dlZUcjZZZEViLU5BaURBWkR6SXpiRkk?oc=5",
+       "source": "CBS News"
+      },
+      {
+       "title": "Pride of Pearland band returns home after performing in postponed Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlJFSnNmbXBzWUZHVW13R0oxSDZzWTRtSHVieXVINnJCeFVqYlpVOTQ5NzdrTVh3UFoyUjBrRHQyUjAzNHE0Szlab0pJSFFiTjRIbVJ1RGJfZUU2SGtNandFRU9DT1Y4NnVkNUdjMUFLRkk5SkhSRG1xTFRiNnd5UC1jWGM0Ujk3ZlBVemZEbUlRMC1vVWlqSGpwSUc1YUk2OTlfMVNnd0Q1ZjM2SUtBbGNYWkNxN19NR01XSnRSODZxSXd0cVBEUWlYS2h2eF9McTBybUVEcHJYRkd2SWJTYjN3?oc=5",
+       "source": "Click2Houston"
+      },
+      {
+       "title": "Pearland band returns home after first Macy’s Thanksgiving Day Parade performance",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcW5jbzU3ZEgwMHlXVm1KTG5oY2tkNE5nOXE1emgyX1BrNXlGZmE4RHRnR1NHRDI3ZURBVGpmd01CeHhJZHlpaXByb0ZCTWFLUDRRZXdmS1dod29jcEFFSnlLUmV4VTdIR2p6N2QtMi01MjdDS2Z5dl9pYVFXb2cwVGFBZThxYU91MHEzTGNBNkdVMGNJTmZHWVZhREMyejRLWlNNMk5hNi1yamdfX1U4VnBfcS1pWGs3OEx6aTkwMnBEV0M4QXk3UzBEVDlhdw?oc=5",
+       "source": "KHOU"
+      }
+     ]
+    },
+    {
+     "title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03LUp5eFdiTEtsQnV4djYyY1A4X1h1T2ZtdkxwTVQtYTE0SVk3aUxMWDNlM1NSaDFuYVRZenFtbGxDOXF0b0tBd01oUEtJQjUwMGpWc3duOUh6dnpMVnZHUjdLajRIRWc?oc=5",
+       "source": "인공지능신문"
+      },
+      {
+       "title": "[과기원NOW] GIST, AI로 래퍼 김하온의 초기 랩 스타일 구현 外",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dc0E3Wi1vMmNwSVBHMXJBdVRaZWo3OXhvRHNqY2tRYWR1RDZnZmM0MEsxSVNxRG9TNWpZSzlRVzgya3dkdEkwV3BhR3hZaWVkLTRXNA?oc=5",
+       "source": "DongA Science"
+      },
+      {
+       "title": "GIST 안창욱 교수 연구팀, AI로 래퍼 김하온 랩 스타일 구현...누적 조회수 700만회 넘어",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dVdVYzZlR2VIT0ZkR2Q1aXpuR0oyLUxQNWlheUd2WHJSemFZRzRlSzZKeXZPSHJLOURudGsxR1RpVWxxckUzVm8zajhGWk9iR1RfbUxvM2dON2xLZXpBQkl1eEM?oc=5",
+       "source": "베타뉴스"
+      },
+      {
+       "title": "GIST, AI로 래퍼 김하온 스타일 구현... '누적 조회 700만 돌파'",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kR1NPTE9GUzdCSGlaVEhGQWV2ZlN0eE1HRmY2SU9tMWtRTWJUMFRwSk84YTNnTmVqaXktYnlTTS1CWmFYNFJyUHpMR2luRmFMNlZ5eXRIcDUxUTBxYVFWSHRDSEo4TEg1bkZ3aWpCRi0tLUh00gF0QVVfeXFMTWRHU09MT0ZTN0JIaVpUSEZBZXZmU3R4TUdGZjZJT20xa1FNYlQwVHBKTzhhM2dOZWppeS1ieVNNLUJaYVg0UnJQekxHaW5GYUw2Vnl5dEhwNTFRMHFhUVZIdENISjhMSDVuRndpakJGLS0tSHQ?oc=5",
+       "source": "뉴스워커"
+      }
+     ]
+    },
+    {
+     "title": "자연에서 찾은 마음의 이야기, 음악으로 피어나다",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "자연에서 찾은 마음의 이야기, 음악으로 피어나다",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kdGNmMTFCN3hFV2ZHcFV3emo0NEt6V0x4U2lIRG1DS1V1cmlpZ1BfWGV5M0xuMDdGc0trSWtrNEI2S3F4SHA0VWtlTDBEdXZNTklMd25iLTZ6c0Vocmw3ZVIxX3JQZXcwZnpycVBfSQ?oc=5",
+       "source": "서프라이즈뉴스"
+      },
+      {
+       "title": "자연에서 찾은 마음의 이야기, 음악으로 피어나다",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03WnB0REJ3LUJGQUpuTlhELUpLWkJiejI2MVc2VGtmamlHUUVSeDFPZDd4SWswRlBqWnducUJIbTlpdUVGQjYwbUt2V0FOQXU3VlQxNmpuYUV2b3o4MEdBNVpQVDQ1Y2xG?oc=5",
+       "source": "환경in뉴스"
+      },
+      {
+       "title": "자연에서 찾은 마음의 이야기, 음악으로 피어나다 서울특별시 은평병원, ′2026 은평뮤직페스티벌′ 개최",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHc20zVGlzUDAxRE8yYTRqZWNEdllobWIycnpUM3JOcV81c1UtNllqMzIwZVdKdXRfUkhRRVZTS1owaEl5REFVcEowcVBpdUNOdGFKanFZZmxBMDJGRVHSAV5BVV95cUxQR3NtM1Rpc1AwMURPMmE0amVjRHZZaG1iMnJ6VDNyTnFfNXNVLTZZajMyMGVXSnV0X1JIUUVWU0taMGhJeURBVXBKMHFQaXVDTnRhSmpxWWZsQTAyRkVR?oc=5",
+       "source": "세계로컬타임즈"
+      },
+      {
+       "title": "자연에서 찾은 마음의 이야기, 음악으로 피어나다 서울특별시 은평병원, '2026 은평뮤직페스티벌' 개최",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUk4zVWNNNUlPNzBNUFFoUGV2V0JBR0pyR1RIXy0zSFR6VlktWENOQTlmQk44bGVTTHI0ank2UUxjYW0yNjMtQVJ0Y21oLXNsVExvQ0tZdTdOd3l3S2YwWHdJd1JVWGJXaE5sdnNiam1oUQ?oc=5",
+       "source": "웹이코노미"
+      }
+     ]
+    },
+    {
+     "title": "Watch the Dobyns-Bennett Marching Band honor Dolly in 100th Macy's parade",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Watch the Dobyns-Bennett Marching Band honor Dolly in 100th Macy's parade",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb2VFRTllMTY0NVo1ZTVJb3hnWVg3UHZJRjBlaFlBS1RUSXplS0NtcGZmeVRaSlIyUkJrRUhYeDg2TVMzc3UwQnBhM2p4MHJmNGRsVXpfQmV4MlRYd2Zhd29FdUltSTNrNVFYbVlEMjlLRVBQTXUtVTl6bXhUUWdyd0NYZWkzTmZPYkx4VEdya3RrNndyNTVuTFEzdVozMUgtSjBFanpTWWhkc3RuMk1JVWxxT3p0cTNiMWJ6Tm5obw?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Watch the Dobyns-Bennett Marching Band honor Dolly in 100th Macy's parade",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhiZ0xCM0plOW1GbllBam9GQTBkbWZucVczR3czNUxEQnJEUW1LUE9lTHQzTWVnc1J2QmpwRV82VkdPTVR3RlRJMXBINVludW5pUXREUEE0VExtcnBiMlFRV1RIeGxWUUNHUk12Zld5RHZCUXhGV2doVWVzZnJIb3FiZFlfWUQ3blFzLWZxU2FRZFZyblE3VWhQdHFIdzVFSFhkdGZPWVQ3dWRIVUZZcXIwdUFHSlBsVWdlalhkZjNrenM4TkpNdEttbmdLcFRBa3Fr?oc=5",
+       "source": "Knoxville News Sentinel"
+      },
+      {
+       "title": "Dobyns-Bennett Band performs at Macy's Thanksgiving Day Parade in New York City",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajlwV3dYVFBzRnYySkZPeDVubExtUTJlSElwUkdCT3lvcHBuZXNzVGlMQWV5SXRWU0ZwNlcwWlpmN1ZSOFNZUGpjd19EdHZtRnpVYzctZVg0bzhQdUxqUjhCRUhQTUROenViNnlTdXFHWFZyMlZNNHdYRDVObzdpb3lrRUVCQndwdDBMMTV2Y1YtYm80aHVNMXBVVnNfVVZuZVI2dFRJR0xjUQ?oc=5",
+       "source": "WCYB"
+      },
+      {
+       "title": "Dobyns-Bennett band takes on the 100th Macy’s Thanksgiving Day Parade",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNzRGdVV3WGNVQTduY3h4Z09HdzV4NHhBYXBaSzNWekVmTzJGQ0JFMU1Da0dxOEJxOWFNejAtTXp5ODdhNDdMeHh4SGN0VGRYOTRyZjZiaF9vazJGVy1BSUp2TmFTTWhNVWtRZDB5LXJSbm1ENHpHOHlabzQyLWhQM2FPQkJORzZTR29EemJnLVNFVl9TTHB6Znp5TnUyMU9HTFUtdVgyT01TNzNFTHUtd05fcG1NUTRxWUFMQlN1ZTNDWXlyWkRqZjN2Y1ljU1duNUNsVmhiT3JLYmliWHRINUx1bEp1OGs5?oc=5",
+       "source": "Knoxville News Sentinel"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
