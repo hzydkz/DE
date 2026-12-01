@@ -1,0 +1,549 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-12-01T09:26:51.537665+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 761,
+   "issues": [
+    {
+     "title": "“진짜 1위는 무대 위 가수”…김재중, ‘AI 가수’ 머무르 1위에 소신 발언",
+     "summary": null,
+     "ai": false,
+     "article_count": 23,
+     "source_count": 23,
+     "links": [
+      {
+       "title": "“진짜 1위는 무대 위 가수”…김재중, ‘AI 가수’ 머무르 1위에 소신 발언",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ldGttTnY5dllZY0w5WC0ybU9xZDhDUFZBc3ZQOWZkaWZWQ1ZzY2FRRWVhU0NwTHN2QXhack9zRWhKWEZ3RGw1dVBZZmVIbk5vaHBTYV9kMk0?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "김재중, AI 노래 ‘인기가요’ 1위에…”진짜 1위는 무대 위 가수들” [왓IS]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwTnlVODRaOFZyS3A2d3hYTE5WU2MtWHYwQUI4UE5tOGFJc1VCMnhuSlpGX0Y3dlM5dDZZVnh3alEwc2ktYUVRN3hLdjdzT202MEdmaC1VeDdkSEU?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "김재중, `AI 노래` 머무르 트로피에…\"진짜 1위는 무대에 선 가수\" 저격 [MD이슈] (전문)",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xcDJSQXZFSlA0TGNTb0g3c2dZS3ZVZ0NpMVoxMnp4OE1DMFZNT1EwZkFvUFhad0pQeDhoNVcxWHZVQjl6cEdZV1gxQ0NKemlyY2hYeDNLMk14M3VXbVg1VzBQeENRdw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "김재중, AI 1위에 \"성과 인정과 지위 부여는 별개, 진짜 1위는 무대 위 가수들\" [소셜in]",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hSm94YXlwclZyLW1hSEFLa1ktYXhzODJyMWtBY2E4ckwteDBzM2lMOHR1b1QzTmtZWkhzVU14Znd5RjJ5SnhSSXlJV2JRVHkwWklUSWh5N3hRb3I1QS1YQkhSMEozVFozcjRLeHdXTnlXVHZG?oc=5",
+       "source": "파이낸셜포스트"
+      },
+      {
+       "title": "AI 가수 인기가요 1위에 김재중 소신 발언…진짜 1위는 무대 위 가수들",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSWhmd1FOTjUtM29pUWRpSzBKODRSZnNrVHRNeHh5LWhKR2dpa2tWMG9yV3FaSE5VT2lLa245bXFCdzRkQlZWNUNJWllmOGVzdmJGQnp0Q2d5UdIBWEFVX3lxTE1xWXdNbmZaOHhYUzFwS2trX2dDUmV4VVNHZ0JVZUlsWmNTU2lGQ1JzcWVqUUFCbVdvNHBLVWlZZENPcldHVktCcEY0NkgxT0lzRndLVWFrNWQ?oc=5",
+       "source": "아주경제"
+      }
+     ]
+    },
+    {
+     "title": "Beach Boys singer and co-founder Mike Love dies at 85 | NewsNation Live",
+     "summary": null,
+     "ai": false,
+     "article_count": 25,
+     "source_count": 20,
+     "links": [
+      {
+       "title": "Beach Boys singer and co-founder Mike Love dies at 85 | NewsNation Live",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHFialduZTNuMEthMWJZM3BMMEFraXVUdUFlZDlMVHhaaC16MEtJYnp0Y21wd09sUElSZG9FVUUzel8xcUVXaVExNGxaNVFVWmlXSHVMUFNtOGVNVE04V0IzYWdvN1dTLUxuZTNVVmJlWm51cnRaWlprQ3dTWnF3aThOOGpqcXRzU05UaFltU0g3R054S1JMZXYzLThmWENleFI2V3Z5NlZwQlVsVDhMLXB6eERDbTUwNnZ3VFktVm1YNVnSAcgBQVVfeXFMTThPUF9zZ043aEUyQVQtcEhSRUN6TlRIejIxX28tdFpyb29VNm9jSFlBZGtMa3hndmRDSXhpQ01rd18wYTFBa1FVTHZQelFhRXhQQjJuelRjVXBkZjJZOUI5YU8wUWVMNFVoa3gzaHI3cFFvTExHQWd1cHlRSWJqNlV4UUVYdFBpbWR4UkNLZlJKMDJocG50YjdaaGFsbVJQLVVndDRoeDA1UDQ4bndTeG5KZnFPcF9UYXJucVFwUVMtS3NBR0JrZ1I?oc=5",
+       "source": "NewsNation"
+      },
+      {
+       "title": "Mike Love, Beach Boys singer and co-founder, dies at 85",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGpQMVVPdU4wM3hHeERxNDRjVlZNVzRfLVhFdGxhSFpjdnZ6YVB1VWp2NHprVWhERmpVVWtTNTRRNFNqQ3JfekhJcEdqR2NLT3B6MGFUQ2hBbTY1dUdEOG9IVXBOckQzOHByTHk5TzZfTXM0SlZwU19wYkpPTXlqWThxRDVnMEtVbE9pOGlMeXdLb3hIdU1oOW8tTTJNR25xSlhMOE1jeDJFYnduQmlKbkNLejNYNzho?oc=5",
+       "source": "azcentral.com and The Arizona Republic"
+      },
+      {
+       "title": "Beach Boys singer and co-founder Mike Love dies at 85 | NewsNation Live",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3A2RDdoUmdySWNsZ0dFSnFLVHpEdkZpcXp6RFh1VzdUeVluU3FQQUU2VVp0enpLaGR5TGxwMU40NjBrRHltYkxWN0tPR2NZTllseVNzQkdkVURjaW1icjJiU043Z0dYSUpNQ2F4alVCNUphTTd2QjhCQjk4TVJuOXJoRQ?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Mike Love, co-founder of the legendary band The Beach Boys, has died",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFUtZ2dlWVhyZGd2eEllTU5PZjhLaDRkZnBzZ293dDBPTWNkMHotQ1JQU011Q05SQVNBLV9Oc09VMFdhcWdhTThWeHQ2QUhhMlgtRVBIWGhqdHhUR1RMSDFGTHY5dGRBY2dIeXdKc1AyRGliMzl0Z1VZZ01TaGpzZ1ZpcjllZkk1T2FlRl9BNUQtcG_SAZIBQVVfeXFMTzc5ZlJxTHhsNU9YeHg4bnF1RktMQkt1U0NHdnZ3NmhMOUE0Q3g0enhucWNYVGVaZHRvaGdOalFCWkZGSVA4MUJaVnl0dTR3U3VYM3BjNnFHa2VwY2ladkU5TUNFbEJNZWdzVTg2amZXRk9hQk02c0xfcE1nSTVaakdzdEVIdDQtdzVCMkhBak83TGc?oc=5",
+       "source": "Українські Національні Новини (УНН)"
+      },
+      {
+       "title": "Beach Boys singer and co-founder Mike Love dies at the age of 85",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWhteXlwV21PdGxnSnh2OUJXRmlTX2JPX3BxZThlVm0zR0RhdGZTTDFHV0x1bWZGMGhsbjBtQjNLNmNEMDQ1SGppNnJTdnJ6Q1hJazhfZzQwaUhpaktINkFuNUUyTGQ4Y3dGb09mR1hsZzZXNmF6c3hlbTVlMjNCR3lXRjdwb2hjYUNpblgzbjNzMTFHM29vdDV2aUdvVW9DNVoyRnpJRnRYN0VWZTBIODBiX2FQeEk?oc=5",
+       "source": "USA Today"
+      }
+     ]
+    },
+    {
+     "title": "라인게임즈, 인디 라이브 엑스포에 신작 4종 출품한다",
+     "summary": null,
+     "ai": false,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "라인게임즈, 인디 라이브 엑스포에 신작 4종 출품한다",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yaF82NkZpa0xlVHJiZ3YwVWFUd1lEWVBwNHZzNXZlRmJaSnFVMWpTb05fX2YzQ19XbUw4Ukk3NkhJMGFCZ0w0UHhJSTRyM2FWa0ZkLXRUTFbSAVtBVV95cUxOV3BUem9PX1RDcUVsVkxEcDdWRlJoUWNKTzlyN2xPUmNrTHBsMzZwZ0J5UTA3OEFyWS1nVVp6dE03Ym9BM2F6SEhhNmE4SHA0c1VvTm1oUlg2Ykk0?oc=5",
+       "source": "게임메카"
+      },
+      {
+       "title": "라인게임즈 ‘인디 라이브 엑스포’에 4개작 출품",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50Y2FCZlJETVJ6emVHbDA4ZFVGckxHMmtoVVhpaE8xLUZMSF9BeU1wNHk5UUZuT0tSYVItYUpRenJXcTFud0tZdHBCbXB1TTdyaTR5Yml6bGI1dFFHMl9YWkhfeFBFaTcyZU1GNQ?oc=5",
+       "source": "더게임스"
+      },
+      {
+       "title": "라인게임즈, 인디 라이브 엑스포에 신작 4종 출품",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkdDdwRVR6WVYyY09mLVpmMjNjWkloa0RoMlZRdWxPdC1MbWY2QnlRdU81VGhhNTV6YTFKcHlFSE9aaHNnRERHM3lVell1SWJqcDB6cGQ3WVE5X2V2ZkRpeg?oc=5",
+       "source": "NSP통신"
+      },
+      {
+       "title": "라인게임즈, 글로벌 인디게임 쇼케이스서 신작 4종 소개",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Qm9kbkxMZ18xRXNHb2JDTHZaVVpCR2ZkcVZVa2VzMENTMThtZW15WHBYOU8xMjFwQWFFX0loNTBEWlhvVWUta0hzZ0w3T0Fmd19NWTJXTDZLazFRT1ZwMzdmVHNlRUZkM2phdg?oc=5",
+       "source": "경향게임스"
+      },
+      {
+       "title": "라인게임즈, 인디 라이브 엑스포에 신작 4종 출품…글로벌 시장 공략",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcm02QkFfbmxUazNWcTBfUmt5aXE4RHhyM2V1VndJRExaRHpQZkFrSGZaVmNRZUtJNXBqdFhRV0hmaGZiU2JRVTFmbWRZUHdoZTlUMjlOUU9uZGRPREh3OTlXTUR5dGFkTzNud1NhRE5DTGpQV2VmaDlCT19MeXpReGVFZ3o?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "기안84, 유스피어 신곡 '사랑타령' 공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "기안84, 유스피어 신곡 '사랑타령' 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SSm5JSXZTSm5OeDRNVUVvM1d4dTVEVlh0ZkNwN1ZFQ2U1d3I1ZzZkSmwxQWFmSXdPMFY3dm5VSDVCUmo0OEFoWi0zRTV2MjI1ajRQcHF5MDNqUXdwcnZmUnFtSks?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "기안84가 밀어주는 유스피어, 신곡 '사랑타령' 공개 임박…아이들 소연 프로듀싱",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UOGNWNHpCUk9jSFVhVlZZMHk0dm9fc19RUnFrZ21ZTnFmWVVBYjVnMDV5OFJjanV0RTJDMHgxT2R3WWdvLUFuRW1FM3ZZMUVhci05NktRNUwxVWREcWN6YXpQb1EzUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "기안84, 유스피어 신곡 '사랑타령' 기획",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WZlg5R2dJMlhzQlpqNVQzU1psWTk0SmNqLUYxcWRoZDJhQ1k3SWNiU3dxVFN0XzlpMzZJNW1qTy1rQnlRUzFiVXFPSUQ3bkl6MFN1RG56S0drQTFyV3dtMGhiQmR3N1BYSk4tZVpLdlJTUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "‘기안84 기획·아이들 소연 작곡’ 유스피어 신곡 '인생84' 통해 음원 일부 공개",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hYTN0bFcxSUNpTWQ3VWt4c3ZGUm1OQ3NIb0tYakd0c1RVc205N3N4WFFwZ055UkVNOGEzZTNRd2VmSi1xZHVDZFpuajVhMmcyS3RZSHl1ZXVhdE0?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "유스피어, 신곡 '사랑타령' 녹음 완료…기안84·아이들 소연 지원사격",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hWVpfd3cwRHV5TnFxY1FpYXhCVU5HSW1rOTNzX25XMlZPZkhxcEtJWnZoczR2dXZfdC0ybHc5YlZvVlVkck9QZmNDQml5UlVaNk5CSUlQSm5UN0NM0gFXQVVfeXFMTlBaRWlaNFdwQkU3aW9tdEhtUTloQVJtbWt4Y2dPdVNhUi1WNjhTSE82U1RhcDU2OHhFSXlJa05MODBLWXJrV0hrYXpvUEowZmJNYTNCemh3?oc=5",
+       "source": "더팩트"
+      }
+     ]
+    },
+    {
+     "title": "AI가 음악방송 1위 하자…김재중 “땀 흘린 가수들 안쓰러워” 소신 발언",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "AI가 음악방송 1위 하자…김재중 “땀 흘린 가수들 안쓰러워” 소신 발언",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aMHk5MFQzTHRBQVpSX2NfSlNVemIzQXRSM1dLN0llSW9uTkRhZ1IxUFJ0QXRBQ2lDVjktLXlIdE9KRWdPYkQ2R2JSRGk0Ul93YXJqeg?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "김재중, AI 곡 1위에 “땀 흘린 가수들 안쓰럽다” 한탄",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tXzNyMnVWb3VwMHo0dG13WDMxNjRvUHdfRVZpLWp6cHQxeDJscUdsdXI2c3N2ZVhEUFpPS2Y2bE1IeGt2UEI2eUdWVVNSeERldUJVakpNYkJpY2RPV3fSAWNBVV95cUxQRHhNd1Ryb2tmejdEWGdnMGpmUVZFSTBMTXpBLW05aUJqQzBscnVlWXp1R3p5RkY1QV9oWTI4LU1qZ0Y2YnBRdUVBNGRaa2VvNF9uR0Nma2hPVlF0N2dXVVFteFE?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "김재중 “땀 흘린 가수들 안쓰럽다”…‘AI곡’ 인기가요 1위에 한탄",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kM1ZXUjdjdDlob3hqWko0SlB6aVBFUlEzLTVSU2ZZVTRDNUNoWnB0TU5LNDZuVGowT0VnczhKWUlRaG45Wl9BaWJUQmFwUzMwOTZlZzJ3?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "\"땀 흘린 가수들 안쓰러워\"…김재중, AI 노래 1위에 소신발언",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NNkRBZExxbzFvOTNCQ0dNQzJ4NWJ5eEhBU3dPZFg3VDVuVTRITVlUMGk4eFBQZUh6UklybDJSOWMyUG00OV9tX2gtRDZ0dFdEeUxRVzIzbGp3RTdrUVVwRnhGWUNMSk9QUVFWdUNvcTlqNUnSAXhBVV95cUxOTUxya2c0OUF2ZTZqclhBWFVMejctS0c5UU9tNDVoU1BXcFVETmdSLW95Szk3blVyeXo0MnhCakIydmRiYWJKbGx4cmJkZTRFdS1hX29iZGw5MU1QRmxJWF9BUHdNVHBQUF9GcVJsSHY0Wl9kX0ZGWFE?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "AI 노래가 ‘음악방송 1등’… 김재중 “땀흘린 가수들 안쓰러워”",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlg5dWR4ZENFME5Fc3ZPYUxtQU9rX1h0dmI4UnNxR2hTQ3pjQlUxUzR5U2dyV3p3Ulo0OEdKeUNGZjFSZFMzMkg2WHFpd0taYWUza3I0Z0VDZ2d6RDhZQ2M3S3NvdjFfdmRZZmZRdUtYU0hUdHlXam9GdmpsRzZxWmo1bkhQS3ROclY4NHBETGRzZTjSAacBQVVfeXFMUEd6d2tVbUswaC1NUkhBMlJnZDFDd0NTdENpWkhWZUsxQnNYTnotb29uZnZqMDFPdllnX2dLTDlBRWZMN24zMzVhNndrX0gtTkFGQm1EU3dRNVRqQlUxZFMxVnRDZlowNGNxbURIRl9SeWJYeThNT0N0dVB2NjNOLUdVaGI4eVZCSVhFWWxKX3FubElvWWpuSkJRUHJRVFZ5YVlkX0hyekk?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "에이티즈, K-브랜드지수 보이그룹 부문 첫 1위…방탄소년단 제쳤다",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "에이티즈, K-브랜드지수 보이그룹 부문 첫 1위…방탄소년단 제쳤다",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENDUxX1BSVXc4LUwzcUVseTNxWW0xeW83eXdFVnR5dDY5ODN1MGZ3Y3FhMVBxSkFpaDVLbjR0aWMxV3lKY2RWTi1yMzFLVTJqUmFWdUViWVFuLWVuejhiNXZreFR1UQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "에이티즈, K-브랜드지수 보이그룹 부문 첫 정상 … BTS·코르티스 제쳐",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJdlJsOHIwbm52NWRNZTlOZ0llZXZ6R3F3SWRITjlEMDFFU2pDTGNJRVBQOEFRNEdxUkZDMmExeTk5dlRsb2x6TzBtREpvRzVUdHlkT0FxcnN2YzNpcTFTdXVCS0RZNFlDdExwdw?oc=5",
+       "source": "워크투데이"
+      },
+      {
+       "title": "에이티즈, 'K-브랜드지수' 보이그룹 1위 \"세대 교체, 상징적 변화\"",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GUVhEci15RnNpcDVaZTZRMU1ZdzFSR2hyYjhBdzllSGp1NzVIWmQtaFJXV0pBcGxrNEVobzAtMzY3clFfMm1TT2pOWXRuZVE?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "에이티즈, `K-브랜드지수` 보이그룹 첫 1위 \"세대 교체, 상징적 변화\"",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZWE1WdThnQnl4ME9vNnN5MXR1UmYtcXZVcVFmbTlwbGxXdXJaMnhsaUlFbm1yTTJPd0x3QlZLYTdMU01TYTdKVTBTdGJ4clVubXFBT3RlV3BYa1Y1dEFKVVgzN0RkUQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "에이티즈, BTS 제쳤다! K-브랜드지수 보이그룹 1위 “세대교체 가능성 보여주는 상징적 변화”",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHRnckFMSUR0anZUV0FQRFAxS1l2dXc4eWhESm5DUkx5SEN0UlZRckhfOUlVRk9OQVRCQUdwT0x0YzNPelhVX2hGd1FiSmM3Zmxhd1RXYzU0Qk1lQnVNY1dyRTNERTZiMFJSOFEyR1pOcGowMHFRb3JTcVZ2QmI0QndR?oc=5",
+       "source": "스포탈코리아"
+      }
+     ]
+    },
+    {
+     "title": "츄, 12월 8일 신곡 '크리스마스 트리' 발매…작사·작곡 직접 참여",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "츄, 12월 8일 신곡 '크리스마스 트리' 발매…작사·작곡 직접 참여",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1MDBJNlpLb2dZc1N4SnpvbzhVZ3FxMGlZUVlfSTY5YnJqdWFVT3dEbDV2R0lXbWFzTWl3YmZCVTVsZ3BUeVhtWHF6S2JnVWNxVXc5T3BBbk83WjRKRExGREhVa19GQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "츄, 크리스마스 앞두고 신곡 발표…작사·작곡·MV 직접 참여",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mdHU2YktNUVlTMmpRcFhGbVc3UFdjU0o3eTcxTnNlOEdRUmVfMHMyakl0NWZNWnZsS2lpTTYzTG1nazU0ZFUtRFJvbFpfdUlPdUc4LVZZVHR2ZlZ4NDRHd1FEa1F1T0tKX0ZIbjFn0gFuQVVfeXFMTmZ0dTZiS01RWVMyalFwWEZtVzdQV2NTSjd5NzFOc2U4R1FSZV8wczJqSXQ1Zk1admxLaWlNNjNMbWdrNTRkVS1EUm9sWl91SU91RzgtVllUdHZmVng0NEd3UURrUXVPS0pfRkhuMWc?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "츄, 11개월 만의 신곡으로 컴백…12월 8일 ‘크리스마스 트리’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNVWNzNVg1RUt5ekpFQkoyQ25ZTDRjaUJkY2hGamhwZVozTW5pX24teUIzQ2pnOFp5S3h3cEJsNHBZbU5OemZ4Q2RVMzJDbEhBdzR6TUNaNE9DWEdSc3NXTmhMcUJpUdIBZkFVX3lxTFBNVWNzNVg1RUt5ekpFQkoyQ25ZTDRjaUJkY2hGamhwZVozTW5pX24teUIzQ2pnOFp5S3h3cEJsNHBZbU5OemZ4Q2RVMzJDbEhBdzR6TUNaNE9DWEdSc3NXTmhMcUJpUQ?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "츄, 11개월 만의 신곡으로 컴백…12월 8일 '크리스마스 트리' 발매",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDYW1sR3MzTUVQY1VJc1pvdm5CeWh5OE1CZGgxTk9uWl95dzd3dEZCYXZvc09lNlhnTEdtUmN5b1pwS1lfS3p4NzMxdVUxM1JUWTFZeWlrS2tFVF85Slo5cEhoczF5UHVqdl9kZE1WSdIBb0FVX3lxTFBDYW1sR3MzTUVQY1VJc1pvdm5CeWh5OE1CZGgxTk9uWl95dzd3dEZCYXZvc09lNlhnTEdtUmN5b1pwS1lfS3p4NzMxdVUxM1JUWTFZeWlrS2tFVF85Slo5cEhoczF5UHVqdl9kZE1WSQ?oc=5",
+       "source": "연합투데이"
+      },
+      {
+       "title": "츄, 내달 8일 '크리스마스 트리'…작사·작곡 참여",
+       "url": "https://www.yna.co.kr/view/AKR20261130055300005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "TOMORROW X TOGETHER Lands at No. 3 on Billboard 200 With 'PERFECT STORM'",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "TOMORROW X TOGETHER Lands at No. 3 on Billboard 200 With 'PERFECT STORM'",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nWGZoQWVYbF9sbndiR2tEaDJjMHZhOXhpMXpuSVF2Q0MzQWhVOU92SHpzaVFxd0ppbUhSRmVRdmtTYlBPLVFWWTVvOFBMb3Q4?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "TXT lands at No. 3 on Billboard 200, marking 9th top-5 entry",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2V2EwTHBtajdEUXdnX3hMZ0FxenZZMEM1NFFBazF3eWttRldFWmU1bllWbnRkT2duMDFfcDdZTHVIQ2ZsdmZkc1E5XzFCQ0UyWTR4YmVzQQ?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "TXT's 'Perfect Storm' debuts at No. 3 on Billboard 200",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUR2N3ZBQW95dXMwUGdvMTFkVTc4WDE4am9SVDRVYmtZQ1ZoanJ1U2RjSU9rOXNOTlJYU2JCMThpV2swMlZBYVpMcng0NEx6M3F4eU5uLXVWSThoTGIzM2xnT1dBdkdMOTlyeW9pMUlyMFdfN3gwaG93REJmYTNhWlZVRDE5Y19lOHdqTm14SUpkNURzQUdMb0N5ck5WRFBYWmY5V3dwSEFQb25CWFkydUZB0gGyAUFVX3lxTE5tRHY3dkFBb3l1czBQZ28xMWRVNzhYMThqb1JUNFVia1lDVmhqcnVTZGNJT2s5c05OUlhTYkIxOGlXazAyVkFhWkxyeDQ0THozcXh5Tm4tdVZJOGhMYjMzbGdPV0F2R0w5OXJ5b2kxSXIwV183eDBob3dEQmZhM2FaVlVEMTljX2U4d2pObXhJSmQ1RHNBR0xvQ3lyTlZEUFhaZjlXd3BIQVBvbkJYWTJ1RkE?oc=5",
+       "source": "The Korea Times"
+      },
+      {
+       "title": "TXT enters Billboard 200 at No. 3 with 9th EP",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtSU1acEc1VXVYNzJmd20wX1ZXaUwzWGxJU0xFOUJYN2hrMFZ5V1BuZlczUk5HMWcwMGdCMVhMYzlWaTcyV2gxdTJFZVEwWFpUalFsYWYyZw?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "Tomorrow X Together Debuts at No. 3 on Billboard 200",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXVLeDhEbDJhaE8xcjV3N0hlUFhLRmlMMmlOMkxGT19leXBCcFphbkZZaXc3QWM0UGswUURVSTFZdzR0TjF2d2xjdy1icXFvWHRnZnktbUNNUHdjbC05U1VwMTdPRlBDTTZTX0FfS0pmYzJ0Qk9qN0dGeGV6dlppZ0kzSl9scVI2X1hGa1hWMkpyV3VMVm14T2h0UQ?oc=5",
+       "source": "Wisevoter"
+      }
+     ]
+    },
+    {
+     "title": "츄, 11개월 만에 컴백…12월 8일 발매",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "츄, 11개월 만에 컴백…12월 8일 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16Q21NZXFnT1AxTE5yajlUb0JBdnZscTE4RWNOOEVwZEtmT2NWOTNadjdiRHlrVXFBWEl1UWdwTDFMbGZQbVJEUzNKR3RBWURKdEtvemVXc0czckFNVG9EQ0ZqbTU?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "츄, 12월 8일 새 싱글 'Christmas Tree' 발매…약 11개월 만의 컴백",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZU29UQWt6UDhwSGQ3bDJDUXNNZ0h5YW9vcTlrZ1FuU1VwblROV3d6aFlsTnJacUlvOHAzMy1SbzRFWXpDR2RvdEZBUnA1V1Q5ejBzZ0dKV0lCdGZhS1hHYXpUTWRHdFRCcDhHT2RGSU04V1pu?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "츄, ‘약 11개월 만에’ 솔로 컴백…직접 작사·작곡 참여 ‘Christmas Tree’",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00N2YxdnJlTVVBenFXdWx2eS1DWXJEaU1ycVhpSzl1TnMzTGVDcDZiV3hOMGdrN0EwaTNtLUlDZ0J0LVJUN3NkNTdfdER4TU5OUmI4ZlFNRVIwd0Ewc2laOURkWQ?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "츄, 11개월만 가수 컴백…12월 8일 새 싱글 ‘Christmas Tree’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3WF9kUzJlaUpCX2ZQUkl6MzlsUEpsaGlna3JCNGE3eW45SVUyQjVQNEhxOFNvMFVjZEZDNGYxTGpER25RaVl5R2VPUVJrLVZSUmpRb05HdENPNHpTeVBfM3RYeFFGR0d4YmlXTk5R?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "츄, 11개월 만 컴백…12월 8일 새 싱글 발매 “작사·작곡 참여”",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41dWZIc01ZN0V2OWRoaDhRX1RGbFFLcF9ib0EwX3pEU0oxaDVyWEpHRE5CSUNfTTAtQzRldWFZMmJRa1pzVlg3SU92Q3NDNEZ0bHNV?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "GOT7's Mark Tuan Announces Marriage in Heartfelt Letter",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "GOT7's Mark Tuan Announces Marriage in Heartfelt Letter",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWE00NUtyQ0stdHpZS2pTTTh3T0VieXpmX2s4UzZmdjhLNlJZbU5ZbFVrRTJZeUVoY1RDQ1NYMDN2d3BrNV9CMjlZUTRxeGZDQ2czM1VJaW9PZVNCZ1E?oc=5",
+       "source": "Kagit"
+      },
+      {
+       "title": "GOT7’s Mark shares marriage plans in handwritten letter",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yREZBTllIeVVJWjdaSUJBQVdIMnVfZ3BaM2p5MUdCVmVBNVJWUHU0aVhmYVNjeTlZb0wyeWM4d2FubXJ3bjk0UDhuc0wwRVJOeDJ6LU13bw?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "GOT7's Mark Tuan announces marriage: 'I promise to continue giving my all'",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUZLcWlTYU5wS3pCT1VnOEY0RUMwRmpwYm5xOVVZZlBNRzZCUkxPcmxrdVdVR3pPSUVyUWIwa3ZMSFNocVVqY0pWZ3BRQ0VmYXVqNTZadHpWbjlyY3ZyUjhxX3B5MC1lNDFycjJXMTY1c2dOMGs5ZElwbXUwVDE4MnJxSGpMc2JLenFUS1J4a1UtV2ZkXzZoUHFQeFdJVGpJc2ZiNXQyM0hyakN3UmpiWmhZVVpWaWl30gHIAUFVX3lxTE1kajVaWTB0RnlLaDFDVHg4dWtnWDZHTks4cl9fX0NYdUY5dVlBLTF1amlSNXlYaUxWdE9Wam1VeXNMRlNDTV9rUFNCc3pmNm1OVnUxSTJzNEEtT1JBMEdEU2dNd0xZUXFIdlJGMXplXzQyeGd2bUxjQlVxODM1WFhuMWhRblFQazdteWRPRm56dDFLS1d1d1FZa1JNWmN3eDc5MmFnZVNQak9MZmNLWE1qT253TUhpNGhOcHV5dk1kNnRGV0FldW42?oc=5",
+       "source": "Gulf News"
+      },
+      {
+       "title": "GOT7's Mark Tuan Announces Plans to Marry in Letter to Fans",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNjc2JUTnRYd3owanVtbTgxQTlmUVVaNnpjVHJtVVI0Snh4dGp2N0kwbVpRaTVyR0c3ckE5ZnZJTHRBUlNBOVFQaDVtcXZpZWtHaE5iQmxtVDMtSENOcTlFOFpGUUdkWS1abTBEX1FHNE9CaFVVZ2lkaUU1ZVdjb1Y1d0E5Z0FDdUFqa1JRcUJWWmhNNGc?oc=5",
+       "source": "Tempo.co English"
+      },
+      {
+       "title": "GOT7's Mark announces plans to marry in handwritten letter",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0ZFMDByTjBaaWcxdEV0MVoyTjMxMDJmLS1fRl9SSDAxOC1qX0h2TzlJWGNIbGF6Y0NBWHBPdzZEUGhwRDRCeXpCR0xEQ3F3QWI1LVdJOWNZYk5hWFZxdWJGOUk0NDlNWms3M0VqM19MdEJnRWY5X0hSem1xZTZlc0x1YzlpeE1tZml0M1NodmE2MUhiTFhIRDl5RFhhZWpwc2laZVYtMXo3TkhGY05RZzVYZTdndw?oc=5",
+       "source": "Korea JoongAng Daily"
+      }
+     ]
+    },
+    {
+     "title": "'스타쉽 출신' 김강효 대표, 걸그룹 T:BASE 론칭…내년 데뷔",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "'스타쉽 출신' 김강효 대표, 걸그룹 T:BASE 론칭…내년 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dTRydkNzbTJ6N2QyUmxUcTZ6d2lXa2xKTFg5cFY4QTBIOW5lRWphRXA5UUoxMHdERHVlb0pMRkRYYmdIUVZxYzBmQm00RExrRk5fdl9mM1hfQ1dC0gFXQVVfeXFMTTlMWU8xSUUtd1hYWWVIV3dZSENmVHJGSUhUbjVUaDlVeTdDSXczSGcxbjNXR29QMFVOU3hKR2pCa25NRENldXJTaVJYcWpZOUV2Y3ZtTWFZ?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "스타쉽 출신 김강효 대표, 신인 걸그룹 ‘티베이스’ 론칭..내년 상반기 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0cG5USkxtaDRtaF9MRUNkeVBaNnVrdGF5Y1JVUVFpSVlhLXFaRmc3N2w5UnlYRTdmekVzWERQMFpWUQ?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "씨스타·아이브 거친 스타쉽 출신 김강효 대표, 새 걸그룹 ‘T:BASE’ 내년 론칭",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yYWI3MTFTaVJmREtIOWtHUHJEVHFDVDBSTzVtUjAzemw2MEdBU3RQWDJqbzZ2MFE5Uk92QUYzZjhFTGQ5b1JvNUlMbnlhQ0Y0QWhLVTlzcW5qTXJvU0HSAWNBVV95cUxOQ0k5aFJ5RDlDZjg4U2MzVkdpelJjLTRBNEF2UGdxUGF0TWNKa195ZzIwdnpaZ3R4MzdKSEVDYTB2Vk1mQS1nYThGMUJFMnUwVnNVOC1ObGg1ZFUxQmlFU3BBZWM?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "\"아이브·씨스타 성공 노하우 집약\"…스타쉽 출신 김강효 대표, 걸그룹 론칭 'K팝시장 기대감 커진다'",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYUhRVGZudWlxdk9pdDgyZGpZVXdiOEtkMEVTLTF4NEc4RDNNQVVYMzJwQ1FVWGhxYXltNUFTV0dfNHRfcDdaZFVLREtuVnA3WlBsa3c5aWdLMGZvVFFIcmNVTl85bEhHYzRzaF9iNzA?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "스타쉽 출신 김강효 대표, 신인 걸그룹 티베이스 2027년 상반기 데뷔 예고",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hdlRyRWtaVWJ4LUdXa0loaENlY2JrMTVQT0x6ZlB0SWVodjJRa0JYZXBMaXR6eTc3NnNYNzkzQno4TUU2bUdnRlhTbU9SakFrSWZxa0o0QlVNR2VGV2JkNlA2ZHpraHp4d1RJ?oc=5",
+       "source": "한국사회복지저널"
+      }
+     ]
+    },
+    {
+     "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
+       "url": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+       "source": "Billboard"
+      },
+      {
+       "title": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
+       "url": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+       "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Woman Falls from Balcony at Harry Styles Concert",
+       "url": "https://consequence.net/2026/11/woman-falls-from-balcony-at-harry-styles-concert/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Woman hospitalised after falling from balcony while posing for photo at Harry Styles gig",
+       "url": "https://www.nme.com/news/music/woman-hospitalised-after-falling-from-balcony-while-posing-for-photo-at-harry-styles-gig-3977298",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "한해, 데뷔 15주년 단독 콘서트 성료…미발매 신곡 최초 공개·문세윤 지원사격",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "한해, 데뷔 15주년 단독 콘서트 성료…미발매 신곡 최초 공개·문세윤 지원사격",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BU1cydFpiZDFVSmJIbW5uWmx2Y3FjYmlYeGNiam1ZLWI0SVJ6Sno2Z1hoS2dTQzlXc3lZeXdxSGZwTXNUMXNWaUxXMm9xSkMxcUF4RUZHSjdid00?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "한해, 데뷔 15주년 콘서트·전시 성황…내년 초 신곡 기습 공개까지",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wVWlCc3RhS192Q1BidmxxVXRXRkY2SXFUUnZjUHZDQmpNUUhFRENZNXVyZU9HbmFjcU9sb3YybnQ5cmtYZDQtaUladmNGR1N2TW1yMmhHYw?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "[가요소식] 한해, 데뷔 15주년 콘서트서 신곡 선공개",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwZEIxR0QxSUxWQUo1TWhKQTJ4bkRBLUQ2TzJRdVhXWkl0dk9kQU16RERpaHF0VzU5cHVCWTBvcHF4TTdqdDJQLTBkM29hYmZST0hoWmFKRDFqWHdfMmVGadIBYEFVX3lxTFAwZEIxR0QxSUxWQUo1TWhKQTJ4bkRBLUQ2TzJRdVhXWkl0dk9kQU16RERpaHF0VzU5cHVCWTBvcHF4TTdqdDJQLTBkM29hYmZST0hoWmFKRDFqWHdfMmVGaQ?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 한해, 데뷔 15주년 콘서트서 신곡 선공개",
+       "url": "https://www.yna.co.kr/view/AKR20261130157900005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "한해, 데뷔 15주년 기념 단독 콘서트 성료…신곡 '애티튜드'·'뉴 데이' 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGVm9VaHdYaTVlbGNzN1paX25leWtLbUxTSDNjaGw2alZYSGRrZWJDb0pYYjhVdUxFN05TUVZYTDFqQkZnVkptY0UxSUVPNTluUldtSVNvNUNHbDFa?oc=5",
+       "source": "뉴스핌"
+      }
+     ]
+    },
+    {
+     "title": "하피스트 겸 싱어송라이터 심소정, ‘제15회 대한민국을 빛낸 10인 대상’ 아티스트 부문 수상",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "하피스트 겸 싱어송라이터 심소정, ‘제15회 대한민국을 빛낸 10인 대상’ 아티스트 부문 수상",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BM2FIanpTSDJSMmh2aHN2cXBWR1JuNUt4cWJXSlByYkthMkxxM211SkdxWHN4WGFfYWdYdTVQVHJYemhOYkNzRS1ubWxfRk8zaldXZ0hvZlkybzdOMlHSAWNBVV95cUxNOEJCREJHNnRYeG9ienJFOXdNVFdYbkJ5UENpWTBpQ19VTFNQRC0wbEkxTDZmd2FfUzgydnhEbnRTQXVmZTZKVmk5V254SHZLSDhFcDh2YzdqRGRfRUVBb3YybUU?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "싱어송라이터 심소정, '제15회 대한민국을 빛낸 10인 대상' 수상",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tZTVnWXhIN1BkamJNUGFiVlZFcUhCbjdLbjd2aE52X0xPeG85Z2ZqMFdZelg1MFJSVUdLWlZ0dEpOTlhPTEU2N0R4WTNISEVUSXNpR25QSm4wS2V1VjRfbHAxZzY?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "하피스트 겸 싱어송라이터 심소정, ‘제15회 대한민국을 빛낸 10인 대상’ 아티스트 부문 수상",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45dlJVRFo0d0tiSHIwVkxJMTFscDZrcE5ScC1KQ3M5Um9pcUNZX0RRZjE0Y0ozY3JKWHpoN25IRG84NERMdzZlV2E5MGVSUXE3cnc5bjYwZ3o?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "하피스트 겸 싱어송라이터 심소정, ‘대한민국을 빛낸 10인 대상’ 수상",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0TjFYT21rbXdaRXUyZHRfZ0tGak5qLUZiVkhkWE00d2tKcUV3TC02NWdFU3BEVm9mdVVybFhMcGpvVEVrV3c?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "하피스트 겸 싱어송라이터 심소정, ‘대한민국을 빛낸 10인 대상’ 아티스트 수상",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VM3JvQjVBTWJYWHdtdjR0RlFZelJpd2dvTDFpNmNLbC1uV0lKeXN4NHNzaVlRY0ZEZXgtM0RSbjRMc0tOZWtfeHJoWmE1YUZ4QkYtelcxMFh1bEU?oc=5",
+       "source": "일간스포츠"
+      }
+     ]
+    },
+    {
+     "title": "'1만3천명 연주'···베네수, 마칭밴드 기네스 세계기록 경신",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'1만3천명 연주'···베네수, 마칭밴드 기네스 세계기록 경신",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiTVhyTnZyeWYtTlVxdWNsdEhxb2tkLTJXbG4xR0xpcTVRQkZMWXNaZHF5TThGNTRDVVNSWXNlMkF5M3FBR18yU2U1SFpuQmlmbTJzY3Z5RmpiM1Nyd1FwMDk3OV83RGZzMmJpaGRR?oc=5",
+       "source": "국제뉴스"
+      },
+      {
+       "title": "베네수엘라서 1만3천명 마칭밴드 행진…기네스 기록 경신",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83SnQ4UUZTejVrQndhM3k2MnljNTNfNDZDdUJuNHN1NWpkeEYyVVNBYVFOeVlyZUZ0dVd2QVlCX25vRmltdENMSlpTanM4QUo0MDMwajNaV2tkMW_SAWBBVV95cUxNUXR5eXNMeGoxcEMwVUQ1eGloMDNuZGxkVUZSdlBGX3lvRkFDd2ZGSDBVV1Iza1RXcHZHQUVMal94ejBwZmtGcUNhN1doNUt6TVhXQmxzODhPWXBuRGJLSGY?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "베네수엘라 1만5천명 마칭밴드, 일본 기록 넘어섰다 : 국제",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tOXdnY0JCdENnUXFYbVNrUld3Q2g1bFRfRV9mNVBFaHE1blRLWTVfOXZrMHVjdWozeVR2bERqM0pyendoUmd0dHRLOA?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "1만3천 명 모여 1.6㎞ 마칭밴드…베네수엘라서 기네스 기록 경신",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OeVR3WDlaQTlJS29mSzRKd1V0WktmOHZVSFZpQXpZQnNlbnRnUGZMSW15Uzhic2FfcVh2cHVLM3VwNkxud0p0TlZwRU5ZcXJNTGZhVVdIQ3FVODY4UmhDSmVVaXdpREE?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "베네수엘라서 1만3000명 마칭밴드 행진…기네스 기록 깼다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMTnpPTDNSWTdZS0IzX0E1OHI1SWdoX29ITjNnSUU2bl9MUHR4ZXp1UTU3cTRUM1VLeGp4TVlqS2x6MDhTcm9TTDlydkFMRGxDa3VPVVN3?oc=5",
+       "source": "중앙일보"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
