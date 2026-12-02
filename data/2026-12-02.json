@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T16:14:03.393144+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 9,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 649,
+   "issues": [
+    {
+     "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움 벌여",
+     "summary": "래퍼 양홍원이 서울 마포구 길거리에서 소속사 프로듀서와 몸싸움을 벌여 경찰이 출동했다. 사건은 2일 발생했으며, 양홍원은 상의를 탈의한 채 난투극을 벌였다. 두 사람은 술을 마시던 중 시비가 붙어 몸싸움으로 이어진 것으로 전해졌다. 한편 양홍원은 최근 이혼에 합의한 것으로 알려졌다.",
+     "ai": true,
+     "article_count": 31,
+     "source_count": 31,
+     "links": [
+      {
+       "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13YTNCVjg4U3Q0ZzNWZ0hUYXlhNzVDVUJSOV9WWTZ0eUdsM1p4dDkwczg1dE9IMHFKeWNOcjZpZUw1WDVTcmhKMmhMOVJXeVdJY2JhX2lmbkdVaHk2cG1ocdIBYEFVX3lxTE13YTNCVjg4U3Q0ZzNWZ0hUYXlhNzVDVUJSOV9WWTZ0eUdsM1p4dDkwczg1dE9IMHFKeWNOcjZpZUw1WDVTcmhKMmhMOVJXeVdJY2JhX2lmbkdVaHk2cG1ocQ?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
+       "url": "https://www.yna.co.kr/view/AKR20261202122400004",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "'상의 탈의' 양홍원, 길거리서 프로듀서와 난투극…경찰 출동(종합)",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZnZJTnZGMU00dU9jQmNfT2NjX3NfQUlGUVh0R3pCNUFNbGg2Q3pSN29wMTBFY0VNUjlab25pQjFhdXp6ZTZ3SlRSLXRvRm1YRDlNMG1LQ3ZsR0pBamJDdNIBeEFVX3lxTE03RURUaENoU3hOcjE3eW1zR1VHWGUxTGdsNVlNUXBjVXdBUVI5MVg2S19qMmlPdm5jMzItLWdIckpJbVBET1NEQVFBNWk2WXB5ZDF6ZFBaMXVrbnU4UHNPYk93TXJ6NWZwS1BNUTA1Y2JVQW01VjNqSQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "래퍼 양홍원, 마포 길거리서 상의 벗고 몸싸움…경찰 출동",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZlVWRWdRcTljM0VITXZ2UHVmVzdKRDVWMXFUbjRNN29GdS1HczdzZE9RS2dNTHFtbVB1VG5KOWFUamhZY2FEcUZ1c0E1dnVJUjhuLUg2WTdMcGtYNHkwQ29aMTdLWGZGRGdrZUpfWUNXVHpVd3fSAWZBVV95cUxQNGFUZnhvS01KUDdFU2dhaFNodmFkYkN5cGprOEE5QktsekMzLWhqOVJuNnVYVTRZNjFNeW1nQTVLcFRURTdZemhfbU41ZThNaEYtMzhQbXpwRjdfY2RKdE9ra0Y1Vmc?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "래퍼 양홍원, 상의 탈의한 채 마포 길거리서 프로듀서와 몸싸움",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UM2o5ZlFBZDIyOWtpQkxYMDA3UmV1b3F0ZDJab0dsZFdHcEMyOTQtSUdjSVY5REM2REd4QkxUTlhtcUNwZi1nNWh0UVdlS1ktZmlIUnBrUk9tVVpOLWc?oc=5",
+       "source": "주간경향"
+      }
+     ]
+    },
+    {
+     "title": "2027 레일버드 페스티벌, 데이브 매튜스 밴드 등 라인업 공개",
+     "summary": "미국 켄터키 음악 축제인 '2027 레일버드 뮤직 페스티벌(Railbird Music Festival)'의 출연 라인업이 공개됐다. 이번 축제의 헤드라이너로는 데이브 매튜스 밴드(Dave Matthews Band)와 빌리 스트링스(Billy Strings)가 낙점됐다. 케이시 머스그레이브스(Kacey Musgraves)와 더 레드 클레이 스트레이즈(The Red Clay Strays), 드라이브 바이 트러커스(Drive-By Truckers)도 무대에 오른다. 턴파이크 트루바도어스(Turnpike Troubadours), 미셸 브랜치(Michelle Branch), 랫보이스(Ratboys) 등 역시 참가 명단에 포함됐다.",
+     "ai": true,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "Railbird Ropes In Dave Matthews Band, Billy Strings",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWRIWWNSNW5oZEtGbVluckZDRzFyMTRFRjcwTklIemhhSGpvdV9RZG1BQkNtUHJFY1pSLUJMRVFrOXJDMHhKQkFXb0YtRXRUS2l5V2NKemc4TFlWNF9OZGd2MU90UV90VjljWWVqRkhDSkRHM2NwaThWZ3UyVjNpeFBRQQ?oc=5",
+       "source": "Hits Daily Double"
+      },
+      {
+       "title": "Billy Strings & Dave Matthews Band Headlining 2027 Railbird Music Festival",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWExlLVRFVERYbjZRSDc4ZUhEMXdoWElaaXNwZ0JyUTVPbGJMVmx1djlqX1h4Mkd3OVZKb0VFMXNaT2RuMnM3Z0p6ZGl2RVluQWg1bm9qVm9vS3J1eWJzRExVMW42bUIyTjVBZnBaNWc1SXhoa19RRnFRYllEVEJaeFRfUV83VUxHUDZUNWpvUWFfTU9XbzN1eTJIRUdEd08xLTZiLXVjOEVaQQ?oc=5",
+       "source": "Glide Magazine"
+      },
+      {
+       "title": "Dave Matthews Band, Billy Strings to headline 2027 Railbird Music Festival lineup",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNc2MtY0RJcHBQcEw1TWlXSk5Ia3NYc2h4aEZqdzNnb01tejRVNU95WkhITkpNalpCZDhfWGdBQVl4Rk9mSld3eFVyMDhXdndqSklDSWppdElnc0wyc192ODVWZDc2eGFFeFlqdnlxTjYxV3lrLTdJMDN0WEJqTU0tc25pS0lLdUZUNFoxcnpNbWNrQmtTTGEwVXdLMzNyVmZfZE1uVWdwbXZpQWNaaHozcmVHQk44c1dXcm1ZclZmMTdBMXI3Q0JyaS1Iemdfc0xkM2IzcWtCT3llMFY3Wm0xWHVJTi1wNS04WlBZaTZyV1dFNkZvbjNSZ1lLdGFkRjFlVlZ3MW1tQQ?oc=5",
+       "source": "The Courier-Journal"
+      },
+      {
+       "title": "Dave Matthews Band, Billy Strings to headline Railbird Festival in 2027",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUNfUTBESWpxOF9ITEREUWRKektWM0xuOXBjeGhIcFM1b3JxQ0pXMURvYnFReG54dHE1MnRic29rR1FJaXFiLWZGdXVZenhVQnRSSEZsZGY0UWwwc3JBQmlRRXlhb1ZXQTczdS1aSG1yeW1oZ05vMGFKTFpzWlB6S2lXRDRkUkppajY4YW82VmJrQnNRREZBMkZqYk1DQdIBsgFBVV95cUxOWk1ZNFBCVWJ0TXFjZ3RFSWNfc1lmOTdsdzRhNllxV3ZkNlZQZXVsQ1RmbG03cFpsSWpyaWwyMm9EbnF6LUs3Zjhnc01VYTlMZTRCSXB0WjFpekxxc3hXX0Nsck9oUVQ4SkJjS0RaZkZ3UnFpYmlVVHFlV2hicFR2ZVVKTWF1ZmFLcldZeHd4Yjd2TWVINGdBUzl0VXdPQmlIRW14LTB6SS1HeDJCOExsYlp3?oc=5",
+       "source": "WKYT"
+      },
+      {
+       "title": "Dave Matthews Band & Billy Strings Lead Railbird Festival’s 2027 Lineup",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGhqVkdIMWZ0YjI0NVktWlI5MlAzdmttZnFKT0Q4Z3JRVy1mbEs3ZDZKc05rM1ZGS0xYT2VjSUt5R3owT2E2ek5hVmNnTEtfOVRzMUNvRE9USFZBWnhHYW5zY01kYVl0a0k5UzNwQXFMWnREYktyRHdGWjI2eEpFS3BxNmJzb0ZqU0JmQ0hoMU9HQXpxaVY5YTBn?oc=5",
+       "source": "JamBase"
+      }
+     ]
+    },
+    {
+     "title": "아이브, 타블로 참여한 배틀그라운드 협업 신곡 '레니게이드' 공개",
+     "summary": "그룹 아이브가 2일 펍지(PUBG, 배틀그라운드)와의 협업 신곡 '레니게이드(Renegade)'를 발매하고 뮤직비디오를 공개했다. 아이브는 배틀그라운드 음악 프로젝트의 첫 주자로 이번 음원을 선보였다. 이번 신곡에는 에픽하이의 타블로가 참여해 힘을 보탰다. 음원과 뮤직비디오는 2일 동시에 공개됐다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "아이브, 오늘 PUBG 협업 신곡 '레니게이드' 발매+MV 공개… 타블로 참여",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByTmxKUEdINm16UlJTSEtCQUNla0RLVkdlWVh5cnp5azl3S25wUnAxbjZDemhORm1TUE40UjZBRENJbHV2S1AwbVF1cWhSMXpuUG0yRFpBMUYtOUx1LWVSRU8xSG8?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "아이브, 오늘 PUBG 협업 신곡 'Renegade' 발매 및MV 공개",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRzN0VjlRR2hlWm1INnFFRHFrcnpla0p3Z3FvOW5DLVRIMkMxZXp1U3RjZGl2UzFVUHpvQ0xwMzFCWWpSYUJRclN4THppSmJfcmFQTW91OHE3SDlEWFNxNFJKdUhwMlhOcWotNVNR?oc=5",
+       "source": "뉴스타운"
+      },
+      {
+       "title": "아이브, 오늘(2일) PUBG 협업 신곡 ‘레니게이드’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBtSmZCcmdpTC1sYkFERkJnbm1HSnd2RDlKREZINXNrNE5NWWdSdk85ZXJfMWk3YWJlQTJxMmZoSUZHZzBwWlE?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "아이브, 배틀그라운드와 만났다…신곡 ‘레니게이드’ 2일 공개",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4VjNCLUpHam9kWjJrejVveS1PdXllTTI0NGFxMlBHd0JOZmJGMk9LMkFoaHR3UFZzOUFwd0VLTjhWQ1NsR0tYNDhSRkhpYkg1Q3l2NGdpRGZrbjlhY1dOa1Z3SEs3d1hNV1VJU1RR?oc=5",
+       "source": "알파경제"
+      },
+      {
+       "title": "아이브, 오늘(2일) PUBG 협업 신곡 'Renegade' 발매..타블로 참여",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnBLY21vU3h6NEZkcmdseDd4aXhRdlU0WExqMG5YVzFUTk56YndUY1NoTTBnaHJmX3lUV25rb1hVN3g0dG95Y0xiV2JwaC1waC1MMkNBUmJyaW5DQnlmTF8ydmNXRV9ITnRBV0h2U2tydk16aW9kU0xpUUI0cy1SbmRBclZIY3lDYnlHUHh1c0hDUWJtQ1IwQkQwV1k1OUM3VDVzUmgxUdIBpwFBVV95cUxNbnBLY21vU3h6NEZkcmdseDd4aXhRdlU0WExqMG5YVzFUTk56YndUY1NoTTBnaHJmX3lUV25rb1hVN3g0dG95Y0xiV2JwaC1waC1MMkNBUmJyaW5DQnlmTF8ydmNXRV9ITnRBV0h2U2tydk16aW9kU0xpUUI0cy1SbmRBclZIY3lDYnlHUHh1c0hDUWJtQ1IwQkQwV1k1OUM3VDVzUmgxUQ?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "남규리, 9일 겨울 시즌송 '첫눈이 뭐길래' 발매 앞두고 티저 선공개",
+     "summary": "가수 겸 배우 남규리가 겨울 시즌송으로 가요계에 컴백한다. 남규리는 오는 9일 새 싱글 '첫눈이 뭐길래'를 발매할 예정이다. 음원 발매에 앞서 남규리 측은 2일 신곡의 티저를 선공개했다. 이번 곡은 겨울 감성을 겨냥한 윈터송으로 선보인다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "남규리, 9일 신곡 ‘첫눈이 뭐길래’ 발매…재치 만점 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPWVB3OFA2VlFQN3FmbGhSMzc3c3FKX3UwQVR4U21iUTJ6T2N6dTU4elp4cF9fMGFCdUdfcVFyVElMZ2lwTGtLVnhrUE9wRFYwSExQOGVCejZldTZJ?oc=5",
+       "source": "아시아뉴스통신"
+      },
+      {
+       "title": "남규리, 겨울 시즌송 ‘첫눈이 뭐길래’로 9일 컴백…오늘(2일) 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3Z0ZWSjFaQnA1cUhlZExudjAxR05oQ1VqUzRMYUVQMDlFeWpiVUhVcHdRRFFTWURoM2k5d1daZmwzaXJpM1oyUTZwQmItQXg0R1VBOWx2RzFxUG9zcS1rQTMwYXdmVzEz?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "남규리, 오늘(2일) 신곡 ‘첫눈이 뭐길래’ 티저 선공개…‘겨울 감성 정조준’",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02MDVycjg5Z3phb3ZHQl9lcE9WVGlKTGVURk9BTlpCV3cyeTktNWRpTlpIZmJWRDhVZjVFMTh5VFctMDVkeFljVDVvdHhoQXd4Sm9iVGZKWQ?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "남규리, 윈터송으로 컴백..12월 9일 '첫눈이 뭐길래' 발매",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWhiczJNZVpiTWxoZk5TcFpFN3dvdnJVMjRvVHByV1VjOGF3TmlaTE05ZFlvb2pZMjFNak9ydXIwTWVVRmk3Q3pxZGgwdW9sMDRWc2VqdzZpTVlhZ1d3NFZxMl93RE9fOEYtRVpVV0x4V3R4NkZ2TDlicjFYMGJjNUNLRU5VeGZ4aFM5THdTaWdoSnZuWW9kNHZfZlpYQjhNUVVqbk9TSdIBpwFBVV95cUxPNWhiczJNZVpiTWxoZk5TcFpFN3dvdnJVMjRvVHByV1VjOGF3TmlaTE05ZFlvb2pZMjFNak9ydXIwTWVVRmk3Q3pxZGgwdW9sMDRWc2VqdzZpTVlhZ1d3NFZxMl93RE9fOEYtRVpVV0x4V3R4NkZ2TDlicjFYMGJjNUNLRU5VeGZ4aFM5THdTaWdoSnZuWW9kNHZfZlpYQjhNUVVqbk9TSQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "남규리, 윈터송으로 컴백..12월 9일 '첫눈이 뭐길래' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JLVBMel9qblozZmhhc2NNN3Y5NllRNldmVkNDYXViSktUZWU4Tm1jb2Z6Q2JfeU9pMmUwcTAyNzlzVWJTanFBUUhhUHNJb0NvZVBiMQ?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    },
+    {
+     "title": "스마일게이트 퓨처랩, '비버롹스 2026'서 인디게임 기획전시 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "스마일게이트 퓨처랩, '비버롹스 2026'서 인디게임 기획전시 개최",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14V0N6RzdfSU5fNnYzLWRyS0Q5SG5mUnFDZkhPUDllbS1Pc2s3VlhEUlZFSEM1Z0Z6dHJQREFzYjhZaW5HWWpTODdKYnN6ZnZpWHZVNFNjZnpoMlho?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "스마일게이트 퓨처랩, '비버롹스 2026'서 인디게임 IP 기획전 전개",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HR2ZTX284WkN6NEVNRGhBLUxBQThYTGhEaVJweUpnZ1htLWJ4cFVyc0Jlbl9zTFppZDY5aXNqWG5oNlQ4NVl5R0pxRQ?oc=5",
+       "source": "아이뉴스24"
+      },
+      {
+       "title": "'비버롹스' 18일 개막⋯인디게임 기획전 '비버 클로즈업' 첫선",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOWRXQ1g2Sm90OVFXMlVnTHdDa3RKaGNXZXVXVE9jbmY3Ym5FSkJibmoxOElIeDBPc2g4SU52UUpJd19JVFFFdndLaVJyY0ZBQWZpTQ?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "인디게임 세계관 현실로…스마일게이트, 기획전시 연다",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OQjBXUEFkd1Z5MWdrX0Z1YTFkNDk3N1kzN1cxUDBfeEg5UGlESUtjTDNNYXg2ZWZ2R241RF85bGFtRWZBMUFQdTlyUE1wWVA0ekJkTE9VZ0dlUQ?oc=5",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "스마일게이트 퓨처랩, 인디게임 IP 확장 조명하는 '비버 클로즈업' 개최",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04Zk8wRWhFVXdoX19ZNWN3YXBMalJIRWxNR1NwbXpHYzdfcFhqcGpoaTBvenZnX09DSUY2ai1hUkI0TDZnYTFadjVBcW1rdw?oc=5",
+       "source": "전자신문"
+      }
+     ]
+    },
+    {
+     "title": "이무진, 첫 정규앨범 예고…8일 자작곡 ‘파스텔’ 공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "이무진, 첫 정규앨범 예고…8일 자작곡 ‘파스텔’ 공개",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DOVZ1dmJxd3hsTmRjZXB4YmhMZ3RPc1VJdGpJUUR3dm5vZE9ZTGJpYjNJci1rZnM2d2NSTmlpX0pTdzBIMEhMT05ZV3JVMWpnYkZiZWtIN1diV214akxCeDhaZ1RSdlluMUdJV0lR?oc=5",
+       "source": "알파경제"
+      },
+      {
+       "title": "이무진, 8일 디지털 싱글 ‘파스텔’ 발매..첫 정규 앨범 선공개",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SZVNxZVlUMUxvYW1pZ29QMTVVemFHZlQ0MmVrZ3Rxc0NHLTVPQ2FpVmhkanZpR0Fqel9fTVZjYTlsUHp3aWlWRQ?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "이무진, 콘서트서 최초 공개한 '파스텔'..8일 드디어 음원 발매",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZcFgxTXdLMkpPTjJHRjB6UzFqNzRaUEVHNDBJZDhDSlpQaDlmY0M4RzFiWUo1eWRwLVY3MXZnVXVJYjU4LVM0elg4bUpldUdBeGhfVmhGN2t2ZmVtUHdyWVp3UXY2TEtLel83b2daYnBLVmhqd3BDNNIBeEFVX3lxTE5ZcFgxTXdLMkpPTjJHRjB6UzFqNzRaUEVHNDBJZDhDSlpQaDlmY0M4RzFiWUo1eWRwLVY3MXZnVXVJYjU4LVM0elg4bUpldUdBeGhfVmhGN2t2ZmVtUHdyWVp3UXY2TEtLel83b2daYnBLVmhqd3BDNA?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "이무진, 콘서트서 최초 공개한 '파스텔'..8일 드디어 음원 발매",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MMGdOTFNUZ05maHRsY3p1SGMwdmdmanM3Rmx6V05wanJFQll3aWhkWHYxcGdwT1JyMVEtQ0d3TGJHMmVlZENGRl9SZWk2QngxUHFYVmVxS3ZCZXp5bzl2d1ZnQWxWak9pX0HSAWpBVV95cUxPTDBnTkxTVGdOZmh0bGN6dUhjMHZnZmpzN0ZseldOcGpyRUJZd2loZFh2MXBncE9ScjFRLUNHd0xiRzJlZWRDRkZfUmVpNkJ4MVBxWFZlcUt2QmV6eW85dndWZ0FsVmpPaV9B?oc=5",
+       "source": "아이즈(ize)"
+      },
+      {
+       "title": "이무진, '밤무대' 한 달 만에 신곡…첫 정규 앨범 신호탄 '파스텔'",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51WXdiQzlOc3QyWkRDZk5qdEZBbVlHQXI3OHAyRVN2bTR1SGVLQjZMeDdHcmJPWXpveGJzSDhpS1VnY0RtazdiQjVlNEp4MGRnYjh6UFZPamIwNmpFNlBEVk9FMHpFT09XUUHSAW5BVV95cUxPeUJXaEZDVUJYUnpwRG83aEJtNWgxRkVtdXU4MmZDcERhU0tURjVrVV9neUx4TTlSNWVGaldoN3M2eDJZVE9qSEVZLU44aGlKdW5oenFJM0hfejc3RXR2WlBvc21DdXpNMW80akFNQQ?oc=5",
+       "source": "지피코리아"
+      }
+     ]
+    },
+    {
+     "title": "박광현 “딸 때문에 트로트 가수 도전”…‘일산 임영웅’ 된 사연",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "박광현 “딸 때문에 트로트 가수 도전”…‘일산 임영웅’ 된 사연",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QcVlldTlmb0RybjdQTTRhQVlJd0FmX3RWeE15ZVF5ZldBNndiRkZaWl9IbkR5Y2t1S2ZNcmFhbGExTWMtNTF3QnloSTZzS3IwdDltadIBWEFVX3lxTE9WUTNGWm1rQUJMblZiV1NXcXVZdmVlT1IydmhHYnJfNzI5VzhXTF9naGhQOHp1Nm9XSXRYRGIzMkw0S2RpVDYwemxjRDlsZmpaNDlSeU1BQ0s?oc=5",
+       "source": "미디어펜"
+      },
+      {
+       "title": "'일산 임영웅' 박광현, 5살 딸 한마디에 가수 도전…아내도 울린 노래",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Obmp0eWZqNUFsdmFWUlVMUl9Ic3pJdWJkMWRxOHdKMW9JcUo3di1nb2NHYzhXSF9FekU2dmQ4WkJEVGRWY2l0Rnk5MENIY1ZmdDZyUEdNWWw3Z3NNTnRxRFRRcXR4YUlUSHfSAW5BVV95cUxQenluWnRBQS1xRDFSQUpSaHY0a3o4MUFheE9SZjlpeFB3ek1Jay13VVdhV3p1OXlNa2pWOElfUHdMa1FJTDZSNVpvX3F5cjVXUUNKQ0tjanRpWkk3ejVUZnJacHFZY1M2T2lVU0hPUQ?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "'일산 임영웅' 박광현, 딸 위해 트로트 가수 도전 (퍼펙트 라이프)",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbUVWaUt1QUxPWmpONnlNeGpYLXZwbU91ejE0a1lOc2Q5Zk01V3Y0NjZ4aGFaRlJsMzc1UGFtdkdaZW43TW9IRmlkMEFfOEgyZ2VidjZWemlacmNUZDJpdQ?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "박광현, \"나이 드니 갑자기 살 쪄\" 후덕 근황→트로트 가수 변신까지 \"딸 때문에 가수 도전\"",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pcG93OUZWUDlmYmh0TFdmaEZETVNGUHhDazdQRWN6dGlWQXFzdTE1TTFrNU1FV0RZRFBzSnN4aWhvd2NFTWx0Qm00czE3Uk0?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "배우 박광현, 트로트 가수 '일산 임영웅' 변신… 5살 딸 위한 사연 공개",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oU2tZZ1I5TjNMemM3MjVFcWJGcmtfbFNCMGY4aFl4ellCQ284OU9qTzRjNFpfMTBHXzV4U2FPR3c0OFkwQmVRaTZzWERCY0ZVLXkxa1lpc2gxMFZpNG9z?oc=5",
+       "source": "저스트 이코노믹스"
+      }
+     ]
+    },
+    {
+     "title": "SOOP, AGF 2026서 버추얼 스트리머 팬미팅⋯캐럴 뮤직비디오 첫 공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "SOOP, AGF 2026서 버추얼 스트리머 팬미팅⋯캐럴 뮤직비디오 첫 공개",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wVXZfVnQyUmFqNVl0MGpVWDJCTU1qUGZsYVF2OFV2SkNWVm4zWVlBU1FjRDdJZ3NPdGVQUUZOTTJoRG1BTTZkNk5lSHhFajEwcmhQcw?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "SOOP, AGF서 버추얼 스트리머 팬미팅…캐럴 뮤직비디오 첫 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvaUF0d19XRjlaVmpzS2tOTERROUpHWGg5VWczdkVqMFctRXNDTlNCZTRTNVBuM1I2dDFyazR1akttSGplUHJaUWh3cHZPaTRZYWZiLUJuMGVRbERXLWd2aWsxeU5XSkRE?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "SOOP, AGF 2026 참가…버추얼 스트리머 팬미팅·현장 이벤트 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KRFgwc1JEMzZhMDBmYWtaNnZSS0xUNURCUi1OR3k5NnNoS0VqTXdtbE1BRWFaVVRvSTRQZmRoYUp0WGhpWWczWlJtSnRLOC1FdXdDS1RxSGhpVjBtY193VmE0MzE?oc=5",
+       "source": "www.ppss.kr"
+      },
+      {
+       "title": "SOOP, AGF서 버추얼 스트리머 팬미팅·음악 프로그램 운영",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwRHp4WVV2Q3FlMlUwSl9sRmJaczlyOVBhZXdjQmpCUHlKUGVXd1hZd0hiNW1ydnNGUW42ZkpYVU5jM3ZLbWZlMW5oVzI3QWJGTHVnVi1ZZGxaTW9CMEZ2OXFiSHpFOF82S1I1bFdyYnNwdXFSaVJfcHdn?oc=5",
+       "source": "로이슈"
+      },
+      {
+       "title": "SOOP, 'AGF 2026' 현장 프로그램 공개…버추얼 스트리머 팬미팅·캐럴 MV 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMXlwd2VQVHdIdEd5VzlCWWtFN2YweUNrMEtTWTRJV29MVHV5a2NxWmcyZ1dPbWZ3NFI4X1phWkhUZ3p6Q08wc3R4NHZOQ0pZb01lcg?oc=5",
+       "source": "www.xportsnews.com"
+      }
+     ]
+    },
+    {
+     "title": "남일해·장미화·금잔디 총출동…대한가수협회 ‘힐링콘서트’ 성료",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "남일해·장미화·금잔디 총출동…대한가수협회 ‘힐링콘서트’ 성료",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwRnZEM3FvN0l5YUtFdUoxczI5MUhuSTgwMExWaDNZOXJXLUMwRlctUDZBeGp2Q1VITkxXY19BRTJpWkxkbmNqOEJBWDB4Wnhrak15NFl6c21rV2RETV94M1lUVkMxdHpQ?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "대한가수협회 힐링콘서트, 전국 선후배 가수들 총출동해 '성황'…\"격려와 대단합의 현장\"",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wS0o1aDBzMzVZcVhST3BvZHhNNW1WRjFnVkxQVGltVmlvUWd4TDNSYmI4dGU1eGt6VmpxOXdwcm1kWURBWkt3N0VNYzM5VDdnRkx6VGR6Mkl3NDlfcW5aYnRUdGdGN05xWkx0N204cks?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "대한가수협회, 무료 '힐링콘서트' 개최…박상철·장미화 등 출연",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CYnY2ZWJoMy1lRmdJcDN2QjdaSENWVERmNlNfbGpncE9Ud09xX1dnUHByZURoNzVsa3k3cG9XYWFwNWhOOEtmWVpXeHl3NzZjdVJMVTBWWQ?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "대한가수협회, 전국 선후배 가수들 총출동···음악 장르 초월한 힐링콘서트로 문화예술공동체 확인",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvamwtVFlBSE8xX21LTi1HOEJaTWlnR2M5N2x6YnF2SnBvN01aWWNjOE9iNGc2aUZLdEgtamNMa0d6S3pwTXpwVVBNY2VuRTJmaXBLdkhicVNQQ3BheEHSAWNBVV95cUxOS284bk5zdUJ4TFVPb0swZkw2NmhzT19CNTF5QmsxTlFrcmwxTzZLSHRVT0xMeWZDdnFkanozajZ3a214aGM2aFhrR0h4aFJtSGJoQm54OHp2YzZ5OWpyd3ZfRjg?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "전국 선후배 가수들이 한 무대에 … 대한가수협회 '힐링콘서트' 성료",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGJyS3QtT0pSSmhhdXlaa0tQM2gtSFF2d0xmSmFvUk81SVlaTVFHT3h6OTlZanpPcklmTEhxcEJoUWpIYVRvRTVhRXkwWEQ4dUE2YktzM25uU3U5c3p0WEt1OW1pMGtwaWhHaTk5M21VOGFEaXI0NkVFWEdkTUViZtIBgAFBVV95cUxNWGJyS3QtT0pSSmhhdXlaa0tQM2gtSFF2d0xmSmFvUk81SVlaTVFHT3h6OTlZanpPcklmTEhxcEJoUWpIYVRvRTVhRXkwWEQ4dUE2YktzM25uU3U5c3p0WEt1OW1pMGtwaWhHaTk5M21VOGFEaXI0NkVFWEdkTUViZg?oc=5",
+       "source": "뉴데일리"
+      }
+     ]
+    },
+    {
+     "title": "BTS leads Billboard’s year-end duo and group chart",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "BTS leads Billboard’s year-end duo and group chart",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMHNNMnpuNnM2c29reE5WQS16S0s4b0RQRW5MX20tY2wtd1NwNEtDazdZbnRQX3p5QW5QRmJlS3NWTTFTX1hUQWtSMk9CaGlZd09vTkwtSm1POVNlUGxJOFZkdXY2NmVjMlJPcWgzOHhFN05KYXBNSl8xak9SdkFUV0dXRTlpYWEyR2dn0gGLAUFVX3lxTE0wc00yem42czZzb2t4TlZBLXpLSzhvRFBFbkxfbS1jbC13U3A0S0NrN1ludFBfenlBblBGYmVLc1ZNMVNfWFRBa1IyT0JoaVl3T29OTC1KbU85U2VQbEk4VmR1djY2ZWMyUk9xaDM4eEU3TkphcE1KXzFqT1J2QVRXR1dFOWlhYTJHZ2c?oc=5",
+       "source": "Qazinform"
+      },
+      {
+       "title": "ILLIT makes history with 5 Billboard year-end chart entries",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMk5GY2JPd2o1cUFWZjEzdldYWUF1OE1JOWRTYWFHcGNUYlhxTjZKblFpYk5TT0dHcHNxOV9EM3dhMnBMVW9zdDhUamIzTVVNaE44aUpteFV2N1FKQUhzTmVXeW5QVjdYejRhOVlReVI4S1dQbHMyakIxSm82RC01M09UQ3hhYUxy0gGcAUFVX3lxTE93YzdHdHI5NVQxeXpJdkNNcjAxNlJEek5KRjl4UUE1YW9udVhkVlRFeHFPNU1wY090TVNwalBrUHgyTC1vbl9ydXBnLXVvemRPVmNSR0hyekFrblJvem93cjZyVnAtUm4xSzVzTW5yNXNjWGxYR1RoVmR6ZEFSbFVwV0taN1pNM2pEUE5kOWNoZ3hvakJmal9GT0tWMg?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "ILLIT Sets New Records With Five Billboard Year-End Chart Entries",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcE5VaXlMSXpmNWdPb2hJbm81VWpLNmEzRF9tOTI4ZlZHdVJoV1pzUWFJUi10dWF3UnJGaHBoV1J4MlhBM0tiYnRmVDBYUHJwOXNNU2xlUEgxWnZHNFVmSHNCek91a2daQVR1RGZaTG1vU3p0Z1lFTFhySXYzTnlGVV9HUTlMTjlnZXhXY1l3?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "ILLIT Billboard 200 — K-Pop Girl Group Makes History on Year-End Charts",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qTi1yN3hHQ2twVUpwR0NybktZdFgxWHRMUHNZcFBHQXJWV3YwV3RsMEdyYUx2OEtlXy16UDl6T094WkNUV1ZSVjdpMUFEQkozNFM2NjlEeWRxZGkzczZBOVRSdzNnbGV5bWpTRmUzYw?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "BTS makes Billboard history with record third year-end No. 1",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4Z3NKUGlwSEM0VF9PMzB4Rkt0VDZYcENBbmdsb2NkYUN1UWhFemd3OW5XT09FaXVubnJhVUhlVmRWT3lPcEVHa19qUWo2ek50ZFlXb1BBOEdaU1XSAVZBVV95cUxQd09kZnhhaWpkdzdfeWM5Sm5Na1loZkp3X2NfM3JNYnZSSUdLRzcwMER1MGd5R0JFaUIzeDVOUTFRRGp0Ql8waHU2U011VDlSSllYVHNRUQ?oc=5",
+       "source": "K-VIBE"
+      }
+     ]
+    },
+    {
+     "title": "'인기가요' 측, AI 활용 머무르 1위에 \"특정 음원 제외 못해\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'인기가요' 측, AI 활용 머무르 1위에 \"특정 음원 제외 못해\"",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sNndOQ2hINWNQVGpGclc5SnNkVnQ4Tk5IMlhXamR5VkJ1czV6Xzlrby04d2ZuT2JsTDhldW1WcnhxR1ZkbjlKamlONDhEcmx2OWhFa9IBVEFVX3lxTE1sNndOQ2hINWNQVGpGclc5SnNkVnQ4Tk5IMlhXamR5VkJ1czV6Xzlrby04d2ZuT2JsTDhldW1WcnhxR1ZkbjlKamlONDhEcmx2OWhFaw?oc=5",
+       "source": "세계일보"
+      },
+      {
+       "title": "[자유성] AI 가수 ‘인기가요’ 1위",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGeTM1Q3doVXhHZXpFNFEwdjhqV1Y3M1FFZ080SFhnYTN1TEhkTmtxNjVJSV9aaklhUFVwSEN6Q0ZKTHBhUWxlazVYZE40YUxINUlRdklZQmU2M0hKRTk1aWlXRzhYNGxhXzdJ?oc=5",
+       "source": "영남일보"
+      },
+      {
+       "title": "사상 첫 AI 음원 음방 1위 후폭풍…인기가요 측 “임의 배제 불가”",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTVcwWms4dkh6NGxobGhvQUMzUk1LSlZ5dlJKb1E5dnNzdW5uWVQtUkdTczJDY2IyNTRfaXpWMVpuZmQ0QVdleXFuc2Flc1ZrN1F5dFdfWmFMSnctd1lBbVZ2LThuMzhQc0pNcjZ3QmNHRlcwU1BobG1JWUc3NnRaVXVxNk5NcW5YUGhzR0dsMmxmN3dZd0lTbHhpT3otajBBSFlhc2RwY09hWlFVNHZidHp2c3NsOUdaSjREZG5LNm14dVQ3c0Nya3BpVVA4V012eVJodnZhQWFpTjY1a21zU3M3ZmhzTUt4eTlxclhB?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "AI 음원 음악방송 1위에 시끌… '인기가요' 측 \"특정 음원 제외 불가\"",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBySmtINFN4ZjFfR0hlejZOWG82OV9UTHItWmd6ZXlRYUxSVk9jYi12a0FvUTRqamp6MmxQeVIwQ0JUbXJuRHplamFNUGEtNW5JeFJmVnBtWWQ5eFVxOGtsSjlLQjFzRWJVeUVfMkd5LUtibnPSAXNBVV95cUxQckprSDRTeGYxX0dIZXo2TlhvNjlfVExyLVpnemV5UWFMUlZPY2ItdmtBb1E0ampqejJsUHlSMENCVG1ybkR6ZWphTVBhLTVuSXhSZlZwbVlkOXhVcThrbEo5S0Ixc0ViVXlFXzJHeS1LYm5z?oc=5",
+       "source": "한국일보"
+      },
+      {
+       "title": "AI 음악 프로젝트 '머무르', 사상 첫 TV 음악방송 1위 논란… '인기가요' 측 \"특정 음원 제외 못해\"",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UeVVrOFBYLTl2TjdQV1dhdmt5U2RwOFNSVXpYSnJWYXBJSWtoLTQ2YVpfU21BWlR0MmV4aGs0anh2NXF3WENMakxHYmx6eExRZXc?oc=5",
+       "source": "AI경기방송"
+      }
+     ]
+    },
+    {
+     "title": "Snail Mail Announces 2027 North American Tour",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Snail Mail Announces 2027 North American Tour",
+       "url": "https://www.rollingstone.com/music/music-news/snail-mail-2027-tour-dates-1235666671/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Snail Mail Plots North American Solo Tour",
+       "url": "https://pitchfork.com/story/snail-mail-plots-north-american-solo-tour/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Loathe Announce Spring 2027 North American Tour",
+       "url": "https://consequence.net/2026/12/loathe-spring-2027-north-amercan-tour/",
+       "source": "Consequence"
+      },
+      {
+       "title": "PRESIDENT Announce Spring 2027 North American Tour",
+       "url": "https://consequence.net/2026/12/president-spring-2027-north-american-tour/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Power Trip Launch 2027 North American Tour",
+       "url": "https://pitchfork.com/story/power-trip-launch-2027-north-american-tour/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "[게시판] 갤럭시코퍼레이션, 중기부 '벤처천억기업' 선정",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "[게시판] 갤럭시코퍼레이션, 중기부 '벤처천억기업' 선정",
+       "url": "https://www.yna.co.kr/view/AKR20261202135700005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 벤처천억기업 선정…내년 '로봇 아이돌' 월드투어",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZUFiVHdSZk1XMUtJcFVmQUFFMF9MOGQ3UG91SmtVV2NqVnl2TmdFRERUdlNVLXRTbm9JeFduQUFPYlBzaHF3dzJ2QjFhRXgxUmxHMUFkbzNBeWtJTTgw?oc=5",
+       "source": "MTN 머니투데이방송"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 벤처천억기업 등극…내년 로봇 아이돌 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VVG5zbENmcWxGcGE4cGRfejFSSHpJeDVFUHhLZXVrTkdOZmRXbm1jTkZoZ0pWckJ4YXlramo1VW9XaUFLQ01IUFhEYUp0WXVEVE9NRXR6Qlo5WXdkWkNvNG1pTHY?oc=5",
+       "source": "서울경제TV"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 벤처천억기업 선정…내년 로봇 아이돌 공개",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNWloUlNZOXB3NGNKbG14Q1ZENEZPLUQ1MUpkVUg1UDJLbF9qZFpydFlXZkdJM2JoamhiTUQ3TVJWdVJjM3NFd2R2VEpid29wZHk1bHVzbDhfbTBmMHM5QndkSDBsODNNN1Y1R2JvMVBhMGROa01UMThZUkpvTnBsZw?oc=5",
+       "source": "이데일리"
+      }
+     ]
+    },
+    {
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3OXA2NmhCcDZDbGoxeHgyaklaNWNMQnNVVnBTb2trWGFnSzZNenl6NEJNdnF5U0xjbE40bG9DaUdMRFJZR19TOWRTUVF0VWZ1eWNDbkRpT1ZFOTjSAWBBVV95cUxOV1RCSklOSm5jZW9YSDVFWjNRQWJvaTV1UjhxZ3FlaVdWbnpndEV3YVVEM1hqX095NkxxSFY5UzBJMWJGMDR0WEFQYUhuU2h2TE1IbWhTa3liNzZFd0JUXzc?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+       "url": "https://www.yna.co.kr/view/AKR20261202054500017",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "유튜브 올해 인기 크리에이터 1위 ‘원이 채널’…상위 9곡 女가수",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QTXdhMnJyTEhXM0VFWDg4eDA3MmktTG1HNlRnRVlPN2VXZmtMQ0xvTlNINUQ2V2J5NXRmWkk5V0htSl81VDJ1T3BoOXN6UUFKZ1hsYVhiNWE?oc=5",
+       "source": "국민일보"
+      },
+      {
+       "title": "올해 인기 유튜브 창작자 1위는 걸그룹 리센느 '원이 채널'",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxdU1nNTFRVWlnOUlnQWV1UVZfNjM4WlFCSVdZdWtJMnZTZmxPazU3NndOVmttdFh4YTFSUUlicTZWZzR4S0VFcUNVVQ?oc=5",
+       "source": "아이뉴스24"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 양홍원, 웃통 벗고 길거리 난투극…경찰 앞 흡연까지",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "래퍼 양홍원, 웃통 벗고 길거리 난투극…경찰 앞 흡연까지",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83YVNYWHp0cm1ZU3NXRVZtampCN0dtZVBmWWwtZ2hWMlYydGx6amYxTkhua25VZzhzNGNFYUVIWkh2bTRueVR4SU1ld1lYREl4SzlQZ3ZDVjRZUm9TbjZKLThsU214VGJWUHFWNlE5LWpOV3d2LXdzajhVb3JQR2M?oc=5",
+       "source": "TV조선뉴스"
+      },
+      {
+       "title": "래퍼 양홍원, 이혼의 끝은…상의 벗고 거리서 난투극",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUm55clM3bmRYNHJ3NTlCZDZZZV9oZ3JTSDVDZm4zN1lCVVdXaThWMmEzek1JZGZ0UzdZRTI0U2Y3RE1RZFM1bzN0bm5KcXptNkNjLUJn?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "[단독] 양홍원, 상의 벗고 '소속 가수' 상대로 난투극…경찰 앞 흡연까지 [종합]",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rSy1ZdUFyYzFWZUlfY2ptX0RoR3pnX01EcVNqWFdnRVJEeTZDMmtpUFl1MHR1Q3hCdEd4U2RiOTRiZHFpb1VJZzc0RzJCOW5TbnJEeQ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "웃통 벗고 길거리 난투극, ‘고등래퍼 우승’ 양홍원…상호 처벌불원에 불입건",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tUkpRZERia1pSbzB5LW0ta3JsOGE2VHh0R2ZrN29rZWZmTUdzVDBKQ2Rjbzdmdk1WMW1XQnRySHpPXzU0N21CUmE0ZlpqQQ?oc=5",
+       "source": "www.dt.co.kr"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
