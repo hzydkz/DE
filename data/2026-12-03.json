@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T20:38:35.190541+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 574,
+   "issues": [
+    {
+     "title": "한동근, 3일 신곡 '얘기해 주고 싶었어' 발매…직접 작사·작곡·프로듀싱",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "한동근, 3일 신곡 '얘기해 주고 싶었어' 발매…직접 작사·작곡·프로듀싱",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ocWMyeXNTdUNuR1lldmJCSklZcVo3X1h5aU9YaERyNjZZS3N1bklCX0FEZ3lVdXk3QzQwVE1iMk1kZXV1ME80WUk2cjI1Zm1rUTlFVHlsUQ?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "한동근, 오늘(3일) 신곡 ‘얘기해 주고 싶었어’ 발매…작사·작곡·프로듀싱 직접 참여",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43MDN0dy1USHltZzY2ckp1bG9EOHdlamZYdWI2RElOZXpPdHlLeUQxanFmaWxyVGxFU245T0w4Wl9kRmNRMzBiMEg5dWljdXQ4VEdIR1VhbV9ZYkk?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "한동근, 자작곡 '얘기해 주고 싶었어'로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYllZLUtHbUFVWlEwU3FvNmx1emtmX3ZkOUl4ZW5ZYnI0YTYtbm01aXZOMVROVmNUVS1TOU9Jdno1Z2IzdVMyUmo4Zm0yandIWENFdkZ4cTF5alo0X1pMNzl5WUV1TTA4dHB3NWtfcDhsWlVxcHFHd2g3YXFESlJYMg?oc=5",
+       "source": "이데일리"
+      },
+      {
+       "title": "한동근, 신곡 '얘기해 주고 싶었어' 발매…따뜻한 발라드",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Gc09XWXlOeEdFbm51OVFjYXE2TS1fSFhtZHhBT2Y4dzI0aXlKbF9vc1NwMmlZd1F4Q0EtbU9Fa21nOUV2MWpBY0RQMEVrbmxxM3lBN3ZFbERDZkct0gFXQVVfeXFMUDR0ZW81elVrQU1XRkhYREdIRkRJclhDNWJfSjhKSUxLdF9FZFZIalJSeEppdnRtOVZTTEoxU19OZnJNZWI0MGkyVS10VEx6TExQOGtEWHY0?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "한동근, 사랑의 여정을 노래하다… 신곡 ‘얘기해 주고 싶었어’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZTlZMFVjYl82bXFHT2Fmdi1zcUlzRGNKVlNtZUpiQkhSQmJTUVlfajF0Wm1jMENZaFY4aTBsUmljOFZzMEtQX2dYVHBxN1h1bDhBYmhIaHUxOW5VRUpPQXAzQTFwaGc?oc=5",
+       "source": "씨원뉴스"
+      }
+     ]
+    },
+    {
+     "title": "베이비몬스터, ‘30만 관객’ 다음은 유럽…월드투어 26개 도시·43회 확장",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "베이비몬스터, ‘30만 관객’ 다음은 유럽…월드투어 26개 도시·43회 확장",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52dGhUTTlsTERMYWhVcVJHQkt3bEVGLWw1cmV0Sm1pcXljVzUxYy1DSENoWFJPc2NvWTNhZ05DVEtVLVV0Zmc?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "베이비몬스터, 데뷔 첫 중남미·유럽 월드투어 입성",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVcVRydFQxeEFkWHlsMkRsY0dYeEtwMUs3TVB2RFVkUHVmT1RoemN0Y0VFdVN2VDlkcXg3dVVOdVU0Vk9BaGIxajEtS3RiU0EtYWRFWjFvazVmZDNLWFpOUHZlLWE?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05Yy1OZjFkSkdzWlpuT3lnR2xkbGZyS09IbEx4QWdWc096LTdUb0s4eDlvWTM4UnByUE05dHg5aEdUZGVZXzUtVlZDbUdpTnN2SzdQd3ItbVhnUExVRHFPa9IBYEFVX3lxTE05Yy1OZjFkSkdzWlpuT3lnR2xkbGZyS09IbEx4QWdWc096LTdUb0s4eDlvWTM4UnByUE05dHg5aEdUZGVZXzUtVlZDbUdpTnN2SzdQd3ItbVhnUExVRHFPaw?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
+       "url": "https://www.yna.co.kr/view/AKR20261203059200005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "베이비몬스터, 중남미·유럽 입성..YG 측 \"월드 투어 규모 대폭 확대\"",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZMWlLd2ZjQ01sSFlYS3I5TXd1cnNmb3AybG9jTmhXUDNHOGlJeHpsc0RHRk5BZFF0eUdCWVd5eFJIQUJ0WVRUYlRoRU9iMUFWQ3lFVEtlbUhwb0RQbG9JSGpQdGFuMmRTMnQ5YlJjaElvaTdIS2RaOdIBeEFVX3lxTFBZMWlLd2ZjQ01sSFlYS3I5TXd1cnNmb3AybG9jTmhXUDNHOGlJeHpsc0RHRk5BZFF0eUdCWVd5eFJIQUJ0WVRUYlRoRU9iMUFWQ3lFVEtlbUhwb0RQbG9JSGpQdGFuMmRTMnQ5YlJjaElvaTdIS2RaOQ?oc=5",
+       "source": "머니투데이"
+      }
+     ]
+    },
+    {
+     "title": "“44년 세월 뛰어넘은 건반의 하모니”… 삼육대 음악학과 ‘45주년 피아노 페스티벌’ 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "“44년 세월 뛰어넘은 건반의 하모니”… 삼육대 음악학과 ‘45주년 피아노 페스티벌’ 개최",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2SVZQbjNMd3haU0QyRjRqTG5Ddk5ZbDFfUkZ5SGpXQlRuZzZsdEZCcmxta19qVVgxdHlaUEpnLUpLTHJLRHJ3NkE1cFYtUzRMNEJDQk9QXzctWC1JbkpGUTNGMnRqdWhRYjNnczZn0gFyQVVfeXFMT212bEVLWmJqaXhVa2JNRGxOMU91M0EzRnoyUzA3OFVHRTZBS3BLNDRxYnFkSG5XdHVLX2RidUxUcktZcEh3eWEzSlZtZEtPUHNzREFhSk1pc1E5eUZITlB1LWt5d2RNVlJUM2haaGhhWklB?oc=5",
+       "source": "팝콘뉴스"
+      },
+      {
+       "title": "삼육대 음악학과 45주년 '피아노 페스티벌' 개최.. 82학번 동문부터 26학번 재학생까지 84명 참여",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtTlJaanZYdjhqVnBXbzRDZGNPa0NlQkhVaTNGX3pCZWNJQW1OdWhwZFFqbUVtOEN2bTJIR1N0Qnh5RVphV2xDV3NaWHNsMWJEVzhlclJUZlZWNE9HM01GQ1BCWGo3T0tmaWVSUw?oc=5",
+       "source": "베리타스알파"
+      },
+      {
+       "title": "삼육대, 음악학과 45주년 ‘피아노 페스티벌’ 개최",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3TFdTWlc2Qm1qUmFsQ3ZmWXlSZS14NDVrTEE5QWVmQjVyNmc5U0VEVjMwaU1ZRHpDazZPRWVBQzgtOFp0WU9Ta1lGSGhtWTJC?oc=5",
+       "source": "문화일보"
+      },
+      {
+       "title": "피아노 4대에 8명이 한 곡…삼육대 '피아노 페스티벌' 개최",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PVFVrTUdFVXdXMUd4MVhLRjFsMkpnUVBDSkhWZm9YZzlGZDVBZjhKZldBM3RaYzVrSkxEOWZreU5YOXd4NGZjM3pqOGRUdEJIa3A5YW9MNGllTlJXdElSdNIBeEFVX3lxTE9wNEdLcW5UV0RlN2lubjRqT29vVHJmdzM0UU50bmloNU9sem1UeG9NR3V1aUtWUksxOUh6RHp1RWxiM1N3OXVEWFJ0YUhCdF9IejVHc1BUWUliRkN1cU1VZ1E5dXk5c05zNVdOYjFBVkhDYkJOdmlPZQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "삼육대, 음악학과 45주년 피아노 축제…동문·재학생 84명 무대에",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tTklEaVNUTVlIODFLYm5CV3hubUxNUWtTT256bVJ1TjFpTWtEVG1OVENacnJ2T1g0d2F2SmFZR1Y3OEFEVDFNUmFyWUhveGwwZlQxenIzMml5QQ?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "BABYMONSTER Expands CHOOM World Tour With Latin America and Europe Dates",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "BABYMONSTER Expands CHOOM World Tour With Latin America and Europe Dates",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UZkF1UzFqTDA2WFZRYy1yMHNqUlJic2hORlpvOWl1UWNSMF9Jd2V0RE1lS21GcWlQdllMdXdzUEdpV0FBbmUxaXUtaGd4YmpXWEl3eko2SUxHa2t5ZzNvNVZNQkgtZTlXSHdaRWxmYlpPRVpPYlR4WWtB?oc=5",
+       "source": "InMusic Blog"
+      },
+      {
+       "title": "BabyMonster Expands World Tour to 26 Cities and 43 Shows",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaTgtbmVlM2dwVFY2aXhXQWVVT25fYXIyZVZSLXg2dDVId0JZX2EtOWtPYW9sZkdidVZwcWlBN0pfeW1LZFJmZWppM0YyUEQ1ajcyNFZSTzZOTnBpRTJZQ2l2OTJjZUdJSzRmSjJvemNWbGdvek1heFFmM3EyZG5XWHdydmdQSUtla1RpQkF3?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "BABYMONSTER World Tour — Expanded to 26 Cities and 43 Shows",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTQ29LbkZYLXhIaEFZU0tBaU1KYUY2eWFLQmZSZDlXdWhXd3dwRWctdTBlRVo2dUNvWjVKYXM0c0VhSVcxdVFwZ2FBaWhzYzFrYUdaM1dDNEpVeDFSd2pzRzZ3S2hSUDJlRHc?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "Babymonster expands tour to Latin America, Europe",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwcG43bm9pSDBxSnh1a2NscUVLaURDZE5PQWJlQXNhcVpfd3dVaWZDbHdUOU9WVkh5UnBWN21qTUUzTnpvNUZRSS1ES3B1b2pQdHEzdDVDWQ?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "BABYMONSTER Adds Latin America and Europe Stops to 'CHOOM' World Tour",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWJHOC1NTjBvSjdSaXZXVnhKZEg1VG1wNWcwdEJuNTBURExJWFh5YUNSUHlsWTFlaVdncElpMEhJVDhUNlJOSHc4T2ZwSGkzOEFUeU90amdiNWJnaDdoQllJcndnVzJMcjRmSGNFc0tVOERnZ0hvNEp0SkpXMTI0SFAtcXU5a3hWWXlqRHdIRFIyTzA0UkhtQ3BVVEp5UGNmUFE?oc=5",
+       "source": "Tempo.co English"
+      }
+     ]
+    },
+    {
+     "title": "“BTS” Ranks Fifth in Spotify’s Most-Streamed Artists of 2026",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "“BTS” Ranks Fifth in Spotify’s Most-Streamed Artists of 2026",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXhhNWQ3djlSdTN1WUc0UVkydk1uVWpjd2Q0VTE2MllDYjNWc2NuOU81RjdFeExiYXhwMlI1Q283c0sxa0FxY0NZYVU0RHByNUtmT3BNa0l0b2ZTWEhXaEpoN1c0c2tXQ0F4YlBoNVVPbXpLc2tOQ2lKYURobmxEZTY1MTRMRkFYZ0NtSUhVTmxPbVE?oc=5",
+       "source": "hellokpop"
+      },
+      {
+       "title": "BTS named 5th most-streamed global artist on Spotify in 2026",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0dIanNQZGdHcklYX2FNVGU4cndrcEplWXlHOERROWFsUm01ejYzQWpZMVhMTC1razJGWWtRNlJRa0Vvc013MVNnYWQ0Uk9tampFeGpFU05ZUm4yR0w5amwweWt4SURaMHpHQmt5Wml3SGVJTHhsWWRUQTNhNUNNUFpoRDcwOF9FVkpLMjJ4MG1odktia1BpNERIQ090anpGNTRkZVR4T1JsTGxIVGxpbS0xbV8yMmZiMmUxVmE1SdIBvwFBVV95cUxOX0dIanNQZGdHcklYX2FNVGU4cndrcEplWXlHOERROWFsUm01ejYzQWpZMVhMTC1razJGWWtRNlJRa0Vvc013MVNnYWQ0Uk9tampFeGpFU05ZUm4yR0w5amwweWt4SURaMHpHQmt5Wml3SGVJTHhsWWRUQTNhNUNNUFpoRDcwOF9FVkpLMjJ4MG1odktia1BpNERIQ090anpGNTRkZVR4T1JsTGxIVGxpbS0xbV8yMmZiMmUxVmE1SQ?oc=5",
+       "source": "The Korea Times"
+      },
+      {
+       "title": "BTS named 5th most-streamed global artist on Spotify in 2026",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZSHBlUWdIZ3hnZHdycS1IV3FFeFRoenhqLWVsTGZoSDhBNmRRVkpOYkY4QkIzWU5DMWxtZERzNTRyeEpBNW05OHlpUGcyVjV0ODNDYXg5UXFqdw?oc=5",
+       "source": "Japan Wire by Kyodo News"
+      },
+      {
+       "title": "Spotify Wrapped: BTS still most-streamed K-pop act globally in 2026",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1NBTkJLdHAwLVF5cW53TWVRRW1MMWpsWmpiVUNMYi1YOG92cThJX1FMeE10N2ExWGJIYmVzN1RhZU1TTlhXWjVlZ0FDR0ktRFo0WUgzRFZLT1F4QmdKZV9nb19reTlWaGZFYjROc1NzaFBRTWhRTHFzNTREU0RpemFZNzgtbTlVTDRfdXpLLXRmUnA0R29HQzhVMXRIUlg3NVlUdlV1Q0g2bnRGSzdrbTE5aVRDU01VM1dV?oc=5",
+       "source": "ABS-CBN"
+      },
+      {
+       "title": "Drake Is Spotify’s Most Streamed Rapper of 2026 and the No. 1 Artist in the U.S.",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVmRVVDlpMkFMeWRjNHpyQ3J6WC15LWtjRllHUjBieUplSktRcE9RNW1OcVBnTWVVZVo3Z3loY2FjWGZNcUpjbFZ2QXJ4dTVZYzl0emt0TG9qbFFZcDB0dk1tMS1KYV8tZWI4XzFYTV9vODUzTC1meXlzYml4anhXbjdTdGVfeWtSWUdkVThEZDNxTHZ2cnJpamRHZ3lyUV8wMDdLZ1NUdlItbmFNdFBQaXRmajVPOGJSdlNCUjhjYU5jdkpLZEE?oc=5",
+       "source": "DancehallMag"
+      }
+     ]
+    },
+    {
+     "title": "제로베이스원, 데뷔 첫 북미투어 확정…1월 컴백→2월 개막",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "제로베이스원, 데뷔 첫 북미투어 확정…1월 컴백→2월 개막",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjODU2M0cwOEllbUowVjMycVZ2djdraGR6eFVraS1jUS1VVHNyUmVveEhwWXVRdVRqd3lwWjliUXRIUmluSDVvTUlSbDdGT3FPbUxJdUZ4Z2lIYVlzNnlXd1A1Z2FpUmRV?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "제로베이스원, 1월 컴백→2월 월드투어⋯첫 북미투어도",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03a3ZiWFRSdncxZjFPelRQYU1LZHFxNlgwUGEydnNObHFTa0ZaSXprOVRlbi16VHdpQk9xQWVkMWZybU02Yl9FYzNkb0hjNGpqWks0eQ?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "제로베이스원, 새해 스케줄 꽉 찼다…1월 컴백·2월 월드투어",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92M29fUGhOTXlFd2lPVEx5QWNtVE9yaVpkc1pYdU0ySUF1YnZ1LV9nNlo1blpBQXZEamxnaWktQWZXN2VPanRiczNIVnctZy1TVWIzcUYxVTRHYldvTThwR1JHYWRVRm1KaFHSAW5BVV95cUxNUEo2NU9XRVNPZkpOUTFmUi12Ti1Va0JDdFlwQlRlSVIwemxZY2g4aFoza0Z0c1M0ZXhYVUhrX00tNWRrWUp5Skl2R2c1a3FYQTRxSkhDbmRnR0hnUTZQclZhUWtIZ1hyeG5CbUpKdw?oc=5",
+       "source": "앳스타일"
+      },
+      {
+       "title": "제로베이스원, 1월 컴백 이어 2월 월드투어 돌입",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVTUzMlRLX2FoOFA5ZVo1TExiN2E5d1V5WXo5VW8yNHloaUdOaENtX0IxMURYTDV4eGQ2ZUs4cmdiZGZIcTBoV3pIVERaNWhpZElIZ2F6TFBTYTNk0gFXQVVfeXFMTmpPSm9KUTdiZUt3ZXRIWFh1SnRId3dWVmVPUjNhd0ROQm82N0pQTnB0VzI0bzdZS3ozd3Z6bXFVbUl4a29yY0hpVkphYnV6REs2Q2FMeEQw?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "제로베이스원, 내년 1월 컴백 및 월드투어 ‘INTO THE V’ 개최 확정",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YN3U2cmtlcnRQVHVQNWdkQzA1R1Q5UVdlcnYybmx1Sks2UUQ2VXJET2pnRl9iQXpiUThyTFBHNkdLclFVYUlSblZWU1JtcWNncENuNmRfNXFWZlFwSFZGdWZOZlhnSkhVNjY3bEtvRUY3TU0?oc=5",
+       "source": "스페셜타임스"
+      }
+     ]
+    },
+    {
+     "title": "국제 전자음악 축제 '위사 페스티벌 2026' 서울서 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "국제 전자음악 축제 '위사 페스티벌 2026' 서울서 개최",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54SlR2WVJoY0dlNzZDQmhDUDE4ODI5SWVQdkxyWUlZMHpDZjQ3ZnlvUlY4ak1uQUtBRkJHZk10NktUMTNfMG5MaXVBLW5qTkRFSm9IVTl4Sy04UG44N01fQWF5TE9yZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "위사 페스티벌 2026, 서울 열린다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NR1F6R29nNjJHSE9HS0NLU2JVSW1QdHhKdHJPaDRxVnZVRFh3enlXYnBQNThFcHhfSG5qRVVSV1o0bDl4T29IVnlvcmNLS3V6aTFMSENkNXl3SmxGd2QyZXNiZ0RaV0xDZ1BfQUJ4eUo0QQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "13회 맞은 '위사 페스티벌 2026', 12월 11~13일 서울서 개최",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUEzR2ZqdTN4MEQyY2JhT3NWdktERHlFUjlZeXktNmtlVG9Gbnkxa3FoMmJVMmtHS3ZSSFZZakVBYXNUY09hZU51YjVrLXo3WEpWbllhZTVUSC1Sd09ERzdVWVZKVWhLbExCWDJzUC1NdFdGT1JkYzRxal9MdGU2RVRHc2tmRmFleERwU2lZQkpxa2c5ZS16cURyNkZoLWRYcmZBakZ0Y9IBpwFBVV95cUxNYUEzR2ZqdTN4MEQyY2JhT3NWdktERHlFUjlZeXktNmtlVG9Gbnkxa3FoMmJVMmtHS3ZSSFZZakVBYXNUY09hZU51YjVrLXo3WEpWbllhZTVUSC1Sd09ERzdVWVZKVWhLbExCWDJzUC1NdFdGT1JkYzRxal9MdGU2RVRHc2tmRmFleERwU2lZQkpxa2c5ZS16cURyNkZoLWRYcmZBakZ0Yw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "13회 맞은 '위사 페스티벌 2026', 12월 11~13일 서울서 개최",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUZhNDRhcU1wa3BBWDdKOXZfMHBJOHp0bU1RVTVnNTFiTWNCTkNxUjV2U3BIdVR0VzJrakxWRElISDY0bzd5ZXpPZUdGcnA0Wk8xTDU0clJmSFJOZ28wdXpTSno5Mm1qN05nVFNDbmY2azZfbVVrS0ZFTUlObXFoVnBHS2VJWG83clE?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "국제 전자음악 축제 ‘위사 페스티벌 2026’ 서울서 개최",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1weXFLUGtaQnpQOE1nZjh3c3dsYmhUd2tWc0o1dXlTR3hKekpKX2VnYXd2WHMwM1lmRWtwSEU5RFVRV3RtLU8xYVlQQWhuYVJ5ZXlQZi1ZTGloY3RUM3VyZg?oc=5",
+       "source": "라온신문"
+      }
+     ]
+    },
+    {
+     "title": "'천천히 강렬하게' 김설현 \"가수 연기, 촬영 몇 개월 전부터 발성 연습\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'천천히 강렬하게' 김설현 \"가수 연기, 촬영 몇 개월 전부터 발성 연습\"",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZDVfem5VYmpaS3VfZGlibkppek9yRmJwSC04UV9zbHFFSkhpTW5wX19ubE5veFpacG5MdVlaeW9hdXBPWjFaQVktSDhTWTJDYnVXeGE5dGc1bnpzZjNKc1FtaGxfeFJfbjdHMGg5elNBNU1kZVE0WHFmUHY2dGQ2T1l3?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "‘천천히 강렬하게’ 김설현, 신인가수 민희 변신[O! STAR 숏폼]",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2o1X2MwSmpVZEZKS1VKTDkyTDRuX3hJWFlOWXVkeVV1R1lnMDVNZTJCQ2VMZnR4cUgzajBrbG1mRUFnZlZWREdQY2hnbkRVUGFiNTNjS3lIY2pCck9YVDlGNy0tUURWY3ZQY18tU0ttcGx4YzFCTkhCQzF1bllMdjNqOFIwdHdoSDFRSGpWV0FLN2fSAacBQVVfeXFMTWE3bXB2bmEtODBVc2s0SWdlMnVUNjJ1R0tOS1V5VDVfdzcwb2QyNkRCUWZMRTRTRGRtZ0N2QXlnc2tGa2hLNVRCNWs1RG9IeFlCR2JjSzUyMWFSOXp2dzBuZ0NMc0s4TklXT1ZNc0c4WjZaYWRSMTNoOFRBWlFwVXF0bFhiZ0pLWGZ1SDhwZGM2ZTZZcjQyR3RncW8zMmRCaWt1ZExlMFk?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "‘천천히 강렬하게’ 김설현 “신인가수 役, AOA 활동 도움 됐다”",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TdlpBQ2FkLUMxOWZEZnhPY1JCQTk2UmgzOVh1anZXa0hpenZNZUlDbXlkT0NPSVFCRnR5Tm1Ud2Z3enNkNWF3Um9zWEFjT0tUcG5fc1pGTnI0T00?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "AOA 출신 설현 \"아이돌 활동, '천천히 강렬하게' 연기에 도움\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GNWZ0N1NiMVFIS0tUWnVZYThqb1FBbWhtRDhJbTE2M2VFMXY4T0Nab0h2NHlac1VyWXhjWThzU3NteEJDTmZ2ZEFXR1pnUmFQbTczanZxdkpMNy1NTzV1SQ?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "'천천히 강렬하게' 김설현 \"가수 캐릭터 위해 노래 발성부터 다시 배워\"",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlFqQlJMdGo5LTdnODlqS3VBWVJxUHhDWHBfUzd1UmlWWVZ2LXdQX1V5aVR0RHNWS0o2ZHlwVmZmSEJxSFcxWV81U0llbnVkU1NLdXVzU1VBdDRLMEljeGlqZUM4UnlDTkRfc01qdEUzYmFUSGVMZDJvUVhjX0VYM2dBeFNrQ0lCdmxGSGFkTQ?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "스포티파이 한국 연말결산, 올해 신곡 1위는 코르티스 ‘REDRED’",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "스포티파이 한국 연말결산, 올해 신곡 1위는 코르티스 ‘REDRED’",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfcHl0bWJUdTRiS0hWNFA0TmVOUG9ldjlUUGZOQWJfeE5WVmlGQms3dW43MTdIUXlKcTRPSHpvVHl3dXlYcVVoeQ?oc=5",
+       "source": "플래텀(Platum)"
+      },
+      {
+       "title": "코르티스 '레드레드', 스포티파이 국내 신곡 스트리밍 1위",
+       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZE5Qem5WN192TFktTVBac2hZV3dDczVfWElDemxEU3VMMFQxRE9lZVlpR3JhZVFJUHB4cWsxcTZFY3dfNWJKSUw1VHFpeUVlZElIWW1saEJoRW9kMWx2emFhMnlxSkhxN0o2VGdtTXdpaW92aEtJTmdFRkhXZ0JFT2NwNFlyMnozeWNHX250V3M4MXJsdFVwaDJOcDhoUWRvemtBQmZ2M0szNUFwb2NnUURHN0VrYWptSExSZ3ZVV2FLSmxvWHNVdkgydjBtRWF3b3drN1BQMWRWa0FNeVl2TWJRTHloZWRzZ3E3N21NZXBiMi1VS2VYR2xDMHhmSEVCZmVDYWNmV0hoVzhJUm1xaGMxdHQwbnEzN29LQXZWajRrZms?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "코르티스 ‘REDRED’, 스포티파이 올해 발매곡 국내 1위…전체 음원 정상은 지민",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LWm9OU01sVTdmdVFKYk1FMVNaeFZKOTgtVkVVS2VqRFNsY1h2Q3dTV0lOWGQxVHFrZWNvMkYzdHd4OHBRdk1ZT2xoanBPWWtKbE9wa0Y2cmxLV0cyQlZTNF9IelNNY3lUb1Jmaw?oc=5",
+       "source": "뉴스플릭스"
+      },
+      {
+       "title": "임영웅, 올해 국내 스포티파이 앨범 1위…신곡은 코르티스 'REDRED'",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4R1dKd0hjWXBuVlRmeGdsbUhleTFXc2J6UDBmXzlvaHlRNEVhNGNZLThjSzVsb1pLaFAtZ1V0S1BKUFdRNldxSm0zNjZ1SUFHdGh0R05R?oc=5",
+       "source": "지디넷코리아"
+      }
+     ]
+    },
+    {
+     "title": "나윤권, 투어스 경민과 새로 쓴 '기대'..듀엣 리메이크 음원 발매",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "나윤권, 투어스 경민과 새로 쓴 '기대'..듀엣 리메이크 음원 발매",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4TnBLNHl6bEJxNHg3MlI3eU5tSDNzaDd3aWU1YURTOUpNQWh0SnliOFdNdGl5cDFLUFhBVXVxSWZxVTdfelVSTEZGQ2NiN25UNnRGSEtJT1lhbUI0VkluMmx1WHZhbGFnakxmSy1XQnBxMDR3?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "투어스(TWS) 경민, 리메이크 음원 '기대' 발매…나윤권과 호흡",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpeWVtSmREd0d4SW83cTBBeHo2Zk9HSHdhTWlIWWpsM2ZGWnpTckhiYXlSWTl1V0VxRXQ0UnNTYWEyeW5CUHpuWjlTU1ZyVHlQV1RrMUh3SjJuMjB60gFXQVVfeXFMT3IxV1BodkZXLTN3di1PVUhYOVB1YldOMlNkU2MxTDNZNzdoaGR4UXAzd2Rsd1VBQThRU2VVUmxwUDY1UFZvUHFpUUJJWEtjejlqNGNCUmdj?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "나윤권·투어스 경민, '기대' 리메이크 음원으로 협업",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmdpY3BqdEw4UWN3TDlVY2x5a1ZKN2hyb1d3QWl3c3AzTG9ib25HdlIzTzdrUVQybHhudE5SYXg0aEtoeTA2ZVRpeDRmWjNBMHRrRGxXRDBVc0RldGpUYnNiempjbU5DcFBXcXNaNkpyUGRCR0tjbnpWTWNSWFp4Mw?oc=5",
+       "source": "이데일리"
+      },
+      {
+       "title": "나윤권·투어스 경민, ‘기대’ 듀엣으로 다시 불렀다…3일 음원 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JT01EX0t3enVUUUM0YW1xelZ6Z1FPQWEyejhBUTJOblRZV3NCX0VpM0I5UE0tbUpmaEVmc3BZc3ZvZU9adW5JcnNReFN1eUpfOTAxdldvXzlnWVNETWJyejJDQ19VQQ?oc=5",
+       "source": "제민일보"
+      }
+     ]
+    },
+    {
+     "title": "진에어, 부산·경남 지역민 대상 항공기 래핑·기내 음원 공모전",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "진에어, 부산·경남 지역민 대상 항공기 래핑·기내 음원 공모전",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PZkMtdGVZRmpVSFFLcDF3RDlZT0dnTldDMnc0ZV9xZmFVc01tSGNnbHVSb1FSem5qWUdyWHR2TWVjWHdHUHhKektIM3J1aE1RZG05Mkp6RGhmdw?oc=5",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "통합 진에어, 지역민 대상 항공기 디자인·기내 음원 공모전",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUUdENF9BSFN0SjhHUlJ3V1dYTVo5SXg1WjlSTllXcHJhcjNkN216ekhtU3VZS0NZVkdjSUM5M1FwaVUxb0V5LUdhNi10MExwbE9tLTRpcHdPN1hpSVMw?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "통합 LCC 출범 앞두고… ‘항공기 디자인·기내 음원’ 공모전",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1QxN3llejktNjJsYjBGYTV2OVRZenJMbWVscnYxNmhHNE1IN2dhRkxDWEl4bnk1SGdlTlFScWo1bTlCQlY1WHp3d0cxLXMxSGFzTTFMeVNYWHdJcHY1SXlKQ1hSNk1OSUh4RURsTEVYMHUwR1dnZUtGaGlLTTFZaHY1RHJuS2k5eHo4?oc=5",
+       "source": "국제신문"
+      },
+      {
+       "title": "진에어 부산·경남 항공기 디자인·기내 음원 공모전",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZYk1QcUZwc3VoLXNWSmg0MldWa01hWVJrZk9CaEhIbnAxQ3hTNnJSbEVXa1E2VG4yeXpfbVFLYUxPcVpaNjlTV0F2N05VNmswY3JwdzRtVzZmMkJwVjBWcXBUR0ZRTGc5V3JKVnZod9IBb0FVX3lxTE9ZYk1QcUZwc3VoLXNWSmg0MldWa01hWVJrZk9CaEhIbnAxQ3hTNnJSbEVXa1E2VG4yeXpfbVFLYUxPcVpaNjlTV0F2N05VNmswY3JwdzRtVzZmMkJwVjBWcXBUR0ZRTGc5V3JKVnZodw?oc=5",
+       "source": "머니투데이"
+      }
+     ]
+    },
+    {
+     "title": "넥슨 '서든어택', 걸그룹 엔믹스(NMIXX) 세번째 캐릭터 출시",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "넥슨 '서든어택', 걸그룹 엔믹스(NMIXX) 세번째 캐릭터 출시",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81cGpXQ0lvRXY3T1VaYkRXT3l5Sl9XRmpNLVFuZjBtYzJHamQwenZoeUNBTXZiejRTYjFWMGZYZkszWkR2bU4xcHZldzZDLTgyZWsxOHpwVEhrazBIM2swSXJEaXNiWGw5?oc=5",
+       "source": "IT타임스"
+      },
+      {
+       "title": "넥슨, '서든어택'에 걸그룹 '엔믹스' 신규 캐릭터 출시",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zMHJtWVhlRFBYMGRCQlA3Y2dsM19fc0lMRFlhMmNFTG5XcFBJOXpmVEdXZG1FTE9JbWJxUy1UUUxrNHNFR1ZVMF8tLUV0clQ5cDBUTUJ4MUxObG9VSW91SFM1MEZhU1pGcExJ0gFuQVVfeXFMTmlUNGEwQm1wcS10Q3pEZ3pJZDJYQUNyMkxUckJHMmlSUm56ZmFSRzJfZWRINnpWaHJvc2JtbzJSZ0UzVU5JRG1vUDVzc1k5QUxZR2lKTGtVOFhxSG1RWXJidzhvS18tMVkxT1NFVlE?oc=5",
+       "source": "뉴스드림"
+      },
+      {
+       "title": "넥슨, ‘서든어택’에 걸그룹 ‘엔믹스(NMIXX)’ 신규 캐릭터 출시",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHRy02LV9UX1FrdEloLXlsME5tbS1mcTBRU1VnNGNVU1kwX2VCU0xGZ1VZbWYyOU5neWdWdDl6d3AwSjI4RnFrdA?oc=5",
+       "source": "케이벤치"
+      },
+      {
+       "title": "넥슨 '서든어택', 걸그룹 엔믹스 신규 캐릭터 출시",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVEM1N0ptalgwZzFFcWpTRDllOTNhdTYxaFdLWW5SaTh0VkVnMXNqVnNIcTJ5VzlCaTBPaFg4OFdMUjRrUUdQYmE0a1FzYVlBd01FTjRn?oc=5",
+       "source": "지디넷코리아"
+      }
+     ]
+    },
+    {
+     "title": "스포티파이 연말 결산…BTS 가수·음원·앨범 부문 모두 ‘톱5’",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "스포티파이 연말 결산…BTS 가수·음원·앨범 부문 모두 ‘톱5’",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fUGtuLVpHSXBZTS0yTzIwMUwyaUNyT1ItQlNIV3NTeDItQ1VEclRTMEJHMkoyMkVJMlo1b0g2d1RZa0hGVG9aUHJCdDN6STVvZGpKY1BaUVc?oc=5",
+       "source": "국민일보"
+      },
+      {
+       "title": "방탄소년단, 스포티파이 연말 결산 3개 부문 글로벌 ‘톱5’..한국 가수 유일",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YdU5zY0JtYWZ6RFlRczlJQ1VZVHJwV1hFMU13TFRXckpxSHM5eXZZWDIzSWtUalg5NjNLcmVqV3hGdw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "BTS, 스포티파이 연말결산 3개 부문 톱5…韓 가수 유일",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LcjFXLUtVZ09JcmNrbjN5NGJJUlpJS2dSSEw5Y2lkZ09jQVBJQ0V1QUc5WTBBaGFzV0VpNWFSUkJ0YUtjNW9MQUJCUW1OanBBbm9ZN3ZFbHPSAVhBVV95cUxOS3IxVy1LVWdPSXJja24zeTRiSVJaSUtnUkhMOWNpZGdPY0FQSUNFdUFHOVkwQWhhc1dFaTVhUlJCdGFLYzVvTEFCQlFtTmpwQW5vWTd2RWxz?oc=5",
+       "source": "미디어펜"
+      },
+      {
+       "title": "방탄소년단(BTS), 스포티파이 연말 결산 3개 부문서 글로벌 ‘톱 5’! 한국 가수 유일 차트인",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ydVhWdldUei1zV0RURXY1MU01cnFiMDVRMnpKdEE0cXRMeVh6WmxDZWJEbWhJeVVDRkVEMkZUN2ItUk05UlZ1SXdrcnI3UlJvbGcyVklHRzV4SjBjeVhublE2d9IBY0FVX3lxTE5ydVhWdldUei1zV0RURXY1MU01cnFiMDVRMnpKdEE0cXRMeVh6WmxDZWJEbWhJeVVDRkVEMkZUN2ItUk05UlZ1SXdrcnI3UlJvbGcyVklHRzV4SjBjeVhublE2dw?oc=5",
+       "source": "스포츠경향"
+      }
+     ]
+    },
+    {
+     "title": "계양문화회관, 밴드 ‘소란’과 함께 가을밤을 뜨겁게 물들이다.",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "계양문화회관, 밴드 ‘소란’과 함께 가을밤을 뜨겁게 물들이다.",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQklpUUlJSUhZY0Jhd1QyaVd4dDl1U2tSR2RQalhmbXBLY0ZVVUxjNThmLTZKMEtVYmhBQkFFRGJreTdxenU0aVlmWnNMOWpmR2c2Sk50bzA3TGczM0V4TUJvamRqOWZpYTlYS3hn?oc=5",
+       "source": "세정포커스"
+      },
+      {
+       "title": "인천 계양문화회관, 밴드 소란 콘서트 성료…가을밤 음악으로 물들여",
+       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBNV1RoYUhERDg5TG80X0tZbloxMVYwXzk2MFJuc3VfZG10YlI4MjAxU3hLdVlFOU44VHVzZjg1XzRTSTRv?oc=5",
+       "source": "오늘뉴스"
+      },
+      {
+       "title": "계양문화회관, 밴드 ‘소란’과 함께 가을밤을 뜨겁게 물들이다.",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SkJDYXJjLXRFa3RjZTNlNUg1cEhpSENZRWMwNTBqbi1WRVhKb1JOczJvY2lKV2FEbnRWNDl2bEI4bWlVR19RRXlKWFB4Z2FmNnBna2pwRWRQZGFsQUJwdVdiNzlMNkR6?oc=5",
+       "source": "인천교육일보"
+      },
+      {
+       "title": "계양문화회관, 밴드 소란과 함께한 가을밤 콘서트 성황리 개최",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OalFzQjRmdE1GV2k2SGw5QWdkQmVIaldqa0hoZXZfdHNnR1VmLTJqZUo4djVMOWJNZF80VGZDVUdQU0pPX2pJdkhGRHRFckRqOFdLclZUYThZVk9rSUhlTXIzdkQ3R1I0aWppS3N3ZjlsUQ?oc=5",
+       "source": "웹이코노미"
+      }
+     ]
+    },
+    {
+     "title": "'컴백' 김종현, 신곡 '행복지수' MV 티저 공개…유쾌한 에너지",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "'컴백' 김종현, 신곡 '행복지수' MV 티저 공개…유쾌한 에너지",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMQ2pZLVNfd2pqQjRlclY2SW1mclR6Rk5LcGhvS2tGRHhSNnhhSDJBOU5LVTE2THg2NTlBbHNHM1E4OUtwUEJlVF9KMkpJaHlmcjlFWEx3Zw?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "김종현, 전역 후 첫 신곡은 경쾌한 록…‘행복지수’ MV 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHLVJIcWl4OUI3SG9IVVVqejlYanZxR0lXcldIMDhVdWhPQ0ZmVkQwME5RUmhzLXo1MnUyMUE3blFyeWNsU0wtaG9oeDRxYTdTZFRqNWd6QTFITXozd3ZjaFRB?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "'전역 후 첫 컴백' 김종현, 기분 좋은 에너지..'행복지수' M/V 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pNkZQT01wRGVQU1o2ay1oaWxDSktzVnNjRVhVWWoyVVFUSFhlVTQ0bTFiNGtodEYzWjhSMjU1UXRsVlRIX01FSW4wTHowZGdyS3VQa2wxb3NvdVpFa05YVGNzck9RRFFVN0pVbUVZbVo2Qm1S?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "김종현, 새 싱글 '행복지수' 뮤직비디오 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ySmF3ejNzcFRQMFM3dWpVMjhYSVZNR2VDcmU0Zng2c3lOVE5aeFNKM3QxQTZVXzVPcmtOMHpZUlhvb096QW9nRzRrQUN6ZXRGMkpieG5HbWp6aU8taGI1SA?oc=5",
+       "source": "라온신문"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
