@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-05T02:31:31.346567+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 5,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 843,
+   "issues": [
+    {
+     "title": "러시아 공습으로 키이우 오페라 극장 음악가가 사망했다",
+     "summary": "러시아의 드론 공격으로 키이우 오페라 극장(Kyiv opera house)의 음악가가 사망했다. 사망한 인물은 해당 극장에서 오랜 기간 활동해 온 음악가로 전해졌다. 키이우 오페라 극장 직원들은 음악가의 목숨을 앗아간 러시아 공습 이후 현장에서 잔해를 치웠다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Russian drone kills musician at Kyiv opera house",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUwzT2ZBQzlyYVdCR1I4dkZ0MWxna21ZZndlcmRqdFJWSl9YaldTRHcwT0dyZEJLRlpfYU51V1lGYXNIZEJ4WlB1andZWUJvSU9BMHpkTmVZUmtnVU0wZS15bEZxT3RaZzRlbDI1MndWMEVQRUI3RUVWUWgtdlZkbC1KaE9fWHc?oc=5",
+       "source": "Slipped Disc"
+      },
+      {
+       "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HYjZkcGlmVjNjcW56V21zcUMzMkRuSHdQNFNTUjZnenBpN05RRlZob25qY0VvcVcxYnVFZmh0bERlWnBXUWp0cGR0YjlCQTg4elZyX0JHbHFhdkYtLXhIeDFQWDcxWnJla3FyWFNINnJiM1NYLUE5bzZnSnQ?oc=5",
+       "source": "Reading Eagle"
+      },
+      {
+       "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lQnZweGpxd2dZUHVlTzdUUWtrRWl6eXNWNjR4RXJUMUctM2w0bEd5ZmU2V3lnczluUlh6M3daMk1FM3NPbkIxVjZYRXZYUnExZklSQUNSUGlqSmtxR01GV2hGXzlOMk5fNmdHODFsQVlPZmxwOXl3YzYxNA?oc=5",
+       "source": "New York Daily News"
+      },
+      {
+       "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82Vmk0RjJvZmpIaF9iSmkxeUFwX3lMRm00Mld5c1RTeE1XMHI0TE9oeHpVRkFwZksxV3VsaGRiWkNzZnhpbkZVR1VoM3VoSEdIRVM1WEV0eW5EUndXWTdnU1E2SERJd0NxaENOdndVUzJQa1prUWcxTEtFZUVWQQ?oc=5",
+       "source": "The Press Democrat"
+      },
+      {
+       "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82NGp1eU9aZ0dIbmJJNXNFbHhJeEx6MXQteUdpRlpsam1MWkhoM2E1aXRsVC00bk12QXFTUWJFLXVsQm45RnByX1hmeVdfblR3aXpwREdNbGcyZ0VxQzU1STgyQTUtLTY4eGhBc0xCcnQyZngyc2xJVkJ3?oc=5",
+       "source": "Daily Press"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단이 빌보드 재팬 연말 앨범 차트 정상에 올랐다",
+     "summary": "방탄소년단(BTS)이 빌보드 재팬(Billboard Japan) 연말 앨범 차트 정상에 올랐다. 방탄소년단은 'Arirang'으로 빌보드 재팬 연간 차트 1위를 기록했다. 또한 방탄소년단은 글로벌 K팝 랭킹을 주도했다. 이들은 스포티파이(Spotify)에서도 9년 연속으로 선두를 달렸다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "BTS tops Billboard Japan year-end album chart and leads global K-pop rankings",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHBVQUJOVjNyRFZfS2dHc09OMW1uRWt6c281UEw0clZmYXF3LWNNenFxZFZZRDNOTENoaENqSHp0ZWhOSHRtbHIxdzFBcXRINko0d3lzM1JiVGE2a2RxMXhJZXc1MUU4OU81cEhFM2dZMDRIQmhDTEk3enFpNE5DVWVKYUVtU3Vy0gGcAUFVX3lxTFBsM1NFaWRGOFhRWVNPaGVBaVdGR05ZQ3NBVko4TXFndjViSHNMcmlFSDE1TFlaandtdjl3YlJmNlE0MTlKZ1gzQ0ZTM1RaeTgwcVV2NS1MSzRoMmtEem1XWkFDYk9SOEwxZ1p3SEpLN1ZzbC1KemZVRDdUczBNemxNMi1vdUxaaTNQYnBKOUVscDY4dHBfUVVDbEMycg?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "BTS Tops Billboard Japan’s Year-End Album Chart, Leads Spotify for Ninth Year",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KNU80VTl5SERVZFFJOHpKM0RScUNBX0pyNEgxeEM3WGlfRXVlYl9MRUZ2Qk9rd3UyRE96V3c4ckU5VHRGTlhfWXV0YndsRXg4U0kweEN6NlZCV3VpWUJ6ZW1EbXFrcDBXYlZFLWluR0tDdWRxOWJmNjJXTG5UQQ?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "BTS Tops Billboard Japan Annual Chart With Arirang",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUxiREY4ZlRrX05CMVlTUWIwQUhoRnVESERCeTNSd2xIWDM5Q0Y1YkhSX3hLRFk4RGVranVIc05xeE1LLW8zX25kdFEzX3BCd3h6ZFhrUHVYaGlremhsTEN2NnQ5d0tVaW9kblBYV1dkTnJkWlBpME9hU1B4bWNHZExiekRaTEV4dWl6cTlB?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 소스 워카가 연방 인신매매 혐의로 체포됐다",
+     "summary": "미국 텍사스 휴스턴 래퍼 소스 워카(Sauce Walka)가 연방 혐의로 체포됐다. 소스 워카에게 적용된 혐의는 연방 인신매매(human trafficking) 혐의다. 그는 위치토 폴스(Wichita Falls)에서 연방 혐의로 붙잡혔다. 이후 소스 워카는 연방 영장에 의해 위치토 카운티 교도소(Wichita County Jail)에 수감됐다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Houston rapper Sauce Walka booked into Wichita County Jail on federal warrant",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzlpY0RId2ZIMDdHZlJLb1dMMXdmd1k0NWFrNmtDNndSUW93b2x1cWNNSWF1aF94NEpVRXBkVTNCNVNFbWk0NmRsYjlWZEhFTWVZUzdQaElDa3J4V2VOd28tdHVMbE95UXU3N0ZKdHo2MWJubWM5NWJ6VTRNTzNyS20xV0JrN2xJeDNBbEt1SFJOc2lXTFdQbHBXN25ZUlU?oc=5",
+       "source": "Houston Chronicle"
+      },
+      {
+       "title": "Houston rapper Sauce Walka arrested on federal human trafficking charges",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMndJNnRxTmc1ckEyVDRKNmx4WG5kSlVNek45ay1Hb0VQNkFRdHJIcVFiVVVvVndiT25MeklNaDExc3pRUVZlZWx5QVNpdlpRbDJ4ckN6UFFtYWlCdXBOWDh6ZnB3VU00bHRTdF95ZVliVU95bEVLZkJDRGVrSUU3eWwyVHZhNkh3Q2JjVVhwaDNfNDFTQk1RWGNtQVROVzhyeVYwMV9OUVNxTXh5VmpucHFqWnNCd3V3YmZoZ0x4WUY0bVBCOTZxR0FzLXVHZ1JLRUpfS1V3UdIB3wFBVV95cUxPdXpBZ0p6Rk54bWFTQW1fYk1hZUtCWGZ3QmdxbDZjY3hNLTNVekFFdHR4YzBoY01pT19oYWRwX1lmZ3BmQWpYc3pWeDRPM09HVF83ZkdObFgzWmRGNlZ0c0Rka1dWS1BfTlZjU00zNkdzdS1pQmozb29zcHJMX2x3UDJZa3h1NzNVNTh3Q0lZUFVSZndIdGJRS2RKOGtvRDNNSVRFYlBIOXc4OUJVcjVqZmxGTFE1aHdfQm5yckFMdGtYbExMZkkxWDEyYTVodHlPN1QtVG5DbWEyT0ZOaDNJ?oc=5",
+       "source": "Houston Public Media"
+      },
+      {
+       "title": "Texas rapper Sauce Walka arrested on federal charges in Wichita Falls",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnJmeDRScjJ0RHl5Zko4dUtkdmV2ODdzS0RPa2JlNlhGeDRYNHgwWVZ2Rkpib3B1alFvelYxX3JZTDBLaG9STkhJdTc5M0llQWJYeDdqNmptd1BxQm9BZ25ta25uTjhWSmw4R1JtLUFSX2dGUGRzUVBHTVdzMktwdzlqZFJuUW9lSDV5WEgxRWdTRFpqeXhvVHdZaFoxRTVWLWVld19rdnNacy1TdUJobDE3TdIBuAFBVV95cUxOUy00MU0xVktoakoxTmRrazMxOUwxY0JpYlBFdjFoNTVhYWNhdlc2cUxyLWgzN0pYT1lhbm5pc3ZSX2IzRTZyZUdEZDNLVFNRSzN6Smxxd0VvcEJxekphbk8zM0R5VFpWVUNycGlPVG0wV0JqVEdkbGhtdTg1enQtUXJpenJwWm5qSzlSUE9KNjItZVNjN1lyemtBMWpGajNCcHhDdjY0ck5NVmJFY0J4d0xHb3hQWDRR?oc=5",
+       "source": "Texomashomepage.com"
+      },
+      {
+       "title": "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWFuZGVyTS1sWmk5S1BqV2JEb3NDVjVScFMxeGY1T0NJeUc4aFM5YW5WelgxUEpHcVJhWlFnNHMzWG1saVZ4Uk5HeEtuSUhfS29ndXRjck9MOExrMU9Vb0libE5pTW1PME1lREN4dEtFelVRczNpZEdMZHBDZ1pwQko4SDc2VkNLeXN1dw?oc=5",
+       "source": "Billboard"
+      },
+      {
+       "title": "Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeW41TzBmSTVpT0JBdk5iUmFVaTItN1hUaHVRWlp3aUxqS2xjdldCSDRBbHZqRHUzRlNBMVg0Y3I1SXkzOWg1TGpwSGVvc2VMaXFhb2NVNzBpaXR1TjlkdnBNSkdkdkNSNmJfVDVsenlEa3plNDhJU1dRaUxkcWVDRWVoRmRhR01jTVVOVzVXRmV5V2NwT3BFMw?oc=5",
+       "source": "Law Commentary"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 블루페이스가 베벌리힐스에서 가정폭력 혐의로 체포됐다",
+     "summary": "래퍼 블루페이스(Blueface)가 베벌리힐스에서 체포됐다. 블루페이스는 가정폭력 및 폭행 혐의로 기소됐다. 현지 매체들은 블루페이스가 베벌리힐스 현장에서 발생한 혐의와 관련해 경찰에 체포되었다고 보도했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Rapper Blueface charged with domestic violence and assault in Beverley Hills",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWd1d0UwQlZ1SGtXYTlKTmxkbG1fcG5WZUVoQU9xR0VYUFlxNkNXdWxkcF9tSXRVdC1vZ3pxQmlGVHIwaWx5ZEtwR2hvYlh1RzZPa05UdmV3UEF6THFrNndhYWQzbXFhcTZiNTVUUTRNSW5wSWthbExKbEdKZDZTRFlDa3JzNWd0VFpqbDBVdHZJd1VnUDhvSkt4RdIBoAFBVV95cUxOUVBQVHJtVG0yWkdXb1VCaEdpUVo0cnNDZkRyWEdhOGF1eFlXdnQtZ1FlM0lHYjJsN0pLVEZzU3FyUWZ0a2g4TWwxSjg0MVpnUHp2ZXlVcEdvbWtsbm9UYUpwVF9xTkJWWHVWN21scmVjdmp1RDdMb1I0RHVibjVQNG93ODZUZ2VPT3B0bHkwbmtSSTJ1TGNFWFV6YWxXYm5Z?oc=5",
+       "source": "East Bay Times"
+      },
+      {
+       "title": "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUhhTVZ5cVYzN01vTzdCTEVWS18ydzRQVWliYWY1WDBWcTY3SG5SVDd2TllObXV4UlhtR3FRSEJxWlViNEY5MGQ0RndkbzFsOC1rN01wb0JkNXBwYnJjbXNBTEdQaEQwak5RTG1xcF9XdE1XaEZIcjZDRWlKWnM2Y1hseEtLMjNndDBKYUZWSGR0VjFSMnNEellTbW1ReTlJRUNHMFBqdFVIanc?oc=5",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Rapper Blueface arrested for alleged domestic violence in Beverly Hills",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3RWenBhUkNJY29ZbmtIR1Uwb2JBd3Vza0JlZ0t2cUtVb2FGQ09BY0hGZUk5LWtSNlBkX3lyS0d5aGg0ZHF2ME9DWi1kRmVOU2hRWGhwZ0IxaF9qRWJmZXgwOERqOVNNWWs3cEI2OHhqd2RQWC1LZjlpSjBsNFhfaUd3NVdqNDJMVWtIeS02dlJtX2QxN2FrQnlTbkthbGNBYWc2Tg?oc=5",
+       "source": "Santa Clarita Valley Signal"
+      },
+      {
+       "title": "Rapper Blueface arrested in Beverly Hills",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUJ6NHVrOW5IclVOX0JFUlROQnh3VXd3R3hCMXE0cXNPbzBXUnJrY2RPNFM2VUZvVEtMV0xpMkVXLWJLcHNORFdrdmVXWDljRnhxOTNJQzRfOHRZR0ZQd0ZpamhOU0dST2UtMWJtdEVVdW9FS3dDTkVBMEhUYkpYSQ?oc=5",
+       "source": "Beverly Press & Park Labrea News"
+      }
+     ]
+    },
+    {
+     "title": "블랙핑크 리사, 크리스마스 신곡 발매",
+     "summary": "그룹 블랙핑크 멤버 리사가 크리스마스 신곡을 공개했다. 이번 신곡의 제목은 'Christmas Came Early'(일부 매체는 'Christmas Came Early This Year'로 표기)로 4일에 발매됐다. 리사는 앞서 미국 라스베이거스 공연에서 해당 곡을 선공개했다. 이번 발매 소식은 여러 매체를 통해 전해졌다.",
+     "ai": true,
+     "article_count": 15,
+     "source_count": 15,
+     "links": [
+      {
+       "title": "블랙핑크 리사, 오늘(4일) 크리스마스 신곡 발매…라스베이거스 공연서 선공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CcWp2TWJCUzk0Zks5a1QzYWhUdERta0JqTXFUZVdCdzJ3bFh4NXpxN0ZENm9RRTRuMmM5dkRXRGg3LWUxbG5PcnRBXzU4eXNOZkRHRjdua0dSelhUdk53R09HX3Rqdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "블랙핑크 리사, 크리스마스 신곡 ‘Christmas Came Early’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jOFFzRTVtS2RYUlF5Z0NWVEMybEdTTmVXTmE3c0dmYVE3UURSNTJKcEQza0hRSE5Gc2VXTnJkc3hDOXpSTjB2UGt4T1p0aUVyMzhTMg?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "리사, 크리스마스 신곡 오늘 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rS1MyTWMwTTVCNE9zLWduMWxrY01xZ0wwSmU5ZmRmTG1lNWlOZ2ZqbEZhQS1ic0hYdHA3dUR0b09QRmJKR1BSb2hjZ1liNVM0dFF5czh2QVhfdkZ1aVZMNGxLc3c?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "블랙핑크 리사, 크리스마스 선물을 벌써? 신곡 `Christmas Came Early` 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UdVkwNEc1ZTQwM0diZXlXWGVaWjZCdF9ucXVUVU5MV1h6RWtjbS1ZWHRjSkdpdG1IR3UzRlRackJ0NFo3UV9XTVk5NjIxYXc2ZmZFU3VxV0dJYmtCeDZsSWZic1IyQQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "블랙핑크 리사, 새 싱글 '크리스마스 케임 얼리' 공개",
+       "url": "https://www.yna.co.kr/view/AKR20261204106700005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "더 디스틸러스, 24년 만의 새 앨범 발표",
+     "summary": "밴드 더 디스틸러스(The Distillers)가 24년 만에 새 정규 앨범 'Prey'를 발표하고 싱글 'Black Daffodils'를 공개했다. 브로디 데일(Brody Dalle) 등이 소속된 이번 신보는 2003년 작 'Coral Fang' 이후 처음 선보이는 앨범으로, 2월 12일에 발매될 예정이다. 이번 앨범은 'Coral Fang' 활동 시절 작성된 리프를 비롯해 3개 10년에 걸친 음악적 아이디어를 한데 모았다. 한편, 브레이킹 벤저민(Breaking Benjamin) 역시 9년 만의 새 앨범 'Endless'를 3월 19일 발매하기로 하고 신곡 'Through the White'를 공개했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "The Distillers Announce First Album in 24 Years, Unleash Single “Black Daffodils”: Stream",
+       "url": "https://consequence.net/2026/12/the-distillers-new-album-single-black-daffodils/",
+       "source": "Consequence"
+      },
+      {
+       "title": "The Distillers to Return With ‘Prey,’ First New Album in 24 Years",
+       "url": "https://www.rollingstone.com/music/music-news/the-distillers-return-prey-first-new-album-24-years-1235669509/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "The Distillers Announce First New Album In 24 Years",
+       "url": "https://stereogum.com/2525542/the-distillers-announce-first-new-album-in-24-years/music/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "The Distillers announce first album in 24 years ‘Prey’ and release explosive new single ‘Black Daffodils’",
+       "url": "https://www.nme.com/news/music/the-distillers-announce-first-album-in-24-years-prey-new-single-black-daffodils-3977728",
+       "source": "NME"
+      },
+      {
+       "title": "Breaking Benjamin Announce First Album in Nine Years, Unleash “Through the White”: Stream",
+       "url": "https://consequence.net/2026/12/breaking-benjamin-endless-single-through-the-white/",
+       "source": "Consequence"
+      }
+     ]
+    },
+    {
+     "title": "오지 오스본의 마지막 라이브 영상 공개",
+     "summary": "가수 오지 오스본(Ozzy Osbourne)의 'Mama, I'm Coming Home' 마지막 공연 라이브 영상이 공개됐다. 해당 전문 촬영(pro-shot) 영상은 향후 가정용으로 출시될 예정인 콘서트 필름 'Back to the Beginning'에 수록된다. 12월 3일로 78세를 맞이했을 고인을 기리는 가운데, 영상에는 감정 어린 공연 모습이 담겼다. 이 공연 장면은 공식 출시를 앞두고 대중에게 전해졌다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Watch Ozzy Osbourne’s Emotional Final Performance of “Mama, I’m Coming Home”",
+       "url": "https://consequence.net/2026/12/ozzy-osbourne-back-to-the-beginning-mama-im-coming-home/",
+       "source": "Consequence"
+      },
+      {
+       "title": "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
+       "url": "https://www.rollingstone.com/music/music-news/ozzy-osbourne-mama-im-coming-home-final-performance-1235669356/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Watch Ozzy Osbourne’s emotional ‘Mama, I’m Coming Home’ performance from ‘Back To The Beginning’ concert film",
+       "url": "https://www.nme.com/news/music/watch-ozzy-osbourne-perform-mama-im-coming-home-from-back-to-the-beginning-concert-film-3977769",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "라나 델 레이, 홀리데이 신곡 발표",
+     "summary": "싱어송라이터 라나 델 레이(Lana Del Rey)가 새로운 홀리데이 싱글 'Calico Christmas'를 공개했다. 라나 델 레이는 이번 발매에 대해 다가오는 듀얼 앨범 작업이 마무리된 것을 축하하기에 가장 축제다운 방식이라고 밝혔다. 이번 신곡은 다음 앨범들이 나오기 전 팬들을 위한 음악으로 소개됐다. 신곡 음원은 스트리밍 플랫폼 등을 통해 함께 전해졌다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Lana Del Rey Spreads the Holiday Cheer With ‘Calico Christmas’",
+       "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-calico-christmas-1235667062/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Lana Del Rey Presents “Calico Christmas”",
+       "url": "https://pitchfork.com/story/lana-del-rey-presents-calico-christmas/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Lana Del Rey Unwraps New Holiday Single “Calico Christmas”: Stream",
+       "url": "https://consequence.net/2026/12/lana-del-rey-calico-christmas-release/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Lana Del Rey – “Calico Christmas”",
+       "url": "https://stereogum.com/2525938/lana-del-rey-calico-christmas/music/",
+       "source": "Stereogum"
+      }
+     ]
+    },
+    {
+     "title": "코드 쿤스트, 3년 9개월 만의 정규 6집 수록곡 차트 진입",
+     "summary": "코드 쿤스트가 3년 9개월 만에 정규 6집 '프랭크스타'를 발표했다. 이번 앨범은 방탄소년단(BTS) 정국과 손을 잡고 작업해 주목을 받았다. 새 앨범에 실린 총 14곡 가운데 12곡이 멜론 HOT100을 비롯한 주요 음원 차트에 진입했다. 또한 앨범 수록곡은 멜론 톱100에도 입성하며 차트 성적을 거뒀다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "코드 쿤스트, 정규 6집 ‘프랭크스타’ 음원 차트 진입..12곡 멜론 HOT100",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzZ0FjRVBaaTFyWWNpZmlGSW1PVjQ5N0ZYazRjQ25lemFYaDNUSE9qZjhWWHBCMUEzVmc0SjhlQVI2Zw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "BTS 정국과 손잡은 코드 쿤스트, 정규 6집 대박 터졌네…12곡 차트인",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzMWgwcEJPTG9BVWhWdDBISEd5Vjc1RjMyMndheURxYUs5MDZIb2ZfSFZTVGFiM3RjU1BINnp1YkJTU0hRMkVpQTVzWGlEdzdTcDc5cVZjUkpodU16bFA0Rll4cF80Zw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "코드 쿤스트 새 앨범, 14곡 중 12곡 음원 차트 진입",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbGpqclpWSGRma1N2eU5PbFcyUVkyY0dMMUJPWU9ERTIzakdoY2U2SnBfY0Z0ZDhuZE93d2pXcnpTZkxwTkJSaFh0bjdDRkFzSVB3Z19lUXB5dFdqMkJnOFEtZWR0UzhBR0s4Zg?oc=5",
+       "source": "한국사회복지저널"
+      },
+      {
+       "title": "코쿤, 3년 9개월만 정규 6집 ‘프랭크스타’ 멜론 톱100 입성",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PbmhqWkJXU2xHTXZDM0lVRG1ucmZuRGJidnRCV3I0RUVPSTIyRHJEanBkLVJlTS1wMElrampETGlmTnZubUtPS2RlMkh0Tkl3VTN6dg?oc=5",
+       "source": "JTBC"
+      }
+     ]
+    },
+    {
+     "title": "마크, 엔시티 탈퇴 후 첫 정규앨범 발표하며 솔로 독립",
+     "summary": "엔시티(NCT)를 떠난 마크(마크리)가 4일 홀로서기 후 첫 정규앨범을 발매했다. 춤과 랩을 선보여 왔던 마크는 이번 신보를 통해 싱어송라이터 도전에 나섰다. 마크는 랩이 아닌 노래와 보컬로 승부를 본 이유에 대해 싱어송라이터라는 꿈을 이루기 위해서라고 설명했다. 그는 이번 활동을 통해 싱어송라이터로서의 꿈을 본격적으로 펼칠 예정이다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "'NCT 탈퇴' 마크, 홀로서기 첫 정규앨범…오늘(4일) 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUUl6VWlOMnI1V3NVc2I4SzFHY1pLTHdWZDlNVDR2OHpOOHBKeDJBNG5sMEszbUxkaVVVX3NhcDI1aUZpT3NReUN2QmRlbzRwX243UQ?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "[포토] 마크리 '독립 후 첫 정규앨범 발매'",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyOHFCcGVaRk1SQVZVQWFFWVZ1TU4tc2t3dU5neFFlMWx5cGZvR1oteGdtUmZOTG5GUVBuTlVpWkR1MkkzU3hhWEZOT1FoNXc?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "[포토] 마크리, 독립 후 첫 정규앨범",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OTFpMzE1T1ZHNmF6ZlNvWTVIaEVDMFhLMFc3SVZjLWtpb19iOTQwcTAwc29HYWdhd0hGZktDWjB4Z3FPWkF0eTZtTUVfVUl0LW53M1ZDQk9GVms?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "[포토] 마크리 '빛나는 싱어송라이터'",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlUVROdHYyZ0k3S1d2WExZMFlFTHVXV1hxUXNPV1BiaDFCNlQ4NG9qMV84MzJKU0RTOEhVNGk0VGtKSHJkZWZDaVYteW9oZXBhM2o2cE1XT1hkWDVTWEprX3BSTkd3UQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "마크, 랩이 아닌 보컬로 승부 본 이유 \"싱어송라이터라는 꿈 이루기 위해\"",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pWVhEOTd3djk0ZkIxWTYtZkxZdE81TzV2ajIyMnp5VDg4eDZmaTlTT2FjNU5rcXBNdExydkRidDdKZE52ZzRLOW9yTEFtYTVDNVNna2c4a3hVR25wemlMemdMSQ?oc=5",
+       "source": "MBC"
+      }
+     ]
+    },
+    {
+     "title": "장윤정, 트로트 후배들에게 선배 곡 관련 일침",
+     "summary": "가수 장윤정이 트로트 후배들을 향해 공개적으로 일침을 가했다. 장윤정은 \"선배 곡이 네 노래냐\"라고 작심 발언을 하며 후배들의 태도를 꼬집었다. 그는 선배 노래를 다루는 트로트 후배들에게 총대를 메고 쓴소리를 전했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "장윤정, 트로트 후배에 작심 발언 \"선배 곡이 네 노래냐?\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcW9QY1BsSWhNSGJQWEtEaWRTODRMLU1wTWl6YmtScm9GMkE5TlRRcHNjUkEyekxWMlR1bHNSajhjSHVtSDNzVFI1VjI0R3NRWDBTRmJCdFFtS1dJU2w2SNIBeEFVX3lxTE9ZcXQ4a3E3WWIwUVlPbVNvb2M5ZU8wOEZZSVF0ZXFzcS11Z291cFBMOGZieTFJTm8xRkhSUG45b21zYzZmaVA1eFIydExPVHVVbW9ZTlZFMXpwR0Z5Rl9vcjcwTXJTcXFWN04xcEtVQWFBdWRTQU1nZQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "\"선배 곡이 네 노래야?\" 장윤정, 트로트 후배들에 일침",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNWFKNC1wNU5iUm4wakdpUmdzcWRuSmg5a1ZGLWRNb3p2SXdoUGpxMGR2Tm9pMk02NUsyY0diNVhpSUFBaVJOaTc3bzVwSDZXRVh1MHptdXI3cEVjNmpmSUg4c05uWEp5SmJqZXR30gFzQVVfeXFMTkphNENxT050MVBES0dpZEx3VEo5eUZjaXMtWXZ5Vk82NTd3dE1YX2cxWTl6ZmZVb21KMUo1dlpqVUxCLWl6TkVOMFZ5U01yclB2LV84UGhNdjZFcmEyUHZra0JWR3BSbmh3aV85SU1EZ09Faw?oc=5",
+       "source": "한국일보"
+      },
+      {
+       "title": "장윤정, 결국 총대 멨다..트로트 후배들에 일침 \"선배 노래가 네 노래냐\" [스타이슈]",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCbTNubEx1VWs1WmtpNm9fUWIxSl9QaDUwWjJaSnl3c1dJNlc5MmFhdWxwRmNBc1p5WkM1MTNtVnRNM005LWdhNVd1bjY2dmU4YW5vSG5aRnhBSjJQWlFrSGJXOVAwQ3Y0T2ZYdzJMSVlKMDQ?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "정기고, 9년 만에 재즈 정규앨범 '원더랜드'로 컴백",
+     "summary": "가수 정기고가 9년 만에 새 정규앨범 'Wonderland(원더랜드)'를 발매하고 가요계에 돌아온다. 정기고는 이번 앨범을 통해 로맨틱하고 낭만적인 재즈 음악을 선보이며 재즈 아티스트로 변신했다. 컴백에 앞서 9년 만의 정규앨범을 예고하는 티저 영상이 공개됐다. 정기고의 새 정규앨범 'Wonderland'는 8일에 정식 발매된다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "정기고, 9년 만에 정규앨범",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14encyLU5oZ2ptQm5oR3hpYU9kR1NYakFwNmxZRmlGaHM4R2JaYWREcXlBcFFTN0w1SDVSS0VOam45bXZ5ZGRnZ3ZxVExNMVhGR1FxUVlqUGM0YUdtWDlNZjJoQ1c?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "정기고, 9년 만에 정규앨범 발매…재즈로 채운 ‘원더랜드’",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1aFZYa2hyaVBkcGNlYll4Sk9UNzJ3RkxkWGRMX1FJTDFaSHNTN0JlcVFRWU82RWZFTkdkc3VHZnF0VnYxOFVkMVhrdFhXWWlWTF9iWVpKOE5oeDZMZ0hKODlBUVRYUGhubmZyLXF3?oc=5",
+       "source": "알파경제"
+      },
+      {
+       "title": "정기고, 9년 만에 새 정규앨범 발매…재즈 아티스트 변신",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DT0w2LUFDRTRNdS16cThGQlFfb1lidGhhNW1TRVJkMF8ydlpsWVhGcGU5ZjJDX1JfRjVjWFNoR254M05hRnZBdWNhV2htZnV3NEwwM1pad9IBV0FVX3lxTE1DT0w2LUFDRTRNdS16cThGQlFfb1lidGhhNW1TRVJkMF8ydlpsWVhGcGU5ZjJDX1JfRjVjWFNoR254M05hRnZBdWNhV2htZnV3NEwwM1padw?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "정기고, 9년 만 정규앨범 'Wonderland' 티저 영상 공개! '8일 컴백'",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zczhfZmMwcVdSR3dmU2hocUxoTGgyNGVwQmtDSG5oR1lDU0h4cmcwcldyS2lKdWltakJ0SDd5SGtlZXMzNnpRMy1ZbzNFYzNNVC1WWDlZQXllVXV0R0FDYkpn?oc=5",
+       "source": "RNX뉴스"
+      },
+      {
+       "title": "‘8일 컴백’ 정기고, 9년 만 정규앨범 ‘원더랜드’ 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBNTVNqNlRxaWU3SzdaeDh5bTE4amNxUDBUc1dabG1uWFhIenRkZ1NDc0puOEJtaEdNMlQzZndCQnZOZw?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    },
+    {
+     "title": "김종현, 전역 후 첫 신곡 '행복지수' 4일 발매",
+     "summary": "가수 김종현이 전역 후 첫 솔로 컴백에 나섰다. 김종현은 4일 새 싱글 '행복지수'를 발매했다. 이번 신곡은 그가 군 전역 후 처음으로 발표하는 신곡이다. 김종현은 이번 곡을 통해 록 사운드를 선보이며 음악적 변신을 시도했다. 또한 그는 '행복지수'로 행복 바이러스를 전할 예정이다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "김종현, 오늘(4일) 신곡 '행복지수' 발매…전역 후 첫 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85N1g2bXRwRmo0NXBZV2swZTdLOE5vUGVkOGx6ZExRcUZHX1ZOVjlDeHllSFdLQVM5LVJEOXlxZGMzLUxObmltdG5URFpjc0dxZEFOT2ZzekdKRERMYndibDh0TzZWQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "김종현, 전역 후 첫 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxTVNSbnNYRmVlLThBUHA1ZTd4b0thSHhZYTVzTTF1ZEFNY2s0cno4b3hDZjBZazJuTnJheWpka1l5LWZvZ2lDY2RLdFdncUVCNFRiZUF2OVFVWnFPTVJUa01yeF8?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "김종현, 전역 후 첫 컴백…4일 새 싱글 ‘행복지수’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zTEpFdmlDaTNzeGZwSlVHM0NiMkt4Y0Q5RE96R1U1T0prZzlBTktEZk1SQndqVjV5MFVUSGpsRzdqTXNGanNYYU85NXAyeUxERF9mblhObk5mN1FiQko0TGh0M05vSkdyTmRB0gFrQVVfeXFMTjNMSkV2aUNpM3N4ZnBKVUczQ2IyS3hjRDlET3pHVTVPSmtnOUFOS0RmTVJCd2pWNXkwVVRIamxHN2pNc0Zqc1hhTzk1cDJ5TEREX2ZuWE5uTmY3UWJCSjRMaHQzTm9KR3JOZEE?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "김종현, 신곡 ‘행복지수’로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BbnJGX084Y3A0cEpvaW1lc0Q2ejYyOUZGWVY4dEFjNzh0VmdhN0JyTWE4MmZUeDJYN2xFMEhfT1owX2s1N0VZSF9KMlRUbjR4OEVOeE13?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "김종현, 전역 후 첫 신곡 오늘(4일) 발매…록 사운드로 음악적 변신",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ReXo4cFlhc2FNOU9xUmFGa2FQUWlNOFJmT3F5RUNndkhKLW56R21CVVRHdGE1eENkVmlYMVB6QncyVTZrc0luLUJMYmZ3eW1RWEhMYw?oc=5",
+       "source": "www.xportsnews.com"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
