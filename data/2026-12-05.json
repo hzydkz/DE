@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-06T01:44:51.191998+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 5,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 705,
+   "issues": [
+    {
+     "title": "트럼프, 빌리 홀리데이 마약 혐의 유죄 판결 사후 사면",
+     "summary": "도널드 트럼프 미국 대통령이 유명 가수 고(故) 빌리 홀리데이(Billie Holiday)를 사후 사면했다. 이번 사면은 빌리 홀리데이의 연방 마약 혐의 유죄 판결에 대해 내려졌다. 빌리 홀리데이는 생전 연방 마약 관련 혐의로 유죄 판결을 받은 바 있다. 트럼프는 고인이 된 유명 가수 빌리 홀리데이에게 사후 사면 결정을 내렸다.",
+     "ai": true,
+     "article_count": 35,
+     "source_count": 35,
+     "links": [
+      {
+       "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSWNnZ0RBTC1IRmt5Y1NGcjRnOExFcjBSV2VDTzZUUUtlYlFIOXFNcHlyeXM4a0M1d3Z1LVZLM2ZHMGRick9sMXJIc1YxU0NCdmhXMzRCM1BudENVakZNdnBhYnhQdGlRbG5mNkkxSGNJbnVsRC1aR2JnbVI0VUo5MTZQWTVNRjZzNk4xUGtUUDlUY1ZEMmtVaXJNRlAyalNWVmFxUlhwc2M3SldEYnVDbkJsd2hlZzJsUC1tYnhtSzhqa19hVGQ0aXpnU3Y2V20zQUZB?oc=5",
+       "source": "MyNorthwest.com"
+      },
+      {
+       "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZmtwcHVlRXBVeXBOd0pzSkNvLXQxMmRsdXVvVDc5bjRmc0hKYjREVTJKRzVaUldJSDFKNm5yQ0lKMDBTWFRyd2dBMzY5US1rc2hNWk9aRGtQRkxIOVZSN0dMblMtS3d3ejNEMFM1SUtKNGdTQTBmLU5idjg2dlZUMGZESE9mMFdZUXE5TUszSkRDU2ZtdGpQd090cWg0RnNTaTA4SjBVd20zOEwyWFNrQVFLUDZaNlVoeE44SXlEa21YdURHTVY0NUZ0ck8xaTBTQ2pycHJlellIYW5BVDA2Qg?oc=5",
+       "source": "News4JAX"
+      },
+      {
+       "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUjgtYWNPS3RYRGdub1BkOTVkbXBmQWxHcVZDTmFyTE5zUWNHbjZQSWduREpfbEhUbkIwWU5xdjg4akNGNVc4SzlNNjZuRUhXdzM2VmVUb0ZGTlNNREh2YmJfUC0wZ2c1X2V3SEZYWjh0Q3RkdmZ3ckUzLXV6NVhsVjNSem5NeWxDTUFBekhIMHU1am12T3NfaGdKS25sSVhtQmlvcWlRdlZHTE8xcVYwdU1jTkhhNXZUeFBCVTRpRXBYQlpMSGZLQUdrcXJRSFBzdFE?oc=5",
+       "source": "CityNews Toronto"
+      },
+      {
+       "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSFZ4djIxTWVfTDBybHVmLV9FbG9hTGxXUTBkOTYwUTBrYUdXSXRXa0xEUzJLZ2QxRVRpMnkzeFpYMV9BN05uRHp2a1A5a0dDaDM2cVF0a2hETkp2UFlFV2pHenZ6ODBDdlJrNEJvQXhBZ29VYURkZktoXzBhWm04RXZHNThwN1AwVjY3d1ZUZ2xmQkhHNDhhdkRSNmkxclFMeXdod2drYkczTUotQU5wNWFRQUhUYU1qM1NYS1pkeHRJa1pjMlI3djVVWHV2RGM2ZXBOQQ?oc=5",
+       "source": "Your Valley"
+      },
+      {
+       "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWk5kY1dTc19aXzNZS2pFb2I0SU9KN2F0STRqcWNPOW14NEd0VzRZdUlLbWtTdU9LcjBIUGw5VWF1Y1pUaUJISmhXeUQwNnNSMUVpcjRGQnJmRU9VSEEtYmxUVUVHaXZSbkhIYWhzRE9LaE1IOVNaVnI5RFFFRmJMQk45R1RoelVhMEVJZWtNWFpIREdPWHlfajA2d3A1X0RzcUJhcXpzLVFnYl9kbmRlSzNiYnl4VnJTUFZlTFpqODZTNFZfOG04SHloVDdHS1JscTJhU05wSXBLUGJpTy1NTE1B?oc=5",
+       "source": "巴士的報"
+      }
+     ]
+    },
+    {
+     "title": "퍼프 대디, 남성 스트리퍼 성폭행 혐의로 피소",
+     "summary": "미국 힙합 거물 퍼프 대디가 남성 스트리퍼를 성폭행한 혐의로 피소됐다. 피해자는 퍼프 대디가 약물을 투여하고 성폭행을 저질렀다고 주장했다. 퍼프 대디는 성범죄 혐의로 복역 중인 상태에서 또다시 성폭행 혐의로 고소당했다. 이번 소송으로 퍼프 대디는 추가적인 성범죄 관련 법적 분쟁에 직면하게 됐다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "'힙합 거물' 퍼프 대디, 男 스트리퍼 성폭행 혐의로 피소당했다..\"약물 투여\"[Oh!llywood]",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUlBRGxSV1RMY3BUckFxcGdoSE9tRF9QSEoyQVVsVDdZNDZzakNmeFZIZWxtWVdlWWVyekk5bGkxdGZ0QjF6V1ZTVnBDVFBhcmljUUh4bC1NUEFxV2k1dWJPY2g4dW9mZ2Fsd3I5ZENkMGR6SmZKS1EybUJVcTJEWlc1WmthaHlTanNCekQ4Q3daVll2U2tDYXU0ZzVfMzc4VnZrSThvZ9IBpwFBVV95cUxPTUlBRGxSV1RMY3BUckFxcGdoSE9tRF9QSEoyQVVsVDdZNDZzakNmeFZIZWxtWVdlWWVyekk5bGkxdGZ0QjF6V1ZTVnBDVFBhcmljUUh4bC1NUEFxV2k1dWJPY2g4dW9mZ2Fsd3I5ZENkMGR6SmZKS1EybUJVcTJEWlc1WmthaHlTanNCekQ4Q3daVll2U2tDYXU0ZzVfMzc4VnZrSThvZw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "성범죄로 복역 중인 ‘힙합 대부’ 퍼프 대디, 또 男 스트리퍼 성폭행 피소",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4teGNmTWFFbEw2ODV4TVhMSjFPeGQwSlBqdnVMNENSY01aMDkwUXFsNmpxZ2NaYWtaU3NFbDI0VlZLOHNVQTJObmUxZDg3dw?oc=5",
+       "source": "인사이트"
+      },
+      {
+       "title": "\"약물 먹이고 성폭행했다\"..美 힙합 거물, 男스트리퍼에 또 피소 '충격'",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1paTVhlODlhY2dNMEx2VHNsMlhRUGxQMW9MSElnMVFfTnhDTzlCQlhoQUlORklCMzhUNTdQTEVDMUlGM2JpREdzOG1SaXRiSGVPSUFweXlPbDJZVG83SzdnQ0l2ZkZuUzhDbjR1SC1zVnJ0M3RvM2wtV0ptLWtpdGhmZ0Q?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 소스 워카, 연방 인신매매 혐의로 텍사스서 체포",
+     "summary": "휴스턴 출신 래퍼 소스 워카(Sauce Walka)가 연방 인신매매 혐의로 텍사스주에서 체포됐다. 연방수사국(FBI)에 따르면 그는 연방 인신매매 혐의를 받고 있다. 체포 장소는 텍사스주 위치토폴스(Wichita Falls)로 확인됐다. 휴스턴 지역에서 활동해 온 래퍼 소스 워카는 이번 연방 혐의로 사법 당국의 조사를 받게 됐다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Rapper Sauce Walka Arrested in Texas on Federal Human Trafficking Charges, FBI Says",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnVWY2F6aURScVhQSFBYRGhzcTJIb2hla0FYZGZQNjlYR1dMNkJBeFdUNUsxXzI4em9oZmNrenhEdlJndHFmWjZqMDB3UXpDS1k0aFk2U1pMZkd2dXRoSjQyT1lraG9nUGdrVEt0VHZLdm9HMVRubzkxak9VX09hakdwMFB0TFQw?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Rapper arrested on federal human trafficking charges in Texas",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakFid1hXQWViejR1SWh1NTFYaGhQWXU2VTRaMjhNblp3ZjlRVkN6TklfcW1DZTJQU1hYZWpIcXB0MVh6TWUwSFZtX2dBMmd0a0JxZWpENElRVm5vSFZMR3MzeVZJWk1PNnRQd2pKcmNSQUNKdmpsLW9oVmlJdW5nSGFSRllPLTJnOGg3TTQxMEJLZnVVT0RoRE5DTHZ5cHPSAbMBQVVfeXFMTlBrM3gzVGhNT3VmTTBwTzg4TTA0N3dEVWZISUpqRVNnbVN4WE13Slc3cUF3cmlsNk51eWtUUFZqUE15ZU5oUWRtZHVnVHE1c05KUURXZk9jYXJHaHB1WnFybVNkVzZWd0NaYzRjQjNiREV5eFRpbW1pX0ozLXZKbWgwREUzTUdCY2NTY1VId0Z2aWdrVFlsdzFwLUd2X3hGTFRnTTktQW56VUN0ekRKUmpZRVE?oc=5",
+       "source": "AL.com"
+      },
+      {
+       "title": "Rapper arrested on federal human trafficking charges in Texas",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHhJVlZFSWpLQlZSMWE0TU9uZmg4eHFOa1prZDdVaGdBVHQ1dHplNFh2dDA0UFJoaktHSWRJbURHYUo3M3FlaWx3RzA3cVN1Y3lDLTN1WGRoOXRrMi1obkpUb2Y2Sm9veUFXckt1cWExM0cwQmdRQ21TUmJfLUpMRFphWVJxaDVRNFUtWG5rUExmSWd0aFgtWlg4UEVuMGRQV0tRMkVOaFE2aVJfMm1oZQ?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Houston rapper faces federal human trafficking charges",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblNJZ205NGk3dFBySWFYU3VHY0toRkd6OTB1TV9YUVVwMmRTRXRLcDhWeE45X1NvOUF0TXlDNlpsQkpQWFVsLURnSWNTMkFwVXNMeVlZWFFWWE10bkNuaU1pRVZJMkhtU1U1RllEZlRYUzhYR2duNVJoNHRsTG9KMndfaXItTjRCUnE0SGROUkwzX090QkhHcnI2UQ?oc=5",
+       "source": "The Victoria Advocate"
+      },
+      {
+       "title": "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQm44cVlySEh4OHdUVXBNV1RqTUV4RDZvWWdGbFg2cnYzSDdSVDV4aEJ6bzNfZzBkYnp4M3ZaUFFaN0duUjh6WHIwZF96VnNIdmlfczdTeUs4UTRiSWNIYjZOMkk0WVdES3ZqbmdLV0twZFp5X2NRcE5OVWhkdFJsWi03RWtJZ0plWWxSQmIzQ2wtenhmUEpkdUpqdkpxVHlsVVR3TA?oc=5",
+       "source": "Oxygen Official Site"
+      }
+     ]
+    },
+    {
+     "title": "‘오라리오’ 부른 가수 김훈 별세",
+     "summary": "1980년대 히트곡 '오라리오'를 부른 가수 김훈이 5일 별세했다. 고인은 1980년대에 활동하며 대표곡 '오라리오'와 '보낼 수밖에' 등의 히트곡을 남겼다. 가수 김훈의 별세 소식은 가요계와 대중에게 알려졌다. 향년 관련 구체적 나이는 추가로 언급되지 않은 채 별세 소식이 전해졌다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5d0I3RjJJbnZCQ00ycGpOb2V2SGp3RjF2Zkg1RHJCZC1BVXBDN1RuNkx3SjVOZ2t1QjIxaDZTdWtpc2pOREI2S2FsMVp4clRpSWFCdGhxNDBiVWM?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+       "url": "https://www.yna.co.kr/view/AKR20261205051000005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "히트곡 ‘오라리오’ 부른 가수 김훈 별세",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lVGdtd3hPOEgtdFl6VjVONmMyWW5BMTk2ZWRZNHdjcm1kZGVxWlpKTHp1cGZNZVpEMnYtT004bF8wemRic1E?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "가수 김훈 별세…‘오라리오’와 ‘보낼 수밖에’ 남겨 : 연예",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NQ0hvQ1FSdFZNaXFjcERobmFNeXNFcEpoWGxIaXo5RGZWMWIyTWgxcVpHTDI1NzRGdmxPUGVWdlR0Rld2NnUwSTZxTQ?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "1980년대 ‘오라리오’ ‘보낼 수밖에’ 부른 가수 김훈 별세",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWnA5YzZFOHZaMkQ0QWhtM0RsSnp3a1J1S0JJS1I1RmhjUkZQUk5BNUN2c3hkNllDTE5sd1lWMVdia2h1RXJTVG1rLUo1M0ZBSkVDU1BuZGtURUhaS0h4Sl9aaUxGU1U?oc=5",
+       "source": "강원도민일보"
+      }
+     ]
+    },
+    {
+     "title": "전설적인 알앤비 및 디스코 가수 72세로 별세",
+     "summary": "전설적인 R&B 및 디스코 가수가 72세의 나이로 사망했다. 고인의 목소리가 사람들의 영혼을 울렸다는 추모 반응이 전해졌다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Legendary R&B and disco singer dies at 72: ‘Voice stirred our spirits’",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWFwY01kZXB5dURJbmdyb2JaYVhlTmt3dG1NcDc5TTBDQlNqejJvT3I2Yjlwd3o0OXBTdk4zT2ZtRjFUMmdoUHNZV3dMUC1uZkh5SzZQeGp1eGYwcWZXaDdEUFd5bjBWekpiSVlQeGpvRjVaQWZYLURzSHlxaE5aWC1iMkxoTGxJSlo5b21Kc1RZS3UxM25vWjUxY1FFaEVXZTgzUVpR0gG6AUFVX3lxTE9meGlVVm9YWmlfZ3U4WTNIOTlFUUFscDFlZ0tuRkhYWmxvRkRIbXBtTmp2UHB6SkE1aElPSVd2QmxuS21Mcll1SmZZVHdtZVc2T3lpbUhXT0QxTzBmV3BUcUNVVUJjdGw2b2RMVUZETUhFamgyX1RlVGVSa2NPRVhMWll1MmtmLWNYOHd6ZzJqa3lyTU9Wc0lNMHgwV0NYVVpOUk1YRS1WWmJma3JXRlNtSDFjTDlza2ZSdw?oc=5",
+       "source": "AL.com"
+      },
+      {
+       "title": "Legendary R&B and disco singer dies at 72: ‘Voice stirred our spirits’",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU3RMLUdwYUpNYWJaeTQ5bHR4SVBiLThYcDVWcnJiRmZoUzRaYXhyODdXRDA1Y2ttVFZzVnNlRHJYSS13SlppYkFfdTNuT0E0cmkyZmhQVXBuT25ZdWw4OHBhaTJqNXR0cW5Vamc0R0wzMzl2SjJvQ0JCNDh3ZENYNmRGSDJKOEQ4Ym9aaWQ4bzdEbEMxNVBseFZlbWhNa3d4N2hicVhsT0RWRGdxSG1EWFdnUHhHT0xrUnfSAc4BQVVfeXFMUG9wLWtVcTZtWU5JSlVrNllLcVd3UVpYQWtEMFVySUVFUEVESFJuaW1oYzN5LVpCQTlQa3U3THg1WGtIQ3F4U2Rmc0VYTG5TRlZGY0VpX0RVcE9yR3JTSHpqTlBZYklTaEw2VTJqTlh6QU9pZ1pxNUxqWmw4WXZBWjZrbnUxRUFjTmUyR3B1cnZnOVljMTFnUzhqVXlPQmx0UUlaS0hDUUVLbVliUVh0c09oMXhGMGY2X1NndDY3Tmt3NlVCYkhfYV92R3NaakE?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Legendary R&B and disco singer dies at 72: ‘Voice stirred our spirits’",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlJhYXNnZWFQcVh3ZFhYemwyWkVscTJvejBiSDZKT3FWUEIweElEMXlxeVVZNzcyUkdjM3c0cUwyVWRfanBHbHBqMUVXV19ySlpVV1VDOW9ESWR6UTR2X3pWc0ltTU8zWThkS1RZSnUxMXdZWlB1T1A2d2Jrb0VCT1gyUGpxaHZOemI5bW5VckRYOTBWZ2ZfaWE2SWRCSWdOVmlldmU1eVY5bmlYSlkybjUwYlc?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "록 음악가이자 작곡가 87세로 별세",
+     "summary": "상징적인 예술가이자 록 음악가 겸 작곡가가 87세를 일기로 숨을 거뒀다. 고인을 기리며 또 다른 이런 인물은 없을 것이라는 반응이 이어졌다.",
+     "ai": true,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "Iconic artist, rock musician and songwriter dies at 87: ‘There won’t be another’",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVWRxMGxsY1lzMUdkNWFuYzRkRmFCWnFkLXBodk5GY1huVnA4M25sYmRHbHc2akEyVEIyckgzOXJ1MXVLRjdCMlJpQnVLNHA4ZFNzeXBGZWVGRXBwWmtwamJRcEFRNmNCYzd1RlJnb1NYcWgtVHZxRlhxZTJsSzF2V1NVRWdVOUc3dGZKS241UV8zbWF6V09DY1g5bHViejh2QWpzWTZSQ05ISjRobUhXb245QkdJNGpBcTNDdGNzdzJzdm9lV3fSAdoBQVVfeXFMTkZiS1hkeXNDd25vVHNZOU4zemlwcGltUVIzTElWLUthZERzYkM1LUhvZXc2WUtnRDJBUVBsdUptRzY0bDNJRjZLa3Q4ckFkSTZnV0ZZcmh3RV92Q3k4YmRIWmtCMldlQmdRUUg4Zjl0aG80eFd4SlA2UjRmSFFDWjhRem5GVzVBNzVWLTNXNERjdVExUGNQM1E0ZHF3SjlNdEpfd3JVZ1RuRlpYUkxycUo5YmF4RHN1UTUtdkxWUEVILTBHRWFsZTJKYjNIdW1paGZmcUgxaWlYemc?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Iconic artist, rock musician and songwriter dies at 87: ‘There won’t be another’",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRzhMa2hkOE5UVlZqejlxWDA1bzV0SXRxNFdyY2hCc1JOWGgzMW5UQVBWbzRFYVFHSVpkakNvSUJwTDlpNGxWbnhSeG5NWGt5UE5hYzI0UGZ2VGxQMzJkWVE0dThTN3R6RDIzN0xnek9HS2QxZnN0UEp6MVZORjNKYnRPY0hyclN5Y2MtNGduaXdMY0tpeFpXZzVTWnotSF9jdE12RG5yd2M5ZUdicVg1VUNVX25xeGFkVlctVkV0a3plcFFB?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "39세 음악가 가택 침입 사건으로 총격 사망",
+     "summary": "39세 음악가가 가택 침입 사건 중 총에 맞아 숨졌다. 해당 음악가는 침입 중 발생한 총격을 입고 치명상을 당해 사망했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Musician, 39, fatally shot during home invasion",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc3owbGZQWHV4cmJSREVySGFlOExMWFZCSEl3Y1FHLU1QWTViNWgzckRlVjNxb2NBRjJ4SXhBY2ZnUlk5YVktRUdMVlRPci01ZkphbFRNTnpyOWJDVndPalFpTEpXS1FNcnlrb1p3c05GNDAzTS1vNGFWdE5BcXZ0Z3ViSFVZVEk4RERuMjZDR2NqNDJzckE?oc=5",
+       "source": "NJ.com"
+      },
+      {
+       "title": "Musician, 39, fatally shot during home invasion",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1doUEozLU1BZWE5ME9reUQ5ZDU2Nks5QzRScU5jQklKQS1XYVJ0ZlhLMXRuc3RlRERMZDhuXzQ1Q3o4VVFBWHM1NS10WE5FMHhDWWItcUVaX3FESlByc19pel9nV3RQaEFRNTRKUFEyWG12cWxBWjBJQmozVUE1aHBZYk41amxtU3fSAZ4BQVVfeXFMUEh5N2xCX0ozMUpoS1BCLWtPanNXRW5Bcmpfdk9mN0h2anZQel9kYmNteDVfWWx4ekItRDdhbjdPdFlRWG5qaElPNHp5b2hpTjhiZ2hpMDNtd1dhUDFnd3NGem82VWdnNFk1U2tzeHhPTDJyUkpnZDM3UXBNWGgyNEZIRThFUkFDX3k0TmJFV3ItU0Q1RjVtQWpHUzkyd1E?oc=5",
+       "source": "AL.com"
+      },
+      {
+       "title": "Musician, 39, fatally shot during home invasion",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTJyYVp2R1dDcnhZUHpRY1NwY1oydWRYdE9yMjE4dlJwZGNNN0U2N3k5Xzlkck94ek5XR3J2WDZKQlFnQmdtd01tVTJ2ZVhNaF90ODJxODVJNG9DWHVJWHNxSEpHOFNPZVpSY3c3TnRHMGt1Y2NvSjJvdjRXNV9abjdXbjZ4dGJJMUpUN0VHWW1weVludUZQdEExTjRvRno5dE80bUFUQzBaRmt5eFVFTE52QnJLVS16VVZr?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "록 밴드 창립 멤버 은퇴 및 30주년 투어 발표",
+     "summary": "록 밴드의 창립 멤버가 40년 만에 은퇴를 결정했다. 해당 멤버는 이제 때가 되었다는 입장을 밝혔다. 아울러 록 밴드가 동료 멤버의 사망 이후 30주년 기념 투어를 진행한다고 발표했다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Beloved rock band’s founding member retires after 40 years: ‘It’s time’",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlHSXhacTRkbkp3cGpGWXFWNTBmLWNNekp3M1lIYXlrVU9qcUpfb3ZubnhHQ3F0TGVIaVZtQmxQczRTRkZYM1JvQWRNVG9GMm1YOHBUUnhYSGMwdVA4eV9pa2l0eUhoR3I1cVJDcWQwejZhQm1acWE5N0pfcFJzYmhMY2NmZjlydHdZenA4Y3MzLVlKV002UFVrcW1uMXhaN1dQRVZKN21kTlFyT2FVS2NEalJqSXg2d2fSAc4BQVVfeXFMUDFUSEpPd0RIMVAyUUp4R0JfNHpaRlo1dmJHaG1PMWdXajNrTUpLLTFqZk8wR250QXZuYWhFRk11a2F6SDFJLUlXaEJZazAtYnFxSEdwZ2w3RG1FNWRUdVdTeFZNWmxzZnJXUHh4dXlVODA1Tl9hUnBWekR0MWFWYjY1ZkNlUWRQYVAxc0VQS1pWdXF5ckg1UnJrMDZ3M0lyYVhxRlhhVmpGUmROTjVxOGtzMVRqeUZOQjBpc2NxbTdLZWlLYlZjMWh2RUhuaXc?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Beloved rock band’s founding member retires after 40 years: ‘It’s time’",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzVvTnVBRjlvTndFZktiMnZCTm1lQjR2R1pOanU5eVZOY25uMXRheEdBZkNzWEJtVldGTlREUTBGazkxcW5td2FOdmRRQWN5b0JZdEZZakRVcy05d19kbUZINTdnZ2wtMGFlYk5NTlFJeU9IbU4xcGhnYjRram1qUFN2dGZWRC04VzJVdXRFYk9qZnRja3B3dEtudG1DX0dTTWJtd2xVWWVOVnRyc2twQU5NNnBZVFU?oc=5",
+       "source": "SILive.com"
+      },
+      {
+       "title": "Beloved rock band’s founding member retires after 40 years: ‘It’s time’",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkd2aU5xSzlZTG5LU3lZbG9vVG51dVZPQzNZSXRvX0U5U2M4aW05NDZxSFoxbFFNaHA1YlFTYVB4T2JvRUJSVmxVOUdTQzl5bkl2a1ZqX2JfWFVQRUFRdUM1Q3VJdTVXeEdfakRuMnhWMjRabXlqRHZhazJNSTh4ZFE5R3dIcXI4RkRTdFJjX19KSzBpTXFIcW5LRjN6OWw5S1lZeExwQWh5djM4dlVnLVVn?oc=5",
+       "source": "NJ.com"
+      },
+      {
+       "title": "Beloved rock band’s founding member retires after 40 years: ‘It’s time’",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZjBUMEE0dUExQ0lfRXZ4UC1xbGo4bmdyRnNmUkEwMWxteEo4dUtfLXBKY1F6V3M3RDUybnc5WEJsWVB1c0ZjaEFxb2NIaEdDYldyMmdHOUIxUlI5R2dlU3Zwc2RVYzV5azQybzhScEFyaFVqVTdIT0d5cEQ5aTRtclAzZU5qMDhBa1NhNnR6a3dXajdWWG9lUzFsQ3ZVODMy?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Rock band announces 30th anniversary tour after beloved member’s death",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmNSTk1CakxmNERvQVduem1hS0I4R05NUW1pemtoWmh3QUZHX3dSNlhzV3lQMWtKTTUxSUZINjR0SmpEZTRrb1Y5Q3FJX3Q2ZWs3YmQ4MGZyaVh1SHB2RlFPWnVNMlVVa18tYUg4TGlGWW1hRDhrRmZEd1R4TFlvaFdCNEZVaXFzZm5xNnMzNGV2aHVLUWh5MVZqZ0NFWm5oMjdkZk9uMkZrZ9IBvgFBVV95cUxOMkdlOHV5eldsaE8yVEFhRUdKMFhSbTAxZUEzeG1ldE9vUFhDLVVYRVlra09fc04zaFJzZm53TUJsU3VVUVRHWi1qS3FRNElVZ1JGNGJ1XzZ1S2hldkdRSHhXYXJ1TXhuZVVuSkhFbVowNUZkcm5TamhXZHRxT1lUYkdlQTZsZV9aa1FFWUtwZ1ZfV1lEN3FBc242UHNneGxCYnUzbGZoaGRCYnR1SVdQWU9IT3dsX3hlSm5LYm13?oc=5",
+       "source": "AL.com"
+      }
+     ]
+    },
+    {
+     "title": "빅뱅, 일본 교세라 돔 무대 담은 신곡 '기립' 퍼포먼스 비디오 공개",
+     "summary": "빅뱅이 신곡 '기립'의 퍼포먼스 비디오를 공개했다. 이번 비디오에는 일본 오사카 교세라 돔 무대에서 촬영된 퍼포먼스 모습이 담겼다.",
+     "ai": true,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "빅뱅, 신곡 ‘기립’ 퍼포먼스 비디오 공개…오사카 돔 무대 담았다",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xeEtXZHUta3l0MEdCcV9XaG9leFNlanhOSHFJQmpGdWkxdFp3RFAxX3RqQW5nVHdrdXpSaFZQRVcyemVJRldJakpwZ1lQcDBLUmRWX3BwTjJqSDRYWG9KQXZscWtaMk5GYUEtSGdGM3I3a1E?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "빅뱅, 교세라 돔서 촬영한 신곡 '기립' 퍼포먼스 비디오 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5Z2VOOWNPTzhwN2dOb2VORkx6cHYyRjVTU3pYaWhINlBUc2VQNnVmUW92Y05wY3AxVlBaZjZBeC1fa1RRaTEyaHVZa1lOc3QxZm9CRHdsQUl1bjg0Rms3eW8zZ2E3emNx?oc=5",
+       "source": "https://www.2news.co.kr/"
+      }
+     ]
+    },
+    {
+     "title": "R.E.M. 마이클 스타이프·피터 벅, 21년 만에 'Swan Swan H' 합동 공연",
+     "summary": "밴드 R.E.M.의 마이클 스타이프(Michael Stipe)와 피터 벅(Peter Buck)이 21년 만에 'Swan Swan H' 무대를 함께 펼쳤다. 두 전 멤버는 조지아주 에덴스(Athens, Georgia)에서 지난밤(12월 4일 금요일) 모습을 드러내 재결합 공연을 선보였다.",
+     "ai": true,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "R.E.M.’s Michael Stipe & Peter Buck Play “Swan Swan H” For The First Time In 21 Years",
+       "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
+       "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "장윤정, 선배 노래 커버 시 원곡자 밝히라며 트로트 후배들에게 일침",
+     "summary": "가수 장윤정이 트로트 후배들을 향해 일침을 가했다. 장윤정은 선배 곡을 커버하며 본인 곡처럼 소개하는 상황을 두고 원곡자를 밝혀야 한다고 지적했다. 또한 후배들에게 \"선배 노래가 네 노래야?\"라고 반문하며 숙제를 던졌다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "\"선배 노래가 네 노래야?\"…장윤정, 트로트 후배들에 던진 숙제",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wT1hFR2lIZ2NCRzVIMEVqallMdlI0dlhmUFRCTGRUMUV1RWVJWDk4MnZjUkNBd00xVkpXUUtuYVhRUWJRa1BZUEZLZlVFcUk?oc=5",
+       "source": "https://www.didimkorea.net/"
+      },
+      {
+       "title": "\"선배 곡을 본인 곡처럼 소개…네 노래야?\" 장윤정, 후배들에 일침",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fXy1rT1RDNnRXRHpqYm5ZNUoyMXE1SGNCWENHbEZkX18tczBSekZ5QmR1eXJ4ZnZOdHU4U1J1REZDQ1REXzFfdnplN0lfUFFMc1E?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "장윤정 트로트 선배 곡 커버 후배들에 '원곡자 밝혀야'",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BaVhLUk12dHRTbE5meWpoZEhlSU1UVWgwSURySGlyZ184aFNLUkt2TGwtQktiS3kwRnc1em40czAwZURBZnBTeVhIVC03RkR6WDJfM01HY9IBXEFVX3lxTE5WUldKa3p5U1lGSXREZjk3VmdaM0JFYWNNMFFkSlo3dHRVWlhmV3JLWnJwa0JMbW5kYzBxanpfOXNJUF9UNlhIczZlMTdtNFQ2LU93VTF6N2NrSG1X?oc=5",
+       "source": "기독일보"
+      }
+     ]
+    },
+    {
+     "title": "'원마이크', 7년 활동에도 정산 0원인 걸그룹 현실 조명",
+     "summary": "프로그램 '원마이크'에서 7년간 활동했음에도 정산 금액이 0원인 걸그룹의 현실을 다뤘다. 해당 보도에 따르면 적자 상태임에도 불구하고 무대를 강행하는 여전한 걸그룹의 상황이 전해졌다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "\"활동 7년, 정산 0원\"..여전한 걸그룹 현실..적자여도 무대 강행 ('원마이크')",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CR25mTXVQNlNuMjFnc2RNdE1ZNjFJUFcyYTA3UnBoT3JUR0w3cmZ3ZmNYRjJJMnlqLWkwZU1kcFQyX2tod1hVTnFhT01DcFZMNTRrOQ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "\"활동 7년, 정산 0원\"..여전한 걸그룹 현실..적자여도 무대 강행 ('원마이크')",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0hOTVlTZ21wV1ptMWJhbXBKYzhYclh4YlFlMDhiVDQzUV9ZZ0s3bHdteXdiZVRST2x2QnNfWWpzeVZyZFlWVjJ4RjNObmRpYTNreUZodVJ5NVJVUEtqQ0c2V2pGZlRNZW5XbXd4dDlXRG5faVVOQkIwYkNuMGZuRlI5OEdwamxvM2Z5Y2JobU9Ea0w2MnkxcDI2VkNvejU4M202eGhFb9IBpwFBVV95cUxPc0hOTVlTZ21wV1ptMWJhbXBKYzhYclh4YlFlMDhiVDQzUV9ZZ0s3bHdteXdiZVRST2x2QnNfWWpzeVZyZFlWVjJ4RjNObmRpYTNreUZodVJ5NVJVUEtqQ0c2V2pGZlRNZW5XbXd4dDlXRG5faVVOQkIwYkNuMGZuRlI5OEdwamxvM2Z5Y2JobU9Ea0w2MnkxcDI2VkNvejU4M202eGhFbw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "\"활동 7년, 정산 0원\"..여전한 걸그룹 현실..적자여도 무대 강행 ('원마이크')",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnRMVmhKRzBONE1qUXBNcnVxVTljbVBwZE5maUVxcEJqN0FUVmVmUENZeXQwd2pyY0l3Um1YZmRTc0VyZ0dnOWVxSXcyYzc4X3h3RENEa1NfQjVzZUFLM0YxT1dIUzF6N2NqeEh1OGQ0Ymt4WHVVMmE5dHUtSHo0VkdRbWJXNldWaU5ZVnhjTQ?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "데이먼 알반, 영화 'Artificial' 사운드트랙 신곡 2곡 공개",
+     "summary": "뮤지션 데이먼 알반(Damon Albarn)이 영화 'Artificial'의 사운드트랙 신곡 2곡을 공개했다. 이번에 공개된 곡은 'The Saddest Song'과 'Panphallic'이다. 알반은 루카 구아다니노(Luca Guadagnino) 감독의 차기작인 이번 영화를 위해 오리지널 스코어와 11곡의 새로운 보컬 곡을 작업했다. 영화 'Artificial'은 1월 8일 전 세계 극장에서 개봉하며, 전체 사운드트랙 프로젝트 역시 1월에 발매될 예정이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream",
+       "url": "https://consequence.net/2026/12/damon-albarn-artifical-soundtrack-new-songs-the-saddest-song-panphallic-stream/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Damon Albarn Announces Artificial Soundtrack, Shares New Songs",
+       "url": "https://stereogum.com/2526068/damon-albarn-announces-artificial-soundtrack-shares-new-songs/music/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Damon Albarn Shares Two Songs From the Artificial Soundtrack",
+       "url": "https://pitchfork.com/story/damon-albarn-shares-two-songs-from-the-artificial-soundtrack/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs",
+       "url": "https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/",
+       "source": "Rolling Stone"
+      }
+     ]
+    },
+    {
+     "title": "마크, '음악중심'서 신곡 'WINDMILL' 컴백 무대 선보여",
+     "summary": "가수 마크가 '음악중심'을 통해 컴백 무대를 펼쳤다. 마크는 컴백 첫날 '음악중심' 무대에 올라 신곡 'WINDMILL'을 선보였다.",
+     "ai": true,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "마크, '음악중심'서 'WINDMILL' 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11dk9SWXpPQnlGN3QwSVN4bWgzWnBtTklEX1dXQzN4dzBQelY3dHJmQUwxR2ZrbTdVNjZoVjR6N2QzV2lGdU9hRWJITWhKZXVSR0Z2QURxQUozU3BlT2ZJc3A0Y0JDZk1SOGVOMHVRQVFYdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "마크, '음악중심' 완벽 접수...컴백 첫날부터 찢었다",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13b1FCbjVPUExlVkl6VHBKVUl3SmdZTVlLem1EeTVjSS1udFVReWI5QXVfcFgzVjhhZFNZejREUlZqcnlyUXhwMWFjaDdoeV9SUUdYRkIxbGQzMlVVYS1Mc1Q2SXJZZw?oc=5",
+       "source": "싱글리스트"
+      }
+     ]
+    },
+    {
+     "title": "에스파, 신곡 'KISSNTELL' 챌린지 영상 공개",
+     "summary": "그룹 에스파가 신곡 'KISSNTELL'의 챌린지 영상을 공개했다. 이번 영상에는 앞서 화제를 모았던 '산타 카리나'에 이어 '산타 닝닝'이 합류했다.",
+     "ai": true,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "화제의 ‘산타 카리나’에 ‘산타 닝닝’ 합류…에스파, 신곡 ‘KISSNTELL’ 챌린지 영상 공개",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzU2dlZmhPLWxFdnE4VEtUYWFaZEpKQjlkR0RBdDAwRE1HTFZEVXpTNUVPQU0tdUdldmdxNVc2VmNCNFV1YjA1a0xsdVczVDdOdFRyQmRSZ0ZtUUJqSUHSAWNBVV95cUxObDY0Tnl3bVd6MzV6UU40aWhGLXZRRnAtOGI5al93ckJDVEZWaGc2NjZzUVN5TEgtbjJoV09xSkxSSHhKc2I3eklIcjlKSnAta1lxM2RPanZOZ3psX3U0cWRleVk?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "에스파, 신곡 'KISSNTELL' 챌린지 영상 공개…'산타 카리나'에 '산타 닝닝' 합류",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsS0w0U3hja2x0SzVZaGhxdGVqNjY4MHBUNzBONGFrNW5PZHNHaGEyX2VsaE16OENCRW40VWtPSnBBWTB0Qk1pUjZMWWlrNXlfaHdjd2dtRU54V2dDOVBfZE1yMDRybzM0c1VV?oc=5",
+       "source": "한국사회복지저널"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
