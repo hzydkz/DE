@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-07T01:54:27.284420+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 4,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 544,
+   "issues": [
+    {
+     "title": "도널드 트럼프, 재즈 가수 빌리 홀리데이 사후 사면",
+     "summary": "도널드 트럼프 전 미국 대통령이 유명 재즈 가수 고(故) 빌리 홀리데이(Billie Holiday)를 사후 사면했다. 이번 사면은 빌리 홀리데이의 연방 마약 유죄 판결에 대한 조치다. 트럼프는 빌리 홀리데이 외에도 아누엘 AA(Anuel AA)를 비롯한 수십 명을 함께 사면 대상에 포함했다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUWxoMTBiYTd6TzczOFBlUUZYbFdfcnV4YXIzVE1tV1R5NExJNjMtckFDZWZsamhIczIxS1M2NDFTQ1ZfQzFlLXYxT0tvYTBqLTkxSEMwUUZfRVJjWDY3Rkk5aGJVNzNwc01lc3Y0RGJxNDdWazJBaFlvWDB1ZG1vWUt3YXh3VHdMN1ZRZDZnUGtqazFkc0JEX280Tmc5WnhDWXR4Ml9BelVpeHBoR29LNDFZTHByMkhLS1JXdERRV0JyUGlQTHJKUEJ3aVZhUDNLc1RtSC1mYUhkZ0Rrc1VjdFVXQnPSAfgBQVVfeXFMTW5ORGF2UXU5bFZKZFVQMUs2X1JwUUJrR2xHOHJ3RUd0ZDdNWWV3MHRXM0I2bF9ldzFHM013clFLNGZmc1dBMVBKbDlDVGJSbkFIdUJiOEszenhCeUpOVldVSERoY054YjVpSnBLUUNtNVJjejZNLW1qWF9UUXlvTnBJSVBiRzA5M0gtN25hWm9SaVYwVTRaNVdFUHlkbnVjLUE1N3c0WER4bFJrNjM0NEZvUThwNWVjVTRtWl9FZVkzdzFfNWFFOVo5VUVKS2ZBWUxiUUFfbEhBdS1neW1uWmVSV3NqckhUZGktSXpnUXhzLWM5UFVjUU8?oc=5",
+       "source": "WPXI"
+      },
+      {
+       "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUFSRmZrR2YzS2R5YjVMUlNvaTJkQ0ZIVUphQkVyWFlfZ1dpQmMzRmktZWh2cGtZckNTaXk5UzhYbzVHWUUwWnJ4alJwcWZWUDVtR3U3WlJrcjEwTEN2cWdrVl9uZ3YwZmFRTTdZN3YycnNXajhZTXhRSzgybmtDX254b3RkRzJScDZyd1FDcWZ1emN2QUlWMENQQ2M0aUQxc3hn?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRllfRE9jRUpsTEhpN1c2UWVfbTFsM2V6MldCWTFkci1RSWNpS3BKaXJnZHBMYXA1TXZFb29hVW1tWEpSb28yVjM1a3doNUJkYmhMQkticUdjSWRzR2gxNFAyTTdEcld3dkwzODd3WEkzbFljay1mSDBCZ1lmWVctS0VJZU9ZUjdDQnJqN1FqeHQ4VUdUZkI3SlJQZWlxQ25NVmU4QVphdTFPblhUREZwUV9qdDV6SnVhZGNfYw?oc=5",
+       "source": "WXXV News 25"
+      },
+      {
+       "title": "Donald Trump Pardons Billie Holiday And Anuel AA",
+       "url": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON2E5U0Z4ZHZlNmRpVDRxM0RQQU9pV1BOZEN3d05CT1kySnBOcTV0elRXM2lBa1RjdnZwUzNNUnBhLXk5MTBiaXBld0FYMU84eFBWZjN4TkZqVldGYXlLekJOUmxjeU9NU3RYREVpaEt3Q05hNFFrUFNKSWExak9mM0g0OU9qZGRtcHVhRG5tMFJLWEVMSGVqRDZLY01YeEU?oc=5",
+       "source": "KNAU"
+      }
+     ]
+    },
+    {
+     "title": "유튜브, AI 제작 음악 구독 수익 배분 제외 및 목소리 모방 탐지",
+     "summary": "유튜브가 인공지능(AI)으로만 제작된 음악을 구독 서비스 수익 배분 대상에서 제외하는 정책을 시행한다. 이에 따라 AI가 전부 만든 노래나 음원은 유튜브에서 구독료 및 수익을 배분받을 수 없게 된다. 아울러 유튜브는 가수의 목소리를 복제하거나 모방하는 행위도 함께 탐지해 잡아낼 계획이다.",
+     "ai": true,
+     "article_count": 17,
+     "source_count": 15,
+     "links": [
+      {
+       "title": "AI가 다 만든 노래, 유튜브서 구독료 못 받는다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Z0p2bW5aOUdENmEyZjFmTXRpTUhvT0U4RW9HN1dQQ0h3X3R2aWg5aUpTeExBRGFFd1F0Ny1wWXFVRDl3LXhXV0tneDFfMEMwVVMtVU13?oc=5",
+       "source": "지디넷코리아"
+      },
+      {
+       "title": "AI로만 만든 음악, 유튜브서 구독 수익 못 받는다",
+       "url": "https://www.yna.co.kr/view/AKR20261206025000005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "AI로만 만든 음악, 유튜브서 구독 수익 못 받는다",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92ZVVUUVpyTnlGUlBkUENscjE5UnpyNm5Od3hlX3dEV2I4dGxHSjBOS3k5RWxMdW5tUmsxcDhCMnhBRHlIX29xWjFDZ0QzaFdTek1IQm5JUV8tZlZKSnhPTNIBYEFVX3lxTE92ZVVUUVpyTnlGUlBkUENscjE5UnpyNm5Od3hlX3dEV2I4dGxHSjBOS3k5RWxMdW5tUmsxcDhCMnhBRHlIX29xWjFDZ0QzaFdTek1IQm5JUV8tZlZKSnhPTA?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "유튜브, AI가 만든 음악에 구독료 안 준다…가수 목소리 복제도 잡아내",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KcWxGVm5fdndEbUxxU3lhaUVIbDVyS19WQ18ycXBRSVNxYXV0RlRsN3ZDTXlIZmszQThwTVdtV0hyMWtxbFM2Q1NhY3Bsdw?oc=5",
+       "source": "www.dt.co.kr"
+      },
+      {
+       "title": "유튜브, AI로만 만든 음악 구독 수익 배분 제외…가수 목소리 모방도 탐지",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMeGppU1dBWDFfNGhSWHdTWlowV1pMVU5uRENlN1JIaUxQTVByUG1Pdy04cjRiOFRLZmJ2eVdINFhESjVkUjUxQ2tscnNRR013engyVzR6WQ?oc=5",
+       "source": "헤럴드경제"
+      }
+     ]
+    },
+    {
+     "title": "'오라리오' 부른 가수 김훈 별세",
+     "summary": "‘오라리오’를 부른 가수 김훈이 지난 5일 별세했다. 고인은 생전 ‘오라리오’, ‘보낼 수밖에’ 등의 히트곡을 남겼다. 그의 향년은 76세 안팎으로 전해졌거나 비공개이며, 구체적인 사인 역시 공개되지 않았다. 또한 고인은 배우 고(故) 이호재와 같은 날 세상을 떠난 것으로 전해졌다.",
+     "ai": true,
+     "article_count": 20,
+     "source_count": 19,
+     "links": [
+      {
+       "title": "‘오라리오’ 부른 가수 김훈 별세…향년 76세 안팎 : 연예",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxeTBuOUg1eTZiczJ2VXl2SU1zd3BnbnRWWFNkRnEzaHZIbENqSGNfTjlQNl9WdlR5N0pmazZQRE1lM0xnQjA0OGF1Yw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWWDZuaWZSSkQ3dFlpejJ5Snd5a2NQNTFZLWJQaUN2UDZCaG55MjlYNDNrek1PYTloMWVQdEFieldQdHFCR3pveHo1dTdqX1VhdmU0MtIBVEFVX3lxTFBWWDZuaWZSSkQ3dFlpejJ5Snd5a2NQNTFZLWJQaUN2UDZCaG55MjlYNDNrek1PYTloMWVQdEFieldQdHFCR3pveHo1dTdqX1VhdmU0Mg?oc=5",
+       "source": "세계일보"
+      },
+      {
+       "title": "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VanBMRHFlblg1UERieDFwV01Da3Z0cUZUQmlBSWRYNmlaR1p0NkpyazhRTE93M0xaVWRXdnVHeDl5dGlFNWVYSFM4encwX2V6SHM0anNWMEZzNkJ2TmFPeWRVV0U?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12Q25CRzRaMWJrbFhScE9reERVRWlzTUJhOUFvNl92VlFHT2xLUG45R2pqSkZmb2psd2Iw?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "title": "'오라리오' 부른 가수 김훈, 5일 별세",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YRUl4QXJPRS1meTVCRUFOMW9yYzdDVS1SVU9ZcDJYWi1iY1pWemhDa1g0ZmVETHZHcVZ5LThUMVd5ZmlMbW4zOWRMUXFmdEpMWkE?oc=5",
+       "source": "노컷뉴스"
+      }
+     ]
+    },
+    {
+     "title": "미국 미니멀리즘 음악 선구자 라 몬테 영 별세",
+     "summary": "미국 미니멀리즘 음악의 선구자이자 전위예술가인 라 몬테 영(La Monte Young)이 91세를 일기로 별세했다. 그는 금요일에 자연사로 평온하게 숨을 거뒀다. 고인은 20세기 후반 사운드에 큰 영향을 준 지속음(drone) 기반 작곡과 장기 프로젝트 '더 웰-튠드 피아노(The Well-Tuned Piano)', 영구 설치 작업인 '드림 하우스(Dream House)' 등으로 널리 알려진 작곡가다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
+       "url": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "La Monte Young Dies at 91",
+       "url": "https://pitchfork.com/story/la-monte-young-dies-at-91/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+       "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+       "source": "The Guardian"
+      }
+     ]
+    },
+    {
+     "title": "김선호·고윤정 등 AAA 2026서 대상 수상",
+     "summary": "김선호와 고윤정이 AAA 2026에서 주요 상을 대거 수상했다. 이와 함께 에이티즈(ATEEZ), 있지(ITZY), 라이즈(RIIZE) 등의 K-팝 스타들도 대상(grand prizes)을 비롯한 음악 부문 상을 휩쓸었다. 아시아 아티스트 어워즈 1일 차 행사에서 이 같은 수상 결과가 발표되었다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Kim Seon-ho and Go Youn-jung win big on Asia Artist Awards Day 1, K-pop stars sweep music honours",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWlFMmx3bTVwYnh0ZUgxWTlVdUNHbGUxSmRDSzVrRExxNjJUc3lhd2ctODgxeUhlNTVXUm5rbWFxbHdtbUZUbDA4aElneDlYcHR4R1gwUkZuaW5KTU8zcHcyT1l0M0ZLTjY4YU11Q2hGU1hjMmx2cDNldUFKLXVnZC00NHBuNkpHQkhFZjRtMllYVUhpQm5UOE1HNUhlZ2djZzg5Wk9SQjVRUlFkdmV4X1F6RWRCT2tfazhEZjk1bjJDdVZjbTg1Q2dOWWJ0ajhVZTFhRk1YY092dw?oc=5",
+       "source": "t2ONLINE"
+      },
+      {
+       "title": "Go Youn Jung and Kim Seon Ho sweep the AAA 2026 awards.",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sQ2hrRVUxSk5GQWhwVzk1NE5lM0ZPZGZuWU1XU1pVSzRzNzB5US10RldLdGt1dzNkUW1waVlvQl9HYU1RM2dpMmxQUzZTS3RKUjg4Y3lyNWRtV3lpWS1VaGFGY1M2T3hJTzFiWU9xSHRJeVJLbGhJ?oc=5",
+       "source": "Vietnam.vn"
+      },
+      {
+       "title": "ATEEZ, ITZY, RIIZE, Kim Seon-ho and Go Youn-jung take home grand prizes at AAA 2026",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KWmxuSnItazBIVGJ3emtlaTNPUDhkcFZfSDdQdm5ScHR1YXJpaTQ4SHZxT2hTanlBdnhzWXI1ZWc2bHZTSHVoYnVfQWpRNkNrWFNaMUhDT2JTdmhNbC1zcWpON2VxRnRtejdLSndSNEtmOGhxZmxB?oc=5",
+       "source": "머니투데이"
+      }
+     ]
+    },
+    {
+     "title": "슈퍼주니어-D&E, AAA서 신곡 무대 공개 및 2관왕",
+     "summary": "슈퍼주니어-D&E가 AAA 2026에서 신곡 무대를 최초로 선보이고 2관왕을 달성했다. 이들은 시상식 무대에서 신곡 'FACE CHECK' 무대를 처음으로 공개하며 피날레를 장식했다. 슈퍼주니어-D&E는 2관왕 수상 후 사랑해준 팬들에게 감사를 표하며 앞으로도 새로운 모습을 보여주겠다고 소감을 전했다. 이번 활동은 이들의 데뷔 15주년 컴백 신호탄으로 전해졌다.",
+     "ai": true,
+     "article_count": 17,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "슈퍼주니어-D&E, ‘AAA’서 신곡 무대 최초 공개…2관왕 영예까지 ‘겹경사’",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55dWlXcDlJSzUtY21RSXdWRzMyVUFELWpZLU16SGx5Y3JzMGNINzZLb0ZJSVlicEtJWm5aX19vOTVvV1MySU9jVjl6aE1KRGdDUnp6V0VmOXlOd3I0dWZnZ1RaakktUnotaXh4el9wOA?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "슈퍼주니어-D&E, ‘AAA’서 신곡 ‘FACE CHECK’ 무대...2관왕 수상까지",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpY0tNWDY5REEtS3VFVGRiR2VudWdWc3JNUnRHOGw1MWQxQk1BNWFWY3J2Qk9kM0psSVZGZzJsX19ROHRzM3paS280V1p4b3hlcTRTQ3pNd1Jjem5aRm1qbGV3a0g3dw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 'AAA 2026'서 신곡 무대 최초 공개..2관왕 '영예'",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83YlZNRUszNzFPUi1wTnVwSWtHbWZLcUNFZnpEcE9uTkZWZHd0dVRWNmFjcW4ta3ZPU2JEYnozd2M2MUdFVDl0SEhXSW8xai1IVVVXUUlYZUhMUml6eUJ5dHZxS3NPUTI4ZF9XQmlLSDVERS1q?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 'AAA'서 신곡 무대 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GQnBDQUVZSTU1dmI3QWZLTUV0Y1lXOFlJeEpsVW9LU1ROalFWdUE1VG5yM0NlTW1nU080RXVTd2xPa21reGo0UHZVUVRQZFphMHoyU1Znci1zTTV2em02X1R0UmE?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, ‘AAA’서 신곡 무대 최초 공개…2관왕 영예까지 ‘겹경사’",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VRjlvcWYySVZRVDRjSHRINjVabVJIYkwxdVdORld0ZHBYN3lQaGxjV2I0ai1NYlk5ZTJXeml4Mk1VTGR4NUhhWVJqTUZCb3hMdmZfaVNUc1dLTDlSSnp6clZkd0RvOTBla0lTcW44dHpVTTTSAXNBVV95cUxOVUY5b3FmMklWUVQ0Y0h0SDY1Wm1SSGJMMXVXTkZXdGRwWDd5UGhsY1diNGotTWJZOWUyV3ppeDJNVUxkeDVIYVlSak1GQm94THZmX2lTVHNXS0w5Ukp6enJWZHdEbzkwZWtJU3FuOHR6VU00?oc=5",
+       "source": "현장뉴스"
+      }
+     ]
+    },
+    {
+     "title": "베스티, '연애의 조건' 역주행 인기에 힘입어 재결합",
+     "summary": "걸그룹 베스티(BESTie)가 재결합했다. 이들의 곡 'Love Options(연애의 조건)'가 글로벌 바이럴 히트를 기록하면서 성사되었다. 해당 곡의 역주행 인기가 전 세계적으로 확산되며 그룹의 재결합으로 이어졌다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "BESTie Reunites as “Love Options” Becomes a Global Viral Hit",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXBmdEtlcHNTUDJJd04tSU9EU3haVmw3VnFZREF5S2puMWFNY3dnVWJxdVRvMWJONzNpNUNjQlZoQllSUS04YkpZWmhwVl84Qk9Ua24xT2QxZmlHd1hqZXJobF9XbmttYkNwTXNzSUlUalRjbHM4M3lxU3lBZXZ5b2c2VEFqcWdUTWRZOFZ6ZU15dWFzMk1Eb2RReGltWk4x?oc=5",
+       "source": "Decatur Radio"
+      },
+      {
+       "title": "BESTie Reunites as “Love Options” Becomes a Global Viral Hit",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVThVb1BCdGdKdmZiWklmNXBBZ1psUWRRUXRhd2x4VDh2aXNKYk8tNVVzZTgxWTRRcEJwaWhPWk1TQnhHXzI4Y1FQSUhZMmRnbFd3X1g0SmdOZXZkYTNHcHduQmRVaHlneld3blZ4cERRSURfclpqMlptN1JxdkdpSzNnYWdfTHlUQzFJNWJiOUJwZ182R2pQLUxOUQ?oc=5",
+       "source": "Power 106"
+      },
+      {
+       "title": "BESTie Reunites as “Love Options” Becomes a Global Viral Hit",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGhQc2ZVSVB6aFY0MmQxbWFJMVZ5cFliRmk2S0I4SjhITzkwYTRnTE1haHRzci1XMGJBZ1h0MzJfdGxPNVI5U3dVVWdpZFhiemxnOGJ0ZG8tWnJOWUkwRVplcVgzWWxNVnZGY0RHd1VBR0ZFWkxHSVJnWXRYUzNIWnhWYmRPRmExZjJkaU1kQlRlVlhYY1FoLW9RU1NuNV82Y0Zz?oc=5",
+       "source": "Effingham Radio"
+      }
+     ]
+    },
+    {
+     "title": "캣츠아이, 버라이어티 히트메이커스 올해의 그룹상 수상",
+     "summary": "그룹 캣츠아이(KATSEYE)가 버라이어티(Variety) 히트메이커스에서 올해의 그룹상을 받았다. 이들은 버라이어티 주최 히트메이커스 행사에서 '올해의 그룹(Group of the Year)' 부문 수상자로 선정되었다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "KATSEYE Wins Variety Hitmakers Group of the Year",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVpROVZSUUkzbm9DaXUtVEYxRklRcktZdTZpX2tBeVhtS1ROQzVyVHZXS2cyYXhjSVJzakY5UjBJaHhmS3JwbEZlTV9LRlVKRnBkQ3V4bmVPamF2bEN3cTR0ZlM5SUhyd3lISDlGcXplQ0M5SzFOT3dMQ0pKWUlSRUIzNjU0YXA3eUQ4WVhn?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "KATSEYE wins Variety’s Group of the Year award at Hitmakers",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1hIU3dKQmNocVVfbTlCZVdpUTJBRGlxTUhxZHRuUldvVHd4aVlYQ2tyWHItclM1Y00yU0N2UzRrSmxtSVBBNUlqSDlUSlRkSjBLVEpaY2RXNlNmNjVFVTQwakhZWDBuemIzTkVHSlN3TnNmZkhJZWtEb1FWa0xpdDE5dUhSMzVx0gGcAUFVX3lxTE44b3F1aEFfekMxQ3MwZnlmUzV1SG9YM1Z0emxGU2RoV3RvTlBOVTY0V0t1a3MxVDRaR0N6Q1JaT1l1d3p6RnRZR0Qxa3U0Tm5OaXZRUFhsWjIzSjM4SU9lQ1ZOVXhfM0psUUN5TXZ3SFhiMnhyTXRmNVRpLWpVSldsV0xZYXFkSGFNbmtCZHRlZTRmUnpGbFdvRF9fSA?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "KATSEYE — Wins Group of the Year at Variety Hitmakers",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNWWRHbzBNRmxPcXhMZ1ZDdFQwZkE3T0ZPaTVsMExUOWtXOXJsVnRmODhOWnp5LWw5UmR1REUtVzRlT19tUElYUEtUa2pzXzR4S1JTMk5oVkNQS2wwaWFSX0M5VW1icFdoTlAteVVsQjctc3RJOVNISWlR?oc=5",
+       "source": "The Korea Daily"
+      }
+     ]
+    },
+    {
+     "title": "잭 와일드, 판테라 신곡 발매설 일축",
+     "summary": "잭 와일드(Zakk Wylde)가 현재의 판테라(Pantera)는 헌정 밴드라며 신곡 작업 가능성을 일축했다. 그는 팬들에게 판테라의 새로운 음악을 기대하지 말라고 밝혔다. 와일드는 현재 라인업이 헌정 밴드 성격을 띠고 있어 새 앨범을 내지 않는다는 점을 분명히 했다. 이로써 최근 제기되던 판테라의 신보 발매 관련 루머는 사실이 아닌 것으로 정리됐다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "\"It's a tribute band.\" Zakk Wylde tells fans not to expect any new music from Pantera",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUlDQk1MdkhUTWZYMUd1cFY4dHZnLUo2WVFCaFJCb1cxdnE2TVpabVItMFYwNkxEVm13Ul9YZzhjOEItSUo3OGoxaUlhN3Z5T2VSWUVlWkFLNUVIbGd5VFJhcVM5OU1jQUNFVnNOUVZ3WDFYWTg1SVpabkYxWi1OcU11VDZUeHJmSHZaLUxwREd6clhPU09FLUJ4eWMyTXNkVkhsNElUVHp3ci1jVlNyYjBsb2JNWjdrSXV6eVFkanQ?oc=5",
+       "source": "Louder"
+      },
+      {
+       "title": "'What More Can It Be?': Zakk Wylde Says Current Pantera Is a 'Tribute Band,' and That Means No New Music",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZnI3R1poSGpYM1l6emlsMDJmZXdVc1V1RXZOZmZ1WnZaaVg4Z2ZHRUZiTWtkRWR2VGIySGlwSHBoYlEyUTZabWxWVXJJbGd4cDNobEhJMHZKdzJWd1BCU3pWZGN1OHZqMjBPTlRpVERLY2VwRE44WWVJaW5kZWd6NFNZSXdDbXpNR3FUMGx2enJYeVNOQWxDOEtoMTZLbzlUck90d2ZMLTFySUQ3Qy14VUxtMy1JOVdqQkxRclZjcTdZN016cDdsZWZQTUVGbGliYUxaWmJ5bmROMUhpa0tMME1OWHk1Q1Za?oc=5",
+       "source": "Ultimate Guitar"
+      },
+      {
+       "title": "Zakk Wylde Admits Current Pantera Lineup Is “A Tribute Band” and Shuts Down New Album Rumors",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vMlRjMFBvSG54Rk9DTGVpY3BkZ2hTYnBkZE5RR1hNMzJFMVVMMHg4ZUl2b0dmdVdFYU81SzhlUUdLczNTaXd4aEljMHVFaUVJZFRfcDNmU3ZzQVNHbW0xeklrWWdFczRQRGdwSDQyOWpHcWx4?oc=5",
+       "source": "Loaded Radio"
+      }
+     ]
+    },
+    {
+     "title": "브루클린 래퍼 총격범 체포",
+     "summary": "미국 뉴욕의 한 이발소에서 브루클린 드릴 래퍼를 총으로 쏴 중상을 입힌 용의자가 체포됐다. 경찰에 따르면 피의자는 상습 범죄자로, 이발소 내부에서 래퍼를 향해 총격을 가한 혐의를 받고 있다. 피해를 입은 드릴 래퍼는 사건 당시 총격을 받고 중태에 빠졌다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Arrest Made In Barbershop Shooting That Left Brooklyn Drill Rapper Gravely Wounded",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ0JuemhyMU9jZXZ6elF3ZEMyeGxwVVpFeGRkcHljOWM5OFNGX2Y2SVBzLWd1enBodDVyeTMtQWs4OW5rQnRJNW1nTDZMaDBwNkhNQlN1d2pSc2NRRTExUDgyTjBLVElQVW5YV0c4TkFYMXBzdnQyN0dFaWplQUF6X3o2eGJ4OFRxbTJQNUFFcmV1NDJycVpDX04zek1pdHhCUDF1Sm1ORWN2Tnp3ZUNSSFJzR3VoSDQ0Wjk4R1A4dkgtSlFDeDByYWkzWlR4SlFkdWR2VG1TQjBmTDNY?oc=5",
+       "source": "News12 | Brooklyn"
+      },
+      {
+       "title": "Arrest Made In Barbershop Shooting That Left Brooklyn Drill Rapper Gravely Wounded",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm5oWlJHSnJpaG1rM2VEQV9ZbUhPS19JQmIxcFhldnBzbFRRMk9oZENjMmRSRDNtUzA4cHVxRlJfbVpraUtiZEcxSzgwcExKVzV1TWctOElTUmFSY3FYQzdOVmx3X2NVZlB0WVFFWi1zY3JkTjZoQWNnWEF3YUVQZjBLTndrWUl6dF9zMFBnaU1Pc29kX1JtS01zaE9KYVRfSTRidEFWRFEwWl9sZDBwMkZB?oc=5",
+       "source": "News12 | Long Island"
+      },
+      {
+       "title": "Arrest made in barbershop shooting that left Brooklyn drill rapper gravely wounded",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDNLeGxDMEotbVFmSG9wSm15Z1ZUc1dUQlRXNnZ6bnFJb0JaOWJfeTU1bG9pQnpSV0lxdEczUlZyT3RIMlozdnpva24tRGF1VjhPM3hlVU5FdTJual9QT1FTbnBEb0VzdmZRc3dDU2FTZk1aOTl5OWZrSC1uTVBwbFNCNmRQSVJoa2pFeFY0R3VPckdIX0taMTBSVmVBU0REZnhlcHN5b1RVelR4dDVxQTN0OA?oc=5",
+       "source": "News12 | Westchester"
+      },
+      {
+       "title": "Career criminal accused of shooting rapper inside NYC barbershop: cops",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk8tUGh4NGY5c0hNVDVJQ1hiVm9DdmR0ZGhPMk43dmFHVTRZaDRGY0FIRW8yMkZFZk1XUEgyYlpZa3BXZDhudVlWNDEySGlVOFM0cWZkWExRS2d6SkZrVG40RWZhYWJCRzNPS0FmSGxVWkRwTnZrdnhqNWdkSklyUy0yVFBWR09KZjNBblVFUHBNS0dzZHBqbjJRTHR6Z3hmUnBRYnFvMDBHY2tvQkFpRmVuUWdrOFo2ZTdV?oc=5",
+       "source": "New York Post"
+      },
+      {
+       "title": "Career criminal accused of shooting rapper inside NYC barbershop: cops",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjEzSFpxZ3ZRM0dsOVE3N0FpUkFwVVFYZTNVV2RiTnJEVk1jM3lvaks3dHhkUkdqbUZZOTZyLVo3aGptc0VLZVRDR1dzTl9JYks0RS1SS182dk9WOXJDQU5EaWR1bDNEa2pKVjZCV29nbDVlWVdlM2Nnb1B1OVN5OFBkWGRxcjJ5Z09GNlFReFprVWNDWFdoMA?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "아일릿, '체포하겠어'로 음악방송 5관왕 달성",
+     "summary": "걸그룹 아일릿(ILLIT)이 신곡으로 음악방송 5관왕을 달성하며 차트 흥행을 이어갔다. 아일릿은 '인기가요'에서 AI 가수 머무르를 제치고 1위에 올랐다. 이들은 틱톡 차트에서도 5주 연속 1위를 기록했으며 음원과 연간 차트에서도 롱런을 기록 중이다. 일부 보도에서는 해당 곡명이 'I’ll Arrest You'('체포하겠어') 및 'I’ll Be There'로 각각 언급됐다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "ILLIT extends chart success with fifth music show win for “I’ll Arrest You”",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGt0RzZxbXZpbWZGUDJXT2NfMThWLU1OS1U0NDRvdm9RLXBIcWY4bVd4dGs1MjRXZkN1SGhFdmlaVndsemgzRzlTdXRhMWdTeU5zcEdUZ3BEXzRXSXpCTGJNRnMtUnE1cTF0RkI0SlEzaGJ5dlJRV3Mzd2dkSExWdTd0ek1WWERn0gGcAUFVX3lxTE9wZzBhMkZCWkFvZmp4Tm0xZUZZWGVOZmZyalNlV19pb1NXclZqV0NTOUhWRDZmWVJEcHBtbGwyZmdMTmVkY3duSlRkSzYyQi1iZWdfMzF4WW9mNURaVUt2UGswLTVCS0pETV9kMFdOaFpJdGZidGtha2ktTTR6bFZBejlOZkFEUHo5NnpUMGp2bk9ZdXk1Y3BQNlR4Rw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "ILLIT Extends 'I'll Arrest You' Popularity With Five Music Show Wins",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3lpcGRUZngxVk4wUmxfUnV0alJUUHlVQTZLNWJOVmtFRS1DekhleFZwbVZCeTFiOHk4Vk5Ed3FOMUpMcFdfWWphZ2tmM0tjRlBvNGpkdlBOU2ctZ2VndERTRi13ZXZSc2dlQWxlUjhvdDU0b1lhRGQzeUhFS0tXX04weHNSVjBKUXhRNlFR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "ILLIT — ‘I’ll Be There’ Dominates Charts with 5th Music Show Win",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkbHhMTk1faXhld0dmbUJpazFNTDkxNS1zZzd1bWYxNXo3aWtiN1ZSLUtYd2pmTmdBVzd4ODRBU0gyWU56WHdxbVBZUW5hR18wWGRWRTlCZk9uUFJLb2JvR1g0ZW1JX3g5elV0QzdZZw?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "ILLIT Keeps ‘I’ll Arrest You’ Hot Through the End... Five Music Show Wins and Five Straight Weeks at No. 1 on TikTok",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Za21iRlVIbkl0c21fOTVpWDlnYTZrUkxvd09PWEw1YVpfbG0wQkhydkU2czhYS2NWYVdwblFHYy1ZUjlNUmJPQXNFcF9KeDN1cjg2TVZB?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "아일릿, 식을 줄 모르는 '체포하겠어' 인기..음원·음방·연간 차트 '롱런'",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hN200Q0hFNWNmQXVHdHFvOGdlUFVOMFo4SDB4UkZ1dXljUGI1YVMwdGNneUZyRXVySFJ2bjVVZ2VMc2tuZ0tiWGhIWFI2SmRPSmx3?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    },
+    {
+     "title": "코르티스 '레드레드', 스포티파이 3억 스트리밍 돌파",
+     "summary": "보이그룹 코르티스의 곡 'REDRED'(레드레드)가 스포티파이에서 3억 스트리밍을 돌파했다. 이번 기록은 발매 7개월 만에 달성된 성과다. 코르티스는 최근 5년 내 데뷔한 보이그룹 가운데 최초로 해당 수치를 달성했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "7개월 만에 3억 스트리밍…코르티스, K팝 보이그룹의 흥행 판을 바꾸다 [돌파구]",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DSUJVT0h5WllablB5aWJKM0VSMXFDZ1E1aDVhQkdaQWl6TDhhZ0dBM2NlQ0ZITE4wZUwxdnJGZFlVUkFObk9vd2lNQjBsUDdVUUFpdGpMWEw?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "코르티스 'REDRED', 스포티파이 3억 스트리밍 돌파…최근 5년 데뷔 보이그룹 최초",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTW1DLWFXR2dOZ2pScDFlYjdPX0xqb09sejVvb3VXNHZSTjlOQzVUdVdNVlVzbjdRSWwycG9SUXQzTHN6SVZwWk5GanpmWjZXRnI4THVITW9FUmMtXzM3QXV6U1lOVEQyaUFCTC1NVElxMnIwRWExcEt0Qi1xZUlqdVBFalFxZnIwa0ZiUjdhZERYQlHSAacBQVVfeXFMTWRXTDhleEI3NTRZa0tYQklpVmEyaktyekctY3p0QWs3d3pkNjF4OVFJbjZfNGhKd3hfWmlFQmd3WVJHdVc2T1dFendianoxeDZzaWx2SnF5QjlkQWREWmdLbzBEblRYT0ZkWnV1cUlIdllfM1RWYmltTTc3VV9tNGZmOVhSZjlFM2lJOC1qMzNfTGVOWU1oS0JQSkZMd0NpZm1GVV9IMkE?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "코르티스 '레드레드', 스포티파이 3억 스밍…최근 5년 데뷔 보이그룹 최초",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdml6U2QyTC1kZzB3SE54ZWRCcXdJcWR2b09Vd0pTV3hXZXFHMGktbGRzRFpzME02VHl0enF6RTYzOUFid1BqWXVUMks3SldnbjlzUHI0aENNcm9KZEJ6RtIBeEFVX3lxTFBMZ05TZEVFT0FiS0Zna0RCY3lRRjNNUExCakdpWFUzMmFaWE5DbklJRDNoc0JvTXA5ZW45aFZkc0pvRGFqdDdnRUtweE5rSWJkRHhSMlIxc0p6S0FFdXlIYjI1WkZGT3lrYUtuS24xenVhdWg0VWxQRQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "코르티스 ‘레드레드’, 스포티파이 3억 돌파..최근 데뷔 보이그룹 곡 최초",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vUFBCU2N0am1jYnZOX2wzRGpxNG1EWVZCYXYxYnBkYTlZclp5WHhUNXpRdmZVb0g1LVhLTHFPbTI1ZGNiMFhr?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
