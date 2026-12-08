@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-08T06:49:42.053740+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 835,
+   "issues": [
+    {
+     "title": "비버롹스 2026, 스마일게이트 인디관 운영",
+     "summary": null,
+     "ai": false,
+     "article_count": 36,
+     "source_count": 34,
+     "links": [
+      {
+       "title": "비버롹스 2026, 스마일게이트 인디관 운영",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zS3pENXV4ZUp5VDVhNDdub3Z2QXExdS02Z1lzTGVjYjNOUFNYMUtheXBGaEhPMjRXeTEzSGcyYmJ5eEFXTEphTUZKNDRYVkE0c0lCcnBTb0lwbkkzZzNLTnd0dmQ?oc=5",
+       "source": "베타뉴스"
+      },
+      {
+       "title": "비버롹스, 인디 생태계 한자리 모은 '스마일게이트 인디관' 운영",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CY0RKNGx2ZWljRW11ZnNmYXpVRmdSLVNjTC1hNnV1VTZNUjFwU3dPM1A2WDM3SVd4dEhIM21oTVY5aFlLNUIwdEF4WQ?oc=5",
+       "source": "아이뉴스24"
+      },
+      {
+       "title": "스마일게이트 퓨처랩, ‘비버롹스 2026’서 인디게임 지원 사업 조명",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vTGxyUHBRNkRUUkVYT0ZxZEpHdU5PR1FfN0pwdi0tcHV2S1hOZmEtWXluUXhZNXRDSlZoVEhLX1cyRHE3MWN2ejhQTG52ZzZNRjkxM2c2Z0FSUHcwT2l6LXhoajViT25QbEx6bg?oc=5",
+       "source": "경향게임스"
+      },
+      {
+       "title": "스마일게이트, 인디게임 생태계 키운다…'비버롹스 2026' 인디관 운영",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Wkg2R2Z3c0p1VjYzaUFTSWhMOGVreDdfM1FGOTlBRXhiOVBOMVlQY2l4MnFtcDFfR1ZxRXkzMUJERHZxcVBtcnd0SS1qNFNuTFhNa21ZY1c4bGI1?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "스마일게이트, 비버?玔?2026서 '인디게임 생태계' 한자리에…창작자 지원 성과 소개",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ25SV2RUa3BxWk5MRGpWVF9Ja3dnVDQ2enJxU2c3SzJfNmdRV0VWUExKZjBQQm1KOVBSRi02eldtOUlFZU93eHFzQUVHMkJLNGt1c1NzOURVekxQTmYyRU4xZ2xOem1JMXRiVEMtcE5IeUpmbmtadHRLbEpFYkJ2SkZrblI?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "Country singer and songwriter Jeanne Pruett passes away at 91",
+     "summary": null,
+     "ai": false,
+     "article_count": 15,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "Country singer and songwriter Jeanne Pruett passes away at 91",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQkVPdVNjT2VwQXFOdXRqY2NyZllwMVhDaDQ4Z0JVS1Jsb01SVkZwNnVfOW9UMUkzeDIzRHBhRENuelczaHFubUgzbWVBQlhGYzdkMDFhdWdGUEdNNWZ5dldoWm42Vy1VUnJIN0RqbXBhVURRQktmVk1VbF83U1RINzNGV2d4SGhOVFBDazlJN0ZkQ3Zx?oc=5",
+       "source": "WZTV"
+      },
+      {
+       "title": "Jeanne Pruett, Country Singer and Grand Ole Opry Star Behind the #1 Hit \"Satin Sheets,\" Dies at 91",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUZtaHRJS0piRDBodnZMOEYxdjN2TGFTUENRZ21VcXdpZWhibkh3UnNnbEttaWYwaUU0ckJBS0F3Yi1tZHI0Skl1S3A5NTNaZzJsU0M2a0dyaWF6RlpFZGk2WXZtZXB3M1lGa28xR0NKdmpJYlpBdUNFRlNHNWhidlpGdDFnTW5BMXlJNHpHUURoYVJ4U3dIbVNZS0s4Z1Q3bVhHVTIzOUh0bmRkdjdDbm9lb1FtdmI0UnRUZE94Z1V1SWV6RmpwSXg2RjN3anlx?oc=5",
+       "source": "That Eric Alper"
+      },
+      {
+       "title": "Country Legend, the Last Singer to Join the Grand Ole Opry at the Ryman Auditorium, Dies at 91",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQllzWHhpU3BuZW04N1RwbmNmb2h6NF9wMVdLcHkyV3BERjJqV2FDUlZCUmhiekFwX1BxSmdvSDZKU09EaTNqT1l5YVZqSW04Z285dWhiOFl4dnJSZ19sem1UYUdib0UzcVFLYVVtc0JJbVk0UGxqTnpuQV9aejRldQ?oc=5",
+       "source": "AOL.com"
+      },
+      {
+       "title": "Country Legend, the Last Singer to Join the Grand Ole Opry at the Ryman Auditorium, Dies at 91",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkdWanZUVmpaWVZ6X0stUXhkSEdoT21TRG96SGlOTk8xS2RTUWdScEkzZTV5c05CSF9RR2owdXNRQktoMC00T2F2RmVNVjdVM1RIYVVYSnlSTXBfOUEtQ3hxSmNOaGZiZHBwLWY0SEVPTm04MWxqR0N3UEtZa1diU2ZoQlNqYXFRSTBTbDdCYVgyb1A3Nld1eXdCRjJRT244REw3dXNwQURPNmZOdGJEcERtYVNSY1hsdDI0?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Who was Jeanne Pruett? The 'Satin Sheets' singer and Grand Ole Opry member has died at 91",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2prVmFRak82YlVwOFk0YVpkc0RDcVFzNTYyLTYtcUl6VklGX2pHWVdxaTByVzFkcXRfV25FbXZJblh0OUd4TnFKc1RYWmN1M1pTWjBDQjE1OGFEQXFNYVZ5VnNvVi0tSHNUTEZhQ2kzMDNtbUZibGpHOFFyNUlnTDBlY2s3WVlkN3JERHVka19WVlpPaE1NRUNOaWdnOC1tMjRNdE00MVI?oc=5",
+       "source": "Nacionale"
+      }
+     ]
+    },
+    {
+     "title": "나사렛대 실용음악학과, 가수 박혜경 초청 특강 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "나사렛대 실용음악학과, 가수 박혜경 초청 특강 개최",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3NnlUMjRxc3MtMDdxSjZxZnVlNktGZTRLVnRyckhJWC03WXlCLVZpRWJxMTRydGx3a0U5bUlDUnJKakJ5M2NxVkgxbEVKYkQ0T3BpWFQyeXRIOVNJZ0VpUUVOemhMOXBreDc4NkdMbGQ?oc=5",
+       "source": "로컬투데이"
+      },
+      {
+       "title": "나사렛대, 가수 박혜경 초청 특강… 음악 꿈나무와 소통",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YR1JSMFNiSDlLSG1lTHR4NEt5Zzd2M0Vob09DUzB0MDF3MXVoMi1zR1J3RkZQeUI2eG9hc3Q1dnAwSUdxZkxBRHhVUTBKTWRLVllMekkxV2szclhwMmtFalNMa2RaYkZtZGc?oc=5",
+       "source": "천지일보"
+      },
+      {
+       "title": "나사렛대, 가수 박혜경 초청 ‘음악 여정·진로’ 공유 특강",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56VUpvNVE3WTRkZFptRmhOZURCUHRtQnJ1LTVEYzFPZ0JWUDdlaDlKX0JPWm9VMGJjcm50UHc0YXV5aEhiVW9mQjdoZTlfRDh3UFBhM2VrelktQQ?oc=5",
+       "source": "브릿지경제"
+      },
+      {
+       "title": "나사렛대, 가수 박혜경 초청 특강… 미래 음악인과 만난다.",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ocmJuc1ItYWc1M2FZb3ZJY3BoRExnWTBpUnV3NHNteklicVdidVFxRkQ3b3NTYzliaWxfV1UwbFhxcUpJaG9uSkhGeHNyNUd0Ry1XTDlGYnVJT2sxTUxyTk1DOVBpRHdJSjNj?oc=5",
+       "source": "현대경제"
+      },
+      {
+       "title": "나사렛대, 가수 박혜경 초청 특강 개최",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQ0xodlFIcndTS3I5WkUxcEoxRE5ycHFxMGtWZFhNY1ZMZ09rRnJUcnlTT1JTSklkWGRzVk5EbmZuQlRpZEYwZkJyZkcxMjM3d2o4Z2JzYTAwWU1BektFNXFlQTdxRDVScWNwTg?oc=5",
+       "source": "중도일보"
+      }
+     ]
+    },
+    {
+     "title": "BLACKPINK's Lisa attends BTS Bangkok concert.. Special meeting with Jungkook and J-Hope",
+     "summary": null,
+     "ai": false,
+     "article_count": 10,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "BLACKPINK's Lisa attends BTS Bangkok concert.. Special meeting with Jungkook and J-Hope",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5idzNuRTI0MTFVTnFJTm9uSXdIa09Sc3ZkaHMwRTk2YmNUakN5QlRVcS02S0x2N0ZTcTNPVkFaWFRycDhqS1FKX3hsYUhnY2xSNEVpNndZOU1Cc0hwZjF6M1FYMllYYUF3YnBlQVUzZDJzT294d3Nn?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "BLACKPINK's LISA Spotted at BTS Concert in Bangkok, Poses With Jungkook and J-Hope",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NOUZBT0ZNZmNCWWs2eW1XdnhrU0JCMzlZeW5fZ3pOQ1hyYy05OHEyZGR3NVNSTHVuc0lZ?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "title": "Blackpink's Lisa Shows Unexpected Friendship With BTS's J-Hope and Jungkook",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlVxMmVFWnlPZFhXY041UlhqZFR0TjlMWDFNVS1zcUs1MlIzUjZaUzN5cHRJM0NmdFBNeEowSzRIeWo0a2x3TE9YTE11ZG5PaGZSeEFjam9GSHRPVUxONERrQ3l5Z2ljRXpvT3JUZGFJV0dDc0dwcExSdXFCM2pLYkFOMDlNdlREUVFuaDVR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Lisa, Jungkook and j-hope’s Unexpected Photo Sends K-Pop Fans Into a Frenzy",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3lIcS1NTmludWNiTDdiN2dyVnlHZFZsLXBReC1xOUVDYm53RU01R2gzSzhjUGJBZ0pjOFNfcW11V21uNHI0ZElxNWFOSzgwMDhsV2ZvY1plVmtONnJMY1MzcjFuVjJib0FpbnBmNEg5YnFxdll2eFlhTVVzSVdBanFoYTM4alg3?oc=5",
+       "source": "ZAPZEE"
+      },
+      {
+       "title": "Lisa attends BTS's concert in Bangkok",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tTNjFnbUNaZzcySUFlaEdaZEtXNzAtNHYwVzVXSmQ2MTVYWHg1dlZNTXRkc0trRzYzMUpCTWdlZ0s4eHdGcWRlVlhGNTdQMV9UWV9MUDhjNF84bEN5b2dWZXc4WTJEX2dFSklfSjY3bXJZNTFQOGUzNzA2MnFmcl9RMkhqSG5nRm1pclh0VUFfdlJ1QVE?oc=5",
+       "source": "GMA Network"
+      }
+     ]
+    },
+    {
+     "title": "Eight Agape gospel band members killed in Tanzania road crash",
+     "summary": null,
+     "ai": false,
+     "article_count": 11,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "Eight Agape gospel band members killed in Tanzania road crash",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHNfVXFJV2x1aWJrVDdKUTlLR2hYV3otSF9teE5GQXBOV2N3elAyQTVCdGE0dV9YOXA0OTg5RHVQSUNCVHNuV1R6X2c1NU02NE8xZnU4WjRFNjJHdndrM1Y0QXVJUF9fUEVqYy1pcTItSGJfaklJdm00c2pYbUw3ZlJ4VlhqZ28zSjA5bA?oc=5",
+       "source": "KBC Digital"
+      },
+      {
+       "title": "Eight members of Tanzania’s Agape Gospel Band die in road accident",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbi1FR1NUM3ZTWlhZYTB1MzdkbFNhN2pwcHJXYzllTmtiV3VWbkUxZFZ0OC05Y05lRkhJbEtwSUx2LVU3bnlMUUVzdmVwdEplNUNCUWEwSWp5YV8wZ1MtUlNscmctV01LUXhTanh0SjU1ZXI0VkxDdHhhN1Job2FZbzd5Z1d6WEo1TEc4R3BBMGIxZW9RZFRnbEl3bGhBZkFPT2ZtMmRmZHo?oc=5",
+       "source": "Citizen Digital"
+      },
+      {
+       "title": "Victor Kakoma, JP, Ben Solo Among 8 Agape Gospel Band Members Who Perished in Tanzania Road Accident",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlVuM3puTmhFbHJOMWVLbWNsN1Q0TUh3UXhxYWxyQzBPUzg1NFBXVEJ0ektFcUgxbl9hcWFwU19JaHlMOExuYlpwbzd5Q09iZTBMei1rcGFON1FnamstTUJxeUNJZGVwaFJwU3lQeXRJTUJGOHNDZmVuUi01Y01yZ1BLMGtWNDJnWEF0aWQwcHdQTmd3cnhLajRyWkVxLWs?oc=5",
+       "source": "Pulse Kenya"
+      },
+      {
+       "title": "What happened to Agape Gospel Band? Eight members died in a head-on crash in Tanzania",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLU5MYnJ5OG1HSUoyZ3VRTzVvRUt0aUNvOF9CMVlUMTFGU2dSSVVzOUY0amNZcHpURzROMTJ5VlhWSmJoWlRPSmZpX0xPTGQwNzRlb1VEdzRMeTNYMUNCSGFGdEtvU2EzMWRIdUQ0ZW4ySWhiRy1sTkd2TDI2ZnhXTk1hVndzOHl3SG16Z044S1BTWlBhZXdodFRvQVBCMUdfZkRfTVRyQ1c?oc=5",
+       "source": "Nacionale"
+      },
+      {
+       "title": "Agape Gospel Band members among eight killed in Tanzania road crash| The New Times",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGNNZjVwdGJtd3E2cC1SS2NLUWtSbEU0UkRLTktUV3I1aG1pLVBqYjU4QVZTZmlsYV9ISHBIZUp3WEVvbHl4eHp2dDhyOFJXR0d2SDRoU2g1dXltQUZEVGtoOU1mYVFoTC1kd1dTNFB2SjIwY19veEgyOTlwb2s5RFQwSEdrMS1ZVno4T2NFaFlnYW0yRXIwY3FEN1NyZDN0eXJranpsMGFzd2YtS08ycmt0YzAtcEZUZml2bUthSzdvczh0NE5J0gHMAUFVX3lxTFBjMm4zV1I3Q2RVSmRvc1ltel9lMHNucWRPallhNS1WUzdWdWswWjl1dmNLT2drZlRLVm9vdDNvM2ZVMDNtUjhNa1dPejBpdTV5Wnl2U2JtdlNrcWRUSDNiS05IcVdRNU1ERE1nSjJLT0ozRjlQcWx6b05STnI2WDd0Z3BENTA3SDZzSnpsZE5lbGgyTjhQSEF2ZU9oVzhUMF9UQkgyMkpJYUllWVBYMXlQdzJoVVhyZDNIeDhadkYwRnNQdlRXZkpyYWJXYw?oc=5",
+       "source": "The New Times"
+      }
+     ]
+    },
+    {
+     "title": "[사진]크리스 헴스워스-크리스 에반스-케빈 파이기 프로듀서, '어벤져스: 둠스데이'로 내한",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "[사진]크리스 헴스워스-크리스 에반스-케빈 파이기 프로듀서, '어벤져스: 둠스데이'로 내한",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01WmpRMEduZlZ3VmNHSlk4UHJCcXRIdlVTVnRTbEJNcS1xT25yLTJIUmxxQXJ0d2FrVDZsY2hwaDRKLUZyYzBUTHRmZ0RNQzBKZjg4?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "[사진]크리스 헴스워스-크리스 에반스-케빈 파이기 프로듀서, '어벤져스: 둠스데이'로 내한",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSm5mVVV1YWZCYXI4X2otOGQ4S3JBd1F3aUppaHhyeWdlckJZVGVOSTVLNDhZMmRrZXB3YTFFMThqdVBBRUpGZ3RuVmVPQjhCR2tQVkpiSlAxU0x2UW5Dc1pOQkVmaHR6RFRJNmg4eDZvb0ROc1pKNkVPM1Zld1Z4S1RVelRCdk9seWNCUVNNck5fckczT2xN?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "[Ets 포토] '어벤져스' 크리스 햄스워스, 멋지게 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qM0xzRWg1S2hxQWxJc2U1S1FoRUQ3b1MzelBuWDZOM3lvbXotd05faEVXQ3o5X1NlT3dBVElJWTRqU1NocFhBV3pFeTVTUjdJMlNR?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "'어벤져스: 둠스데이' 케빈 파이기 프로듀서 \"로다주, 최고의 빌런이자 히어로\"",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalVtVzRBZXA1aDVVM0JfTUNVU0RuNnhibXhfcHZ3eUtKTFNieXhMMDV3LVRYazJfNXA4UVplYmI3TGFzRVBIbzY4UHRYeG42dmhsN0tNUXd0TU9PYnhUNXJVWDZEOFJhWmlLZV9STm1GcUQ2ejUxNTNtNEVpaDBpb0tHb04?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "[현장] '어벤져스: 둠스데이' 크리스 에반스, 7년 만에 컴백 이유 \"이건 말이 돼\"",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tU01EX1pkZkFRNFZQUkYyWHE5VGZQc3JPcXJjMGFCMFZEcllQUFJlMkpXc25XeWlxamN4cGozUmRtdlV6LUhsb0pQMWQyS0RBdVFPMUhIQVI1b2ZKV3BxRVVDY2NuR0JmRmo4?oc=5",
+       "source": "맥스무비"
+      }
+     ]
+    },
+    {
+     "title": "10cc drummer and singer Kevin Godley dies aged 81",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "10cc drummer and singer Kevin Godley dies aged 81",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Hb2hUclhqNUlOVXZWZ0x5dzhqS2FfUS1rV2FWUkx5Q1VMX0d0RUkxeVdfS1h1T1Z0NXIwckVPZ3JfMFk0SWtGSDdMa1puRlZSdzhZS3hRZjRQbHI0ck9mYXRwQXJ4dnRZbjJHVnhHa2Y3VlZOWF81VkNsc1NJZw?oc=5",
+       "source": "Yahoo News UK"
+      },
+      {
+       "title": "Kevin Godley Cause of Death: 10cc Musician Dies at 81",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVpMMmRCQ1F6M2ZGTThFWFB1UG5uNWZYOHlpVE5xOEt1YUpKQk9GemVNZUJldzhjd3Q5R0drOHJZRHJTQlM1YXNLQllnelQ1Mi1hZ3RrVnpSVjRNX09QaVpISFJELXA3czVaYVpGNFE2WE1qclZQR2xpMW5JZi1XMHhiRkR0alMtVGdCNTNqV3piNTkzMzd6OXJzaVRIWDdubGUxRnh1US14WWI2Um11UW1kZDNRSFJT?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Kevin Godley, 10cc Rocker & Visionary Music-Video Director, Dies at 87",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDNSVldIWVUyRUdCZmw2eWYtLWVFM25qWXF3OTgybFMxS0E3VlkzSWZ6TzBpbU1uajU0Y0JpcUFOMXpuRGtBQnZfNm1nWjBjdEdFXzZQTmEza3VnUm9QUHZPMGhxOV9IU0Z0WUwzQ2FneUFSOGJEX3puNHJ1YzF6UElJckJSN0FqRVNaRXA3a0VQOUN0NDdDSHJUdHpRRUVFcXc?oc=5",
+       "source": "Extra"
+      },
+      {
+       "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+       "url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Kevin Godley, 10cc Drummer and Founding Member, Dead at 81",
+       "url": "https://www.rollingstone.com/music/music-news/kevin-godley-10cc-obituary-1235670736/",
+       "source": "Rolling Stone"
+      }
+     ]
+    },
+    {
+     "title": "진주 관광캐릭터 하모·하모프렌즈 아요, 첫 팬미팅&콘서트 성료",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "진주 관광캐릭터 하모·하모프렌즈 아요, 첫 팬미팅&콘서트 성료",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZTM3aEoyX0kxc3lIVjJYbU9ZLTBXNjdzemRDRl9kTU1aUVpXYlhzSUN2MURCTVZ5eGlneTA4aDdHZVJlZHl3VklWYjQ2OWlIY0JCa3lqQWdJc25tTFlaYm1XeUs2TVpqNjEtcmo4X1ZLUQ?oc=5",
+       "source": "경남뉴스투데이"
+      },
+      {
+       "title": "진주 관광캐릭터 하모·하모프렌즈 아요, 첫 팬미팅&콘서트 성료",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QVWZYdzNpYUFCN0gtNzBFanpfS2lFSU5ZemhxYmplYUNXdEw2UzJFUFhJeDNROF9TQzlzM3NQNjlReHBMWUZRNVhSeFNLdkVxWjFKR1I5QVBLY3E2V09UVlJoTXVqa3lpX1VaY3BOMDU?oc=5",
+       "source": "포인트경남"
+      },
+      {
+       "title": "진주 관광캐릭터 하모·하모프렌즈 아요, 첫 팬미팅&콘서트 성황리 개최",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RM2g2Y2QxZkVTdXZMbl80c2I3aU03QjdhUy1zaVRCUG1qUVpiSUZXU01DMFA1SVZzT0pXd205RDkzUHVtOXZ2aWVjT1BaV0k0N0tQenlHRmhEbmExRF9YdlZKbXFXTlBEb1lpU2FNTHEwUQ?oc=5",
+       "source": "웹이코노미"
+      },
+      {
+       "title": "진주 관광캐릭터 하모·하모프렌즈 아요, 첫 팬미팅&콘서트 성료",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETTJGaUhvTDBiLWljTFc2Sl9QTzZuQ1J1azNZYmhXYjIwaEQ4dXY2Q05JakVtMVlfaWpyNG5jZk9fRnVKUDFQYmowc09wcDZZZXJPVGlJX0VrQ3NqRnBTd0ktM25VcWpi0gFoQVVfeXFMUERNMkZpSG9MMGItaWNMVzZKX1BPNm5DUnVrM1liaFdiMjBoRDh1djZDTklqRW0xWV9panI0bmNmT19GdUpQMVBiajBzT3BwNlllck9UaUlfRWtDc2pGcFN3SS0zblVxamI?oc=5",
+       "source": "경남뉴스통신"
+      },
+      {
+       "title": "진주문화관광재단, 하모프렌즈 첫 팬미팅 콘서트 성황리 개최",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wa0dFZnRRbHVfYmM5dm04MEV6aXBuam9tMzdrOEx1WXhWLWp0ZmhoQVdWbDBvR1V1R1JLNU9JT05EZzZyUmFwMFdHSlNmM2Fs?oc=5",
+       "source": "뉴스미터"
+      }
+     ]
+    },
+    {
+     "title": "윤도현, 데뷔 31년 만에 첫 팬미팅…‘인간 윤도현’ 열어 보였다",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "윤도현, 데뷔 31년 만에 첫 팬미팅…‘인간 윤도현’ 열어 보였다",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kbnBINDZPMlBmZ3JfaHRKTFVxMzFoZzdtTF8xWElCNjdpR19ZbTJvNm8yT09qd3ZoOGlpOTJ2bEZseXktdnJEUXdzekRYUl9GcDVUMXFUcjJnek9kME9kVjM2ONIBY0FVX3lxTE5kbnBINDZPMlBmZ3JfaHRKTFVxMzFoZzdtTF8xWElCNjdpR19ZbTJvNm8yT09qd3ZoOGlpOTJ2bEZseXktdnJEUXdzekRYUl9GcDVUMXFUcjJnek9kME9kVjM2OA?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "데뷔 31년 만의 특별 만남…YB 윤도현, 팬미팅 'Lobby 55' 성료",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaWWlMdk8xd3J1Y20xenh5NFp6dHZlREdoc0J2c1FRaUtMb2FIZm1uV1RsZjlDLXNlcWQxR1NSN2FvZ1RLaER5cXc0Vzd2Zw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "윤도현, 데뷔 31년 만에 첫 팬미팅…“앞으로도 음악과 소통”",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTakFRdHBzRzByVl9FSk9XU3lOelVCajFhYTUyMUJoNG5sbWVtZTB4T2U0NFdkd2dIR205STBrc3lGd0l0T0NPa2JfOG41X3E5aTh3WE5pTDFvYS1ZdTFJX0dn?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "데뷔 31년 만의 첫 팬미팅…윤도현, 마포아트센터서 ‘Lobby 55’ 마무리",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FaE1BVElkeHdmb2JoeVJpYTMwYWJ4dUdYU0IybmkxZHRZblNMMFJRSG5rbzVkYjVQT0FtMzc1NEM0OXJWVWpSXzB6QkRDa05QcjBmakxrVQ?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "윤도현, 데뷔 첫 팬미팅에 토크부터 특별 무대까지 ‘Lobby 55’ 성료",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uVWM1ZTZfQ0IyRlZHNzQxSWJJV2FOUjRQd3YtMVlxQ0RjNzRTLVI2c0dOdTRGZHhibmcxU1V5WlJHRjh6ZGhxT3VibjRDUFJZbTZkaDVqaE9yRURQeU5VUWotRm0yalZHcENz?oc=5",
+       "source": "뉴스인"
+      }
+     ]
+    },
+    {
+     "title": "[포토] 인사말 하는 케빈 파이기 프로듀서",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "[포토] 인사말 하는 케빈 파이기 프로듀서",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWlJna05XbWVYaDFjVDNqVmxvaHdsZnl0MUFCSXJ2NUlsT2NlU092QjRxckc0ZEpvQUxwbmplRVdLV3lqMUJYbmYxUHJVWDRWWEtBdUtld2dvT1E?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "[포토] 밝게 웃는 케빈 파이기 프로듀서",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MX0lTcTNJNTdlM1Fob3drcm5fZVNmZ0ZuWU5LRXhVVnk3amJjblZkNk55Q2JwM0JvVEV1X0RPR2I5bzFPZmYxYm8yeWkxVlRic3k0?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "[사진]케빈 파이기 프로듀서, '손인사 멋지게'",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rWE1NVEdRNzdPeGprRUpFQVFkR1hfcWw3a2tIRVF5SVVsZjN0SkRwTExnTFdMYm5BSGZpd1Bjbk1HZDN3d0dTYm0yMmdqLVhRNzRidA?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "[사진]케빈 파이기 프로듀서, '손인사 멋지게'",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzlrcFVXbmxIQl8wQlptaVdEXzVfZVM5TmVxYURqUnQxc1lOYjlLRHlWSzdpaEdXMVhvTGgwTktSb3VELUdaRGNrTVh3UkU0YVM0cjdTZFdkVFZsUklaNU1hTzhOemdHa2RYSzZkYldjNjdtRjZ1NlpnYWJRTzUyUXdTVlZYUExTSTVrYnk4cFVVZWtTQ2k4?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "[사진]케빈 파이기 프로듀서, '손인사 멋지게'",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajNqT3EzVnM1Sl9tUXJiRjZ1LXVTUUZzYlZ0UWNRdEdFTFdlLXdpcURwWjRXMFppaDd6YVlqZGZFa05hTldaMzQwUjZKaWdWa1NCUWFzU3NUTUR0QnoyYlpCWDVzMm9mdVk3bnhrV1hJNFNoaER6SjdsdlFRM0JXR2JkLXlfdFB5VkFLbDlkNzBfX3Nvd2FNeWVMd9IBrwFBVV95cUxNOUNEUDVlbXFtOFhPVnR6V2lTZnNvNzMtQ0xOSjdCSXo2YUJMS21kOE1jdUcwTVYxbXBlY1NHNUxpemF2WTgzVDJ0WjMtbUR5RGhqa3U3Q2NqejRtOHZZbHBWa3lUenVlcEpzYTJCSU0zMnc4dlU4ZWlERVpBcnd3TnJhWXQxTzYyYU4yZ1IxQ3FTUWFmMWgycW5mRnhXREVPdEZTMndvVGEydHN4YWVj?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "‘퍼즐앤드래곤’, ‘아이돌 마스터 신데렐라 걸즈'와 두 번째 콜라보레이션 실시",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "‘퍼즐앤드래곤’, ‘아이돌 마스터 신데렐라 걸즈'와 두 번째 콜라보레이션 실시",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Tekw3alhDM1VWMDh5bEQtQjFSel94MjAxQmJYVEQwcU5TbTl1THNYZjVhVWxlOFpqTXRYOHF1UVgzUUhRZE43em9CcURocEpKY0Zzb3c2Qjd1SC13WUxqbi1xMDNHbEdmUDNV0gFvQVVfeXFMUDlURlJ2cEt2OVh5cmhhWUdDYVg0MXlFanBmdmJ6Q3ZTSWZhU3VUanZGbEtGMjQyYkotYlgxOS1rWkFKYW5PVWE2VVZrandTYWlsSlBxendEaTIwcEJ6UzJfRzVSd2ZFODRjOTJqdnln?oc=5",
+       "source": "게임어바웃"
+      },
+      {
+       "title": "\"프로듀서님 여기에요\" 그라비티 네오싸이언 '퍼즐앤드래곤', 日 인기 IP 신데렐라 걸즈 2차 콜라보 진행",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9icEkxSkZwRXhoRDdJY2hJNV9NMkI3SWlxYmxhaFdqSjE4dVhacWtzLS1OZHhGcjQ2Q0QxWTJITkpXbkJxVGFyZDFTTVRsZnlFQldSaldYR3AxTmlMeVc5Nw?oc=5",
+       "source": "게임포커스"
+      },
+      {
+       "title": "‘퍼즐앤드래곤’, 아이돌 마스터 신데렐라 걸즈 협업 캐릭터 7종 추가",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZGQ4TnJ4WTRycXU0cUphLVhZOE5WaUlLY3ZpN1l6SnhmZlYxaUNlVUpqRGVsS3lMMHJhLWFCNHdMRW9fdFB3SzQ4bnhwbWR0NzBid0kzbE9xUDB4WWUwbklKTThBNGcwUFBjVw?oc=5",
+       "source": "경향게임스"
+      },
+      {
+       "title": "'퍼즐앤드래곤', '아이돌 마스터 신데렐라 걸즈'와 두 번째 콜라보 시작",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xb3RaQzNIQk5rVnhLQ2NxYnBubHRhVzhpM2pmakg4eGYycXZQaUtfUG1URC1kZ0xVNnBWSWNId3RCNVNKQVRfb1lRNDkyWEs4NDBaRDdYelpyb0JjX1NQcXBzS2R6cFZPQ3V4akN1RdIBc0FVX3lxTE1wNVFiOFJINGVlaXV3Rm5ZT1IwOUd6WkF6cXV4cTJTUGFQVTc2RWhIaU5RQng2R3dNQ1psM2tMR2luRFp3bHJwZ0w0Zmlwbk1Rc3BwZ29vaWV5c01fX3hObzZ0MC1GMkdRTkNpcGVCV2pscHM?oc=5",
+       "source": "넥스트데일리"
+      },
+      {
+       "title": "퍼즐앤드래곤, ‘아이돌 마스터 신데렐라 걸즈’ 2차 협업…아이돌 7종 추가",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZMHVzUWJScnNwX3doTDNHeFFpTGdDQVVLd1Izd2R6OXRDUVJnLWd5MDFDNWhoUzhUVEE3a2tFV2JTU3A5Y3JKNl9UUHlESDdkTkpSVVNnalpWcEVLUWVkNkxHLVBrZGxCd0dPWA?oc=5",
+       "source": "뉴스탭"
+      }
+     ]
+    },
+    {
+     "title": "'봇치 더 록!' 결속밴드, 내년 5월 두 번째 내한 공연…10일 티켓 오픈",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "'봇치 더 록!' 결속밴드, 내년 5월 두 번째 내한 공연…10일 티켓 오픈",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZDlRUFNCdUh6Tm9RNnRiX2Q4a0RaN2lpbHJVR1lsSXBWV2VWblpyd2haSXVVZTVETlBQSU00aGRSMUVrYUprTG1PY2tpdm1JMjc3bENiWlk0a0ZvdmtqcmZIM1NUdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "결속밴드, 내년 5월 두 번째 내한 콘서트 확정",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMNmI5UE1iZHYzcXdNeV9vcW5rVnhvZUp2ZDBFMVZrLWlmR1NHOHZUUmQ2NjVHQno5WjVJWHQtRkc5cHRTTFRWNHhqZkNHald5bGVyYXVCSld3Q0JmYW02VmdDclRrcXBiSFZTc3QxczJTQ09x?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "‘日 봇치 더 록’ 결속밴드, 내년 5월 두 번째 내한 확정…10일 티켓 오픈",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CMFg4dGE1REdzcFh6enhCeWw2Z3dwUnFqTWM4b0NKemdMdHVMdDhuY2dpSVZBWm85TVBNeVVqMDBuYWRMNHJyNWdPNlNfaVlYT2FLd2lNbXJFMTFSd3NJNnFfUGRUZ3dVOGFuTXdXMA?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "‘봇치 더 록!’ 결속밴드, 내년 5월 두 번째 내한 확정..고양 킨텍스 입성",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5tbXJIZHdYWVJuRThmbkJNNXNHbThJbnBBRnVxNFZsblZpbGRwM0tSaEIwY2RlMk5sR1NoQzRhRkRBZw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "‘봇치 더 록!’ 팬들 광클 준비…결속밴드, 내년 5월 내한",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeDk1aU5TRFk5b3RjaFYwZTZfZ2k4T3dicVZQSGNDM2s5MWtXaVluOGhVNXp5c3VYRXV2UE9KMjJaTm9hbmtDaHpfQ2RuUjRrLWNjWV9qSEZyUTljSVBiYlNLXy1hck9oYXfSAW5BVV95cUxOYXRhOEw2YW82MjV0QkNFUjZmVzJDS0ZPb2FnMmlGMjlPemdmTFVScnZ1Z0JPYlEweENDaHlUVGpGVXZrUmNvTmNZU3VGSGdNMGJHWV9PQUxpT3pfZ0hmRVItNlluMVBGRVRYT3hoZw?oc=5",
+       "source": "앳스타일"
+      }
+     ]
+    },
+    {
+     "title": "무신사, 보이그룹 롱샷과 겨울 화보 제작…패션 브랜드 13곳 참여",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "무신사, 보이그룹 롱샷과 겨울 화보 제작…패션 브랜드 13곳 참여",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9meTNFSWhCMDBRcTA0TjdSQkptMkVIVFAxOUlGMy1FMHlmVUZYcVoxRU5nT1lIc3ZaRW9TV3ZtOXptYS1oS01heVdteUJGZ3JKRUJVYm1NYjF6VGdkd0Q5R3FBSVhGaHNoVWZhQk5SbV9rOEdUc2w2d2ZR?oc=5",
+       "source": "로이슈"
+      },
+      {
+       "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSEJNRE1aOXc5a2c0dG1TQ2gwbkRBaGZ5bE9BVG0zazlsQjRoa2wzNWExS2RaZTA1dEdIeERZQlYzanNRUW5zNl9XcHAwOUM0dHhFU25vbnFyeXFPck1qYS1ZMGhlbm5uQ09BUE9ZSkRHdXZZbk0taUw1dklPZnA2c01TUUNvUUUtR0dQMnRZZjNkUXE5WWJCU05pRkgxMmpvMU82WURKVGtwMzVKenRMVGt1NnFQWnYyQjFHQkhVNm5RZzVJUTF1Yms0UFdmQnZvLUc2d2k4bFc3dWMtakJLaC1pSWpVSjBYeVYyNENzLWZlZDI0dUYxSVFfSUdtSGtwS1l6bTlKcUtCZVl4dDBiZ0JOcnh2ZzhU?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "무신사, 보이그룹 롱샷 손잡고 ‘한국의 겨울’ 알린다",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83bWZqVEdnX2ZhYzZxQ0djT0pzYVg3R1E0V2NFdjZjLWdDZzhwbFVTaXlrdmRUT3ZmZDJ4YkV4a0NIUUJyUU9lRko5WXhMclNSQWt3VFhR?oc=5",
+       "source": "Fashion Insight"
+      },
+      {
+       "title": "무신사, 보이그룹 '롱샷'과 '한국의 겨울' 화보 공개",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Z3JOZWJFb3ZydWxwd2tVN2ZsTXNTMlBZUkJSUmRFUjByb0lJODl2alpHbWE0cmRXcm9TbTc5M3I0WVlHWDF2Qk55elI1RzVjeEpvdVd3UklIVklBQy1zUXhmQzZoeC00eFMyVTR5Rmk5dzQwTmc?oc=5",
+       "source": "어패럴뉴스"
+      },
+      {
+       "title": "무신사 보이그룹 '롱샷'과 화보 공개, 국내외 채널에서 겨울 상품 소개",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5acVZwcFBZd0E1RGRUU2xiNUtPb1hWenlJY1JXWHozYVFwWlQ0RG9pQ0tlVXVLbWI1dVhiSzJsRGFteTM0T1NTUGFfRUdnNGxBQ2ozZmtvMzJ3VDY1S2FFRXFFUFk1OEx5ZDF0MjkwMElyQzg?oc=5",
+       "source": "비즈니스포스트"
+      }
+     ]
+    },
+    {
+     "title": "가수 그렉, 구세군 자선냄비 '나눔리더 1호'...후원 이어 신촌서 캐럴 공연",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "가수 그렉, 구세군 자선냄비 '나눔리더 1호'...후원 이어 신촌서 캐럴 공연",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jcGptVTNOVFNJN2FFNV9OeFdDTDkwVkdHWExTMkkwVjM1N1dOSkhNdlltQVFRZV9XQTFjTVpmVDhzRjZVbjNrcXJNMm16Y1N4Rm8yZkd1Y2dqRlJnM2pDT2ktc3JYQQ?oc=5",
+       "source": "이로운넷"
+      },
+      {
+       "title": "구세군, 스미스 소속 가수 그렉 자선냄비 ‘나눔리더 1호’ 위촉",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fcUVtWk0wMUFsLXhKTHdNU190Z1dxZHZLX295ajdKNVB1MG5YR2oyX3lXeGtkVHFsbjEtZUpRVzV1QkZYM3ZUMVl6MWpHTzMyeHpmMUVTbFNwVG8tQUpuTFN5SXNjdHlmRG9N?oc=5",
+       "source": "복지타임즈"
+      },
+      {
+       "title": "구세군 자선냄비, 100인의 나눔리더 모은다…첫 주자는 '가수 그렉'",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BR1ZiMFFieWNlbE5yck5GcmQtaEdVV3VUWVBvNFJjczhSMEJ3Y0xlYURLWXRpNGlCS0FnbVI4SWhpRzQtY0hQT2hYVV9HSi1OenRrTkZhM0NjaDJiQTJuQTAxY25PSVFz?oc=5",
+       "source": "한국NGO신문"
+      },
+      {
+       "title": "구세군, 스미스 소속 가수 그렉 자선냄비 ‘나눔리더 1호’로 위촉",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HbHJvNF9OWnBFYlRWNE04TXNqa2xnZVpEN0djV2lRLWh6Q2pJSUUxNEpVZDRHeXZaSENCQU9PZDdEdjlNaWY5NDdmSUVpaHcyRXdsc1Z0Y9IBXEFVX3lxTFBkakttNXU1Tnc1UFZnbXJmMDJzLVpmOWs4U3NBbWhtLXkzNUpNOWptZ0tyZ2ZQZ1NGeUhSUlp5ZDJOWTJ0MVZRZFRvSUF1cE14SHcyQWNETkduZW1l?oc=5",
+       "source": "기독일보"
+      },
+      {
+       "title": "가수 그렉, 구세군 자선냄비 '나눔리더 1호' 위촉",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RGxCRkJocjZDZFVZWHFIb1NZX0MzUlBUTjR3VmdlbW1ydWx0WU5mTGdGNkMwZ2dIcEQ1MWxhblNNdkNyUWRkSzVqNDZLT2hlNjM0c1NFeUVNTTNhZzRoUQ?oc=5",
+       "source": "뉴시스"
+      }
+     ]
+    },
+    {
+     "title": "소이밴드, 음악으로 전한 온기…‘행복나눔 콘서트’ 열어",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "소이밴드, 음악으로 전한 온기…‘행복나눔 콘서트’ 열어",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80MjVCRUh6bE43Z0wtQmNLRXRhUmNBVElkTTR2Q3FJMjRpMTBuN2lINFRoRGpxaEV1akVjUnM0NzRuUllqbmg5SUJuYkRJaEZ6TnA4amtDTTlONzlPTDFVMVh3Ty1za0c4QlFMazRaNA?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "음성군 소이면 소이밴드, 음악으로 전한 온기 '행복나눔 콘서트' 열어",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyckR2U2FTLXZYR3ZlSVBJU3h3cXZDT2pRVGJuOXNfWVRWNzRCU2lVZUxVQmg1djF2WVJROEdmaElmajBYbXp3MWJCTDNUVHZIZDlVdE5oMnNBNElabUZiR2tuRm1vcloyUGhYV2ZrMNIBc0FVX3lxTE9wSkQ3MkEzRno2OGpETVJfRThYRHdvcmc2VXBra3RwNFpER3AwS3U2S0FVekZuNDA2SE1sUjhONFExcnZoVWdkMzZLNGxqOEVBZ05rVEZfcW1jd1hvR1R3c1E3OXpwTk9JV25hdXRRYVQ3UTQ?oc=5",
+       "source": "대전일보"
+      },
+      {
+       "title": "음성 소이밴드, 행복나눔 콘서트 열어",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56T2JFV2l1ZFpWVENEek1tYkhlMWpFZEppay16R05rYTdnQ3hLUGdBTC1ITzkwalRjUS1KX2lTZ0JBX1h6WkRuX3lXUHJqMDhPeVRibU9Ba2pxQ3YxQUVXUmcyZFR4VVdwWWpkYnBrSjE?oc=5",
+       "source": "충청일보"
+      },
+      {
+       "title": "소이면 소이밴드, ‘행복나눔 콘서트’ 열어",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wcDlHQThBNjlraFZRMU13Q2FCenktc0lNN2lZYzJxLXo3dm12RnUtd0JTaE9VcnZLT0MxOVhDWl81UXVESnNTdWdlelc2UzZrM2ZLdGhweUxVXzNhUkZHXzF1dnZubHZaTUYwd3UtdjdGQdIBckFVX3lxTE9wcDlHQThBNjlraFZRMU13Q2FCenktc0lNN2lZYzJxLXo3dm12RnUtd0JTaE9VcnZLT0MxOVhDWl81UXVESnNTdWdlelc2UzZrM2ZLdGhweUxVXzNhUkZHXzF1dnZubHZaTUYwd3UtdjdGQQ?oc=5",
+       "source": "충청리뷰"
+      },
+      {
+       "title": "소이밴드, 음악에 나눔 더한 ‘행복나눔 콘서트’",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZ045WEl3cFNnSjVBRVhJWF9QdGRIM1VjUTdxZHN1R0lCcHVwaDZNVHVyUUJEY3BMMkc1RVRuR3NPWWZOOG00OEdFRVBpX0hteV9CR0tpX3B6UVduTkw4bzY3WVFfTTJP?oc=5",
+       "source": "충청타임즈"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
