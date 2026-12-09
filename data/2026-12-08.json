@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-09T04:55:22.691530+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 6,
+ "llm_errors": [
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 792,
+   "issues": [
+    {
+     "title": "뉴진스, 해린·혜인 2인 체제 컴백 및 멤버별 개별 활동 발표",
+     "summary": "그룹 뉴진스가 완전체 대신 2인 체제로 활동을 재개한다. 소속사 어도어에 따르면 뉴진스는 내년 해린과 혜인의 2인 체제로 컴백해 새 앨범을 발표할 예정이다. 다른 멤버들의 개별 활동 계획도 함께 전해졌다. 민지는 연기 활동에 나서 배우로 도전하며, 하니는 솔로 활동을 펼칠 계획이다.",
+     "ai": true,
+     "article_count": 83,
+     "source_count": 67,
+     "links": [
+      {
+       "title": "뉴진스, 내년 활동 재개…어도어 \"해린·혜인 컴백, 민지 연기·하니 솔로\" [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nQXJ0aUhGODVjOXpaWWMxd3FDLTVrM2d3alowdUFXUi1QdFdScXJ1ZHhOX2lwSEJjQ3RsUkZtdFdFNVVSQWFDUDJSRGlWbGhNY1FjUzNyamY1UHZNNHRGWUk3Y21iUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "[공식] 뉴진스, 완전체 컴백은 없었다…해린·혜인 컴백→민지 연기·하니 솔로 (전문)",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Gc0RucjRpWU5RVlUzcENRT2tVVnBuVzI3LWdaSklaN3RuQTF2RFctTnFLTm1yU25pNkRqUXI4bkh3Q1dGbldqcTluZDAyT0VEMUs0eGtpd2hnMl9mb2Q4UUk2X0FoQQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "[공식] 뉴진스, 활동 재개 소식 전했다…해린·혜인 컴백, 민지 연기·하니 솔로 도전 (전문)",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yMVM4aEFPRFJCTzJHQ0QtZXh2RERmaW1DWEl2SjJ3dFN2cjJCaWJvNXpIS1MxWFRGd1dLTnk1VmFiLWd2QWNGR01FZGh6cGNMZktna1hMV3lJbXc?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rak1za3VNQ05NOVlZWXZjSDM0VTdBby1KQlZpby1Qc00zQ2FnVzh6Uzh4SDlwV1p5endhMFNKUmtlaFJQZ2pHMUZLRVBDaXlpQUgtNTdmUmFEQQ?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "[공식] 뉴진스, 결국 완전체 컴백 불발…해린·혜인 새 앨범→민지 연기·하니 솔로",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT0FiWDl0SFQ3M0FJWE9mT1BFUEtST2xnVmlXTS02NUwzRGhpdDdRYkdUdWh6elJCcUJqdWQxM21UVGRBb0JFV18xWUhUcWVaSllUeFczUVhHc25kbnNrRE53VzN3eHloQlNfclRaRVBOeG1fQ2pfeElDYUc0blRFZ0RNWlY?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 빌스택스, 700만 원대 대마 구매·흡연 혐의 첫 재판서 인정",
+     "summary": "래퍼 빌스택스가 대마 관련 혐의로 열린 첫 재판에서 혐의를 모두 인정했다. 빌스택스는 700만 원 상당의 대마를 구매하고 흡입·흡연한 혐의를 받고 있다. 그는 법정에서 마약 관련 공소사실을 인정했다. 아울러 수사에 협조했다는 뜻을 밝혔다.",
+     "ai": true,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "700만원 주고 대마 구매·흡입 래퍼 '빌스택스'…법정서 혐의 인정",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LMG9hd0xPcnQtUVRackVvSHAxb0NlVWdoaFN5TE55RHhHckdHcHNLMzl2bjJjdHFqUkRlYWtnMTFDRzd2clZiejhma29YN010a3JxbXB3?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "래퍼 빌스택스, 첫 재판서 대마 혐의 모두 인정…\"수사 협조\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VY2lTYUljVlB0YU5ERGd1NXF0eTRucnpLNUNrck5mejlydFotTWJFVHBtV1BCRC1SbzMxN3NNOHRkVVpmbWhHSVd2NC03MHNtal8zT01obThYYVJIQ2RUaNIBeEFVX3lxTFBZWXRBX0NKUkRfbFJVMmdHbWp5NnlBZXVJbDl6WUVrSDZyNG5aZDFaSW5IbXlHZzFTVjNRT1FmQkNscFJ3SGZxUGpzV3gtRWVvNGlVRE9rajZ1dG5UY0Jyc0otMzE1eGQyQWI3Z1labDdaWDlxTlh5Zw?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "'대마 구입·흡연' 래퍼 빌스택스, 첫 재판서 혐의 모두 인정",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCQnA0NEZxZlh3YXQxTmVyYWFUYlRpNmVJUFkyTXR4eVQ2bTV4OHF4WVFyYmNqbGFvTU92dW54cFZjWU5pZ3ZsRUtFdWlmUzcwRTgxT01fQ09PQ2fSAWBBVV95cUxOb3FidmlOS1Bta3VKSlI3OEc3N1BxY2d3aUZLWHJYcnpjbnJ2ajItRDU1N1lsTnVMWmo1MEJJaVNEYVRNLVFqMTMteDRXclJzSVpuU0hYcTRPWFVwWlV4QXM?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "‘대마 흡연’ 래퍼 빌스택스, 첫 재판서 혐의 모두 인정",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zd09GdUtMQ1NRVnBzREFvQUxzVnJISG1GY0k2UlEwUVM3T3BWSHlEb3RfTTRUSXBWMjJ2SjllNGpwQ0NTTk5QOTdid0pfNXFhREZscmlRSzBiNlpkTnc2Z29fNUd1ZUU?oc=5",
+       "source": "강원도민일보"
+      },
+      {
+       "title": "'대마 구매·흡연' 래퍼 빌스택스, 첫 공판서 마약 혐의 모두 인정",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVbFlSSC1lbHFqcmFUOVl3VDNTNzVHc2FBTWxSa1Azc09TMlduZDBjbjBEbTd5NGxXVkRmLXRaVk9nRTlhYU9EQWtyVQ?oc=5",
+       "source": "아이뉴스24"
+      }
+     ]
+    },
+    {
+     "title": "'새틴 시츠' 부른 컨트리 가수 진 프루엣, 향년 91세로 별세",
+     "summary": "히트곡 '새틴 시츠(Satin Sheets)'로 알려진 컨트리 가수 진 프루엣(Jeanne Pruett)이 91세로 사망했다. 외신에 따르면 고인은 치매 합병증으로 세상을 떠났다. 진 프루엣은 차트 정상에 오른 'Satin Sheets'로 큰 사랑을 받은 선구적인 컨트리 음악가다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "‘Satin Sheets’ Singer Jeanne Pruett Dies of Dementia Complications at 91",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUdSaWhZYllWSU8xQ2F0X2w4cEVHMlJQZWh5UmxPZlVEX2dWWlhJY0Nyc2Q1Qm5zaTRTaUxpNFhLRnNsRV9jMk5hVFZpTjNtaDN0S0lVZ1pNQUZrd1JzTnUyZklnR0k0Vm9reWstRDhBV0x6T1psamRGUVlPbzQ2aHYzWXc5Q0ZEOGpwMlNmcEpMV3F1c3MxYnBJSG8?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Country singer Jeanne Pruett, known for her chart-topping hit 'Satin Sheets,' has died at 91.",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWowZzJMUjF4Y09yUHlZREFNMV9nVnJzOHQ4ZFBtUmtFckI3Y3BWZTVuUGp3TzVGU3U0QzQtNTJiUUozSFBHZWd6cmoxRDlRaDBhWGp1QWM1SU9XdUJZdWVlSmdPOWdoNmQzTFJldXE1eDBMaUdkV0RsSVdDV28zYWVkNzZ1TkpFMXlZeHV3QVlqZjB3ZVRmQjdXU1I2UTBZd1FvR2RDY2pENEE4QmxxX2RqcGlxeFg2eTBSUG1KZDNnT0ZzajFYbXNkeTB6OE1FMTJGNUhHWXpGQQ?oc=5",
+       "source": "Facebook"
+      },
+      {
+       "title": "Jeanne Pruett, Pioneering Country Singer Behind ‘Satin Sheets,’ Dead at 91",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnhPMHlQa21HSDkyNnlPai1xckNKZ29UQlEwcG9Ma2VVMnBKN1VyUXRiQXh0OXlCdzNIWFhTbnhhQVN3bFdURWdxTjh2a3AzYmE1ZjVXQXlmWVlTeXpTazYtclB6Unk1Z2pxdnk4MkFiSnctb180cHF1UnFSbmlGeURPbkNrODkzdzVpS2NxOGIxZEVQQTM5d2lDbEtNNzNo?oc=5",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Jeanne Pruett, Pioneering Country Singer Behind ‘Satin Sheets,’ Dead at 91",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYSFZYQzV6MzFyRzZGdXBJVG1IVk03WkgxM1BsZGd3OEdYeEFKUFV4amZUbzBiZG1zMXdlNG5GRkMxRGFERHZtVVEzSDJ0TnRPallUdGxJbnJOOVZHRFd0aQ?oc=5",
+       "source": "IMDb"
+      }
+     ]
+    },
+    {
+     "title": "머라이어 캐리·존 레전드·레이니 윌슨, 슈퍼볼 LXI 프리게임 쇼 출연",
+     "summary": "머라이어 캐리(Mariah Carey), 존 레전드(John Legend), 레이니 윌슨(Lainey Wilson)이 2027년 열리는 슈퍼볼 LXI(Super Bowl LXI) 프리게임 무대에 오른다. 이들은 로스앤젤레스 소파이 스타디움(SoFi Stadium)에서 제이지(Jay-Z)의 헤드라이닝 하프타임 쇼에 앞서 공연을 펼친다. 머라이어 캐리는 미국 국가를 부르며, 이는 2002년 이후 25년 만의 슈퍼볼 국가 공연 복귀다. 또한 존 레전드는 'Lift Every Voice and Sing'을, 레이니 윌슨은 'America the Beautiful'을 가창할 예정이다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
+       "url": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Mariah Carey to Sing National Anthem at Super Bowl LXI",
+       "url": "https://consequence.net/2026/12/mariah-carey-to-sing-national-anthem-at-super-bowl-lxi/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
+       "url": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+       "source": "Billboard"
+      }
+     ]
+    },
+    {
+     "title": "박진영 프로듀서, 취약계층 환아 위해 10억 원 기부",
+     "summary": "JYP엔터테인먼트 박진영 대표 프로듀서가 취약계층 환아 치료를 위해 총 10억 원을 기부했다. 이번 기부금은 5개 의료기관에 전달되어 아동 치료비로 쓰인다. 세부적으로 단국대병원에 취약계층 아동 치료비 지원금 2억 원이 기탁되었다. 아울러 삼성서울병원에도 소아청소년 치료비 명목으로 2억 원이 전달되었다.",
+     "ai": true,
+     "article_count": 22,
+     "source_count": 21,
+     "links": [
+      {
+       "title": "JYP 대표 프로듀서 박진영, 취약계층 환아 위해 10억 기부",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGxWWnFKX3lWMmVDWGNEQ2hXTk5PU3VTTGpTc0d0S0VDTnk1Vnc3bU1TUXJJMkF0anFSaTZNdjNXa0ZZd0gxdWtqaEh5UEpITGpqVmJMZHhnWEE5VEdtX3hHWWU4cjM4eV81R3VZbmE2QXFWeWt4T3ZrQlhWQnU5VTFwdlNLcWJzc285RVNfVdIBZkFVX3lxTFBuZ0hJd2oyY1Z3bmJ4cnRUVXBiRFltdHliOTR4Z2I1d1pRdjExaF9mMUZORzREZjV1QVhEMTRiN1RRY1A2RVduTjkxNkVVMVA5eEc3VEgtOVJFR0lYMHk1SjhJOW9EQQ?oc=5",
+       "source": "SBS 뉴스"
+      },
+      {
+       "title": "단국대병원, 박진영 프로듀서로부터 취약계층 환아 지원금 2억 원 기부받아",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92d0F2RDl4c0c4UzFSeWU2ZFdjQmJzX1pGT1dVSDZmcURVWFBDSF9FYy0xQzNxSTRkcnNIUThkb3BqLVB0eGJRQkZOYmZXQnRqNVpwbkY0RzlQY0RSS1BpSEtkdGRadDV5V2ZBeU0tUdIBc0FVX3lxTE5TUTdMeEE1QzFjUEV0cWtIWENxc1Z2MHFuU3A0bFZldm5hcjZxNlc5bHpCMnFUNklDMHUwbzhYWldNc1pHZWJUb1owSmtEcTg4T3UxWkdpcUFtZUc3SEZPQmtPdkVGVnBXZzU0UEM4RE1IYTQ?oc=5",
+       "source": "데일리한국"
+      },
+      {
+       "title": "JYP 박진영 프로듀서, 단국대병원 기부금 2억원 기탁",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sN3VLTE5rbUtHa2pabHE2QXVqenRUc3Ywb1AyLWdYM1Vfa0RkSE9fNEM3MmpmY18xVTZLQ0MzOHMyczhaMWQ0RzVpUzdpei1JWjhwYTZPa01lS0tSM1Y0UlllazBHaWZkNFdNVHdfblA?oc=5",
+       "source": "충청일보"
+      },
+      {
+       "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lVTc0czdGYXJPek50WnA3T0E4cmN0Z0lkMVRmUUp5OHVCZGJDRXlQVFQ2MGotUjJwQlJZM3R4djVKVlhrSUpINU1mQl9vQ2JTS3BSZWJFTUN5TGx3OUdXONIBYEFVX3lxTE1lVTc0czdGYXJPek50WnA3T0E4cmN0Z0lkMVRmUUp5OHVCZGJDRXlQVFQ2MGotUjJwQlJZM3R4djVKVlhrSUpINU1mQl9vQ2JTS3BSZWJFTUN5TGx3OUdXOA?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
+       "url": "https://www.yna.co.kr/view/AKR20261208039100063",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "엔믹스 등 2026 아시아 아티스트 어워즈 대상 수상",
+     "summary": "걸그룹 엔믹스(NMIXX)가 2026 아시아 아티스트 어워즈(Asia Artist Awards 2026)에서 대상 2관왕을 차지했다. 이번 시상식은 대만에서 개최되었다. 엔믹스 외에도 보이그룹 코르티스(Cortis)와 에이티즈(ATEEZ), 배우 변우석이 함께 대상을 받았다. 이로써 K-팝 그룹들과 배우가 현지 시상식에서 주요 상을 수상하는 성과를 거두었다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "NMIXX Wins Two Grand Prizes at Asia Artist Awards 2026",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdVlNTHVFY091Z0dIcjFsd3hGck9lRlFDdzFPSnhObFpHQWtCQU5sV0VtODduN2ZvSUNPTW56dHprQWxzSU5TQWI4TGF1dHdILWh5UndZOHMwbHhFMmx1dXEyZXBIUVNmSHVMQnJic093eFBWVDlQRWpsZ0NmT21jVWs4VEZ6cHhTeGI0ZFRB?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "NMIXX — K-Pop Girl Group Clinches 2 Grand Prizes in 2026",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XT3lFY2NOUU1DNV9oX2VRU015VjBnZWtoSVgxUlFyc3VNUGJqTWVrcWp1czlJV0VobE9YMkdLTVN3d05fWjBFUGVEUUhUNzRiMndxMGZOSHFlUWFEYUFZ?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "Cortis, ATEEZ, Byeon Woo-seok take home grand prizes at 2026 Asia Artist Awards",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pvNzBlNjJDRVYwS2lYSWtaUVJXdW02UGZqVmRqZ1dGaHRCdmRMeGNfTFdydDU1V3NxSkc1Yy1OT0dwZkRLUVdOOEhNNkhpeDE0cFUzN0F3TFBpUHNWT29FQ2lKNFFteWtQc1lpTVJ3ank4aUdkRVoxM3cxWnRKYnM2NG9rMHE5aXpsU0FGZ3hEMmdnUEtBaGdVWVBuYkdM?oc=5",
+       "source": "ABS-CBN"
+      },
+      {
+       "title": "Fast-rising boy group Cortis, Billboard chart-toppers ATEEZ, and actor Byeon Woo-seok took home grand prizes at the 2026 Asia Artist Awards held in Taiwan. Link to full story in the comments.",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdV9SeEJHeW92RWdaTi04V0ZDNHBITkRLNmhlS3E5QVcteEFVT1dvRFZhb0pvZUR0bnhqMlBWVmFUdDZpWEZpR3BxMmRKOGtZV1NQRkszaWVGbFJobDliNHNDcmJZSFNQa05MWGtBUG1yWVJlRF91M0NxS1Z6d1R0MlhITzc3dWFnZ3VOUHMwdlVpVVNZU1ZVNm1uejBCVzNSc0NHbHVvQVFTMm1FMDVVdTQ1ODd0YTRNQmNTbDhtRzRndFRzZXNJM283MkhzazVZTEE4WG4wOA?oc=5",
+       "source": "Facebook"
+      }
+     ]
+    },
+    {
+     "title": "베이비몬스터 첫 정규 앨범, 스포티파이 10억 스트리밍 돌파",
+     "summary": "걸그룹 베이비몬스터(BABYMONSTER)의 첫 정규 앨범이 글로벌 음원 플랫폼 스포티파이(Spotify)에서 스트리밍 10억 회를 돌파했다. 이번 기록은 베이비몬스터가 발매한 첫 번째 정규 앨범(1st Full Album)을 통해 달성되었다. 공식 발표에 따르면 해당 음반은 스포티파이 누적 재생 수 10억 건을 넘어섰다. 이로써 첫 정규 앨범으로 10억 스트리밍이라는 글로벌 음원 성과를 기록하게 되었다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "BABYMONSTER’s first album surpasses 1 billion Spotify streams",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdWhSWDR1eEwxYV9mdG9UUmVYZldUVEhxVWk0QnZuRVN5a3BBSkJNUl9BZl9vb2tCWmd0LU9lbEZhNG1uWkRsd1U2UWhxVU1vbGNJVWZKbS1CM1RBN0w0Q0o4bmhjRXhGZHJEVmVyMnZzZHFkaWJGUldWWHZoRXlQcU4xS25YNGxl0gGcAUFVX3lxTE5fOWJLOW9ialVvZHA2V0RqNjJTdC1RQ3FwOUpPaFdtMFIyLUpUTmhXNEtVM0Z3LWRJX1VfYXIwUnBub3pndF85VU9LdFlxdGJFcnNiQTFvMTBVU2tnWEZWYllkLXZZTnBlb3ZTWWJHTDFNUDV4My1oU2lGSnMxb253NmhPOWpoZzA5eXdXeFFRYnBnZVZrbGhNUjRuYw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "BABYMONSTER Spotify — 1st Full Album Surpasses 1 Billion Streams",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11b1hVM0ZZUEpEYzhwamZSYUtCU2dqcnVldWktY1BTejZKeDdqaVpCcVhnWjJMZkJJOWdrMzZfT2N5X0V6bUVZeGctdUlaT1p4aWhaME9fT0YwUm8zRDB3T0w3eTBpUmxqMmV0dzAxcGZ6UQ?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "BabyMonster Hits 1 Billion Spotify Streams With First Full Album",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY1ZjZ1gwbzliQkhNaTRHTlpFYXhzNEszejBRMzdFcHNWczFiZUF3ZU5NVGdNNG9DYjV2dXFRVWNOdnlyYXJtLTdHQVN6RHhqaG5ndDAwbzZhRnNLTDJOUlFTVlVMRkphWm9RMnBfOEw0ZjNLN3I4RzVHdnlZR0h1SVJIRjhmd3NvSHZ3Y3ZR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "[Official] BABYMONSTER, 1 billion streams on Spotify",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVTEh6SG43ZURnSmZKYS1MWU5GcVRsSGdYZ3lqXy1jSzNJSFNiSHIzbDNnZkE4OFdtb2F5LTVqbUx3dmRZNWNLUHNIYWlSeDYtazNaeXk4WF9kb1BqNTZycWM2RFdrU2hSM2gwUHVWOFFPeW94YTRYWg?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "제로베이스원, 1월 18일 컴백 및 첫 북미 단독 공연 개최",
+     "summary": "보이그룹 제로베이스원이 1월 18일 컴백과 함께 월드투어를 진행한다. 2월부터 시작되는 투어를 통해 그룹 데뷔 후 첫 북미 단독 공연을 개최할 예정이다. 제로베이스원은 첫 북미 투어를 포함해 2027년에도 계속해서 활동을 이어갈 청사진을 밝혔다. 새해 컴백과 대규모 투어로 2027년까지 광폭 행보를 이어간다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "제로베이스원, 1월 컴백→월드투어...첫 북미 단독공연",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55bGRWbElWVjdiSHFPUTE5WDJ6YlRobFR1Yl9XdExkTTZzMlNweVpoRFY4elpFNEhDZlprQTlqSlYyV1o4c0QxdTlOaXVEUl9EWDV0VjduazVFaHRhcWhQTlQ0bDBVUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "제로베이스원, 새해도 열일…1월 18일 컴백→2월 월드투어",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VZjJieG1nNEpDMDBsMzZiVjRZRkkzVWNxSXRESGJycUd0SlRWZy1HWjJreHZIRGlLa3NoaFc3dHI4OGZMUm5UT1pHOVhYXzVqc2pjbw?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "제로베이스원, 1월 컴백→2월 투어 개최…2027년에도 계속될 여정",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IUWd5TTR1cnJTMzVhVVJiY3hqRjBiU1Nxc2JhWDF1d2F6aTBoMVg4c0xtcUVkY0J0NGgxRHI5b0IxRmVTMmc?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "제로베이스원, 1월 컴백→첫 북미 단독 공연…2027년 광폭 행보",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5ZldLc21MczNrRzdscHhPenoydkpEbWQxbmp1YTdoN3ozZlMyMmtzaXE3dkRITWpxOVNZa2NpeWNyX1FrTFFqTzNTOGdrMF90bUVCZjVwZG9sT0NzNHFfUkt3?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "제로베이스원, 내년 1월 컴백→월드투어..데뷔 첫 북미 단독 공연",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nUm5JME9acTlycXJKOEZpYXNXelVlMDZKRjNXei00Q1gzLURPaUVub1JDSHE0RXRMVUVmUlpEZVJaZU5PWGtzSw?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    },
+    {
+     "title": "트와이스 지효, 독립 후 첫 신곡 깜짝 발매",
+     "summary": "트와이스 지효가 독립 및 홀로서기 이후 첫 신곡을 깜짝 발매했다. 지효는 팬들에게 선물 같은 순간을 주고 싶다는 뜻을 전했다. 또한 미래에 대해 충분히 고민한 뒤 독립을 결정했다고 밝혔다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "트와이스 지효, 독립 후 신곡 깜짝 발매..\"선물 같은 순간 주고 싶어\"",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UzBKNXc3NGxkdzFWRzA1V1FsNzIzdURuQzFxMmd5V1RUMGQtTDZabDhTbnVlXzZudFlJVlhCc09Za3BKLXluUjBLQ2wwX3duUDZBOA?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "트와이스 지효, 독립 후 신곡 깜짝 발매..\"선물 같은 순간 주고 싶어\"",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamVzU1RqRjF0QWJfcGMxSHZZZE9zNXdEenVRSWNtdkZ6Yks5NHQ3b1FYNlhSSEEtQWxWVUhVX1RIeTN4UlcwaFZ2ZUpQY2U5OXlmU2l4SEFTRS1hWmR0elItblpuNVhCb2QybVBpU3pkSkN6ODI1dUJ4TWVNTUNCdlpSRE85U0xWTWRDcVhOQTZaazJMX3E4a2VhRWpYaDRzcGNZbkZUc9IBpwFBVV95cUxPamVzU1RqRjF0QWJfcGMxSHZZZE9zNXdEenVRSWNtdkZ6Yks5NHQ3b1FYNlhSSEEtQWxWVUhVX1RIeTN4UlcwaFZ2ZUpQY2U5OXlmU2l4SEFTRS1hWmR0elItblpuNVhCb2QybVBpU3pkSkN6ODI1dUJ4TWVNTUNCdlpSRE85U0xWTWRDcVhOQTZaazJMX3E4a2VhRWpYaDRzcGNZbkZUcw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "트와이스 지효, 홀로서기 후 첫 음원 깜짝 발매…“미래 충분히 고민 뒤 독립 결정”",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mR2dNQXpYUUdxOWZPaEdBMmdGQzhld29NaXBRRFY0RnBtUjdDV09YWWVjVTIwSWhwZVNQcElMMXhNN2JuUVRvY2RDWWdrbmI1aVRVTVlVZ1Z2WVl5UVdkakFn?oc=5",
+       "source": "스포츠월드"
+      }
+     ]
+    },
+    {
+     "title": "정승환, 안테나 떠나며 11일 신곡 '훨훨' 발매",
+     "summary": "가수 정승환이 소속사 안테나를 떠나며 11일 신곡 '훨훨'을 발매한다. 이번 신곡은 정승환이 안테나에서 선보이는 마지막 싱글이자 마지막 작업물이다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "안테나 떠나는 정승환, 11일 신곡 '훨훨' 발매⋯마지막 작업물",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TN0U1bDJNVkVHZENvY2NidlFGTHFPSHd5aC1URlMtUV9VYmdNOGlYVzJLaE85Y0ZydkU3V042dGFCNUE0akE1QWxUU0JmVWM?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "정승환, 11일 신곡 ‘훨훨’ 발매..안테나서 마지막 싱글",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmM2Rk5oNEd0U2dmdUpVcTdRZWktV3FzaTdCWmlrUG5vajY4R3dTanI2Q2JBMjA3NU8ycWdIZGFHYktkV1FOMnh5SXJmR3FXb0xSNWZDV1dzNEszaWFhOGRLc0Z2a0pCT2x4YWVTYTJfSWN5Q1hJOUV3ODFPU3J3d3V0LWp1bkVfTzR4cjE3TWhCeHJ6THdaalZNam4yalRxdVMxX3Z1ONIBpwFBVV95cUxPUmM2Rk5oNEd0U2dmdUpVcTdRZWktV3FzaTdCWmlrUG5vajY4R3dTanI2Q2JBMjA3NU8ycWdIZGFHYktkV1FOMnh5SXJmR3FXb0xSNWZDV1dzNEszaWFhOGRLc0Z2a0pCT2x4YWVTYTJfSWN5Q1hJOUV3ODFPU3J3d3V0LWp1bkVfTzR4cjE3TWhCeHJ6THdaalZNam4yalRxdVMxX3Z1OA?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "정승환, 11일 신곡 ‘훨훨’ 발매..안테나서 마지막 싱글",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yVldueUtrQkxYQXlVXzJlcWpjcG9ZdFlqX0MzZEY4dnF4YlZKVHl0ZjNNbE5TSTlLWWlVUnIwNkpBa3ZNbWRubnVjSENQVkVXNWpISQ?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    },
+    {
+     "title": "D 어워즈 2027, 파리서 인천 남동체육관으로 개최지 변경",
+     "summary": "'D Awards 2027' 개최지가 프랑스 파리에서 대한민국 인천으로 변경됐다. 구체적인 개최 장소는 인천 남동체육관이다. 주최 측은 안전 문제와 기타 제반 사항 등을 고려해 장소를 옮기기로 결정했으며, 팬들에게 사과의 뜻을 전했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "D Awards 2027 Moves From Paris to Incheon, Apologizes to Fans",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XNm5sVHBpc2FJbklhYThwTDl1VDIwclZlc0FYSUtCRTJyWE1wRnB5SkwyUzBydGM2bS1tS3dKTE8wNVBJdHplSEhzdnFrYmVB?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "D Awards shifts from Paris to Incheon over safety concerns, other considerations",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcnItWTlmdXIwR2Rka211S1dOazJhWTQyN1kyQU5JSWdiVTBqUkRRNGxIeTdMOHFpTTZXQ0ptM2tLZXZmREswRTJpVFdJTXJpZjRJY1FkR2g4Q2h6ZEJOanpvZWhzQ0swbE1qdDNHbVVWZEFkZ1RIREcxbnhVSzczUTctb3FqQUl0cDE5YnprY2VxamVDaC1DbjZ4VkJJWkpfVWZ2UUpFRFlLeTM1aE16MFJhazdHNXBJVTBMNkRJVG9sajVOQS1jVlc2bS1kWGU3bFo5VkNaQUk?oc=5",
+       "source": "Korea JoongAng Daily"
+      },
+      {
+       "title": "D Awards 2027 Moves to Incheon Namdong Gymnasium in South Korea",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGo2U2NvNHZKdVVnZDhvUjJvd01GdjZobGRmVW5HQ0FCeDFpQkpUSVo5TVdyU3B0QW1wQ3B3bDJXTktZbWE5MWNVWk84WXk0Rm0xS29PaTlIRUlsUjNUZmFvb0NPUHlWcUxSaV84WVBRUFdORlJ5NGozaFdNakZGa2VSV2lzSzMwWmZ1X3Jn?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "이무진, 첫 정규 선공개 싱글 '파스텔' 발매",
+     "summary": "가수 이무진이 8일 오후 6시 새 디지털 싱글 '파스텔'을 발표했다. 이번 신곡은 이무진이 한 달 만에 내놓는 음원이자 첫 정규 앨범 발매에 앞선 선공개 싱글이다. 신곡 '파스텔'을 통해 첫 정규 앨범을 향한 본격적인 행보를 알렸다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "[가요소식] 이무진, 새 디지털 싱글 '파스텔' 발표",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RdnU1WjkwSkxxMXRIdXJhUDh6YUJDRy1CQWVxUDcyS1d1Z21KR0oyVndRMWhvU1RrUVB2NDFGa3ZrTWJtRGFqczFTQ0xROFZnNThrclVSSnhUUmPSAWBBVV95cUxQM1NpTjZIdlEwektrQmc4M0Q0aUhNOEkzLVBMZjM3bkV1MXNDcC1vaFMyaWdpTEdYTVgxZDRGRHEyN05LTTRJZVo4VmVORXhQS2dCcEg3Z1A4WXZEcTBBa0o?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 이무진, 새 디지털 싱글 '파스텔' 발표",
+       "url": "https://www.yna.co.kr/view/AKR20261208049500005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "이무진, 첫 정규 앨범 전 선공개 싱글 '파스텔'",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaSUg3MnZXR1BrUE9Vcjd2QnpnNjZmeFZsSEtqTHJJazl4Uk0wV3ZTZ1BXYmFEVDJramM4eXZQRndLVmNsbmhlNjJKb295b21Ecm1RMF93Ykp3NlQxaGpGZ0JVRnFUaVk3S0gw?oc=5",
+       "source": "대구신문"
+      },
+      {
+       "title": "이무진, 정규 앨범 선공개 싱글 '파스텔' 발표…겨울 감성 한가득",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaFhSLUExT2FQLXVwMC1HRDE2NzU3MXUzVGFsdkVRWDZMZmxyUHpkdE05RDlTcjdwaV9FTEZaY0xNWjA4Y1BMcEROa1hZa09LZy15dkNn?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "이무진, 오늘(8일) 신곡 '파스텔' 발매…첫 정규 앨범 향한 발걸음",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56SmY2aWxTMjVjQkU0UGxiejJhU2gtMjVVdGRHdTc5bkgzdUZLcVJtcC1HbWpwVWhhV1RrYnpndDNHNm9TdVFZT0Z5bmN3Si1OTWoxWmJTODFMLUxOcmlpNG9rY3E5Zw?oc=5",
+       "source": "싱글리스트"
+      }
+     ]
+    },
+    {
+     "title": "로꼬, 8일 새 앨범 '쉬운생각' 발매하며 컴백",
+     "summary": "가수 로꼬가 8일 새 앨범 '쉬운생각'을 발매하며 컴백했다. 이번 신보는 로꼬표 얼터너티브 장르의 곡으로 기대를 모으고 있다. 로꼬는 이번 앨범명인 '쉬운생각'에 대해 '곧 순수함'이라고 전했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "‘컴백’ 로꼬, 오늘 신보 ‘쉬운생각’ 발매…‘로꼬표 얼터너티브’ 기대 UP",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJa3JZbVBQSXdLTXBlY3JKS3AwcW1iRTBKcUFUTnRPS19oOWZQQUVBamJQbDFJc3hGcFpRVm9nRHVZam9oSjlxRU5YTkY4QzZGSlc3Y09QOTRQSWRVY1QtS0drUE9GUkdjQ3Y0TQ?oc=5",
+       "source": "메가충청뉴스"
+      },
+      {
+       "title": "로꼬, 오늘(8일) 컴백…\"`쉬운생각`은 곧 순수함\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5naUNKMFBKeFJHQ0ktOFQ4SUFMRHNTOVpPVkhvdFh4QURhT3luaFpaY1diZVZybGpyVmhhZjNjdVVucVJ3cHotNmVoNGxYOUsxTklzZXpsaGJBQlg2SlYzNw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "‘컴백’ 로꼬, 오늘 신보 ‘쉬운생각’ 발매…‘로꼬표 얼터너티브’ 기대 UP",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11NkpnWFhYcG55OGVRNmhFaHh2TmlaYjZnNjl5OG1PMzNlMUxJSGtLUFBQbUZGTkJXeHRpcE9VZndoZFBXUTZMUjFTaGQzSzd0ZW9XWlg1bWpHbngzbzhmRV9zV2RJaU9mX096T0w2bzhZQUHSAXNBVV95cUxNdTZKZ1hYWHBueThlUTZoRWh4dk5pWmI2ZzY5eThtTzMzZTFMSUhrS1BQUG1GRk5CV3h0aXBPVWZ3aGRQV1E2TFIxU2hkM0s3dGVvV1pYNW1qR254M284ZkVfc1dkSWlPZl9Pek9MNm84WUFB?oc=5",
+       "source": "현장뉴스"
+      },
+      {
+       "title": "‘컴백’ 로꼬, 오늘 신보 ‘쉬운생각’ 발매…‘로꼬표 얼터너티브’ 기대 UP",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2RXZobGREMldvaXQtQnNtc0lSV2dTODczSWpVTFhnNk5YcExmOEpFYkhSRWQwUzVhMEFEWHpwM2dwSUJsWnRKRXVMSV80bDBCdElVd0xoaUxyV0YyUEp5c1VVUDZyTkhRT1pJaGtJbHkwUdIBckFVX3lxTFB2RXZobGREMldvaXQtQnNtc0lSV2dTODczSWpVTFhnNk5YcExmOEpFYkhSRWQwUzVhMEFEWHpwM2dwSUJsWnRKRXVMSV80bDBCdElVd0xoaUxyV0YyUEp5c1VVUDZyTkhRT1pJaGtJbHkwUQ?oc=5",
+       "source": "대한매일신보"
+      }
+     ]
+    },
+    {
+     "title": "정기고, 9년 만에 재즈 정규앨범 'Wonderland' 발매",
+     "summary": "정기고가 8일 9년 만에 정규 앨범 'Wonderland(원더랜드)'를 발매했다. 이번 음반을 통해 정기고는 재즈 보컬리스트이자 재즈 뮤지션으로 새로운 챕터를 연다. 앨범에는 재즈 스탠더드 명곡들을 재해석한 곡들이 담겼다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "‘재즈 뮤지션’ 정기고, 오늘(8일) 9년만 정규앨범 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sbkRzLWpZSG1RN2d5bnVybEQ0b0pCQVFWbkFXWW1ITW9JODY5SXNMT3ZJOE9MNHhBYURNSzhVSWtzQWlpZjZLWGZIUm51YzRLUE90UA?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "정기고, 재즈 명곡 담은 정규 앨범 ‘Wonderland’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44TV9VdEx6SlZ4TTlUUzVsQUhZeHFNeTkxU3Nva25xdmsydDJWODhNbVlDcVFMa0pNVFNWVGF4OElQeEVzQjY1VGo2bEpyeW03N2FURTZ3?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "‘썸’ 부르던 정기고, 재즈 보컬리스트로…9년 만에 정규앨범 발매",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMHZ5U2cyQkYzeFNSZU5ZWXozdUI0aUZwV19lXy1BQW9vbGRJTWVVXzFZcXo4UEtYdDhkdDItRjhyankwM1Y1MWhtSlRKLTdXWGNNaVMxel8yMEdic3fSAWNBVV95cUxNUnNReTNqZy15eENIeGNvOXJYT09XSU53R1lvWDNzbmxnbjF5UW80cnE1Z3BwMXRKR1kzbk5LQVl3TzdaNE9EUUNLbmNYYzljZDRCTXhRWU9ady12Vl9yMjRkRTQ?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "정기고, 오늘(8일) 9년 만 정규앨범 'Wonderland' 발매…재즈 스탠더드 명곡 재해석",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFVVhjVzZqWEJYMUR2dTAycTBCNjFEWjVTVlFzMVVWT2pPLVJSQzJVT1ZldTE1eFYwVHJPYmNfWW9sRm15MV81eGxfZllnUmhzVi1PQ0lPQWx2VDByMEVvSFRB?oc=5",
+       "source": "RNX뉴스"
+      },
+      {
+       "title": "정기고, 9년 만의 정규 앨범 ‘원더랜드’ 오늘 발매",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFbWlfbzBXenhRQXREdVM4V1hRd1Flc09lLU1wNE56X0U4WEFlOGl0RkIzUEVDMGlUUmhSSDZFcFZQeTZNYkZybWNOUVZHWWozczdaSGtBT0o1ZThQUV9YdWRzRW4tVVB4RDJHQ09pdzJpQ3c?oc=5",
+       "source": "스페셜타임스"
+      }
+     ]
+    },
+    {
+     "title": "EXID 솔지, 박근태와 함께 신곡 '아이야' 발매",
+     "summary": "그룹 EXID의 솔지가 프로듀서 박근태와 손잡고 신곡 '아이야'를 발표한다. 음원은 오는 15일에 정식 발매될 예정이다. 솔지는 이번 신곡을 통해 데뷔 후 처음으로 밴드 사운드 장르에 도전한다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "EXID 솔지, 박근태 손잡고 첫 밴드 사운드 도전…15일 '아이야' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oSWlzRmpyWDdxSEhYdUFuclNJOVBZMHRranVsb1dWc0tmdFM0cXVsb0JoN3ZjVWFSRjlHMWV6MnQxRS12aE9rWDNldENnakFta0h1ckRVSjFwNV9PVWE4UE80MkNZUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "EXID 솔지, 박근태 손 잡았다…밴드 사운드 첫 도전",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NeG0tX3lVVGt3Q1J0bUYtdHJzZDI4RlRyX3lGWDRRM3BwOGRjWEFzcFJQaEJPZnU3VDNDcnFYYlljdFRieVByVHdxb0pGcUt6UnNWclRrcXA?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "솔지, 히트 메이커 박근태와 손잡았다…신곡 ‘아이야'로 첫 밴드 사운드 도전",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcWNXdGJqZXdiMGI3NkV2Sm5fWDBkR2hlN2treGhWR0JtUlBkcmhsUHpWZTJfdThzQzVUMnMzWWY2QmdjR3RhMnJ0WWhhLVVVbElBeHFjNENQRnFHclh6Tnl5dmtETFVKNUNlWWZtUlo?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "첫 밴드 사운드…솔지, 박근태와 손잡은 신곡 '아이야'",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wc1puVDMwMzR6QkVlVDRHTTNnZi1pRnUweTFSdXlkYk1UamY1YlVlSjlkSlNhT2Vzb3Y0RE9rVUNRakRqQ2dYWHhlLTZ5dw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "가수 솔지, 데뷔 후 첫 밴드 사운드 도전…박근태와 ‘아이야’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kLWMzYktMc09lUTd2dEdnMVZ3N3ZfTjN0WmZ3a2V1QzhCQU53RG9saG9ubndubmhWY3hwTHhkeE9JLVplMG52Vk5uVmlVcmtjWEx6U2FMWGswUHVOOTNJYVBfNE5MMm9XQ2Q4?oc=5",
+       "source": "한국사회복지저널"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
