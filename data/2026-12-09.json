@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-10T08:54:18.291306+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 8,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 718,
+   "issues": [
+    {
+     "title": "방탄소년단, 韓 가수 최초 美 빌보드 연말 투어 매출 1위",
+     "summary": null,
+     "ai": false,
+     "article_count": 23,
+     "source_count": 21,
+     "links": [
+      {
+       "title": "방탄소년단, 한국 가수 최초 美 빌보드 연말 결산 투어 매출 1위",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSi1hMTF5MjFBNlFNemxfRXdadTRTbXo3Yk9Rc3FzWksxZ0dKb3psVjlOd25NNGpiR1hUcERzT1BFZDBHTFg4eWM3V3ZqX3ZVbE9zYklvRERPcHRaMnNQQjRuRktDRmVpWXdFMUYxTXZ6bWdQ?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "방탄소년단, 한국 가수 최초 美 빌보드 연말 결산 투어 매출 1위",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtQmI5YWswTWluaXppLW52eEFGMTVOUzZ4S203NVBBWmxxTG9ZRWpYdE9oNG0yTGhMZmdiX0JfNEJfaVhoQW9vcDI0V2tuY3RQQk1BMWZpb0c2ZGpNaXdBNm1uVG43dXd5eXdV?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "방탄소년단, 비욘세 넘고 새 역사 썼다..韓 가수 최초 美 빌보드 '톱 투어' 1위[공식]",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zaWhpMFR0R0d0OFhYZXA5RFBIT2pKYkxVUHJyRk1qLVRndWYwX0JfVG1Pb2ZNZ1pIQnNrSHFRU1piY3l5ODVPWXRIYW5SRFdyTFVadQ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "방탄소년단, 비욘세 넘고 새 역사 썼다..韓 가수 최초 美 빌보드 '톱 투어' 1위[공식]",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzlRUUVtZDhHcUdVS3Ztb001c1JibjU4bXFHYmZabUR3TmRzV3RVeGtYa1BYejZYV0kwSEo0bEU2SzAzZXl5Nkcwb2hOZ0VqODNzZVhhTjJrb3ExVTg4U0xUWXdQSDZtOUQyMEo2czczS21haWFfU0ZpUElZQ1ppa0F6Q2ZjNzc2OU1sNWNLUWFvNksxWEVCM3hmaVR4eF8wS1dMek9Jb9IBpwFBVV95cUxORzlRUUVtZDhHcUdVS3Ztb001c1JibjU4bXFHYmZabUR3TmRzV3RVeGtYa1BYejZYV0kwSEo0bEU2SzAzZXl5Nkcwb2hOZ0VqODNzZVhhTjJrb3ExVTg4U0xUWXdQSDZtOUQyMEo2czczS21haWFfU0ZpUElZQ1ppa0F6Q2ZjNzc2OU1sNWNLUWFvNksxWEVCM3hmaVR4eF8wS1dMek9Jbw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "방탄소년단, 비욘세 넘고 새 역사 썼다..韓 가수 최초 美 빌보드 '톱 투어' 1위[공식]",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLWhBQkxoRHF5VG9VOUUxUTFSdV84cXgyTzk3RkFWTm0zcjVUYms4Wmw4LU9BQm5iLXpobnRtdnA3RXZ5bElZa1lqV2NzUzZ2eGxMNTdUNmkyMHdaRmJWNGh3dmFyRFlzenEzUlJIaGpCeTQ4QTRFNHNsNDJqZnZLWk9XMUFiOERNc1E?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "뉴진스, 해린·혜인 2인 체제로 컴백 공식화",
+     "summary": null,
+     "ai": false,
+     "article_count": 22,
+     "source_count": 22,
+     "links": [
+      {
+       "title": "뉴진스, 해린·혜인 두 멤버로 내년 상반기 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByNUhtNHFHOXB1VVZlMkIxZG1ZTnpJUXpWMDZIaWxETDJ4RXNxWEhKOWY5OEc0VURndVdGck1TNUZHWUR3YWpLMF9OMTVHclB6Q3dFb2dOVlc?oc=5",
+       "source": "국민일보"
+      },
+      {
+       "title": "걸그룹 뉴진스, 2027년 상반기 2인 컴백 확정…해린·혜인 체제로 새 출발",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93WnF3MGlKYXc3ZGZtTkNBaWJoQ2M1NWFNYTNiRk8yaktjMmpBdVVZNHFDZDdXNWhnbFRqVDdJSkFEa0hVOTJhU3NManVicjhPeEJGRGNkVGVTdlZFa0hWMTF3M3MwdUpVR2ExRDBMZmU?oc=5",
+       "source": "한국강사신문"
+      },
+      {
+       "title": "뉴진스, 내년 해린·혜인 2인 체제로 컴백…3년 만에 신보",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jR1VUNTcwZzltVGZqdUhmM3F0WXdSZkVaU3R6RW1PZGxjM3hsa1JLSUw2ZGJkd0FpN0hFc0o1bVpPMVpPVTNkRg?oc=5",
+       "source": "씬짜오베트남"
+      },
+      {
+       "title": "뉴진스, 내년 2인조 컴백… 해린·혜인, 신곡 발표예정",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YWG9Uam96TmZyb2dLdFlBRW9EcE41YWhRUFI2OXJQQ2tHSEhseFVVWDlPdzZxbllvU0hBRGFacThTMkRDa1NqRGVETTFSTlU0?oc=5",
+       "source": "문화일보"
+      },
+      {
+       "title": "뉴진스, 내년 상반기 새 앨범…3년 만에 컴백",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGOU5iUGVyV080SklTUzczeDlKdmxkT0JIT01ZZHhDWTU3ZmxWNzVkU0tUMDJoN09td1BsOVR5RU5yTTNmNlJhUGJpcERiemlrcUJWcVltcklqMUNzNkVVMVF1R1ZZOVdDZU1yeXJ3?oc=5",
+       "source": "전국매일신문"
+      }
+     ]
+    },
+    {
+     "title": "팝 거장 제임스 테일러, 매사추세츠 자택 화재로 전소",
+     "summary": null,
+     "ai": false,
+     "article_count": 15,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "James Taylor’s Berkshires Home Destroyed in Fire",
+       "url": "https://consequence.net/2026/12/james-taylor-house-fire-berkshires/",
+       "source": "Consequence"
+      },
+      {
+       "title": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
+       "url": "https://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Singer James Taylor's Massachusetts home destroyed in fire; no injuries reported",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbmR0VWYxSjd2TFVwUGlUTlM1X1d2MTlSVUJ5WGk1dkpleTRpbkhTdkJUa01tcW42SVp6UzJTcUlVRU9WTGpSQUF0dGlZMnJ5aElIcUVrOXdBcF9KenhSVFJrcV8wWV9JTVAwUGgtYmV2UWJ5OWFDRkd0cW83UVo0WVUwMHZ4RlhDWk5VOW0yOWZ3Uy1uSzhDTG9aWk5yeUhicS1HRzNBeEhVRnpJUm5KalZWbjd3ZVlPUVJacXNFWXhXM2VuN0ZqZ1k2SHQ1VlphcmxENEZLYzVJRlVvWGl5UQ?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Singer James Taylor's Massachusetts home destroyed by fire",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHBJLTJrZkxoOHdGWWJzUGR4d00wbFVIYnUtcVdiMlRlLTdVWjJDeTRqYkNOTS1Yelpmb0JadnpfMmtVU2pMVjFZQmtoMnZ2ZmtqZ1hBNGdEOHR3V05PZmh2RmJqZGw2Q2pPeXBmak9nVkJTMTQwSGw1MmxpVWtGQi05UlVtTUV2UWlxYmtSS2FRb2szMGdUazg4OFFIOHVmVGxkQkVmcFXSAa4BQVVfeXFMTi15NmlNN2J6bF94czByZk1MRThQbGV3RzZOUGZobDN1Sm1FUEMtWnUtRWtVUTJEVXlJR1pURTItekZzanUxYUtZamw3d3Rlc2ZxTDVoUzhwZWxCblpqb2gwY2ItOGM2S3JnanFYeG9WaHNzb0N1VWptS0w3MXozaDdCUUhRNnRZX1J1dVFjazBvbVUyakRpWDhLV296Z1NVbHlGUldIVzZ1YWw0ZUZR?oc=5",
+       "source": "ABC News - Breaking News, Latest News and Videos"
+      },
+      {
+       "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tQ2VqT1c3clNIWl9tVzNNYnIzY2xCVERsOWk2R0FfYXZwU3J6aXNBR0lOYTM4NkU1WlZkVlBHa3k5V09hUXdtZE9hWnF5dmgtUGdhSnhRbzdkOHM?oc=5",
+       "source": "BBC"
+      }
+     ]
+    },
+    {
+     "title": "아일릿, '빌보드 200' 5주 연속…올해 K팝 걸그룹 최장 차트인",
+     "summary": null,
+     "ai": false,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "아일릿, '빌보드 200' 5주 연속…올해 K팝 걸그룹 최장→'체포하겠어' 인기",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3d0ZHSFJSRVIxYmI5b2tSWmpMaFcxVG5pcnp5X2t3ZWJ0Z29RN1JGV2RrUXE0Q042aXd1US12RnRNeC1mMTViZWI0NjlCWldhWEZTdXJiaENGXzhrbTVlOHhELXo4QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "아일릿, 美 \\'빌보드 200\\'서 K팝 걸그룹 최장 차트인…대세 입증",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JMkZBcmU1T2Nwb2FOZDFKTTBVTGF3ZVRUcFhkejNKTlhFS19VTjQzUjNUTTZfdUxnLTJQbFJyak9vZThGNF9YUndTWTZHR3Z1djA3bGI5MDVBQ1ZTYjZHV25hRjlmdHA5RW1n?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "[문화 이슈] 아일릿 미니 5집, 美 ‘빌보드 200’서 올해 K-팝 걸그룹 최장 차트인 앨범 기록",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14SzhMS2M5aDdSR0ZBT2t4dS1nRklBTmRyRmNWQ0paWEktTVBJYUFYalIxUlR3NEZCZk44UmVzNzdMSFhBX0dEWDJodjZXSnRNN1U2QllwSjNZYzhzZkFqUm9rRDB5REhZWGNWMlI4d2Y5cmNRdzlmWVJaSEU?oc=5",
+       "source": "비욘드포스트"
+      },
+      {
+       "title": "아일릿, 美 ‘빌보드 200’서 올해 K팝 걸그룹 '최장 차트인' 기록",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nU3M0M2htMXlOcUxfTURsZWVCTF9XUFVDTm5oT2RSR2lpWDZEQXRjVV96TzM4ODNGQ1kzWVVGRGFicjdicEtYRUdaNGZxVVpyWElrSQ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "아일릿, 빌보드 5주 차트인…\"올해 K팝 걸그룹 최장 기록\"",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OaUFqUDU4alROdnVvUDE5akUzcXQ4c2dVbGhUZ0hyLU1wX2RtS3V3bGF5bWotazJrV1NCM2pqX2xRdGItcjVHM013?oc=5",
+       "source": "디스패치"
+      }
+     ]
+    },
+    {
+     "title": "슈퍼주니어-D&E, 내년 1월 4일 정규 2집 컴백 확정",
+     "summary": null,
+     "ai": false,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "15년 명맥 이은 K팝 장수 유닛…슈퍼주니어-D&E, 내년 1월 4일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzX2FHSVo4dkFPMXBReXR5YTJzMllUZURYQjFiQnhPNjR2dEtzTzBkT29WdV94MVRDQW1OSFVzdExEem5aRGZwalVFcUpRNExrQlVWaTNfdUdINUljbVozWG83a0VKLWZEd3A4Qkx3?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 내년 1월 4일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MbXJKVFNBVkVybUd2UG94ajQwNmZJc1JvVklaZGRiNXRpNmtDRjQ5MmdEQjZiLVlaU1E4RUlFOG5WVzlId1pkTXJBUXZGQURKampN?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 내년 1월 4일 정규 2집 ‘THE 15/15 Part 1’으로 컴백…유닛 15주년 포문 연다",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZ2E2ZElUMFkwVGJuWWdYUEQyQ0pkdVJKVl9Kbi1mOXdpTzVTY1JiTV9qRVJNSHBxNG5wZmtiQnNROXFRWmxvYnpnT3dzNUt3UGJTUHdwWXRLQmUyMVNjcnZKMzNfenNtU1VxdXlB?oc=5",
+       "source": "https://www.frame-less.co.kr/"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 내년 1월 4일 컴백…정규 2집 'THE 15/15 Part 1'",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PczNzS3ZGa3g0MUJGY0g4WU1aZ2p5ZmY0bElmdjRKNEJFTTFCemZXN1UwcXVseG5tcEVqS3pfd0JOOUdaODFmckRMRnhVUWVHcWpOZDNVdV9rcE1rWkIxYUw4Ql9QU0FEdXlfSlRtdW5DY0k?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 신곡 깜짝 선공개→내년 1월 4일 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ZzVySXJOQTlMeHl5TG5fWm9KbWljbEcycWxoTjg4SENBaFFhbVlDQldWaFp6NXhoc0g5N053VlNSdEJxWF9CaXZaWmVObjRTRGFKS09yTWc2QjFYMEJLQ2VZTmt2UGtWN0V4ZG5qQUQ?oc=5",
+       "source": "SPOTV NEWS"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단, 美 지니어스 ‘2026년 톱 아티스트’ 韓 유일 선정",
+     "summary": null,
+     "ai": false,
+     "article_count": 17,
+     "source_count": 16,
+     "links": [
+      {
+       "title": "방탄소년단, ‘2026년 톱 아티스트’ 10인 선정…한국 가수 유일 명단 진입",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16UkdPbjVZUkdpWWk1TTYtTkNNRDlwUW8wSS1iOGRIdnJOb1RvRnpPRmxBTGsxYWQ5R2R0WjByMExwRFNVX3V5emtoSGxNUE1YM1RZVkNHOWp6Vk5TNzJ0Q2otaw?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "BTS, 美 지니어스 '2026년 톱 아티스트' 선정…한국 가수 중 유일",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zOGtDSnNLT0RaRFZ6WWFjbzhWd3MzMXMxbnhPWnlCSzNmU2pWZVFrNjFNbFJYYUVnSVVDU2QyNmFRWjJ3b05yRElfeGo5Ym1DdXZBTHJzVk9CcklI?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "방탄소년단, 美 지니어스 ‘2026년 톱 아티스트’ 선정…한국 가수 유일",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zWEdwWW9CRjdRUUQ2aDl3VHFscGtYVllPRktyaXhUYkl5TFRfOUlIcmt4dGZyYktaYWpRcWVRaV9aM2VMYVZELWNQalJacm91d0lYSQ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "방탄소년단, 美 지니어스 ‘2026년 톱 아티스트’ 선정…한국 가수 유일",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2lHUkd1dDJ6MUlGNUxZSWxDUTRzd08tZk9vdjZQT2NWUjNITDlIeTdZYmFLdVprODJ4b05FUG5qSGpFYlhHTU5iSHJ0Rzg4OU1RRHJtTXV6dmQ3RDU5enVfM0FQU1k2MGZjeFJzZWk0aUtFek9NVlhqZE1qdnVMWE54QThIWDV1TEVSOWJIVEtaeGNla0l3dTd3QmV5Y0pRbm9zRlJBZ9IBpwFBVV95cUxOZ2lHUkd1dDJ6MUlGNUxZSWxDUTRzd08tZk9vdjZQT2NWUjNITDlIeTdZYmFLdVprODJ4b05FUG5qSGpFYlhHTU5iSHJ0Rzg4OU1RRHJtTXV6dmQ3RDU5enVfM0FQU1k2MGZjeFJzZWk0aUtFek9NVlhqZE1qdnVMWE54QThIWDV1TEVSOWJIVEtaeGNla0l3dTd3QmV5Y0pRbm9zRlJBZw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "BTS, 美 지니어스 ‘2026년 톱 아티스트’ 선정…10인 중 유일한 韓 가수",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Pd0lhVGgtZjBtaVNZWW0zekVkR2Z3cjBKVzRLMTZCTGpSSXF0dVZyS2hYTzlpOERjWDNQZmk0Y1J2QXZHTURteFFrVTRNX3dhbE4yVA?oc=5",
+       "source": "이투데이"
+      }
+     ]
+    },
+    {
+     "title": "마이클 잭슨의 ‘스릴러’ 재킷, 경매서 사상 최고가 낙찰",
+     "summary": null,
+     "ai": false,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "Michael Jackson’s Iconic Red ‘Thriller’ Jacket Sells for Record-Breaking Amount at Auction",
+       "url": "https://www.billboard.com/music/music-news/michael-jackson-thriller-jacket-sold-record-breaking-price-1236398737/",
+       "source": "Billboard"
+      },
+      {
+       "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for world record-breaking $13million",
+       "url": "https://www.nme.com/news/music/michael-jackson-iconic-thriller-jacket-sells-world-record-breaking-13million-3978352",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "머틀리 크루 보컬 전용기 추락, 미고정 착륙장치 결함 드러나",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSEpFTG0xN0lVdXNRYkpCei1tdUpKZGE5VlJmNS1TVThmNWlOY1BTU191V2U1bFRYU29yNDJBYXVsX2YyT00zZ0JiVWdiQjVFQjJkc0YySFU3a1k3ZE0wczdTckpuRWJvTXNNT3oyYkVKWGhHdE45UDlFek5UYjlNbHBYZXgzcXBtNGgtZURMLXV3UUhYMWZ6MjZXODJOSVVyV24yY2RybUkzV2pJTXhOMHE3Y0psejFyUFlvNkhhbkFmRzZFd2VKYW5Id3BLVmt0Ry1RLVZjbDdQdHBVTlFzbGNiWUhvdWFRSHo0TFh3enFUT1NRSGJiQWhn?oc=5",
+       "source": "Post Register"
+      },
+      {
+       "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc0NMamJZaDh5cnZNMmdMdDIwMlVOcmU0bFMyVGN4TTkxY0hGajQxZTAyZ2hWV2xpQUVxVzlzdXRrNVh4d05OMDEzRERTenh1V1NPUE54TlI2bjBNVHdHNzBfQzhKT2pIcjkyclQ4QzVUcVNCREtvRXBqM05Ddk5ubVJkSC1tZUcxdGU3SFlNSTFDMkNaTURWQzBINUVyQkxvaEJ3R1pSeEp0Z0Z5UndtSnlVTFdXci0tTWliVzlMdWE4QWpWbERLaG9XUHlCVncyRUZaUlVnUk9WLTd5cGRZcGZR0gHnAUFVX3lxTE5ISkhQYWx2NTJnV2ZUU0dkN28zdHNmbk9wektpX2VGQ1oyNElwM3dDaW11RlBoNVpEWUlJY3hPSU1nVkZONFQ5VWd2RDlFSWVaLXlwdE8xSjBtelBXQmhGcWJ3VDBwWkFPdkpGcXM1TFJFTWhSSVQzb3JmQzNidm85X1Jxd211OWtDa1piZDVyYzdhYTJWUndXLWpqQUdfZHAtbDE1bE1idEc5YmFMMFJYc3JFeWt0NHpjb09VdmJsRVlXMTgwb2JEcndGZURtVXZRdy1pMloxcTRDRE43TUlSZW5lZURYMA?oc=5",
+       "source": "YourCentralValley.com"
+      },
+      {
+       "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByWjR4SnRCMUxCMm0tRDhmOTYzVUdRNWhmSWt1azg1cEFOcmVWdEVScUhIOExaUjJHTmNfaTJFSTlBdEw4ZG9yM1ZUX3Q0RXFBZlQtWUxUU3d6dXc2dkwtZUVYdk5lUmV5a3YwUXdsbTdCOEFPUVp1ag?oc=5",
+       "source": "Reading Eagle"
+      },
+      {
+       "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zejFaczNPcGtOVmt5RW8wRkpRcEJRbEZfLXBEbXVrclJidjRYb2c2RGktejBVblg2SjBkYnh3VDBZRkJiYjNqdGFSeWR5d2M2WHh6NUFWaGdCU0pKa0VkRU5xYVQzS3daUF9Rb3lQel9LYmhoc2lLcjNwR285WlU?oc=5",
+       "source": "Santa Cruz Sentinel"
+      },
+      {
+       "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RLUJLUld0dlA3cFZpMHVrbjBncklTQ19KTk9YblZsVnd6Rm9QdWdsUTRmaHhTNnhaOXV3WWwwOUlYdkpWWmJ3N3piZW45cVJOZ3JxazNHcERuU1kzZmxWRUlYbFRFOXJ0eTVCWE1NTWYtbWZNbmI1UmFCbDFZUVE?oc=5",
+       "source": "Mainline Media News"
+      }
+     ]
+    },
+    {
+     "title": "글로벌 뮤직비디오 플랫폼 베보(Vevo), 2027년 서비스 종료",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Music Video Company Vevo Shutting Down in 2027",
+       "url": "https://consequence.net/2026/12/vevo-shutting-down-2027/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Vevo Is Shutting Down After 17 Years",
+       "url": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Vevo Shutting Down After 17 Years",
+       "url": "https://stereogum.com/2531671/vevo-shutting-down-after-17-years/news/",
+       "source": "Stereogum"
+      }
+     ]
+    },
+    {
+     "title": "노브레인 30주년 신보, 창단 멤버 차승우 신곡 참여",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "노브레인 창단 멤버 차승우, 30주년 신곡 썼다",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OcmFWSzNTLWY1ZEs1dWpXUy1KclVGYVhVZDhYWGducjZ1UG1PNFdKNTVNY3pEbzZpXzA1Rmo1aUpCMGtxU1IwRUtrZE8yT0pYQ1FLcXUyTkpkdjlqQUHSAWNBVV95cUxOa0o3cENPeDlrYzFrV1hpRkF1Z0lmMER4TEJzTlNzZFRkQjFvaW5UUDV0YWc4OElGQUVtXzVmWWxsdkVDcnR4SnJvQ0RVWVhPemZib19kcEJWbkcwcXgxMHZYNEk?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZRlAySTB2ejBXLUFhMUFjX0V3LTRBRE44YkN6R2tfTkRoZnJsRGpWbFllZWtzanpqSnRKcHNjN1VZUWNRX2ZIUmZHN3dZVUNMR19GeDV3dnMyTlk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
+       "url": "https://www.yna.co.kr/view/AKR20261209079500005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "싱어송라이터 벡(Beck), 2027년 북미 투어 발표",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "Beck Announces 2027 North American Tour",
+       "url": "https://consequence.net/2026/12/beck-2027-north-american-tour-dates/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Beck Lines Up 2027 Tour",
+       "url": "https://pitchfork.com/story/beck-lines-up-2027-tour/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "The HU and Apocalyptica Announce Spring 2027 North American Tour",
+       "url": "https://consequence.net/2026/12/the-hu-apocalyptica-spring-2027-north-american-tour/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Madness Announce 2027 North American Tour",
+       "url": "https://consequence.net/2026/12/madness-2027-north-american-tour/",
+       "source": "Consequence"
+      }
+     ]
+    },
+    {
+     "title": "남규리, 솔로 겨울 시즌송 신곡 ‘첫눈이 뭐길래’ 발매",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "남규리, 9일 신곡 ‘첫눈이 뭐길래’ 발매...커플 향한 귀여운 저주(?) 담은 겨울 시즌송",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1majdISXRESTM5Y3RDVktXQVltd25OcDJRMzNKQzF2ODBNMldHbnZVcG1IMEVwTUZBbkRFMWRsVVVrR1dTTndOZXJtVk1WbF9MUUVSbXVYNkFGSU9E?oc=5",
+       "source": "아시아뉴스통신"
+      },
+      {
+       "title": "남규리의 겨울 감성 정조준…신곡 ‘첫눈이 뭐길래’로 솔로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqS2s3ck5CVG9MaGRhZjUzbXZidm9RaG1SY1N3R2RoV1RuUlc5cHRndHpwZFdvWW5sRlk3R3p3ZzlQdDJKN3ZGc1JZMExDeGVEWkVtQzZUQndfRHhldE8tdjlNWlpIazRaLVd0RndaM3dIcUpBc2JzdU1wb0tlZ9IBZkFVX3lxTE92cXlUZTZHM3pIUE9mZVl2aUVyeExhaXNoZEtPNkIwVWlEalNyOEhEc1RFRVJOZ1VjRUVoOERLcWlVNjFhcEpxLTgzWXVXTUpmcTBKeG50eVNNWjVMXzRLVXFTX2xRQQ?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "솔로들의 겨울 산타…남규리, 오늘(9일) 신곡 ‘첫눈이 뭐길래’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2ZkJ6eW5nT1dzZ2JYY0VoSVhyLXZsa3Blc0haazU0UEVjSEJ4bGZhbzFUNWktdnN6Wi1oRVJQVG05TlgwNF9NWHMzNldwNGw1dHY0TmNyMnVGTVE?oc=5",
+       "source": "일간스포츠"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
