@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-11T10:19:57.320186+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 835,
+   "issues": [
+    {
+     "title": "Family of Celeste Rivas dismisses wrongful death lawsuit against singer D4vd",
+     "summary": null,
+     "ai": false,
+     "article_count": 33,
+     "source_count": 32,
+     "links": [
+      {
+       "title": "Family of Celeste Rivas dismisses wrongful death lawsuit against singer D4vd",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVhZXzJJUEFTTk8tVkNyV0w2bEFXaEEyZzFyWHVlWXBpNjQ4Tm83U3lMUU1tNGRyV3BnSFFJY3VXcFVLNkFhS2p3NDdrYnhUVTB5a1F4cFVPOVQ4X243UXQ2STNCLVgtRFdVakR1ZkpnNkU1ZDdUMFZQSnBwcGZVMzIwMFpCaUlBV214VWpZQ1l4WXdNY2Q0Qy1tck9tcGxoOWlDS0RtN0pnb3dTNldoUTJCcmJWWTF4TzhHN0NhY3Vyel9L0gHMAUFVX3lxTE82SXl3c21GakJ3TWttTkNJY2FNNEsyVXljY09yWTFvTWtjWF84TThJTnZnZGdVc0tzV2I1UUUxaTVzVVdfd2dwY3JLSjJpeWM2MFlfTF9rSmotU2Q1bXhVQmNUVkxGemV5dWJfWXJRWndaNDUzdlJmNUpIZHNoakN1Q2RWanFBa1ZuY0duUTROcVBmeHdYYzgyT1F5Zm9TMllHWjF4Z0V0SWdYMkg0ZE5qMXZNUjhKeEQ2WjlubHU1N0lKZXNjdlMwdnpuOA?oc=5",
+       "source": "NBC Los Angeles"
+      },
+      {
+       "title": "Celeste Rivas' family files to dismiss wrongful death lawsuit against singer D4vd",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGNzLTk5anM0Slk3SFRfbzI5QmJVY0VzLVFJclBLM2JJQ1hyVzNHSVBSU3dQOWxGMDdlVGxXVjQ0YU16T29HdWFzenJHSklWcURpMXhJN3lEQzVzQTVGMjk4YUhodlFGRVpZYlhGUktRSVRZMXUwTjNkSzVORGt3WVdCMGh4Uk9xSVZPLVlmZmI1bjJyLXJZT2pXMWE2Tm5KeHNHeHp5eXJqQ2c?oc=5",
+       "source": "CBS News"
+      },
+      {
+       "title": "Celeste Rivas Hernandez's family files to dismiss wrongful death lawsuit against singer D4vd",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2JwbXpzb3BjeXU3LXNjTE4zMzQ1YW1iVl93c1pYLVhrT3ZrcTRSeWRwY0pJc3FLd2Vxc09adFdQRDNZdEpIUUxOM2RNOWh2Zk5iZ09wem1JYXA4bmlDaDVVM0FmR3FyLWQzUVFjcjBQOHpkNnZUSDFLRndwcERlZkpJMWxlU1pELU5JeGtONHNPdHBfUTZXNkFJOVQ?oc=5",
+       "source": "ABC7 Los Angeles"
+      },
+      {
+       "title": "Celeste Rivas Hernandez’s Parents Dismiss Lawsuit Against D4vd to ‘Focus Solely’ on Criminal Trial",
+       "url": "https://www.rollingstone.com/music/music-news/d4vd-celeste-rivas-hernandez-parents-dismiss-lawsuit-murder-1235672738/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Celeste Rivas Hernandez’s family dismisses wrongful death lawsuit against D4vd",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0RRcmhfODdBaFdGalVQUnlRRVhDbEZxZnJZSHB5Qmx3SUlEUWgzOXB1MVU3TktnRjJ6Nlk5Y1V6RUY3ZDNvOW55c2N3OWxPaTNZeUhyVFJ5OXhaSlFpdkdFbEllVG5rSEdGazNhdG9hZzZ3TDhmNzVENm40amRsRENHUEQ4WEdqazN1dFljMnhvcFpzY19DTWhsQi1KSGpWVU9uSEhJU09KMngxZWRaN9IBtgFBVV95cUxPOElMYkM1ejhDN1JBLTR4WTBVWldjV2lvZ1g3TjZCUG5YVU0xWXJETHh2NzhfbjBvZ21xQjIzc3VRWk5XVjZmWlp4LUpLS25GODAtaHRteFAyZk9KUnROWG1DalJsYTE0dGZXQjBKRFJTek5XRzBpLWRNQVV6Zk54cWFSejZUc0V6T1VCdW9mZlNWTmROaDdna2JGSFRWTWF2Z3VHMllDWHBlNzY5YXpudWFnMUlXUQ?oc=5",
+       "source": "KTLA"
+      }
+     ]
+    },
+    {
+     "title": "트와이스, 빌보드 연말 '톱 투어' 11위…K팝 걸그룹 유일",
+     "summary": null,
+     "ai": false,
+     "article_count": 17,
+     "source_count": 17,
+     "links": [
+      {
+       "title": "트와이스, 빌보드 연말 '톱 투어' 11위…K팝 걸그룹 유일",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90Zlh5RU16WG94QWR3VUtqNzREWDNvZ1RSSmduNUpLeXZrYVI3eXdpQ3EycnZ4SC1xX29KYkxmRUV5b214ejlQcWNEczlLMXBIejNhbXk3RTl2aFkxeWZ5dy1mOXVFQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "트와이스, 빌보드 연말 '톱 투어' 11위…K팝 걸그룹 유일",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZFlHbkM1YjhTdlZzQWFqak1pNmFvUUM3NVZCRTVNS09SUU95bnhMc3pZSmQ2akVrMWZZZndmWGx4TDQxWjJ0RU1HcVV4Mll4RHV6ZjFENVREWjdK?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "트와이스, 투어로 K팝 걸그룹 신기록",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51VDNiSUFzaEkxalJCS0l6RkRFcjg4ckw0dmRIU0NUNWlPVzc4YjJRWWdzelVndTN1bzBYTlA3ZFlrLUw5NXh3UkVma0NKQjNFNm9MNE8xbEpOcnlKSVV1cWJaMzdUN3JNUmQtT0JzX2Q0X2_SAXhBVV95cUxNQTROdm5jcWtGMldnUGhJdGhFMUVLV1NmWk81VDgzakY4bVZ6SFN0UGNVSlI1bUtULU9objZHeXZ2d2l0WXpfWTFidWxLQW9YeTE2WkxwcVVTRTFmRjF6SFZlaUVhZ1JXT3NucWtFbkJNdml5c0paVC0?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "트와이스, 올해 K-팝 걸그룹 투어 1위…월드투어 120만명 동원",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Vbkw4Xzk3UU8wcm5yN0M2Z0RjbE1mSE4zMmhjUnk3MHk1VFcyNGtnbURrRU1lQndPcXRlYWFHUFpIZTN0ZUZKcUpLVHFldTFVd01tOGkzUFlzVURqdV9Ka0NB?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "트와이스, ‘톱 투어 2026’ 11위…K팝 걸그룹 투어 성과 1위",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Jc0R6RGZuWTJGMU5ibUxIa1JvR0wza0J5SUtkNkF4WmpzMnlCX1dBSnhSMDQ4Vy1DWkQ3WXRtd18tLXg0OGJzbjZQemg4TTMydkhhcFpNdEhsUmhNcllRT1ZIcw?oc=5",
+       "source": "MHN스포츠"
+      }
+     ]
+    },
+    {
+     "title": "민규, 10일 신곡 깜짝 발매…\"헬렐레, 실험적 사운드\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "민규, 10일 신곡 깜짝 발매…\"헬렐레, 실험적 사운드\"",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5sVzl0ek0xRlh4TEZiNjhrMmE2TFI3M2FoN2RuZWR6cjZXeVRJSldUZU5hM2ZYSlYxN0tKNmxqU1A0TUFCZUd2ZFln?oc=5",
+       "source": "디스패치"
+      },
+      {
+       "title": "세븐틴 민규, 오늘 신곡 '헬렐레' 깜짝 발매…EDM 장르",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUHF0bFNwQ1pzTGZLRC1DVkh3SW51NWhKaE40V1hvN0Q0Z0VXTXFEWVkwNHVvaTRsMWhUOGxkS0FjOVdFdnF5WUZ5aEdPOGJXWjQw?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "세븐틴 민규, 군백기 중 깜짝 선물..오늘(10일) 신곡 '헬렐레' 발표",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd044UWJpbWRadDU3NU9mWjJWVS04WDN2eVZ5UXBVa19YdDYwWHJ6VWVFcEE0TlRlWTJsbnpaN3pzdkd5eVJ0bGx2UTU3ZEVMSUhGVDJmbnRLMXg4T2ExT0ktTnd3azFoMnM1QVZJdmRUUG9oVU5FS25aVHFEanhERzZlTkhsby14b1BTeGtkZzFpbms2cDN6M1BtTHJhaW1IYzZ4andTc9IBpwFBVV95cUxPd044UWJpbWRadDU3NU9mWjJWVS04WDN2eVZ5UXBVa19YdDYwWHJ6VWVFcEE0TlRlWTJsbnpaN3pzdkd5eVJ0bGx2UTU3ZEVMSUhGVDJmbnRLMXg4T2ExT0ktTnd3azFoMnM1QVZJdmRUUG9oVU5FS25aVHFEanhERzZlTkhsby14b1BTeGtkZzFpbms2cDN6M1BtTHJhaW1IYzZ4andTcw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "세븐틴 민규, 군백기 중 깜짝 선물..오늘(10일) 신곡 '헬렐레' 발표",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUmZEM2xBc25vaG1DZ2VUb1hpX19hbmJnd0FrVGZnQ1B5STBYcEdvbk55RFl2S21IZHB5WmR5WkdGblc5MzR5RE4wNUtMNmRmUHBn?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "세븐틴 민규, 군백기 중 깜짝 선물..오늘(10일) 신곡 '헬렐레' 발표",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTdMUkpSUk9RRHgxbmZ6bXhfLVJtaW1rQ3BWY2pXcmh2anVtUExzekhTWC1qcl9UM2ZMU1JTbFNLcFREUjZ3M081c0dIcF9fd1JtanRQamcwcjd0VmtERU5pRU4tb0cza0gza3k3TEx1QzJ5SVJKYUxzWnM5d01FWDVySVhLbllQNnc?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "장윤정, 신곡 '고비고비' 발매…딸 도하영 손글씨 앨범 커버",
+     "summary": null,
+     "ai": false,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "장윤정, 신곡 '고비고비' 발매…딸 도하영 손글씨 앨범 커버",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDd2ZkTjNzOWloNWs5S0F1R1lNVlFZaF82QkRUZThiZXNzbWY0NVZjWWpVNTh5RU9lbEtRWHVnNGtLMk9pNlVFdWl5M2F2bWVVcU5ER1ZJaHJwSTJTam1MU3J3MTNSdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "“희망 잃지 말자” 장윤정 신곡 ‘고비고비’ 오늘(10일) 발매",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91U3E2WGtRaURaUzI3MHRDVEdRX19OMVV5NEIwUFFXVW9YdEFsSjJ0eFZDZTRqNjkycUFIUmRVZ29WOXVuazFNU09UQWtLTnhBVUpoN2dGZkVQbl82c2ozY004V2dEZE5s?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "장윤정, 펑키한 리듬에 희망 담은 신곡 '고비고비' 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hNnZYdnRLdks1eWY2c3FROEdxZ1c1SUYwMF9ScWpUdU5iekIzbjVZZmlMVDhSbHZIWDJRXzhQZE5rWnNsQkdtQWIycE9FSFNFZXhIbzROZkRwZHB0VUhFSjVRYkU0dEtMbThNamlR?oc=5",
+       "source": "국제뉴스"
+      },
+      {
+       "title": "장윤정이 쓰고 딸 하영이 손글씨♥…신곡 ‘고비고비’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTjdrNjl0bHcyajhTNGIweW1qSG90dkhBWGxaMEFWSk9MNHlhUnctNHYwejFHbVFBeDl6cUVkZ05IaTdfbnlWMHV4U3huUWhWUlhIN2tTVnFmdDJ3N3lxeVdmNS1xdFd4RElRMXh3?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "장윤정, 신곡 ‘고비고비’ 10일 발매…딸 손글씨로 재킷 제작",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5SnRXNVpvdXRXbE1SazdPVnprUnNMSjh6ZG9WM1lFVDdpQXdLbjNYcDdQUUllMmlJdG5FTEw0MV9CY0pSdlpRdWRhNVYzbnBV?oc=5",
+       "source": "문화일보"
+      }
+     ]
+    },
+    {
+     "title": "2027 괴산빨간맛페스티벌, 내년 5월 21~23일 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "2027 괴산빨간맛페스티벌, 내년 5월 21~23일 개최",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RbXJhaWlzRWEtTHFqMHJUNF84S3duZDlLaTFvUC1NU013MlJvUFJ1QnhYb0RZRHRPaXR3MndqQ3Q4eGhta205MVc2X01DU2xweTVUTXpkSXM?oc=5",
+       "source": "경충일보"
+      },
+      {
+       "title": "'2027 괴산빨간맛페스티벌' 내년 5월 21~23일 열린다",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nUWtLczJBbG02ZG4tZnlYaTU4M0xOU3RzRG85VFllRGV3V3NjNnVVRGpRNWVOTXpNM0JXLXNiTDBPa2tFb2hUMVZQd3JEemxrUTdtQXlJemJzVklodTMwRjk3T2xzaXdPVEFyRw?oc=5",
+       "source": "한국미디어뉴스통신"
+      },
+      {
+       "title": "“빨간맛의 유혹”, ‘2027 괴산빨간맛페스티벌’ 내년 5월에 열린다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YTWRjVUdiaWxWQ0I1TWJ6dVFCcGRZUGVqcUlLSVJsMUpOMFVtRzV5OXU2WkpnNENxekhuWG10U3N5c2FYcWJ2TlNQbC1LeEZfc1ctc21wejJLTF8yaDctRWJVWDdGZko1WVpjUlFqYUJOQQ?oc=5",
+       "source": "굿모닝충청"
+      },
+      {
+       "title": "괴산빨간맛페스티벌 내년 5월21~23일",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rLWV4Q1NTeTRtdlROZWdEMjlINGRPM1JrTndBYzNqX0d1SWhpcXRzbTFYS2l2TjVZWXJPZUdoOS1USllVY3hhUUR6U1FGRkhOUEtVT0xHREhjaHQ1eDNsWlNZTlFaZW1r?oc=5",
+       "source": "충청타임즈"
+      },
+      {
+       "title": "'2027 괴산빨간맛페스티벌' 내년 5월 21~23일 개최",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tTlhucHItbW96eEVLSUhqY2dZSXFnM0ZBdmRpaGhFTVBVLUFucTA1ZWpZcWw4RG5aRVhoOTBnYWFiMXZLb0dobzN3TElxZ01aTHZSS3JseUNfMlFySmxQdFFB?oc=5",
+       "source": "충북일보"
+      }
+     ]
+    },
+    {
+     "title": "동서대, 부산대·지역 게임기업과 공동 개발 인디게임 2종 정식 출시",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "동서대, 부산대·지역 게임기업과 공동 개발 인디게임 2종 정식 출시",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WbnRzVk5XZ2RBSmpxdzdUblVhM2o2Z1JXX1l5Yzd3Ulh6OGdval9iWVRzek5aNTlPMDBLVV92THdxM0VqcVZ3eDBpRkxINlNaaTYwNkMzOFVWUXl1bUNSU3dpYjhHQQ?oc=5",
+       "source": "한국대학신문"
+      },
+      {
+       "title": "동서대, 부산대·게임기업과 손잡고 인디게임 2종 스팀 정식 출시",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00allZU0t6NFVLNzBZaWJ1WE5zdDZfMzVFNERXWkNRYVRkdS1MSDlBcHNwbm83M05zNHhaSk1rUEFUMHBCWVZIa2E5amVDNktSNE9Fc3RYakRmQQ?oc=5",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "동서대-게임사 공동개발 인디게임 2종 '스팀' 출시",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ra0l1bmh6b2J4aWs4MUJ0M212b1RQZFdEWjJZS216TlZYTFJjM3k3ZTRuNm83Z2ZFQ2dKeDByNUlhRUtVT3R4YmktX0F2WWtiMFZKZXdISHo3ZGNobkNQTkRNWXpJSWdDd2RWS09XS3g5SUVHejNsNdIBeEFVX3lxTE9Ra0l1bmh6b2J4aWs4MUJ0M212b1RQZFdEWjJZS216TlZYTFJjM3k3ZTRuNm83Z2ZFQ2dKeDByNUlhRUtVT3R4YmktX0F2WWtiMFZKZXdISHo3ZGNobkNQTkRNWXpJSWdDd2RWS09XS3g5SUVHejNsNQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "동서대, 부산대·지역 게임기업과 개발한 인디게임 2종 ‘스팀’ 정식 출시",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RYjkyV2RQZVhGS3puNndNanR1NlRHWVhWQWloM05KbUNvQk9yeUhZWlJOektaVXZCSjBsU1hqVEZseTVySm5ONE0tV01wdXFMV2NBOE1GUzVrck1rY2hrOHVNLXFnS1pYS09hWVJRNlowU1ppYVIw?oc=5",
+       "source": "부산일보"
+      },
+      {
+       "title": "동서대·부산대·지역 게임기업, 인디게임 2종 스팀 출시",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QeEJRSUxCQTlLbFotdU5Tc1NTZjBUdEdaRGI3dE9jTEJNUFQ2UzFsT1BEaE9CNTlfTkdYenJiaEk3MzFub0o5OUdCUXptSDBQYXfSAVNBVV95cUxNRzRPRE1JSklsUk83emx5WDU2LWo3RG1zblFwNEp2WVAzaUFhUURtVEhUVS1IcWJLbGhIQVpjRnRkVTJmNU1zdC13MEMxU1FvSXNWWQ?oc=5",
+       "source": "서울경제"
+      }
+     ]
+    },
+    {
+     "title": "아이칠린, 오늘(10일) 1년 5개월 만의 완전체 신곡 발매…내년 1월 정규 앨범 예열",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "아이칠린, 오늘(10일) 1년 5개월 만의 완전체 신곡 발매…내년 1월 정규 앨범 예열",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ncXQ5UjI5N3V3Wmw5bkNTWVpNZmRIYnZtWmpyWEVBbmp1OWt1WGJnUzN4RXZZUUNjcnMtajQwYjFIN01BNnBFWFRwV29Vc3dNX0FpRE5WMENWQ3M?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "[가요소식] 아이칠린, 오늘 신곡 '미러'…내달 첫 정규앨범",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wWGhHS1FTbUFLU2FqWmQ1Rks3TWdBN2dESmFtTnpRLWk5dXBQMUlWNVdzdDFFZDlXbk1rNFBhQnJRQ0J2U05SSjQ2LUVBa2xUdTVRQ3J4bk5hTjDSAWBBVV95cUxONU1RV1JYc3Zoa25SU21UT2lGbTdNS29QMzd4LUI5emlWUXZVUXpHTkNtNENaWGdINW82UkdvcFFKTE5OM1ZMcVZvTTlncVhzOGU2b3JsaWlFWXBIa19iQWk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 아이칠린, 오늘 신곡 '미러'…내달 첫 정규앨범",
+       "url": "https://www.yna.co.kr/view/AKR20261210068900005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "아이칠린, 내년 1월 정규 앨범으로 완전체 컴백..10일 선공개곡 ‘미러’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tTjRxM1RJWEZLMWRQeXNwVmN2MGtiVlNMVFZ6dFNacU0wSFoweWxIZ0hZc1JlMWhBY2pzeEhvZkFhalctdWxv?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "중소 신화 쓸까…아이칠린, 내년 1월 정규 앨범으로 완전체 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSjA3T1c5Rl95TEZwVFpJQ1d0QXV3SDNwZmJkaDh4M3Aybm9Sc2ptamNyUk1xUndxNVkwcHpOQnB0bW4yNGREMVUzeVd2TWtMb0FV?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "여성 듀오 여동생, 12일 컴백…풋풋한 청춘의 사랑 노래한다",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "여성 듀오 여동생, 12일 컴백…풋풋한 청춘의 사랑 노래한다",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4M241cFM2TTN6VlRibFc5Y0FpcWE4OTllbFhMSDR2YVpZUVU0SnJHdTd2bnN4QWRCYzZlVDFDLWY4OHJlUmdBVzdhX1J5U0l3bWhieEdMZUNjSGx0RmRmejh3?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "여동생, 풋풋한 청춘의 사랑을 노래한다…신곡 '비코즈 유아 마이 러브' 12일 발표",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GV25DXy1OQVNKUEFmU3ZWN0dZa2RxWlFVdHlBdXJRVVRYb2ZmNndIOWdMZ082REsyMmdLT2Q4UXpfd2xWZ05HYjEtbnBfUnV0NmJMNWFQbVpxVUplSkxycVlYWU5WSlB3V2hERGFocDE?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "‘듀오’ 여동생, 12일 신곡 발매…풋풋한 청춘 러브송",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MMDZHakdhZFBVdDJ5TTVKU2tWMlVUbHRLS2NoUy1rVDFRUTFuWlNsZ2tMUklyeWdTTDk0ZUZyb3FqYndxVTdTUUVkN3hSSmE2c3lBVQ?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "'여성 듀오' 여동생, 풋풋한 청춘 감성 예고..12일 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sQl9GVGxXeW1CR1BMcWZMX0ZkaEdUMGNvNXF6dWlvUU5relIxSk4yZl90YTRnbFMzWWNVc3o0S2lDSnNlSHR5dFBib1pVT21fcEhZUg?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "'여성 듀오' 여동생, 풋풋한 청춘 감성 예고..12일 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3BUQ2pzdUZRV0t0VXhycmtHQVZlSTdjMnMyeUJZNU1KS3l6TUxiWDBubEhXYklONWdTOWE1MjdRWUxuNU53TlFNcHpaTDg5SWhyMlE2QTdpWDljX1d6VDJkOG05R0tyOE13THBuMXpiMkZUa21MZ1JqNTd2c0VMMWYwdC1UbWhlM0Z3b2NqN0ZfMVNPM1FyT1pMMVQyVmpxbGlBdllkVdIBpwFBVV95cUxOR3BUQ2pzdUZRV0t0VXhycmtHQVZlSTdjMnMyeUJZNU1KS3l6TUxiWDBubEhXYklONWdTOWE1MjdRWUxuNU53TlFNcHpaTDg5SWhyMlE2QTdpWDljX1d6VDJkOG05R0tyOE13THBuMXpiMkZUa21MZ1JqNTd2c0VMMWYwdC1UbWhlM0Z3b2NqN0ZfMVNPM1FyT1pMMVQyVmpxbGlBdllkVQ?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "TWICE Ranks 11th on Billboard's U.S. Year-End Tours Chart, the Only K-Pop Girl Group to Make the List",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "TWICE Ranks 11th on Billboard's U.S. Year-End Tours Chart, the Only K-Pop Girl Group to Make the List",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKMnBOb1dxUHJYa3YtTmdKdXdvVDVnQk0zNTlGekFobjRyZmUzTnktWm1zdHVJcFJaZVhJVVM5elhqNktjU2FQdTIzZkFsb05r?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "TWICE Ranks No. 11 on U.S. Billboard's 'Top Tours,' Only K-Pop Girl Group",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ra1dyMTNrQjV1OTExaVJMR1ZQcDVITW9yLUdTR1VKc2xSakNJaGQzQ1daX19YRl8ydzI0Wkw0OEpjSVZ6VTMwRmYtSDUxcmJuV0VXVE8tOWYzUlQ5?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "TWICE Ranks 11th on Billboard Top Tours 2026 as Only K-Pop Girl Group",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTnFjVVZ4dlhkNWZoQ3JfS3FMNmZIMU95R1ZJYktqXzFpR1RvTjBCZ2RSU0Q0SFBkbTg2NXR5TV8zYUtibFFOSXFXMnhDOWRBa094VG9YZWdLMDQwVGtlcVltQ1V1cE56U3JmMEFQeVlUX0E0M19sMEpyN1N3cXNmQ3piU0tGbzlicFRkMmVB?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Twice only K-pop girl group to make Billboard’s top tours list",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4anpsVTdYMVZGWGRsbUNHclhKZW1nOTYwQUhNWmJncDd3SXFKTUhybkdUVmt1TDg1enRmdUJQMlJ1WU5pSUNxZjIwMDVyZ2tqVXNjMnJQZw?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "HYBE ranks No. 4 on Billboard's Top Promoters chart thanks to BTS, Seventeen",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYU1vZ2FOekN6VC13UUs1a3dVN25kLVM4VnpwUkkzSTBWZGcxRno0YVNUVW1TU215VkRMa2NNLV9FSExJN25EZjFodWRSMXF4NzRCQzhxdGhDc0FyYldUWVB0X0lNR2FjQ256MGZYWlRFR2I4QkJoT2N5UnNPZEs0dElSRlVzdk51TzJDbldxWW43WU8wMVdIQWJzaHpzMDVwczNXSVVtYVVMbGhTWnI4S2xvc2xselFhdGtJMGYtaXgxR2YtZ0sxbjZ1MA?oc=5",
+       "source": "Korea JoongAng Daily"
+      }
+     ]
+    },
+    {
+     "title": "The 20 best K-pop songs of 2026",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "The 20 best K-pop songs of 2026",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVQeGZDWmt6SHNwY3VyYnVQQ2UtcGEwWS1JOG01RTlsMlI4dVJDa2JidjFOMEdSQzRiM01wU0F4ODRnT3B5alRmb3ZuOEJoSmxaVnF6dHBvZ0xnbkdtX0ljRGFSLTVQckhXeEVCMFRyZlQ5Um5vNzRqU1NYYk5veFVwZjdhUGJwTWFiRDl6VEdhRUJKTk1zckF0WkVyRzIxaEs2VkIwVkhVVWZCTWxoQ3o5YkJqeGdRYnhJ?oc=5",
+       "source": "Dazed"
+      },
+      {
+       "title": "The 30 Best Metal & Hard Rock Songs of 2026",
+       "url": "https://consequence.net/list/30-best-metal-hard-rock-songs-2026/",
+       "source": "Consequence"
+      },
+      {
+       "title": "The 15 Best K-Pop Songs of 2026",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oOFpLU25EcVVhTUhkYThGdUVlSGtiZ1c1OXZOQkJqZTU3bXRwa2pVQXcxdFRaam9lNzJKcG01MEFuUzN1V2prY3JPZU0zZk5ySFVNQ2l1Zmp5NkE5?oc=5",
+       "source": "PopMatters"
+      },
+      {
+       "title": "The 50 best albums of 2026",
+       "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+       "source": "The Guardian"
+      },
+      {
+       "title": "The 10 Best Jazz Albums Of 2026",
+       "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review/",
+       "source": "Stereogum"
+      }
+     ]
+    },
+    {
+     "title": "배너 혜성·성국, 27일 팬미팅",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "배너 혜성·성국, 27일 팬미팅",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DVmUtWVlXNmRJbWg4QXBnanUyMEpMSTJfNGZjajRfUE10Mnc3eXltRnEtZDZEN3IzZXZ5MDBoSVM1VkVFODRTcmVvV0s3NHNWUjRmZlBNSEFqVldXazU0VVQ0WE0?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "배너 혜성·성국, 27일 국내 팬미팅 연다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ReFFpWE45b2dZWS1EOHV0ZEhEbGZoSW1VX1Mtd2lYdHl1amxYVzZUWXlEZ2lZb0FTOVpsUE9FZXk0cHVrWGRRVW05YTBGVFR0ZHJzWXpSNHJySGt4SHFQLWhYNEJJSkFhUHZRcWkwa0JtUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "배너 혜성·성국, 서울서 연말 팬미팅…대만서 이어온 특별한 만남",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vd3pTU2tCcHBzMXBUVFlnVmtGbHk5NkNneXp1czNEWktDdm55ZFNWbnJhdldTXzVvbFZSQnF2aGpHRC0yOTlCcWlkVFdhc0g3VmRnZVd0QkNENU9KWHNRMHBycU5KQ2h3NjFPYg?oc=5",
+       "source": "메디컬투데이"
+      },
+      {
+       "title": "배너 혜성X성국, 27일 팬미팅 개최…팬들과 특별한 연말",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xMTJxOHpYb2trbTZFdElZYUtBem91ZHNVSHFtVTZFdVVyZ3N5RV9oOF9oVVd1akdHYklXVE9mR2xlN3dsNWZtbFI0ODBaQzdETWVlSHNrMEo4SE5FdFpRWnRpNXhtQms4?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "배너 혜성X성국, 27일 국내 팬미팅 ‘HYESUNGKOOK : MERRY MOMENT’ 개최",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Fc0Q5QlhYU2pxRmhZdDBTanV2ZUJZS1JqeEdOaS1qMF85UVJtOHZHYXZWSlpKRlBlcGQybG8yY0JTQTFfVWRDbWNza1J5M2dCOUxBU1poYkZHcUluNnJBOXdpUdIBY0FVX3lxTE9Fc0Q5QlhYU2pxRmhZdDBTanV2ZUJZS1JqeEdOaS1qMF85UVJtOHZHYXZWSlpKRlBlcGQybG8yY0JTQTFfVWRDbWNza1J5M2dCOUxBU1poYkZHcUluNnJBOXdpUQ?oc=5",
+       "source": "스포츠경향"
+      }
+     ]
+    },
+    {
+     "title": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "中음악플랫폼, 뉴욕 피살 中이민자 비하한 美래퍼 음원 삭제",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FYVd6V0hSNFA0Y010bzBUYkh0S242TG5yWTFZVTlUSWF1QTl3aHJxQ2Y3aXBIdHFVaXJqMTFVemZsRWJsS18wdGtMY0V0dVFKZC1PMGlMUEpUS0XSAWBBVV95cUxOODBTTDFKVEZCSGRFVnhQRUFnVTZPMjI3M3MxSUpHNjJWemVqMnU1d1pTazJnS212aFJheWNVenB6Ql9qN3cxV2pZZWVRQ05mRl9FWUpVUVNwcHh3Sk5FbXI?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "뉴욕서 숨진 중국계 이민자 비하한 래퍼…중국 음원 플랫폼서 퇴출",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGb01xRDRQVU5RS1kzam55UzF6NmloU1cyeFluVGVXb2tua1RlR0JKNEJGOXVkVXJLTXNWRnRTV2JOQ1VGTXFSY1paVQ?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "‘집단 폭행 사망’ 중국계 요리사 비하한 래퍼, 중국 음악 플랫폼서 삭제돼",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oV01mMkxFcENnRElRSTFXZFVRUDNfUlRuemJMUUxFX05vb3JjTGxCeDd6d0dqWUhLT2ZVc0JmcjBzZXhRWmFFaGVnT1J2bkNmY2JqZ0ZPV2VpV00?oc=5",
+       "source": "KBS 뉴스"
+      },
+      {
+       "title": "피살 중국계 요리사 비하한 美 래퍼‥中서 음원 퇴출",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhVk5yOE1abXpmblNaOVdGYzBSZWhQMEdzSERnVDBDVE9UQWM1SWlCQzR2YnM0T3VBVk1NNS1mVks5TGs1b3doTm8yX19jN182bHVCVVFvUmR1ODhyX3Z3RnFlZE9FdUtmS3g5azZCdGFTZzQw0gF0QVVfeXFMTTRVZVE0cGZoVnc4MzFVRGpndm5MRGlfMEFJNlh4TTc4aFh6Sm15QmNlTWZtdTI5Vm5CM09xck45OHVRYXNxemg0NERQbkp0cVpBUy1WNFpac1hxSlJTa0NBamc1d1JaOXJsSExsb1B5Ri1VNnM?oc=5",
+       "source": "MBC 뉴스"
+      },
+      {
+       "title": "중국계 이민자 죽음 비하한 미국 래퍼···중국 음원 플랫폼서 퇴출",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01XzA2OGxWRHM1Q0R5Mml5ZldXRXlDb29waU9ZbDFhb01hUXlUSGZzaDg5MHFYSEpaaTJhT2lBZWZQak5SOHd4elBjT1U1bnVCb2ZWSDRvN1hSbUhJSXVr?oc=5",
+       "source": "경향신문"
+      }
+     ]
+    },
+    {
+     "title": "칠곡군, 가수 슬리피·딘딘 우정 품은 '군청맛길' 화제",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "칠곡군, 가수 슬리피·딘딘 우정 품은 '군청맛길' 화제",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWU1ZUemtCVTlaV3RzNU11V3pkNFdkTkVhOTFpblRkWXB6RVlzV29UbGpoSUhoNGhoc2pTZ1A2dW1qNTFJZjVtRVVrRHA4eTd3Vk5jVkRmb0ZhLWFHM3FwMFMzbmlWTmQ5WmgwLVBJUFkzY1dPREtjSTRZaG5STmPSAX9BVV95cUxQVlNWVHprQlU5Wld0czVNdVd6ZDRXZE5FYTkxaW5UZFlwekVZc1dvVGxqaElIaDRoaHNqU2dQNnVtajUxSWY1bUVVa0RwOHk3d1ZOY1ZEZm9GYS1hRzNxcDBTM25pVk5kOVpoMC1QSVBZM2NXT0RLY0k0WWhuUk5j?oc=5",
+       "source": "뉴데일리 대구경북"
+      },
+      {
+       "title": "홍보대사 슬리피,가수 딘딘과 왜관 군청맛길 홍보 추진 > 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0tidkQwVEQyT1A2TGJoUURGNldZcVpocnhXTlJOUU4xTmFBRzg0czB2TmNxNWluUHlXcXRTN0J2c1VuNkpkYXlZclk1UmpZMmh3WFpQRkRvMGVpSF9BVnAtdmppUjMyTEQ4c0NTY3IxUU43ajJJb3E4V0xmUXd0Nm9janBWZw?oc=5",
+       "source": "대구경북일보"
+      },
+      {
+       "title": "\"칠곡군 맛집 알리자\"…왜관 찾은 가수 슬리피·딘딘",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYb3pER1paWXFRN2RSdy1BNWRuLW5XcDNGTlRnZklTZkZocThwcHJDWENrZVJ4ZG8xQ29NUmxKeEtUMTlyd2o5VjlrQ29iaVlXb2U2aWt1Y1YyUXRPdkJZadIBeEFVX3lxTE5FVm9TSEExMExDLXBoRDVwamR5SHFYRlFGcFZLR2MzS3kwbVhFTk02QVNzb25QdzlaM1JwNjRjdVY4UllBb216NnYxbVBRamZ6eFFhOU1JUUZSUHhjVmJVX2NHX0ZBZU1fZnlncmxlV1MxLVY5QVkxLQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "가수 슬리피·딘딘 칠곡군 왜관 '군청맛길' 알리기 나서",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JSDN2YlhEalNTdUI0bFFZbkR2TnhrXzRaeGdfbncxWEFSTXFaTWx5WndaTHZsUVlFODJUOXRISWVyY3FsbWdvM2xIMmFDVndUTDZ3dW5NVXpUQWdrMnpic0xraVQ3dnFzcVpF0gFvQVVfeXFMTkI3S3VnMlJVX0EwdTZoT2dHa0xaQlU2V3d6RlZ6V3R2M2cxTHdSbklsMlJuV05SOWppbHRuRlRwUDY3TVVUblBXYTlTbmNjMW1CQzR1UGZCdVhPOGFYODhQTlloQzltVnN6ZmNTNHI4?oc=5",
+       "source": "핫콘뉴스"
+      },
+      {
+       "title": "칠곡 왜관 맛집 홍보 나선 가수 슬리피·딘딘",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52aTI5QWpmMFJYLXlyS0FVVEgtR0RDMTFpSVp4WGR0NE1lZFMwUF85YVJqQ21DV0s1Y2RZVDNSWFh2RTlJdGZNSFNEZmFQZlNpQmZSMzQ2TDktOWgwY1V0TnBCd2VMajZmU1I4?oc=5",
+       "source": "대구신문"
+      }
+     ]
+    },
+    {
+     "title": "‘FC 온라인’서 아이돌 '아일릿' 겨울 이벤트",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "‘FC 온라인’서 아이돌 '아일릿' 겨울 이벤트",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrU011Y2VDRUFDMTJKRnNZLW9pdTNlaUV1ZFZoQnNJWE51R3p6QkNuTlhCbmxxcnBoLVdHYzNzeGhoQUxadnY5ZFBCSnU5dWVEU2I0anhoVUpCS0d3eUh6aFR6cWpXNWFPRjZocg?oc=5",
+       "source": "더게임스"
+      },
+      {
+       "title": "[게임스냅] 넥슨 'FC 온라인', 걸그룹 아일릿과 협업",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10WlJCQ2x2NHlnWDJlb1pPT1RjRjVncHN4eUxiZ3ZRZXhiVFBwVWx2S1hINDFYVmxxQjNtbWwxWVRoU0w0ckk2VXVpSE1uYkFmalE?oc=5",
+       "source": "매일경제 마켓"
+      },
+      {
+       "title": "‘FC 온라인’, 걸그룹 아일릿과 함께하는 겨울 이벤트 개시",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkTTVPVG0taXhmcnR6OHNEYnhtQjBQVi1ubVdhNE1HOTNrOGRmVFRkeEw4YnFYdTM0SnNKcFVSTUtvckEzRWpPWXl6eS1zM29faFZSSVkwSXpvTUExU2t5TTRIUVI0X0hhSUhERw?oc=5",
+       "source": "경향게임스"
+      },
+      {
+       "title": "FC 온라인, 걸그룹 ‘아일릿’과 함께하는 겨울 이벤트 시작",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SlZET3dnTVBCa2JXMWQ4cm5OMm8ycUZrUWEwTFpZVDR3NlZRM0JvRm55V21fNl9JWUhjYXRvQUF4SEJaY2NUMlBqNkJoYlVIYTBxMkl0N0d6MDJrZFFoUWxZcUQzMnNk?oc=5",
+       "source": "PNN"
+      },
+      {
+       "title": "[넥슨] 넥슨 ‘FC 온라인’, 걸그룹 아일릿과 협업…겨울 이벤트 실시 外",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ybzFlM3IydXdENW11OHpGT2thRHdWa0VSWFhKdXZsYmdtZjgwUXFOZ2JYZlNhbkJsS1JQOTItcmYxS1V1dWRzZXU0YkpjdjlBYnhHRUJxRVpTTkdvd3hXeVBoTUhWM0R4SkFTMA?oc=5",
+       "source": "워크투데이"
+      }
+     ]
+    },
+    {
+     "title": "'밴드왕', 한일 합작법인 설립…100억 원 투입해 글로벌 밴드 육성",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'밴드왕', 한일 합작법인 설립…100억 원 투입해 글로벌 밴드 육성",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLUzJTd2Vza3ZlbEl3QVkyc2plVFJpWkgwb01LUW1uVDZtd1VUamdzdkYtTTR1TVFIV2tRTlhXYmdqR25LZHpkT2pfSHdveDBMXzJlQnJGR2VHc05qdWlwX2Y3UzhUQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "SBS ‘밴드왕’, 한일 합작법인으로 글로벌 밴드 데뷔 지원",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xLWMwUjdWWkZlZTBwY3U0Y0JRZlU5WTFBT3pYY0F4ZmQwUnBENlZUMHlMNXNDOU1jU1BVR0piMU5JekhJWVZ0UTJVVDFSdTN5UC1CakZ5NFhRaVNGbTNUa1hvSm5YaldXUXpiODJTdGd1Zw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "서혜진 사단, 日기업과 100억 규모 합작법인 설립…'밴드왕'에 승부수",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoekJIdjJNLVV6RjNTSEdVazRaSV95UnRrdF85QmE0c09vaXlIMUlsdmZOM0ZNYlpfV2Nadnl5Yk8xdU55bXFxdDhPeTVPSTRYVjJnQg?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "100억 원 합작법인 출범…‘밴드왕’ 한일 밴드 해외 진출 지원",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xWkpJN1Zkc0QzWllfRWgyMHVsRUNZWEpuckwxYWllWnhYamY2cVFreVVxZ1MyM1Y1Vkp1VnVQNFQ0OXhrU3VuaHlnZw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "‘밴드왕’ 우승팀, 한일 합작 레이블 통해 데뷔…100억 원 규모 법인 설립",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fT2NHUDdmbV9WOFRVNUdKVHVlZmxCUFpydUY4aG9YOEItaG1ESUROemlKX0ZpSE8tTUo5bnJWWnQ2eDRPWW9VNm1NM3VPeDdrdFhEUkZKdjg0V2tDV0RuWTlMX0g3elJqUmhtZXRDb3RYc3BmQ3c?oc=5",
+       "source": "YTN"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
