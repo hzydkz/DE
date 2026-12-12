@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-12T10:35:57.928965+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 5,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 732,
+   "issues": [
+    {
+     "title": "‘아메리칸 파이’ 싱어송라이터 돈 맥클린 81세로 별세",
+     "summary": "‘아메리칸 파이(American Pie)’를 부른 미국의 싱어송라이터 돈 맥클린(Don McLean)이 81세를 일기로 별세했다. 고인은 심정지(cardiac arrest)로 세상을 떠났다. 그는 대표곡 ‘American Pie’와 ‘Vincent’를 직접 작곡하고 부른 인물이다. 현지 언론은 그를 ‘음악이 죽은 날(The Day the Music Died)’ 이후의 미국 사회를 기록한 가수 등으로 조명했다.",
+     "ai": true,
+     "article_count": 83,
+     "source_count": 76,
+     "links": [
+      {
+       "title": "Don McLean, ‘American Pie’ Singer, Dies at 81",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44MHFzVlA2OVZkRi0zMi1rLXJlaWtCdTEyR2RTVXc5c0FsMDBqMHd0Tkx0b3pCV3Y0OG9rMUZ2c3pRblVwM1hGdkJyeTJ5dE1kLTBNRjdWSW5xTEcycTU5aTVyajA5R3lOdGxJdnlISVU0Q0R0OWFTag?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Don McLean, Singer and Writer of ‘American Pie’ and ‘Vincent,’ Dies at 81",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzNiMENud1huaFBDSVdpcWVIclBFMVFETzdsanBpcTRlUV9GeU1YSWpTakpWSzBKTE5vci1FY2x5RG5NWlR2Uk15VHB2dlZqSjdwUncxd3NLbENKOFhMMjQ2R2djcVMtSWFkZDBUV0loYlJ5SWhuQW5Hck1Mb2NWSFRB?oc=5",
+       "source": "Variety"
+      },
+      {
+       "title": "Don McLean, ‘American Pie’ singer-songwriter, dead at 81",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2MwdnViWTUxX21XbXQ5X1N3VHRYYThEaUVzbWFZbG1CTW9EVmJhNkZfMWRtQTNWQnN0cW53bkFKLXM5WklyRmd2NWp1UDhsTTNIdFUyaFpVZmp0U1hpS3ktN0FWRWNjay1fOV93UThBNFlzUTl1cHlkTTBBblNhYXlpdE5qV3lTZEJ1T2lHajXSAZYBQVVfeXFMTllwWVhGdHFfajd3UjZ4YWItZzRuZ1Z0TkJIekw2a2pNMG1lQkF5QXVrVDZyVE5SeE5zY0NyRVhvRXM4UWl2TzdOMXh3TW1fMGI2Vkg1LVVQU0E5YjB6czhibEplVDZTVFN6a3VfZjJTNUdmOGlHZ3RiakllZEhvM05fNUNBTTNTcW1kV3MtTWJYUjhFM0JB?oc=5",
+       "source": "Fox News"
+      },
+      {
+       "title": "Don McLean, ‘American Pie’ Singer-Songwriter, Dead at 81",
+       "url": "https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "‘American Pie' and ‘Vincent' singer-songwriter Don McLean dies at 81",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWxMc1BtM19rTjBLdU82dGsyaEZjSkVMN016MXktV2ZzOG5ZNG82WXI0OE5XaUcxZlE4TXpEMGdmVmxpQU1WZEpSM2p0QnZVd285STNNOE1SZzZTUWRFMGxJMFROUXF2WnZFbzlta0o4NUh4WHUyU0hxV29ESjc0WWRSa3BDYS1UR3dZWGtHblhJZjNyblBDQmNiWmZWTV9BX0VQd3d5dDZKWjhrOWMxTnBXRjnSAbwBQVVfeXFMUGNDekZqUEthZUI4X0FLNHZ5NGRIZG1oMzBNYlVZSVYwWFUzX1Bqcm8zSUkyYnJMbGVVTVFsN2ptekt1MWRYczR0NG5uN0l4SEowM0RMclNmYXc3QlpFODU0eTB4Y3dwd0hFSXpGSXlFVFZUbDRRa25YcWk1R18xeUVhdkFMR0FiN1ZwdnFXOUkweTdiUmx5eUh4bkxzMFBNZjJ1V0hhVWZGSFBtTkZmbmU3ejRrUWM4bnk1UzQ?oc=5",
+       "source": "NBC Los Angeles"
+      }
+     ]
+    },
+    {
+     "title": "아이유, 컴백 예고 후 3336만 팔로워 SNS 게시물 전부 삭제",
+     "summary": "가수 아이유가 정규 앨범 컴백을 예고한 지 하루 만에 3336만 팔로워를 보유한 인스타그램 계정의 게시물을 모두 삭제하고 초기화했다. 그는 6년 만에 발표하는 정규 6집 발매를 앞두고 해당 조치를 진행했다. 이에 따라 SNS 계정을 비운 배경이 새 앨범 활동과 관련된 행보인지 관심이 쏠리고 있다. 아이유의 정규 6집은 내년 발매가 예고된 상태다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "‘3336만 팔로워’ 아이유 인스타 전격 삭제…컴백 신호탄?",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSM3BHcHBHN3N6ajVFaWE4RDZrcUVKVEVhR3RUWmJhaVFWUHZQVXY2d2p5YUlja3FXNHp3Z3RqSWVkVmpaZTBzRkVNcllxcldUaFNTd01oTQ?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EZi1kUjFIRmZubTZuN3FPaF9ROVpUdlU3NU54cjlxc2huYjMtTUQzOWtvdTk3VVgzMy1ORVRHdWJEWGM3TDhjakNsQm5MalFjaVdLdDBwam90UQ?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "아이유, 3336만 팔로워 SNS 계정 초기화…컴백 신호탄일까",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HaUFya2tPVmVkckdjU0pCOEpaQ3NXUGJSbHhYTEItUXBfeUtad2VhTmdQdHdxNmlMRkJFWFhvRHNJNTZQY1BoT1EwWW9aeDdIYWdhX2YyUFJnN0Y2VmJjU29qbENZZmhpSEtr?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "아이유 SNS 초기화…정규 6집 컴백 주목",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uMlcwRV92YnpyVmkyclpkUUh3YnM2elR5aXQtbnhNaU9rdy0ycXh0WThxVHZXVlVZVlRraTdSRWxEdHYwVUZrNklSUnRTeElJWFFRNzJ0TnFTOGdrcW5ObU9kcTRhazczU1EweXlNMA?oc=5",
+       "source": "전남일보|진일보"
+      },
+      {
+       "title": "아이유, 인스타 계정 초기화…정규 앨범 발매 예고 하루 만",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uRzBDSV9tU2Z4SUcxdW1LRDBTdURhMWkyaFhwSl9KcGxMQWs3eGhUZzBqb3ZLREI3dHRDeVJwVUpIQm1GTTY0M0tJdGdkYWNhX2tNUzlpT19fZmR30gFXQVVfeXFMTVhNZHBERDNFbTN1N3ZGMEFrUnAxZ1pxZ3dtZE9kWjRkZWV0c0NoM2FuczBhWFpTNWxjb2VDMkp3cDk2ZzVLOHRHeS04MFhpaHhjQW15elIw?oc=5",
+       "source": "더팩트"
+      }
+     ]
+    },
+    {
+     "title": "김건모, 15일 10년 만의 자작곡 ‘솔파미레도시라솔’ 발매",
+     "summary": "가수 김건모가 15일 오후 6시 새 싱글 ‘솔파미레도시라솔’을 발표하며 가요계에 복귀한다. 소속사 건음기획은 11일 이 같은 음원 발표 일정을 공식적으로 밝혔다. 이번 신곡은 김건모가 10년 만에 선보이는 자작곡이다. 그는 이번 신곡 공개와 함께 오랜만에 활동을 재개할 예정이다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "김건모, 15일 신곡 '솔파미레도시라솔' 발표⋯10년 만의 자작곡",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TT0JSaE5EWlFNVWZzcGI0Ry14NDVqeTNUSkZHNEdBcGgxZl9ncEJ3ZkhIOXhqanZmMjBEMWFMVnZ2VS1iRmVBNUZYamhXVEU?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "김건모, 15일 10년 만의 자작곡 '솔파미레도시라솔'",
+       "url": "https://www.yna.co.kr/view/AKR20261211059800005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "김건모, 10년 만 자작곡 발표…15일 신곡 ‘솔파미레도시라솔’ 공개",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9sdklIcXd5d0pzMC1mRkg1RVZqUGNQU3lDWDJ0VmpkbkFtU3M1TThVaGZWMXhQXzRaNnZmejJzc0hHQkgxWHc?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "김건모, 10년 만에 자작곡으로 컴백..15일 '솔파미레도시라솔' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvRDRDQmY0Tm5zWjlCMFVCZWVsYkhnbHRhYmZKYWYwaW55bXg0NUdiRTV5MDUyenpnSkRQU2Z2UzBBYmh4NUpNMm16TVZ6QjJHOFRJ?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "김건모, 10년 만에 자작곡으로 컴백..15일 '솔파미레도시라솔' 발매",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVlEcjZiVFlvSjNyRVRoRVZSMGRxcUdFaDVfT3RPM2dfVnkwQTVPR3E0cDNKdVFLYU1icF9leEdoeFpTOGNYeXhTa0ZtRUNYY3lveUUzTFFPTjFqNFdkTUtYSW9FS253LXQxMUQ2VFFjTGR1YjRmMkdZTXloWFhtOF9TOVlsbHVpb05NZUtSVGcwVlFvYWUwMzkwLTdZOTd3bVVNNVRPTdIBpwFBVV95cUxQeVlEcjZiVFlvSjNyRVRoRVZSMGRxcUdFaDVfT3RPM2dfVnkwQTVPR3E0cDNKdVFLYU1icF9leEdoeFpTOGNYeXhTa0ZtRUNYY3lveUUzTFFPTjFqNFdkTUtYSW9FS253LXQxMUQ2VFFjTGR1YjRmMkdZTXloWFhtOF9TOVlsbHVpb05NZUtSVGcwVlFvYWUwMzkwLTdZOTd3bVVNNVRPTQ?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "BTS 전체 투어 매출 1위 차지…하이브, K팝 톱10 70% 점유",
+     "summary": "방탄소년단(BTS)이 전 장르를 통틀어 가장 높은 투어 매출을 기록했다. 빌보드가 발표한 2026년 가장 높은 투어 매출을 올린 K팝 투어 톱 10에서 하이브 소속 아티스트들이 전체 매출의 70%를 차지했다. 빌보드는 공식 발표를 통해 연간 최고 투어 수익을 기록한 K팝 투어 순위를 공개했다. 하이브 소속 아티스트들은 이번 순위에서 높은 점유율을 나타내며 두각을 나타냈다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "BTS Tops Tour Revenue Across All Genres... HYBE Acts Account for 70% of K-Pop Top 10 Tour Grosses",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UanQ2bnh5YXlKRVNuSEg3di1Pa0dGSmh4bGJFa2RmdjJFa0JuSGhoVVF1QkhkNTZ1TTEta1pvR0RvUk9BN1F2Skx4T1EwU3dh?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "HYBE acts capture 70% of K-pop’s top 10 tour revenue",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVcxamxkN3RkZml0OF9xalBoaHUwTkRZODA2QzF4LUxzUHBScjZvT1FEbXdWTEJEODM1V0ZjeGhTeGZKb2RCemxjRDBtVVN2SzM0dVM5alFNZk1kUk5RVHBSZXNVZk50ellLR1lrR1F0QlluRGFRLTJDTXg2YnVNZTFwcklXQXVh?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "HYBE Artists Account for 70% of Top 10 K-Pop Tour Revenue",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnduR1dLS2loVHJyYlV4Tzh1Q2d0NUZYS1EtVHctYXl0NGJNZDVtVDg1RURfQlpqdXFselhlWFZGc05RNWZ3a0lBNWgtS1k1SkY5U1hJQnZNYWFyNmdaeDFFQ0ZkU1I3RjlLb3hzeGdtY3NiaHAySXV2U01IQVo1eGx2dlpmYm5QQ3JyTWhR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Top 10 Highest Grossing K-Pop Tours of the Year",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OcnA0TUM1bjd3eU1iUnZ4bkNScF9USmk5UXFuRnh2UnNsYktPZUlkdnFkM0xlb2VheGozc3hNejhaSEhrcXRmZ08tZ3BHb0ZTVUhWRXgzbFBodzhDTEg0NWJDb21PTWM?oc=5",
+       "source": "Billboard"
+      },
+      {
+       "title": "[Official Billboard Announcement] Top 10 Highest-Grossing K-Pop Tours of 2026 · netizenspill",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1yR0ZXLUNIMS1ZYktvT1dnMGVGTC1vUm91cTdNMEsyb0otRV9vNVBqWVpRcl91b2h0bWU4?oc=5",
+       "source": "Howl.Link"
+      }
+     ]
+    },
+    {
+     "title": "양홍원이 신곡 가사에 바람과 담배 관련 내용을 담았다",
+     "summary": "래퍼 양홍원이 신곡을 발표했다. 공개된 신곡에는 담배와 바람을 번갈아 핀다는 내용의 가사가 포함되었다. 해당 가사는 양홍원을 둘러싼 불륜설과 이혼, 실내흡연 논란이 제기된 상황에서 알려졌다. 여러 매체는 이번 신곡 가사의 구체적인 표현에 주목하며 관련 소식을 전했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'불륜설' 양홍원, 신곡 가사가 \"담배랑 바람 번갈아 피어\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KekRITFloOFltTFRqVjJzMURmbEdocnFRSFVVQlQyTTFlY1hEcGNQWUd3T1RNRDlxWkJQUjMtMjA1bzNvcnJvb0hkQ25VdEpBRDhpYTRENVFnd3gxYTBWM9IBeEFVX3lxTE5yMFFoOTZYaklQTWh3RHM3WTl4Ul9oUlhuTGUzTVN4U0QtNkFleVVrMjN2VmMtQUJ4LWp2S2NkLXpRNXo5a1JOcnMyUm16ZWc3aFczUUhoRHFKYURfODQ1ek4zTWdfT0R0WmVHRkR4R19xSTBQSC1fUQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "'불륜설→이혼' 양홍원, 신곡서 의미심장 가사…'담배랑 바람 번갈아 피지'",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcFlxSFdKOTZsclBBQ3ZSc2RlbG1GUkpueXhsWmRNQ1YwcWVSbnlIYmNrWHdPSG13cXAtOTRzV2tYbmxRQTJ5MUVNQmlJLXhDUm9ZWWhfWGxTYTZCQXhwak9iRng?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "\"담배랑 바람 번갈아\"…양홍원, 불륜설·실내흡연 논란 속 신곡 가사 '시끌'",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qYkJET3dTcFZTQUVMYXVZQWpYYUgyaWxyajBaLWpva2Z6QVR5R1ROWG1faTdiUTNjbklIVFdXWUhNVURQSkg1RXNTV0xGSy0yNWhhWkRHY2JNTXA5SGxCUUN0RXZiMS1QQ05EZk1sTmRjNFFO?oc=5",
+       "source": "파이낸셜포스트"
+      },
+      {
+       "title": "“담배랑 바람 번걸아 피지?” 이혼 양홍원, 의미심장한 신곡 가사",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QQmcyVHdMWHB2TkFKTUNoUzZ6RGlkU0phVld6a0tpdUlwZ1pvYkRqbmFLQlA3dVRHaGRUOGQtSk9pbkVRRTFwUzY4QWRva2pvUmJCQmp4Z2MyQ2RzaWhlZHpXQThWcXprQjdXZldjb3lYZWNoWllyTk5fTQ?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "`이혼` 양홍원 \"담배랑 바람 번갈아 피지\"…신곡 가사 눈길 [MD이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaekZkUmtub0l2QjhLeHhNdHRncnFCcjBIOGVZV0h0ME1pMWZZTGI4bTR6Qy05SVFTQXp6REhqanNmYmEtbXlsSTFlbWRCaUt5M3lxS0g5b05sWXkyeF9lRA?oc=5",
+       "source": "마이데일리"
+      }
+     ]
+    },
+    {
+     "title": "세븐틴 민규가 신곡 헬렐레 뮤직비디오에서 삭발을 선보였다",
+     "summary": "그룹 세븐틴의 민규가 신곡 '헬렐레' 뮤직비디오에서 삭발을 감행했다. 민규는 뮤직비디오를 통해 직접 머리를 미는 셀프 삭발 장면을 선보였다. 매체들은 그의 과감한 외모 변신과 뮤직비디오 속 실험적인 연출을 주요 소식으로 보도했다. 이번 장면은 공개 직후 뮤직비디오와 함께 화제를 모았다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "세븐틴 민규, 파격 삭발 감행…신곡 ‘헬렐레’ 뮤비 화제",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUZjRGF1eGRURVU0NWo1Y252bW1IQlBkNFpwQWlCWkdQOEhLaHNOemZJNW1GampPOGZFQ0VRZjZFZ1V5c0NfcWhoemZYREpHdkxVSmVUcll5bWVFb1liN2VhMVZtLW1nYTYwN0FBLVZQVWhyLUVpNGdhU014MHNWWlJJSHdFNC1XVkE?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "세븐틴 민규, 파격 삭발 감행…신곡 ‘헬렐레’ 뮤비 화제",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjVieGNBNWQzN08tZ2NrNlNLSFNjaFdFZnoxenM3VHlJWTYwSjRlck9MaU9TcFNmMDRBRzB6cXZNR1VBR2VQel9MUzhyUnVIdlRvbWN4bHQzWUdLYXU0ZE01SGlhM0VxWm5idUY2ekh4aDgzalZ6LUNRazByd0pyekU5VjZwWmhJQ3ZfQVlJN1FiWXJOQzJJdjhJZy1mOUhaZDdhbVpuVdIBpwFBVV95cUxNTjVieGNBNWQzN08tZ2NrNlNLSFNjaFdFZnoxenM3VHlJWTYwSjRlck9MaU9TcFNmMDRBRzB6cXZNR1VBR2VQel9MUzhyUnVIdlRvbWN4bHQzWUdLYXU0ZE01SGlhM0VxWm5idUY2ekh4aDgzalZ6LUNRazByd0pyekU5VjZwWmhJQ3ZfQVlJN1FiWXJOQzJJdjhJZy1mOUhaZDdhbVpuVQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "세븐틴 민규, 신곡 MV서 직접 삭발…파격 변신",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUm53VDlkMVpiWmRfN2Jkd18ydXVhZk1OYTVvUGxtNDdtZTFJNW50dVMtQVpRSF9nNGcwSGR5YXAxdEMwaHdJcnplWWhBUHRmWWstcWJaTkIySjNqcXFENVBUbmttanVDVEdEYkln?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "세븐틴 민규, 시원하게 밀었다…신곡 MV서 `파격 삭발`",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9URVE0bUJuaGs3eGdKVXlCTkJadHotaFVrbWx6YmwtWnVDTWdwVGlTUWdkbUdrUFZjQWtacGJRTzdfVlRpeTg1eG9oa05ldFN0bk1DVEV3TFpJcDFobVdKdw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "세븐틴 민규, 신곡 MV서 셀프 삭발 장면 공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Kd3UyMFdwQ2R1ZUdFMUw2c09taDFDSTFsVjVTdy1NOWFvaFFjOUFlSnpyMUp1THV3dWVxTk82U1gtVkYwY1NXS1pOZ3lvTFp5TGR3Ul9iNXpLdVloT2ZHZTFfZmZERDRDODZz?oc=5",
+       "source": "한국사회복지저널"
+      }
+     ]
+    },
+    {
+     "title": "엔믹스 크레센도가 미국 빌보드 베스트 노래 87위에 올랐다",
+     "summary": "그룹 엔믹스(NMIXX)의 노래 '크레센도'가 미국 빌보드 '베스트 노래 100선'에 선정되었다. 엔믹스는 해당 명단에서 87위에 이름을 올렸다. 이번 발표에서 엔믹스는 K팝 걸그룹 가운데 유일하게 해당 순위에 진입했다. 매체들은 엔믹스가 빌보드 올해의 노래 100선에 포함되며 음악성을 입증했다고 전했다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "엔믹스, 美 빌보드 '베스트 노래 100선'...K팝 걸그룹 유일",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52X1lmWWl6dE5sYmZxWmNwYVQ4MlFkejdnemdfNlEzTF9BMUUwZk9ab044Y1dfLTJiOUNTLWpSbG1EWWhiUERSTnhUakRCQ0NZMjB3Wk96Wi1ZTHZ6amFmblRJWVotUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "[문화 이슈] 엔믹스, 美 빌보드 ‘2026 베스트 노래 100선’ 87위…K팝 걸그룹 유일 선정",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRWlc5OG5QeFl5REJIUTV5R2Z6ZjYtNF9hemVHOWhDQW5LWktyajJ1dG5UOWdQSmlGNGR4bjhfQ1U4cGpfeHI2WlVSdDBMRjlDNHRLQmlGaUh2NFV4dGJHWl81Y2lTUEZtRjdDTVVFbG5DNVhvbTNZSXhGYmM?oc=5",
+       "source": "비욘드포스트"
+      },
+      {
+       "title": "엔믹스 ‘크레센도’ 빌보드 베스트 노래 87위…K팝 걸그룹 유일",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6aW9QTjVhT2lUV0NQRmF3SVhZNGVDLS1Vb2R5d2l0SWNvcFRyRlFmQU1LclByNW1rY2x0VTBfNlZpUmFiZzZNYzQ0S3VmNW80T2RKVDMyUXd1c1B1RXlvSlVCSnZVU0xwaTVJWjNBS05UT05udDFZVzdYbnY0QdIBZkFVX3lxTE9yb2VWaV94Rkh1NWJZT2s2Q2gyaFBLWjFTU01QMmFqdjRBYkVJWXAybmRzSUoxYWFla1U3T1laeHR5RzZ6aUotcmNRb29YaXdOdTNSbDA5Z3JuSERUdHhHQ0JzSThNUQ?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "엔믹스, K팝 걸그룹 유일 美 빌보드 '올해의 노래 100선' 선정…음악성 입증",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUMWVzbUExMm1XdUJLN281eEtjRVdDYTQ1QlVxUUdOWTBTc0JaLXZtYmh4cmdrREU1VkR5TDZRYl9zeWpsYlVpdkJnMHhGLTlFZ2J3bg?oc=5",
+       "source": "www.xportsnews.com"
+      },
+      {
+       "title": "Nmixx scores only K-pop girl group entry on Billboard’s best songs list this year",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vNlJ4VjA5blJHb0tpOXh5MkxyNmFwOG9aOHNTNWVWem5QYlZmWmlZazNtYjZkTWM2TUlLeEtpVUtEV1RQR0lIZ1dSUUpEWXAzMU82WFJ2Yw?oc=5",
+       "source": "The Korea Herald"
+      }
+     ]
+    },
+    {
+     "title": "린지 버킹엄이 새 레이블과 계약하고 솔로 앨범 발매를 예고했다",
+     "summary": "린지 버킹엄(Lindsey Buckingham)이 음반사 시크리틀리 캐네디언(Secretly Canadian)과 계약을 체결했다. 버킹엄의 신규 솔로 앨범은 2027년에 발매될 예정이다. 버킹엄은 자신의 작업 목표가 항상 위험을 감수하고 전진하며 아티스트로서 성장하는 것이었다는 성명을 냈다. 이어 시크리틀리 캐네디언이 음악적 위험을 감수하고 성장하려는 자신의 목표를 지지해 준다고 덧붙였다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Lindsey Buckingham signs to Secretly Canadian for new solo album – coming in 2027",
+       "url": "https://www.nme.com/news/music/lindsey-buckingham-signs-to-secretly-canadian-new-solo-album-in-2027-3978491",
+       "source": "NME"
+      },
+      {
+       "title": "Lindsey Buckingham Signs To Secretly Canadian",
+       "url": "https://stereogum.com/2534710/lindsey-buckingham-signs-to-secretly-canadian/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Lindsey Buckingham Signs to Secretly Canadian for New Solo Album Coming in 2027",
+       "url": "https://consequence.net/2026/12/lindsey-buckingham-new-solo-album-2027/",
+       "source": "Consequence"
+      }
+     ]
+    },
+    {
+     "title": "팀, 7년 공백 깨고 17일 '사랑한 만큼' 발매하며 컴백",
+     "summary": "가수 팀(Tim)이 7년 만에 가요계에 컴백한다. 팀은 오는 17일 신곡 '사랑한 만큼 (Re:Tim)'을 발매한다. 이번 신곡 발매는 오랜 공백을 깨고 복귀를 알리는 행보다. 컴백에 앞서 팀은 새 프로필을 공개하며 활동 예열에 나섰다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "팀, 7년 공백 깨고 컴백…17일 ‘사랑한 만큼’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4N3E2ZTRJRUEyaFhQV2FBQlJLMGJLcjZKVGFLbkRGWGNOYkJ0a1hkVEpqVGhzbEJvaHRTMkE0b205dGxUN1lrTjlSTktweURseUxoMw?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "‘사랑합니다’ 팀 돌아온다…7년 공백 깨고 17일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByZzdGWE9SalQyMmg1czFyRkdHZDR1VlNsNFlycE5pU3N6Yzl1TzlpRngtWG9XbnpiajhuVUNQZU1PZWRuT0Z1YXE0T3VnSFdJN0JPeDh2X3k?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "팀, 7년 만에 컴백…17일 '사랑한 만큼 (Re:Tim)' 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ESWlNN0VqVEZvcFpQWHk5VG1XNnJaYjdidVRmbllxc2lhM1hWMC1CeHVnQVU0LTg5bVBFNkRSSGZySkNWTnpKY3VrbTdMNzBESnlOdmlvRFZtRS0wd0UydnlvUDdSak50dTVn?oc=5",
+       "source": "한국사회복지저널"
+      },
+      {
+       "title": "팀, 17일 '사랑한 만큼' 발매⋯오랜 공백 깨고 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BOFJCM0k5NDctdGg3U012a1JYY2R4Q1ItZ0tFV1JVdEYtaV93d0JLdEZoVjVSRmdLMTRXN3EzOHYyWHZwZHVveDVVSWZ2dWs?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "팀(Tim) 새 프로필로 컴백 예열, 17일 ‘사랑한 만큼 (Re:Tim)’ 공개",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVDB5OHdkWDBSNC1CLUx1VUdiR2tuV2xJRW5sZmpJTnFNOEotdFZKMW83TGdRNHZqVk9yNmh6RzBob1p3LW1MWnh0Wkp2S0Zlb1ZQTG1RWEZ3YzdCVUHSAWNBVV95cUxNdkJYa3BoOHNxTXZ4R1FKTVBXc3BSRk9WY21mQmxhSVc5YnB3TEtwSWhpVTk4ejBJQVVaemFNR2RMYnRXR0VGcGxXZXpmQWdSWFRaX1RPVlJwZHdLRFJXQWVpS3M?oc=5",
+       "source": "스포츠경향"
+      }
+     ]
+    },
+    {
+     "title": "정승환, 데뷔 10주년 신곡 '훨훨' 11일 발매",
+     "summary": "가수 정승환이 데뷔 10주년을 맞아 11일 신곡 '훨훨'을 발매했다. 정승환은 이번 신곡의 작사, 작곡, 프로듀싱을 직접 맡았다. '훨훨'은 정승환의 데뷔 10년을 집약한 노래다. 이번 곡은 정승환이 소속사 안테나와 결별하기 전 선보이는 마지막 신곡이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "‘데뷔 10년 집약’ 정승환, 오늘(11일) 신곡 ‘훨훨’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TODBYSzl0cFJfaS1pUmFVdTdHS0FvWXFZYUVNNzdqa2N3dmt0ckZJQ1BUVFpSU1diVG14RDJQcy1UTWtxdXBCa1RaWmRVcDRwa25qcA?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "정승환, 데뷔 10주년 맞아 신곡 ‘훨훨’ 발매…직접 작사·작곡·프로듀싱",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFROVGgtMktMSm5XOHBkamgxS21UY05FRXB0ZExIQlp1cl9jbS11MGhHUS0tYVZhUUhabXNMeGJCNkwwendHSVgzVktmWjZzemVuNjdnemd6Y3pRcEc2WEVvYXEtcVIwMTFUdkl1SzI1MEY5OGdYYW5GVlZVYWppU2NoUnA4ejFZUUZCcm5FbWxJd2lrcE1rVC1yZEhRSnJfVE5rWDN0TdIBpwFBVV95cUxNeFROVGgtMktMSm5XOHBkamgxS21UY05FRXB0ZExIQlp1cl9jbS11MGhHUS0tYVZhUUhabXNMeGJCNkwwendHSVgzVktmWjZzemVuNjdnemd6Y3pRcEc2WEVvYXEtcVIwMTFUdkl1SzI1MEY5OGdYYW5GVlZVYWppU2NoUnA4ejFZUUZCcm5FbWxJd2lrcE1rVC1yZEhRSnJfVE5rWDN0TQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "정승환, 데뷔 10주년 맞아 신곡 ‘훨훨’ 발매…직접 작사·작곡·프로듀싱",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40bDg0QTdmN1lHcFRoTERqVUVMYlhZUUhzc3BWc3FzRXRhS1JpLXZPdlFtdWJQQnk1LVdyWXpGbGRkaUdkVmUzcEZwWWJULTdraDVsVw?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "정승환, 10주년 기념 '훨훨' 발매…안테나와 결별 전 마지막 신곡 [N이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nZ21SaW1ZQWprWmw2Q09USXM2bVowRDVYeFVIYVRkWUxYSldpTTU2bTlzb0ZJdFctZzdYcXJ2QmdlRGNNcDU0VW5vT1RBZTdfOEh0YVBTQQ?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "캣츠아이 라라, 英 제이드 신곡 피처링 및 작사 참여",
+     "summary": "그룹 캣츠아이 멤버 라라가 영국 팝스타 제이드의 신곡에 참여했다. 라라는 제이드의 신곡 'Angel Of My Dreams 222'에 피처링 가수로 함께했다. 라라는 가창 피처링뿐만 아니라 작사에도 직접 참여했다. 제이드는 영국 그룹 '리틀 믹스' 출신 팝스타다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "캣츠아이 라라, 英 팝스타 제이드 협업…신곡 피처링 참여",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9STHdIYUhDOTVsRGtwZnJLOUVSOXlVN0o2WTFSQkJ2LWVLTU1wQ281VVM2c3NGOUhweGZ5UVNhWXl4d3ZNNFlNYUhhMHNxQUZiOE44?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "캣츠아이 라라, 英 팝스타 제이드 협업…신곡 피처링 참여",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN3ZLSzJESV9ueEIyTXc4WFhNcGoxUFNoVlVtaVlScWpsSzc4WUtBVlBKMFZpZGZtdHM2UHI0bW5yRW00b2YtVkhlRDdSUDJ5SzA2VTZDRGZUMVVmTE51X1BSOXNMYVA2YjhlWnhZVXYzSVlFRmtFclpFOVF2cDBMTHRSZ0Izb2xTcXdpdlNQYkpDNjB4MkdBNVd3MkotREdYb3c2alF6b9IBpwFBVV95cUxQN3ZLSzJESV9ueEIyTXc4WFhNcGoxUFNoVlVtaVlScWpsSzc4WUtBVlBKMFZpZGZtdHM2UHI0bW5yRW00b2YtVkhlRDdSUDJ5SzA2VTZDRGZUMVVmTE51X1BSOXNMYVA2YjhlWnhZVXYzSVlFRmtFclpFOVF2cDBMTHRSZ0Izb2xTcXdpdlNQYkpDNjB4MkdBNVd3MkotREdYb3c2alF6bw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "캣츠아이 라라, 英 팝스타 제이드와 협업…신곡 피처링·작사 참여",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqaU52c1FnUEpsZk9lWDRYXzNHQnJHcExFTDg1XzZJbkV4dVJlbU9DQzJNU21WZkFTcjVta2J5WnVtMmVnbFRTaXcyZU1CSkRFZlVZSzF0MA?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "캣츠아이 라라, '리틀 믹스' 제이드와 꿈의 컬래버…신곡 피처링으로 글로벌 존재감",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14V0FiQTFvaGU0UlgxTm1jVzY3aldYX1AyVDFJdmxaMGUta3o5NElvSmJ3cDlISXpLa05RUDVRb2YweURSb0NMV20tNUU0S3JhazRSSE9jRzFDSDZLSFFBUURMX0pjdkxn0gFsQVVfeXFMUE95WDBwcXV2WmdYbzE5NzRVTGtvZTAxRzI5SjBnOU05RHFIODlNdmxFdHZIZm01ZjZXVVZyMXFGM3NkSFdnd3I3N1NiZHJPZjFxV2dzTEFNSnF4RGFjTnZ1YUU1OVlWLU5vaVFi?oc=5",
+       "source": "EPN엔피나우"
+      },
+      {
+       "title": "캣츠아이 라라, 英 제이드 신곡 피처링…'Angel Of My Dreams 222' 참여",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzdldac3ZMTXN2RnZCU09WWU53NWdGN01KLVVDMFMyWnp2d0NTRXEyOHlIbVNrYkVmenlPenk1R09TVmF3QXVXZU85S05fRGJKWEVn?oc=5",
+       "source": "entersia.net"
+      }
+     ]
+    },
+    {
+     "title": "유스피어, 기안84 기획 신곡 '사랑타령' 25일 발매",
+     "summary": "유스피어가 기안84와 협력해 오는 25일 크리스마스 신곡 '사랑타령'을 발매한다. 이번 신곡 '사랑타령'은 기안84가 기획하고 소연이 곡을 작업했다. 유스피어는 신곡 발매와 함께 개최되는 '기안가요제'에서 첫 무대를 선보인다. 신곡 무대는 '기안가요제'를 통해 최초로 공개될 예정이다.",
+     "ai": true,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "유스피어, 25일 신곡 ‘사랑타령’ 발매…‘기안가요제’서 무대 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPTVAwWG9lQUo1Q25jQ1lnU2pvenBpaTVadXVYRzdfSW40R3FiM3FlSXc2S3ZuLUJNcVpOZUJvRll5anJzdlZIanR6Ti1tYXFxWF9pbVpZTm1HZjhyenpGb2hQWUFaSDJNMlZF0gFrQVVfeXFMUE9NUDBYb2VBSjVDbmNDWWdTam96cGlpNVp1dVhHN19JbjRHcWIzcWVJdzZLdm4tQk1xWk5lQm9GWXlqcnN2VkhqdHpOLW1hcXFYX2ltWllObUdmOHJ6ekZvaFBZQVpIMk0yVkU?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "유스피어, 기안84 손잡고 크리스마스 신곡 ‘사랑타령’ 발매…‘기안가요제’서 첫 무대 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZ0oxTno3MTk2ZXhwV3Q5dDdJcmxBb2ZJMjhUYk9KS1BmdXFuU0M4eXNISVN4VUpfTFVBZWE1Tm0xMVV5a01WYkpvbDdfM3NaQXJXOTBhMmJGRXNoNWdwT3lmeUZxRGc1?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "유스피어, 기안84 손잡고 25일 신곡 발표⋯'기안가요제'서 첫 무대",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1acmQwUEFHM3JjTERrQTc1alp6dFBpbHlxM1M0a0dQSkIyWkFYaEFCdmFKTG9HY21JYzNaM1lvN1lQdkREdW5tdUFUZFRlU3M?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "유스피어, 25일 신곡 '사랑타령' 발매…'기안가요제'에서 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FSnc0X1ZZTnZVY1FhQjg2MVBDQjNnQmJfU2JqRHl5bGVod0ZTMm85ck01M09kYjlsTHA5R0tRbEhkV0QyT3c5Y0NSUUkxV2RVTFBpMldrcw?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "기안84가 기획한 유스피어 신곡, 크리스마스에 베일 벗는다…‘사랑타령’ 25일 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pMkY4SVc3M1VGZmlpLUZSUi1uaVdtdkNfWmJibzhVUEtoMXJWOFNYaW5raWt1OUhWS01BSWlTalNaeVBxeC1zMUtySVl2aGp6eDV3UkZwTHdJZFN5ZlBpMDZNaDRLemYtb181blFB?oc=5",
+       "source": "알파경제"
+      }
+     ]
+    },
+    {
+     "title": "4인조 AI 걸그룹 에카, 데뷔 싱글 'SIGN' 발매",
+     "summary": "4인조 AI 걸그룹 에카(ECA)가 첫 싱글을 발표하고 정식 데뷔했다. 에카는 10일 데뷔 싱글 'SIGN(사인)'을 발매했다. 이번 데뷔 싱글의 뮤직비디오는 DDP 222m 초대형 외벽에서 최초로 공개됐다. 에카는 222미터 외벽 무대에서 첫선을 보이며 정식 데뷔를 알렸다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "4인조 AI 걸그룹 ‘에카(ECA)’ 데뷔 싱글 ‘SIGN’ 발표",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAydzdFREdycS1GVGpod0hEYktZMnBLNnJvVmxUTWF5TEUxa1BZZmRCZDRjNVVxbGU5eXNZZ2xYNGV5dEpRcExXS2ZrWVZvcGs?oc=5",
+       "source": "코리아아트뉴스"
+      },
+      {
+       "title": "AI 걸그룹 에카, 데뷔 싱글 ‘사인’ 발매..DDP 222m 외벽서 첫선",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kRG9HRzVIbFRTRmdOUjdvV2h3dVNwRVdUYXM1NkswczZRN2Zick5DbWhPUFIwaldtRnJ0VERUOUN4N0tGcFNZ?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "4인조 AI 걸그룹 에카, DDP 222m 초대형 외벽서 정식 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kN0xaUHFPRlUzUE5mOG9zSGhNekhidE9qOUNZb0NMd29fWU1Gc0cwX0pDS0VsNVcxOVBzWDJYWThWQXlWYkdsS3V0QnA5MEJ2WVFhYTE2U2U5VklINm9vdnFneVNiZ0dqa1BRVHVrb9IBckFVX3lxTE0xY3NHNk1aeXc1UllQcm9PVFplYjYxSzBDMEdGaFN3b0wyaW9zaWxMc09UaTQ3VVRXZ052SUhoUW1iT204a0FudXVOaGJjZ0VOcGpseWE4MWltSlpkMzFBTnNEODQtZ0otR1JzS2xtZV9EZw?oc=5",
+       "source": "시선뉴스"
+      },
+      {
+       "title": "'AI 걸그룹' 에카 데뷔...첫 싱글 '사인' 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xR3BsSExVWjBjWXU1WklSdkR2RmNZc0U1b0hWX2dQdEVWUWtDdFl3NzFqZUFlakJEbnAxWjlYZU1JcnRwNnJiYlVQSW1xaHAzc1FPVDhSRXpJMlRERUNxemtiTU80eTJQVGNBZ2hB?oc=5",
+       "source": "국제뉴스"
+      },
+      {
+       "title": "AI 걸그룹 에카, 정식 데뷔… DDP 222미터 초대형 외벽서 첫 공개",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ub1owUzZBZzFkaHpJelI1MjI1Ynkyel9IQ3dSYjVUYVRLM0doZFpiRVhzczNYVzQyTnpCU2xjSnE4LThhMDlPUDJ4MENZZkkwUjZxa3VKRlU3Y3c?oc=5",
+       "source": "일간스포츠"
+      }
+     ]
+    },
+    {
+     "title": "딘딘, 선공개 싱글 '연애대상' 발매 및 1월 컴백 예고",
+     "summary": "가수 딘딘이 선공개 싱글을 발표하고 컴백 일정을 예고했다. 딘딘은 11일 선공개 싱글 '연애대상'을 발매했다. 이번 음원은 향후 선보일 앨범에 앞서 공개된 곡이다. 딘딘은 선공개 곡 발표와 함께 내년 1월 EP 발매를 통한 컴백을 예고했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "딘딘, 오늘 선공개 싱글 ‘연애대상’ 발매…내년 1월 EP 컴백 예고",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MY2E5VTAxek5MZjBxMC12b3g4SHVzUEg2TjhFdkpWamp6eWduN3VxUER3bDVlbnYzNkVxT01FeWtkd0VkQVI1SXhrQnBwVWZyTnpVMng1aUxSQUxPV2ZVRWdGUno4RjE3TlNQMGpMdw?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "딘딘, 오늘(11일) 선공개 싱글 ‘연애대상’ 발매…내년 1월 EP 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZaFozMnYxLU53M2hHZ2ItcEgxazBEcUhzQjFtY21DNVFTcFVEcUZVQllHcUlwQ3JWVHJ3a0ExckQwbFF2VXZMY01YNjlSeFN5UVMxRA?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "딘딘, 오늘(11일) 선공개 싱글 ‘연애대상’ 발매…내년 1월 EP 컴백 예고",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GUnJRV2pTMjYxcVc0MlQ4UE5RS3VMdWcxLXRTWGczODNfc0xLZmNMMmxibHhfdnhzYzJyekV1MHUzeVhRd0xKc0QwaThZTmJiQWEtazI3UWlZb0tMU21PRzZ4S1RqNS1rN0Jj?oc=5",
+       "source": "뉴스인"
+      }
+     ]
+    },
+    {
+     "title": "보이그룹 CORTIS, 틱톡 팔로워 2000만 명 돌파",
+     "summary": "K-팝 보이그룹 CORTIS가 틱톡에서 2000만 팔로워를 돌파했다. CORTIS는 틱톡 계정 팔로워 수 2000만(20 million) 명을 넘어섰다. 이번 기록은 K-팝 보이그룹 가운데 5년 만에 달성된 신기록(5-year record)이다. CORTIS는 대기록을 세우며 글로벌 틱톡 플랫폼에서 성과를 확인했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "CORTIS sets 5-year K-pop boy group record with 20 million TikTok followers",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWJEMlVKaV91U2RLMjRQV01HOUNRcFZxSEtBT1JYaGhOX0JJUkRNbUQ4TWxrVnF0X2xESS0zdVVXUDI4YVZtRklqMFVYYUdobTRyZ2ZkcTA4STl4WEMxb1F1c1pOVTY4VTJ1ZTdvYjhMUnozZXNIcGpqRDh1NlhKNEtIMjFhd05S0gGcAUFVX3lxTE1aUlM4WGE1ZnV0N2gtUGxURnNfZHhLYmRpZEVTT3F4NnR4NXZZOWJKZnN2YUFXZE9mVnVORkdIRzFNV1FFZzZoVzA0bEgwSnZHQTdHdllITmFiTlF3TTh0SWlpWVIwcjNGTjVFaFI5YkxNYXZUcXRUcHVHbXF5VVN0ay1mSmp1NmRSVXJvRWVHRmRaRG1LNGpfZVh2Tg?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "CORTIS TikTok — K-Pop Boy Group Surpasses 20 Million Followers",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wWDh4Uk9EQXRZdzVEMDkyMHdYZzlmSzJIWGd2Zy1sUEdtZlZRbFRuY3R0Y3d5S0sxQnoxWDFEMkdDZ3VtUm1Palp6V09ycnlEQnBYeVBJTkVUZzhGaWpBWldOOUlaQmlSbi1ubUd3?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "CORTIS Breaks Five-Year Record With 20 Million TikTok Followers",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzVVLU1wOFpiaVlROFo3SUNzeEdPZHRGdUI2a3FtSGZwaGlrWmN1dGljalgtaUMyVXVhUzdnN0lIcy1LVmk2cHotN0p6UkJmMHlwZjVzZXpCUlFKYWhOazA5ci15WkJpVExRWXBpSGYwSGU0WXYzWkc0TS1IeTdZYUJTN3hzbm9zNFNucHNR?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
