@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-13T08:39:51.753298+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 7,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 650,
+   "issues": [
+    {
+     "title": "'놀면 뭐하니?', '95 서울가요제' 음원과 굿즈 수익금 전액 기부",
+     "summary": "MBC 예능 프로그램 '놀면 뭐하니?'가 '95 서울가요제' 경연곡 음원과 굿즈 수익금을 전액 기부한다. 이번 가요제는 12일 개막하며 이소라를 비롯해 존박과 유영우 등의 경연곡 음원이 함께 공개된다. 프로그램 제작진과 유재석 등 출연진은 관련 음원과 굿즈 판매로 발생하는 수익 전액을 사회에 환원하기로 결정했다. 이로써 시청자들은 가요제 방송과 더불어 음원 청취 및 굿즈 소비를 통해 기부에 동참하게 된다.",
+     "ai": true,
+     "article_count": 16,
+     "source_count": 16,
+     "links": [
+      {
+       "title": "'놀면 뭐하니?', ’95 서울가요제 음원·굿즈 공개...수익 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LcVBKRUlKa0RXVU1UNU1hcHdHZndtYW42ZjF5MXNfaWk2cWZfNjJ6NmhrN2xZc3BVazlzV0x3bFZfUUFUZTlCMW5BREw3UTUyclFpVy1tVWJXdkRDYlJvTU1vZzRhZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "‘놀면 뭐하니?’ 서울가요제 음원·굿즈 수익 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sd2djNjFRZllZOVVWbGp6T09qYjdiUUZWeEwzYXhnUHlITzRHdWx0YUpmZkxkS2RzQUVmSnV0YVJUb19mLXlOUlI0RGhBM3k0M2psYlp0V1c0c01LdHp4Tm40SG1QTmRLU0h0b3Fqajhvdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "‘놀면 뭐하니?’ 오늘(12일) ’95 서울가요제 개막..경연곡 음원·굿즈 수익금 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BMjFjOWpTR0FiQjZSYnV1bTdVUzQwc05qZzlJV3ZDTjdMd2ZxbVdoQnRzd1NyVXd5aXphME1mRmpKOFhrZ3FheQ?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "유재석 ‘놀면 뭐하니?’, ’95 서울가요제 음원·굿즈 수익금 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tRDZ1dHpQQVRwR25yZVAxTHg5RHBwOUdFN2tVU3VudEhHYUh6ZTF6ZkU4aks3T09FNkVSY2Ryb0dySWZabkRuUmZQWl9mUWJPcmphYTZzdGZRc243NlNUNktIWXBJQWlXZ2MzRzV3?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "‘놀뭐’ 오늘(12일) ’95 서울가요제 개막…이소라→존박&유영우 음원 공개",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5icnMxaEZVQUZOeFVSQUNKLXI4cTVfOUF2VnZxbHhmb1g0TDBYVVpETmVBMS1IUURXeXBFeEZKRkg3OUdmcTVGQ3UxbUUzem83THByOA?oc=5",
+       "source": "iMBC 연예"
+      }
+     ]
+    },
+    {
+     "title": "육성재, 팬미팅서 선공개한 신곡 '발걸음' 13일 정식 발매",
+     "summary": "가수 겸 배우 육성재가 오는 13일 솔로 신곡 '발걸음'을 정식 발매한다. 신곡 '발걸음'은 앞서 열린 팬미팅 현장에서 무대를 깜짝 최초 공개해 팬들에게 먼저 들려준 곡이다. 이번 신곡은 겨울 감성을 담아낸 이별 발라드로 예고됐다. 육성재는 연기 활동에 이어 본업인 가수로도 신곡을 선보이며 활동을 이어간다.",
+     "ai": true,
+     "article_count": 15,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "육성재, 팬미팅서 깜짝 공개 '발걸음' 13일 발매...이별 발라드",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0UjQ0bGNsQTB5dVNUNHJONGZreFdZWXpiVnJJOUllMjRkMkJiQk9CYmowcWVTY2hocWdvWnVmdGs4RXFza05uTXpRekx2UG5qQk1XWXBXSEttRlBaWjJjaFhLcFNiQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "육성재, 13일 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkbGxHYmVQOGwxRi1temFoWWpnNlV4V3RNa3M3R0dlYWdoWFZmTUQ0UmEwRXNVcEFvN3dJcXRSUlU5VThOb0p3eWN4V3lzUjNnS283ekYxQVl0VjNVMWtaalU3Zno?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "육성재, 연기 이어 본업도 열일…13일 신곡 ‘발걸음’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ERnBEMUstVGhWVWhOUkYtZG85WUt2bVlZbEx0cmVzWUdVSkxWRGFiMXcxSURmelNhR1MwejZpNVA4VlBoQXIwb0V3dHkwN2h6M21wQzNoTi1DOHJIeU9EWEpNZ09icXF0QVdfaW9R?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "육성재, 팬들에게 먼저 들려준 ‘발걸음’…13일 솔로 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxLXJqVWVCcUpiTC1yT1NkVTJReEdfVUZybXB1eWNRYTQyWXZyNnRtcmE0YW52ZmRidFg0TTVuTFNSYUtTNGxJdS04a3ZBZjFkSzA0ZEhua19nWEt2M2V0LWtNbGZxVFE2MTNMMk1B?oc=5",
+       "source": "https://www.frame-less.co.kr/"
+      },
+      {
+       "title": "육성재, 팬미팅 선공개 신곡 '발걸음' 13일 정식 발매…겨울 감성 발라드 예고",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81Vm9NMWp0VWhUV25fc1ZVTkJrQmhpUHRCZkdNdWM2SHBYcHpnZUI5cDljSjJUY0dLV29laUlnc0xSSE5JMHNNQ1p6TDFUOVpSMnNNcmU0SS0tdGs1MmdQYU8ybVBiVW5G?oc=5",
+       "source": "CBC뉴스"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단, 한국 가수 최초 빌보드·폴스타 연말 투어 차트 동시 1위",
+     "summary": "그룹 방탄소년단(BTS)이 미국 빌보드와 폴스타의 연말 투어 차트에서 동시에 정상을 차지했다. 방탄소년단은 이번 성과로 한국 가수 최초로 양대 연말 투어 차트를 동시 석권하는 기록을 썼다. 관련 보도에 따르면 방탄소년단은 투어 매출 1조 원을 넘긴 것으로 나타났다. 이들은 공식 발표를 통해 글로벌 공연 시장에서의 독보적인 흥행 영향력을 다시 한번 입증했다.",
+     "ai": true,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "방탄소년단, 빌보드·폴스타 연말투어 차트 동시 석권…\"韓 가수 최초\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3MGtBNm9GeHVXMHBpSWtGelEtLTlick14bEIzamhNZFotVmp2TVZMYVJzQjQ5YlJodFg4YTZkYy16bG9MckJRX2h3UmFfelYtNDVOV1dOMFZzR2MyYVU3etIBeEFVX3lxTE9WZjFqTTNxV2QtNGhOTEhKQ3J5OVh2X3NyVkY0Z0hNRmpBb1MxV2drWmJHWWVIZkI3dDhXM0xDY0RUZFlQcmczR3U3ZkdFcnppcFpVNG5OWkFwWmNUOGJfS0dCbjhBcF90UTdLbDBTNWM1aHRQX3IyYQ?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "방탄소년단, 투어 매출 1조원 넘겼다…韓 가수 최초 빌보드·폴스타 동시 석권",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNUs5Zi01WFUzcTJTb1YzUWpsTFV5VzFlOFhhQl92cFh3VE1VME9IcGNrb3JLdUhaX293UmdfUmRFa2U2ZnVydWxwR2pVSk9PRlpZclpKY0dxUFE?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "방탄소년단, 美 빌보드 이어 폴스타 연말 투어 차트도 1위..\"韓 가수 최초\"[공식]",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2tYQjFUY0NMYi1UZERia2J0Rm8zMjVxdzlseWZnUDRIN0xuRGhkb2Zyd21JNUE4amNDR2ptM29nMVFjdTg2WmhlcndiVFQ4QldreC03VzhZcGliQnBibllJRDdVS2s2ZzRKTmJaNmxsSnRSWElkXzhiNlNTbTFPeWExY1B4REhsMmdEdldHS1BvczTSAacBQVVfeXFMT2pVTEdXUVB4enpqVks5Vk9MRnJ0Z1NEcWw4c1VXNElNbHA4bjRDUHU4cUo0RHNlUDdUVDkxOEZqQ1dadWxrM2VKN29FR0FEYzNtTVJ1TlVQaVA4bnVBTlpvcXhWZmdtYzZjTlJsR2VWZ2xkN0x1SnVremZCNG45ZFlVRnJqQkZWeHg1QzdUMGJSckx6amx3M1Bockw4TnBfYURtbWJ2TEU?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "BTS, 빌보드·폴스타 투어 1위…韓 가수 최초 동시 석권",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80QmhoR0tpb20yZGJhNFdnTnlnbWQ2emRhak1Wd0U2Q21JaHhYUG1OTkxrZnA3YlhuYmtSUzJ6YlNhTDRJS0FBS2xn?oc=5",
+       "source": "디스패치"
+      },
+      {
+       "title": "방탄소년단, 美 빌보드 이어 폴스타 연말 투어 차트도 1위..\"韓 가수 최초\"[공식]",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3N1VEU2WnpndkVPc0x4ZFUzMTNSNHBZTmJOd09IVlRYM1NtNGRKb2I3a3RaWWJKMGVzeGdfZFcyaVh0Qm55Nm9tRWhmZS1UZVVleEh3aXl5TkJSZ3lUOXl4UWxzTS04THczdnhNMGppZUhhWWlraTZrNWlfckpPMHdUVlQ4MXE5U3c?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "'아메리칸 파이' 부른 미국 싱어송라이터 돈 맥클린 별세",
+     "summary": "대표곡 '아메리칸 파이(American Pie)'로 잘 알려진 미국의 싱어송라이터 돈 맥클린(Don McLean)이 별세했다. 고인은 향년 81세의 나이로 세상을 떠났다. 여러 외신은 고인이 남긴 지속적인 음악적 유산을 되짚으며 그의 타계 소식을 전했다. 사망 소식 이후 대표작 'American Pie'의 노랫말 의미를 재조명하는 보도도 이어지고 있다.",
+     "ai": true,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "“American Pie” Singer Don McLean Dies at 81",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94blhyLW95cWVHWmotdk9pdlhzT2NPakZ3QkdJNUxyUFRsRk9tQklKMUdCTVpvQm01VHZsX0p6YnF2OW1oT1BxSDRaWm1lNVpnZ0VmeURHSF9CZy1qNkpEYjE1S05hN1NJZ1IxMVNlNDU?oc=5",
+       "source": "RFD-TV"
+      },
+      {
+       "title": "Don McLean, singer-songwriter of \"American Pie,\" dies",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTmw4Y0tiQlo0R3ZCQXFUWUtCNEpPRnZnNVlFVWZhdTVZZ29CYUQ3cnFzSm01NjBaZVVIZk90Vk9uM0FIdlVobEFaLVFXREVOcDI3VFRxaGdDLUw2NFV2eWJ2UkpCenVoQ0ZvTDJHazUxY1c2b0dhbWtRSjF6RW5CNTF4c0QyZlJzRmpjdjk4TDc0YzlVSnd2SlpMMXhEa3NLNGYxbHdOeUxTaDc0VVpOTjBEbjk0bGZ5Wkh0R3R3WGZ3S0U2UVZJUUpzQUdkYVR3anhPN2FUd0Q?oc=5",
+       "source": "cbs8.com"
+      },
+      {
+       "title": "Don McLean, Singer of “American Pie”, Died Yesterday at the Age of 81",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRlVUekFYemk5T1laOUE1T3l5ZEFneEVNQmhFU3MxYU1mQksyLTBXa0hwMkNVcUk0QWJXTWhnSjhEdWJYS1BsMjJQZDB6NTduTk15a0s1MnBCWkNQVFpSWDBQNGpHY2U4TDV3ZWJzLVczQ1NuODVnWHZIbjlISVJJZlJxYlJXeUE2a012ZkJjNGo1UjA?oc=5",
+       "source": "Hits 96"
+      },
+      {
+       "title": "Don McLean Dies at 81, Remembering the American Pie Singer and His Lasting Musical Legacy",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHVHUktlci1kZEVDN1pvR2U1Rmh0X2hKRnp0a19uTlhhOTdwN2tpTjBqS3NBMDZxVzc3cURJQ0FJbDN5eGpxN3FvWnlGS0o2YURhX3hUaG1VaENLZzZxZnllcGQ2ZVNkbWpORFBESzd2a2QxT0ZKaUJVeEVSUm1JS2NQNkR4a3prSHVoYi0yLVhrdGlFV3FtQzNYLTdGSkVHUVc1bk11SGVUeXBFRUxnM0ZKQkNHVmQ3M19sZjFSZHBPZw?oc=5",
+       "source": "KarloBag.eu"
+      },
+      {
+       "title": "'American Pie' Meanings Decoded After Singer Don McLean's Death",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHVycHlYOHlMVVV4YndnV2wtUU1UQWNqaC1FUjZsQjlFazRFSGE0LWRtZ3o4NklOUEZpcGFSSjgzRVZsM3o5eEJ6aW9GUERNMXZOaDByVXc3QkdkZWFzVGpWOFNnRi03V1ZfQ285RVNPR1VfQTZjMXU4ZEF6R3VySnJkaE4?oc=5",
+       "source": "Yahoo Lifestyle Canada"
+      }
+     ]
+    },
+    {
+     "title": "BTS·브루노 마스·더 위켄드, 2026년 최고 수익 투어 기록",
+     "summary": "방탄소년단(BTS)과 브루노 마스(Bruno Mars), 더 위켄드(The Weeknd)가 2026년 가장 높은 수익을 올린 투어 명단에 올랐다. 이들은 2026년 최고 투어 수익 상위 10위권(top 10)에 포함된 것으로 전해졌다. 여러 외신 매체들은 해당 순위를 조명하며 이들의 투어 성과를 보도했다. 구체적인 세부 수익 수치나 전체 순위 내역은 추가로 제시되지 않았다.",
+     "ai": true,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3h1S0NsY05iWkZHamRjM3h6NDdUOUJTZlVkZE9WMFVVNGNtRnRTZGF3RmY2NHk0ekp5MzR2U1lCaGs5cnRVNHA3bnY2andTWkpIUmFuQUd5bHpNNXJBYTYza0s0VGZkZWxyRXdFSVJPYkNqVXg5MTBRcVFmZ1YyY0VBdXlYMWFlTnBvcV93N19XZWJqYktqckphSW5mNmxQS1k3akU0N0tjcWdEdmJjSjFRYkNUWHdGZDBGOWQ0Zw?oc=5",
+       "source": "Audacy"
+      },
+      {
+       "title": "BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcTlyVWZ1QnZiV192ajgzVUlBT293TW1CdEtIODVfYU84QkxyZUZ2N3RfZkdBd0FUSjBnQkxPQndKb2w0Z21qXzFXVXd1ZHlod3ZnVjVuVy1yeXpuVndBakE1aG1CdUVXZjQwcVozNUFBMUVNVmc2bFJMeXRSUzJESGxCWV8yN1hIeTBLbVRlX0NCbzR6ckZKczVHQzRsRW03c2ZxelhLdGFQRHZMMW84d3lZNWZHTFdDR1RLM3dyVTFDQnNubldmYm92LVRDRVRRVWJydTV5bHhiMnlabE0xOENuWHduR3VUSXZsMW0yYnlqUWtNTFRPVnBod0NwNFNYc0M4?oc=5",
+       "source": "Idaho State Journal"
+      },
+      {
+       "title": "BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQazlaNVBvV2pXb0x2SWc0eDY4Q0U5ZXpWc2p3Xzl1cXFmQ0p6S1U3bjBSNjFtTmN0Ykk3ZmNhUzZXUDZ4SlhRY1p4OUgxOW0tMnJlYy0tTmU4SFdsa3FhT0k3M1V0MnZSR3RaMDF2b1BqUVM2ZzMzTmIta19EcmN6VDcyb2x4cTVpNXNHVmxheEs0VEs3LTNMNGowN0FyaU9fTUk3M1dORk01aUozdTlaVkRvWURTVnBfenUtaHhjRTJzMkpSblB5LThITTBnTVc0R2ZuNkF2NV9zbVZPRnJrSzZpMXJuNm1zOU1kRTlCVVlJZDZNMXJEWDZsTDczWmVmS2pkZWVQUlV6QQ?oc=5",
+       "source": "Bozeman Daily Chronicle"
+      },
+      {
+       "title": "BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGVqYjNkWHRqLWJ4bWw4bGNQcGc5cUxWZEJLc1ZOSHUyZGVsRjFERkE0S01mZnozTW5DNWlCQ1lvVUFnQmVkNHFaVTBtVEJPeU5OOFUzQnNOUlJmckZ1akQ3TUk0a0hhN0s2eUlfcENEMGxwU3VjU2tyUVpnYmw0bTNZY2o0OEQtZ3dadUx3eXh2Q2phRzRj0gGXAUFVX3lxTE8wZWpiM2RYdGotYnhtbDhsY1BwZzlxTFZkQktzVk5IdTJkZWxGMURGQTRLTWZmejNNbkM1aUJDWW9VQWdCZWQ0cVpVMG1UQk95Tk44VTNCc05SUmZyRnVqRDdNSTRrSGE3SzZ5SV9wQ0QwbHBTdWNTa3JRWmdibDRtM1ljajQ4RC1nd1p1THd5eHZDamFHNGM?oc=5",
+       "source": "WHIO TV"
+      },
+      {
+       "title": "BTS, Bruno Mars and The Weeknd had the highest-grossing tours in 2026: See the top 10",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ09vcmxVeEVGcklCbTV6bk8yQ3RIQnJHOURKODQzTmhVWjktdjRDbEZ1NmxDUFhJUmM0Vm1wV1kzZE5WZWVtMUNzVXJfZEJYeGVSdmg0Wk5GSGw3ekU4Q1N5bEVNQzEtTTc1Ukd6Y0ljYXBPc0FvV0ZxaWNCQ24yZGNZejJzZG9yY1VYc3Y4VUZiNXlmdlpLb0dJUVlpV1lmUzhwaWpvaVktZ0JLOGQzX0g4TUY2eUlqX0J1T1FWTnI?oc=5",
+       "source": "CityNews Toronto"
+      }
+     ]
+    },
+    {
+     "title": "헌팅턴 고등학교 밴드, 크리스마스 콘서트 및 장난감 나눔 개최",
+     "summary": "헌팅턴 고등학교 밴드(Huntington High School Band)가 크리스마스 콘서트와 장난감 나눔 행사를 주최한다. 이번 행사는 음악 공연과 함께 장난감 기부 또는 증정이 함께 이루어지는 형태로 진행된다. 다수의 지역 방송 매체들이 해당 행사 개최 소식을 전했다. 구체적인 공연 일정, 장소, 참여 방식 등 세부 사항은 보도에 언급되지 않았다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "Huntington High School Band to host Christmas concert & toy giveaway",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemJkTEhkS1IyWG9pRUVqemVOUW10ODRqUEZuUjFXY2JQSUVOcE1ZZXlHbFM1R09qTGQ0NXRzUGlnQ2JUejQ1UTlObnNSNnY4MkU4OHZTQzFqVWhyWVRzX2pnb093bGk1bFlUaE5iNC1BY0x4SGJWQWc2aUpRSlc1UkpfRmJoajVYc1ZBUXlXMWRDamM2YU9IbDhiVGh4Mk1oa2lHMg?oc=5",
+       "source": "KBTX News 3"
+      },
+      {
+       "title": "Huntington High School Band to host Christmas concert & toy giveaway",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWVndVpmMFNxNXZUUGFhM1J5U1FRZVU3Q1dXeU1kbm11ck1Ua3drdGs4dUFPNzM1UkZpUWZ0U3FQc1JNR3JEcjRHdDFwdnlPVlBpaV9LM1lwRkNfRU9JWUQ4TU16UHpmbFdrcmxLNFp1S0RLQnE5R1dPamJIZDJyeC1Gc1VXU0lpYVRfbExnREJlMnAyMnZHR0ZNaXlJLVpXSkJsTVdPN2VnSVNxMFE?oc=5",
+       "source": "FOX Carolina News"
+      },
+      {
+       "title": "Huntington High School Band to host Christmas concert & toy giveaway",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTVOdGtmZDM0MS1kdnVURmRPeTgtc0tIMzZfVVM3ZGdoQV85SENwdktQd2FuVEJkQkFHVHU1Snk1NlBJdFp6REs3dnljYUNqeGN2SnktbWUycEYtZFJ5LWE0VVNxQWlrTXppc09GV1JWOHc3OWE2Sk1UMS15dl9UQnozTzRQS09reWc4a0p5eTgzdWxvMEs2WTAwT09EWXFINEJwcg?oc=5",
+       "source": "KSLA"
+      },
+      {
+       "title": "Huntington High School Band to host Christmas concert & toy giveaway",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNldwd1RpcksxWm01SDNPMldFd1FTUEVoXzI3TlQ4enRURVYya3JqaDV3dE5tNEJReFFuXzJqRmFtemQwcFZoSGhvUE9wYU9IOFRncjF2c1hUZFNjdC1NZ09Bb2dhMElzOWNmUzA5cFhzUUEtNVVXNURMMWNicjJmRHNtWWJ5N0dFT2UyNmpPN0t6a0NWU3BrdHFHYXFBUERIX0FzaA?oc=5",
+       "source": "WSMV"
+      },
+      {
+       "title": "Huntington High School Band to host Christmas concert & toy giveaway",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFktR1lJR0RuOEU1ZXV4OUQwTWxhTXUtWmktdW1OZUVXekJDam5kbHZqZ2wwNlBobk80SmRIcWhoNXFRVW5zTlJyamI5cEhnSi1lOERhdWVYZ09xdmFVX24xMjNTNjFzcldTSG1XMW5IVXpIOElqdlZDOWo4cHFVOVJCMWpQTDFaX3RvYTR5R1ZrS01aSFk0U085NGtTUklTVTZidA?oc=5",
+       "source": "WECT"
+      }
+     ]
+    },
+    {
+     "title": "고티에, 곡 무단 샘플링 이유로 도치 등에 1000만 달러 소송",
+     "summary": "가수 고티에(Gotye)가 래퍼 도치(Doechii)와 유니버설 뮤직 그룹(UMG) 등을 상대로 저작권 침해 소송을 제기했다. 고티에는 도치의 2025년 히트곡 'Anxiety'에 자신의 곡 'Somebody That I Used to Know'가 광범위하게 무단 샘플링되었다고 주장했다. 그는 해당 샘플링에 대해 단 1달러도 받지 못했다고 밝히며 최소 1,000만 달러 규모의 손해배상을 청구했다. 도치와 소속 레이블 측이 대가를 지급하지 않았다는 점이 소송의 주요 내용으로 포함됐다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Gotye Sues Doechii Over “Anxiety”",
+       "url": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Gotye Sues Doechii",
+       "url": "https://stereogum.com/2536453/gotye-sues-doechii/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
+       "url": "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Singer Gotye sues rapper Doechii, UMG over hit 'Anxiety'",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjY1eFlqanIyRGN5QkY4YV81eTBXRDFua1pZRlJRRjVKaTBqZVNkUHNILWd0YU9yZGRHSnFzb0lSdzdSUXRnX0tCcnZSQ0s4X24tUVd1bWd5UzgwbkxfNHpRUXF5QXZoNGpLTS1BdV9CeUxOam9jZW9ET1phWHZlRWoyREI2VGpoWi11aXlhdWh2QklPSEVTMHNlckMxM041cmJSUDFENFdrR2FhakE?oc=5",
+       "source": "Reuters"
+      },
+      {
+       "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+       "url": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "민희진, 뉴진스 2인 컴백 발표 후 '뉴진스는 5명' 게시물 공유",
+     "summary": "민희진이 뉴진스의 2인조 컴백 소식이 알려진 지 나흘 만에 소셜 미디어(SNS) 활동을 재개했다. 민희진은 '뉴진스는 다섯 명'이라는 문구가 담긴 팬 계정의 게시물을 공유했다. 이번 반응은 해린과 혜인 두 멤버만 컴백한다는 발표가 나온 직후 이루어졌다. 언론 매체들은 민희진이 침묵을 깨고 해당 게시물을 공유한 점에 주목해 이를 보도했다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "뉴진스 2인 컴백 발표 나흘 만에…민희진, ‘뉴진스는 다섯 명’ 팬 계정 공유 [왓IS]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82cXhaanphT2dROGNBYnFFSXloNXdrYUxMV2tlek5iZXo2TjBGdmFSakZuOG96b2txZ1dLSVk0dTVZazdEUnR3MGRLOTZPNFM4YzQzMldOX1dBRHM?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "민희진, 뉴진스 2인조 컴백에 “뉴진스는 다섯명” 팬 게시물 공유",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1udGdpN0gxUW96R2dQMld4Z2JjMERhV05IdGpBR0p4enRjQVJJQlMwVEJCb1ByYlhVRWdsa3huNnhybEM5WFdmTUpfVkh6cUF5OHdXN0UwcjVqay1kMHlLbW5TTkJfNC1vNkxGSUIyUTg2WmFveVFRZjlvaw?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "\"뉴진스는 다섯 명\"…민희진, 뉴진스 '2인 컴백' 발표 나흘 만에 침묵 깼다",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWlhrMlBhUmlYSWpXN0pBdHFMa1huM2dvcDJJYlJoWmFTQy1wOTFDWVlmWjNKRFFrNDFtcmx1U1c4NGJtVlJuLWRIWG8xUGFaS2s4U0tJV3BfdjQ2LVZUWlpFbVZCLThuWE0wUmtzVTlzRlpmbnN5UzN1dTVmV2s5cG96Vm4?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "민희진, ‘뉴진스는 다섯 명’ 팬 게시물 공유…2인 컴백 발표 나흘 만",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdF9vcEFGaVdtNmhvVkdDLUdZU2x4Tzk1NGFVdFNha0c2anpaWDZTTXFfTGxQZEtxdGs5XzBmWUhROTNkbTNGYmFSd19UVnN5VXVzVzVERE85bnBXeTNsQ01hcld1MnpwOU1RTS1memV4bDRmY1pzcENpUlViQkp3UThWZ29wX2Y1dDY4ekFqdjlveWVvaUF6YklJYzNSd1JqNDEwTnN6QnJVRHQ2VFBJbzZXck9YaUFZOEpCa01DMUtkdERqblg2cmJ2dDFQRm12SGtidmtRY0IxLWdyZEVMUEVnMTBjblVUbHlhLURMYVlmSGI1VkliM3dnNUhOS0tsSVVUQW5ZMVZjclNLd2ROUER1OXZSbWJZ?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "“뉴진스는 다섯 명”…민희진, 뉴진스 2인 컴백 발표 후 의미심장 SNS",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6RGk0WHYyWXdmT0ZBQnlvMnNVYkdDdlRPYkRVa0ltSGllbWFTZjBNVWlaTTVZYWFQUGtLc3gtanJPcDNiQW1hdVYtcm9hSG52WTNiMVdPaHFSMlI3cWliMWI2b9IBY0FVX3lxTFB6RGk0WHYyWXdmT0ZBQnlvMnNVYkdDdlRPYkRVa0ltSGllbWFTZjBNVWlaTTVZYWFQUGtLc3gtanJPcDNiQW1hdVYtcm9hSG52WTNiMVdPaHFSMlI3cWliMWI2bw?oc=5",
+       "source": "스포츠경향"
+      }
+     ]
+    },
+    {
+     "title": "세븐틴 유닛 V8, 빌보드 선정 2026 베스트 K팝 앨범 1위",
+     "summary": "세븐틴(SEVENTEEN)의 유닛 V8이 빌보드(Billboard)가 선정한 2026년 최고의 K팝 앨범 1위에 올랐다. 빌보드의 'The 25 Best K-Pop Albums of 2026: Staff Picks' 발표에 따르면 V8의 첫 번째 미니 앨범(1st Mini Album)이 해당 명단 1위를 차지했다. 이번 순위는 빌보드 스태프들의 선택으로 결정됐다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "The 25 Best K-Pop Albums of 2026: Staff Picks",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2QnVzNGEwRUVQVmVKdVdaczZxUmZYckhmTU9CNk1NV3JuMHJ4OFpZNC1lTWR0QnBmUTBKNHR2MDNMZEZMV2x1TjFhSlZ6czFoaDVFUHhUNzVmSW43Rm5CN2hjYW1VQQ?oc=5",
+       "source": "Billboard"
+      },
+      {
+       "title": "SEVENTEEN V8's 1st Mini Album Ranked No. 1 on Billboard's 'The 25 Best K-Pop Albums of 2026: Staff Picks'",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BT2NwT2FmZTc1TlFWVmltSTN4dEJIN3lKMEl3TFdUWGwtMEstMVN5WEtxektTbmItTjdrRnpRZExUUTJ0VmdVb1o4OEQ3aWVjdEdDRVBZSG1PR0x2TUp2YkktOGRJdw?oc=5",
+       "source": "news.sbs.co.kr"
+      },
+      {
+       "title": "SEVENTEEN unit V8 tops Billboard’s best K-pop albums of 2026 list",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2l5bGZlUEE3dXI4UHZtQlFadzg5SnFzaTZWb0JmX0RzZkVlSjdfNDVSNENsYmNRUXN4UWdVRmFSMFpqdHZaU05YUUNhdF9FYnVFMFduN2RnTFNkYUo3ZExIVGJpWU4wMGVzT2JsWWx5S293azc5YkFMbmZaeWF2aE1GUHVxaVNqNnBxRlNhYTFHeFZ1aGZrSEdXV2LSAZwBQVVfeXFMUENpeWxmZVBBN3VyOFB2bUJRWnc4OUpxc2k2Vm9CZl9Ec2ZFZUo3XzQ1UjRDbGJjUVFzeFFnVUZhUjBaanR2WlNOWFFDYXRfRWJ1RTBXbjdkZ0xTZGFKN2RMSFRiaVlOMDBlc09ibFlseUtvd2s3OWJBTG5mWnlhdmhNRlB1cWlTajZwcUZTYWExR3hWdWhma0hHV1di?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "Seventeen V8 — Billboard’s #1 K-Pop Album of 2026",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XTU9LZXdjaUt0S3JhMGpwVk1kdXlocWhNR3dsYjJzOTlOdEFkV0dEQnY3ZDFrUjhmTExtcFpiNGROb0ZHU0daZ2M3UGtnXzg3SzJPQ3lXT25qTzZ6OE5EMV9Lb21ZYlNNWG00MktzN0hlZFJIdzljRmpn?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "Seventeen V8 Tops Billboard's 2026 Best K-Pop Albums List",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF82SWlUbHEyQk42aVlXb2pFN3FzcTJWRUpUWUxROXVtakx0R044eEZhbUxuZWhUbnYxLVB4QU82VWluX0ZZb0FNenlsZXVLWlk1TDZ1UTV5OGowNlQyS0FUZ2hZdWNIUjE1Z0VIU19SNWgxQlFaWFhlRmJKVUZnSnY0RE9fd0NVSVJmdUFR?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "가수 고티에, 샘플 미정산으로 도치에 1000만 달러 소송 제기",
+     "summary": "가수 고티에(Gotye)가 도치(Doechii)를 상대로 소송을 제기했다. 고티에는 도치의 곡 'Anxiety'에 사용된 샘플에 대해 대가를 지급받지 못했다고 주장했다. 이번 소송의 청구 금액은 1000만 달러($10M) 규모다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTVmb3dWV1d6U0lHVHFXX0RYMkZ6X3pzOEVzZVFMSk44RnFwSnlSaEMtcng4bGs5UHFwMEtPQ2IwcDVxT1BwSEtHTUQ0VmQ3bFowOElmRVBLOG5WUDYzY3FCeEZYT2xIRDZESV91RFl1V2xvZFVSS0J4aVduMXIyNk5aUXptQkdHeTdaZFkzVHNIbTlHTm9JZnVadnB1MlBONUVtWi1NNE9xeWRUa2plbjBBV1VlRFF6V2JYT212eE1TUlptM3B3bXY1Qk8?oc=5",
+       "source": "The Independent"
+      },
+      {
+       "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVDBKMjlWLTJJZG5ZLWR4eVF6ZzEzblF6WVpMZTMtV1JlMWw0U3B0TDFZZHdlZi1pRkRzR0hOOE9GRnUtMm1RRTRXX2Y5dXF2cG9XMzJvNXh3VG9FWlhZTTVpVHh1YUpWcHFyZl9nNDFfRTF2TjJTNkp4cDhKa2lrcUtrTXkzMXhUTkhXbEsxVnFZR01NNklPVnB6VDUyUEk0M01tajJtZWxmZEpfaU9XOHBRcVlxcGVTek91b0VfZG5LZEVodlJEZlUyZGZ0bGtLQ01DTlBJLU1fRkxBSU5udTRlWERIMWZzTmdOVXQ5QmM?oc=5",
+       "source": "The Herald Journal"
+      },
+      {
+       "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn’t been paid for sample on her ‘Anxiety’",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaDlPWDhMVXBPX3prVW83OG8xWDVzMkI3Zkhrd0ZYbkVPM3JWVWZlcFpIRGFsblhrU2tSV3c0Q1o2T1g3cFpEY2N1ZTZ4bEViVzAwbDA4TUlfUHdhMUhqS0lIU3ZlZHB5cTU5eExaOE5QYUJTNElTVzFCR2ZCMzduWlljcUhOelczczV6NHlFbjFrd0ZwZ2MybUltUmJ0NURMRlROTVB2MXhOeTZLMkcxQUJMX283SXd6VWpORUk0ODd4RFFZUEZES25CQlFyck50SkkyVW5EWldHTUZ1ZmZMTk54dDZBNTRRSkHSAe8BQVVfeXFMTkVPTkNZbXdiaWw5SHZOZ0gwQXdSaWFiSmtYME54YjZ1RU5IaW5INmk3Z1d0VWZ4OVJBa25Nd1NnOVozaDJPUjk0WTc3ZmNmLWU5VFpraEN2T2g5UkI0WmFTM3Y2M1pWT1QzbUJMNVNROGhYeWQ2VXJndU5HQ3dsTWVaZTA2TzVLOFVreUV6d09MVGI3dGxjbzROenR6dHVEVDRScGxYMmViRHVkbjF0aXdIOENvTlhwN0lYdlhiMzNlbm1jdTVNM29VbjlVc1ZvblU0U1IxdDYyWGI5YXQ2SUhJeUpfYTMtdHA3UzRnbTQ?oc=5",
+       "source": "KELOLAND.com"
+      },
+      {
+       "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn’t been paid for sample on her ‘Anxiety’",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QSXJWS1ZaaVNsbTVtc3NNdDZiejU3aXhaY1FRdHVDamgxWkl0OE10UDN2MWtxV1hHb04tX0dKOGpXUE5sUDM4Y2hJLUkxcTlKOTJMV0Z2UzFrbWxHdTZpZXJIeklLYmpKZDg5cklXR2E?oc=5",
+       "source": "The Press Democrat"
+      },
+      {
+       "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn’t been paid for sample on her ‘Anxiety’",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4taVJKSlhELWtCLWd6SkF2SGRmaXFvdm9Qc1djcGk2SEtLZS1rdDF1OFFXeVBaU2piSEVaQ2dvZkJWTnliRVIzN3RLa3ZIb1A3bE9mc0h0QUVNLWY0VlA2S0Y1Nm9PSWJHcUsyWC1MQQ?oc=5",
+       "source": "Boston Herald"
+      }
+     ]
+    },
+    {
+     "title": "하이브 산토스 브라보스, 내년 5월 중남미·유럽 팬콘 투어 개최",
+     "summary": "하이브의 산토스 브라보스가 팬콘서트 투어를 개최한다. 이번 투어는 내년 5월에 열리며 라틴아메리카(중남미)와 유럽의 8개 도시를 순회한다. 산토스 브라보스는 해당 지역의 여러 도시를 찾아 팬들과 만날 예정이다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "산토스 브라보스, 내년 5월 팬콘 투어",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kSXNIbXhqYXZwVW1EdTA3VXZYUXZIdHJZMGxDQWs4Y3lhRXA0MHRNVEprbVBES19IbjBfMWlfamxOX19DVnZRN2Vac21tbHVZU1VaQUtHeE5WSG5EcnNENm4tNkg2UFB6QXZ5N3E5V1I1QQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "산토스 브라보스, 내년 5월 중남미·유럽 8개 도시서 투어",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YbjBlWndFZE5BOUJrZlc1b3Z2b0hYbVE4ZmRUSkJxRTBwTjJ1anZiSE9nLUh5enRxbzRrVHZGUmNDQ005Z0IxRm1ITWdPUzZURmdRTUluN1QtcExRU3JubEln?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "의미 있는 발걸음…산토스 브라보스, 라틴아메리카·유럽 팬콘 투어",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TN1ozMDE5Ylc1R0RMbUVLWDJYTlNWU2RvVmRfRERTemhpNHNPV3B3NW1Da2oyN1MySUU4R2o4V1JWUUtNWTR5dXh3NmpiZw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "하이브의 산토스 브라보스, 내년 5월 라틴아메리카 유럽서 팬콘서트 투어",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJSlpWWnF3cjg5Q2VTX3dWeHNpWnAwZGtKYkJjOWtnMHItNHpZRFBYd3pGRzN3N2hEWF9Qc3BzX2hhQ3BHVEN1Nzc0cGJHZmhreTFldWk4RGtBVmZDd2hNQjR5T0JSSlpFOWVadHl2RnBLTk41cWNxTHZ6Zw?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "하이브 산토스 브라보스, 내년 라틴아메리카·유럽 팬코서트 투어 개최",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUo3b1dLM2t5LTl1ODBfYnlLSkwwdkdacnBvbTdvdm5SUV92eENGdURyOHdYSzFvMDFFc2RHWjJpd1RoaGgyaWc0eHhWMG1WVlN5OE9vbldRbmNndUFOdWdfR0tLdTdhdVAxVHh3R1JtTFRlUkd6T2Itd1ZENFBVTjFIcDRyaWxGS2VIUFdvaTJscDDSAacBQVVfeXFMT3JIOFRxZzVHZkc2MXlTX21HNlo1aVlPb3haT1lJdmZBcmtoSEVJYTQ5aHgtUXJvNjJweTlDc0RpNlI1UEhFRS1FSHUtdzI3aVhmRHBOLS1sdEJ0algycThsWGJVZjR4TzJWSEZCQnVvVU93bVpxaWM0X0sxeXRxSExUX3g0RlRNZXNXczN2Y0NIT1lKQlVrQU1EVnFLY3B3WThpbHFHZ3M?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "코미디언 유영우, 존박과 함께한 무대서 울컥하며 가수 데뷔",
+     "summary": "코미디언 유영우가 본격적인 가수 데뷔 무대를 가졌다. 유영우는 '95 서울가요제 무대에서 존박과 함께 노래하던 중 울컥하는 모습을 보였다. 유영우의 눈물에 관객석 또한 눈물바다가 되었다. 이번 무대는 '놀뭐'를 통해 공개됐다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "'가미디언' 유영우 \"오늘 가수 데뷔\" 존박과 무대서 울컥…관객석도 눈물바다",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XaVIxaGtjMFZKd0VmdkM2TzBfNExqam9QbjNnNWM5dnpfaWQ2dzUwX2U3SVQzSkk0RGZOQ1BlU0VYV2xNMEkyNkdVZmtiRF9OVnFoaGVaWUZLa1F4Mmt4VA?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "유영우, 존박과 가수 데뷔 무대서 눈물…객석까지 울렸다",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RazZZaF9vbzhIZkFSeU9KeF9CamF5MEd6bmZkQ0ZDZk5MVFJwcnhjTEgyZ2V4alZ5OF82WEQtWXU0ekVKUkxkY1BlbzJyaWtKLURQVGxuaHc1SHZWdC1weENCRjF1Q1E3dWxYTkFB?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "'놀뭐' 가미디언 유영우, 본격 가수 데뷔...무대서 울컥",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41dFVnbHFtS2k5eTdtZ0FOVHNYSUx2TEtDSms4RkNYem5sbnc2aUI1OWVGSEhMNkJfRU9MdXpxSlV1THVYQ3lrUHNTdU1nd3hFbEM0Y0hmaFY0X2VmOGxISHE3Wkd0Zw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "유영우, 본격 가수 데뷔! ’95 서울가요제 무대서 울컥 (놀뭐)",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93WEhtSm1PTEJLeS1hcGV3ajNkZ1loeHQ3eDNYMS1oZlVJZ2NGLVN5Y1ZuOUdMUjdqVWVRdnFUMUh3cVVsMzlDZVMwT3BfZ0FFQjZVVw?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "\"오늘 가수 데뷔다\"…코미디언 유영우, 존박과 노래하다 울컥한 사연",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PenFjSVBFeW13S1RZQ1c4bWRTZ2hNTmhFYnJaYUNUQmdkLTdiaFFmb0xfOFlwdjRId2tTNjluOTNMYWg3bFJGc0ZDV1RnbnItZHhNMmJzMXVra19YMUo4?oc=5",
+       "source": "스타패션"
+      }
+     ]
+    },
+    {
+     "title": "엔플라잉, 신곡 '스노우볼' 발매 앞두고 스페셜 클립 티저 공개",
+     "summary": "밴드 엔플라잉이 신곡 '스노우볼'의 스페셜 클립 티저를 공개했다. 이번 신곡은 겨울 스페셜 싱글로 발매 이틀 전(D-2)을 맞아 티저 영상이 공개됐다. 엔플라잉은 신곡 티저를 선보이며 겨울 감성을 담은 활동에 대한 기대감을 높였다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "엔플라잉, 신곡 '스노우볼' 스페셜 클립 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZndDTXdNVEx5ckdjRW1semJlS0xnRHAxYTBWbFI0c2ZaUHNKSHozb2lFN0h2cDIxMkpvTU5GRmtpRkdMNW5xdk1RNjRtT1lZeTVDRW81c3Rtd1pBNUVZUXJVR21sdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "‘발매 D-2’ 엔플라잉, 신곡 ‘스노우볼’ 스페셜 클립 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5VlMzeTd6N252LVp0V1RNNUl1TTY3VF9mU21kRVBSNER0TGVUcHhBZld5Y2JwTVhNRGJrMng5WUZNR25JemtaVHBCRWtPZ1R3cm01Nk9sUmhqS2VqZDRNTmRJVUNfVlF3NlZraUNIYw?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "엔플라잉, 겨울 스페셜 싱글 '스노우볼' D-2…티저 공개로 기대감 고조",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DM3I5djM1YjBHNFJpckJfUXBYNlFielVCUTFlZnhGcS01WTJvZHBjQXdVRVdwY3lvSWtTM0FRSmVMZGlJUm5oTTRadVpNOEhqOE8wNjZ4THZnREpP?oc=5",
+       "source": "피디언뉴스"
+      },
+      {
+       "title": "엔플라잉, 신곡 '스노우볼' 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zR0kzLUZyV1pISHFYQzZ2UGV3V0JuX3BRaEF0TjZXNG0tMUxsNEgwUmtJcFVlVE1TUGZOTjd1TDFaM0sxVjFQTS1NUmhiel9oMm1KM0x5NUFTVzZtTTBQMDQ1TDlBaXdvc1ctOGlEQUE0dw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "엔플라잉, 신곡 '스노우볼' 스페셜 클립 티저 공개…겨울 감성 정조준",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hcm91dmFrWVUyNmFYb3lWaGtNSVdfVmx0bXNzZmlyVGFFaEplU3JNNXRuMFBwV1BNLW1oVkYtWFpnNHhjQ25CRzVVdlZ0R2ZNbkNBaUEtcnJRcWRxNmxiRl9n?oc=5",
+       "source": "RNX뉴스"
+      }
+     ]
+    },
+    {
+     "title": "록 밴드 프론트맨, 암 진단 사실 밝히며 수술 계획 발표",
+     "summary": "한 록 밴드의 프론트맨이 암 진단을 받은 사실을 공개했다. 그는 수술을 받을 예정이라고 직접 밝혔다. 구체적인 밴드명이나 세부 일정 등 추가 정보는 전해지지 않았다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Beloved rock band’s frontman reveals cancer diagnosis: ‘I’m having surgery’",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTdKaThfQmxLX2NWMHNSLUNBNXlXVHZFMDNxRjFHeDdtZFFwc2hVTGVMc2JCSDZEbE55dGJsa1V1Y0xSSWJ1WGVtQmhmcTlpamNXaEpTaGlNSF9oR2h5S3FpVnBiY3NFZzN6TWN0ZkhTTl9kQVNRVXVBYTZ4Rl83djBZSmJRTGVIQ3UycWhOUVkxZGNXQjQtSDliei11dE41MDJTNDFwTnBOQml1SkstbVYyMEFQQVZKV0VybQ?oc=5",
+       "source": "SILive.com"
+      },
+      {
+       "title": "Beloved rock band’s frontman reveals cancer diagnosis: ‘I’m having surgery’",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUQwZFVXYnhaczU3YTlWOW5MWmZGendMeTRoOWRDT3VFMTZ2TG5ZRUhPamZUbFN5bDRIVkItbGJocEZkWUJ2WUdocU5WYnFMQ1FUeHg2SnJJQUtjMVMxamdmMTc3ZUVSRG1rTHM2aXZFUjJHSEZneWVGcVNWai1YTlNuLWFTeVY4YzdmZmlnOV90QWlwTUtYbW81RjlQcWlDSVdxTk9UMXhRa1NSN25HcDRpazRlT0ZRZkRrblRVVdIB0wFBVV95cUxQWURkbFBxRnVzVWVCMXJyQm40UDRYdmlrRFFoSlhFeERKTW9kOEhWRkY1NHk0SVhZTjgzWmVWU3YxTTNwbTh3UUltclNTeUg5V055X2NCd29LTnpSRkdDN3o0YTN6cnRnaXRrN3V5b1luQ3ZGZDR0M0xBNzBOYXJ5NGdKdmdtX2pheWpEWFNtc1djckNxUjBZRE9RZThnZEE4TzI4ajZXdjM3cS10Zm83MUxtdEFEZE03LXdSckZVNngyMkJ3Y0ZCdjFDRVNubEpYc3BN?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Beloved rock band’s frontman reveals cancer diagnosis: ‘I’m having surgery’",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDJ1SGRpdGFwenV4WGdMejF0UDliTjMzRXZfUU8wYndhWi1uNXRIY2ZBeU1iZ3NkXzMxTk8tallBal91MkluOTdTSWM1Sml2NHI5TWFFV0JwS0xfR3BXazVZYWFuc09XdzVSVlRUbnJTOU9fQUNnYmItYzJOMDVDNU1QclBGa25XWGU4SURITW5rcGNkRkRhWV9HZGdBZmo1VFFBc0J0UVNSVU1YN3lB?oc=5",
+       "source": "MLive.com"
+      },
+      {
+       "title": "Beloved rock band’s frontman reveals cancer diagnosis: ‘I’m having surgery’",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTdVUG1naVZuOEpwVEdRS1czWTVYMVdYamZ4UlFjQzZtaGpMQWxFYVRWWUZyZ1k3bDQzdnpLa2UyWEI4QUVleW9rck91QU1xeEg3eGp2WGkxWDBvZVk1LU5MSHNZdEY4RFdDc0pjbHQ2cVlIOVBnMjQ2LWU1dTVmTUVtQ09uRnRVR0t3dkhULW9wdjBkcmw1ZF85VHBFak9OdXc?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "컨트리 음악 가수, 암 수술 진행 사실 알려",
+     "summary": "한 컨트리 음악 가수가 암 수술을 받았다. 해당 가수는 수술과 관련해 소감을 전했다. 보도에서는 구체적인 인명이나 세부 병황 등의 추가 내용은 확인되지 않았다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Country music singer undergoes cancer surgery: ‘Jesus’ hand was all over today’",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmRfSXpVdTRDM200aHF2RlgxUVVjM094ZjdpZjZBQlFfM0g3TC1XZ3k4UnJRY3MwR24zOV9QZlphekk1V1V1aE1SRktpeWpKSzE3cG5VYWVIcFJqQkF0VFFsRGJEMEpmUldJdDlpZ3lJcXY2Q25HREhGSE5paG9WMDZKLXpKbWhHT1dhUy1RS2hFSUpzZGtrenQydUpQNGR3VWNFeXZjckZDaGVoczRQWEtHamFFTzVGNWI5ek5GVkR5eDhLX0xyQVZZNHBhLXFq?oc=5",
+       "source": "LehighValleyLive.com"
+      },
+      {
+       "title": "Country music singer undergoes cancer surgery: ‘Jesus’ hand was all over today’",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUJCWUFyaWNleVJkYXpIMlVhV2tZbDM1T253R1V4ZjlsWGl0NmhBMWp4QTZYTUVIUzVpeEhfWWhaZWlzZzBSNWhTZkNCMENWaFZTRnlQbTA2ZTFwY2hqclRrdS1EOEx4b3owRUdHRVRQSkhaMDRwcEdkbkFPaGdCSHNxZ0pRMERGSmJnYlRFd0hGbWp4OUhKZGNubTBIRjRNOUU5dHFTVTh1ejk2QTZwc25rRkJRQQ?oc=5",
+       "source": "MLive.com"
+      },
+      {
+       "title": "Country music singer undergoes cancer surgery: ‘Jesus’ hand was all over today’",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNalVyTlUyRHJCX3lJb1lrWWJGN2FCeUhtV2JPOVJsc3hKWEVxSkNDOXNHN2VjTVlLXzZxQzFnYnBiV2tfc3pCb3UzQnVldzBBMG8yWEY4NnNqUUllOEF4ckxMSWx2dEk0VGYtWVZxQ280Mjlya1dFR05tSDlBM3F3aDFnY25zazhBYmx2b3V5NVBvQm5lWm9uTlFkdDBRcGF5OEVDenUyWkZjQUtlRU43R1N5Mlo4OFQwbmhoXzFxZnd4TkZ4MWfSAdoBQVVfeXFMTzFEdnR6c3lTQ2ctejFwRzRQTTFMVFRLWnVPbnVWUTI4b0tXclF6bjNqUUdjSUhZdWhHbXJJbV9yM1VyUW5lRUc5RHdHSjFZSEFmMUhCN1cyQzNaQVk4UGJvZjl0dWhlcjJpWjVxSTF3elI4LTg0UGV0NmZKXzZ4VWVuNm1XY1FvX1M5cXRucWRIOXlLWGxhb2VObFVqS05WOERjMk8wTUJPY01qbXBiaEhwV2M2Mlo4UUFJNWJPbEdDZFNsSzVlSUQ1c2Y0R0s4RXZEWm1KajBRaFE?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Country music singer undergoes cancer surgery: ‘Jesus’ hand was all over today’",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzg4YW9YWkJhdHhKaVpkbHRUbXFHMnV5Wkhwd2pUd1NaLUpmSUVseUFEX3RKN2RzRlFQdGIyUmJ6ems2TmpsUG9hMVZxRDIwNW9HVEh6V2ZLOUl6Vjh1WnZzUkdfTGRVRkw2cm1kTmwxckJUdWNOT2MyeUlCYm92bTRpWUtNVGctaURwbUZDYlZoZTI2WVdQLV9YZ0luQTVZTWYyNzRueDd1MVE?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
