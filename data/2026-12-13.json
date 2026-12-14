@@ -1,0 +1,465 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-14T09:06:58.162406+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 9,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 483,
+   "issues": [
+    {
+     "title": "육성재, 단독 팬미팅 마치고 신곡 발걸음 발매",
+     "summary": "가수 겸 배우 육성재가 단독 팬미팅을 성공적으로 마치고 신곡을 공개했다. 육성재는 연말 단독 팬미팅 '파이브 투 세븐'을 열고 팬들과 만났다. 그는 팬미팅 현장에서 관객들에게 담요를 역조공했으며 신곡 무대를 최초로 선보였다. 이어 13일 신곡 '발걸음'을 정식 발매했다.",
+     "ai": true,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "육성재, 팬미팅 '파이브 투 세븐' 성료→오늘 신곡 '발걸음' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1teFA3OHlYZ2I4Vm1GQ2ROSXdIM0pISW01SmsxQkxpX0xSbkdMTWFtMUZmdzJTN01kTzJ6TW1BaWx2TURiQk1VR0lIcjVRb2hmZUdLNDNtcWNobUszcEZ6SldtR1QzUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "육성재, 담요 역조공에 신곡 '발걸음' 최초 공개까지…연말 팬미팅 성료",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JV3BldWp3UHE1ZnFxWkVva0JmQmcyQXFqUTZuOVVBS0N3NTRwYWlGajZuejNwZHRrbEJMUkUtQkI3QWpLcnlsZDRfTFgzQVNTc2hFMg?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "육성재, 단독 팬미팅 ‘파이브 투 세븐’ 성료···신곡 ‘발걸음’ 발매 ‘칼퇴’ 대신 팬들과 함께한 연말...육...",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KanVOTXJ1NjlIa29iS0ctZzBKdVdpdkVDMXpfZ2lzRFpGZkJRUjZZUnVMZ29Bd0RsYlY1c3NSX3FYTHU2U2lDMEhySVQ3Ni12UFZsaUM5aW5zNHJOU1HSAWNBVV95cUxPQTRuWmF2MktQU21VMTdYYnJTaE5BSlM3cmViNENLOExhYUI2VHdxZ3hUcUZTTUVwZzBfUjRobWZBOE5vd1IxdlVld09SRkR5Wi10TjJyeXpTYjZBZGNLOWZaS3M?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "육성재, 오늘(13일) 신곡 '발걸음' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OMjFGT0VWOGE5NkQ5TXJ6emtBZ0taT3dOTkJCTzhwZG82XzhUd1ppaTQzYmI4SnhWdnY2cElXQS1JdmlsNkRtZzItdEstSHI4bzRlQVNfWmJzd0s4R3Z3b3pqNnU?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "육성재, 단독 팬미팅서 신곡 첫 공개…‘발걸음’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Uak1UYUljQXJndEdWZWozY0IwSm1US00xckY1RmNYaklVNzNFZUthUDlmbVg5QkRSNVlxWDNieE1RWWVBeVlnUGs5Y181NjV3V3FoUw?oc=5",
+       "source": "JTBC"
+      }
+     ]
+    },
+    {
+     "title": "경주시, 내년부터 음식물쓰레기 납부필증 밴드형 변경",
+     "summary": "경주시가 내년부터 음식물쓰레기 납부필증 방식을 밴드형 스티커로 변경한다. 경주시는 새해부터 기존 방식을 대신해 밴드형 스티커를 도입해 운영할 계획이다. 한편 납부필증이 변경된 이후에도 기존에 쓰이던 칩은 그대로 사용할 수 있다. 이번 조치는 내년부터 본격적으로 적용된다.",
+     "ai": true,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "경주시 음식물쓰레기 납부필증, 내년부터 밴드형 스티커로",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96MXE3QnF0NlFRS2M4RXJ1bkcxN3JRRElyNEdnX0JlRnpoeUVucVFLMU5BMnVGVGh2MXpHa3dLQjV6bFVQZndLUzRGUjV6TkpBT3phbkdpZUZkdw?oc=5",
+       "source": "경주신문"
+      },
+      {
+       "title": "경주시, 음식물쓰레기 납부필증 내년부터 밴드형 스티커로 변경",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNcWY4NUplMnQtLXdhd2tkc2lMV09wWmR0VzFBS3A2cEVtVWo1OUR6RmpIQ2FhUURJMDVzZ0lDeVpHLU0yNDNrcmRJRmh2U2l2M3NBTkdQQ3JWRmJIblFWRA?oc=5",
+       "source": "경주시민신문"
+      },
+      {
+       "title": "경주시, 음식물쓰레기 납부필증 내년부터 밴드형 스티커로 변경",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sWXNDQ29Yd1pCMlRtUVdkUFhCLVlLMnkzMGgyT2dyR3V4R2xrNmNBTW5yWER5NWZxTVlEMlR1V3hDcHgwTGNhS3E3YTBPMjBIVVBGV2V0dV9GZl9BYWZ3NVZ0eGk3NU1oSFdF?oc=5",
+       "source": "경주포커스"
+      },
+      {
+       "title": "경주시, 음식물쓰레기 납부필증 내년부터 밴드형 스티커로 변경",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Z1ZuXzFCbGVEYXFDNmdlVVB4RW9OYWFHVTlaa0tDeVRxSE9MVjQwalpTdnZRZWFzTnAyVTRiWHZwbEcxNVlncVdTSlgtMWFEYXNTV1l0SWJTR0RzT09rdVFUSG14NGtFTHVacGwyZFhSQQ?oc=5",
+       "source": "웹이코노미"
+      },
+      {
+       "title": "경주시, 새해부터 음식물쓰레기 납부필증 ‘밴드형 스티커’로 바꾼다",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rR0FOYlFyVnNKLXM3cnA5M3NKTlpSMlJRY2tMRkZYeE1sZElUZUxRbUtvNGEyXzd3MFh6dEV3c1dVQnprclc0ZG9NZXVQaHJLZW11ak1LYXEyNi1HMWFWQzYtVWJTeGJoU1dQal9jVQ?oc=5",
+       "source": "경북일보"
+      }
+     ]
+    },
+    {
+     "title": "장원영, 일본 뮤직뱅크 글로벌 페스티벌 MC 출격",
+     "summary": "그룹 아이브의 장원영이 일본에서 열리는 '뮤직뱅크 글로벌 페스티벌'의 MC로 나섰다. 장원영은 시상식 'AAA'에 이어 이번 음악 축제의 진행자로 발탁되었다. 그는 당일 일본 현지에서 행사 진행을 맡는 것과 동시에 무대에도 직접 오른다. 장원영은 안정적인 진행과 무대 공연을 함께 선보일 예정이다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "장원영, 오늘 '뮤뱅 글로벌' 日 MC",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xREFJUG9wR25LS3N0Z2o5UVJya19Jei1lZUZiZGtabWQ0eF8waUo1LVV6Q0dOb0hzZXNxSHozYkw0eWgtdVEzNFptN1dPdnhTMnRKaUFTTW1qdjFSa3FzQVpVVFBTM3ZCV041QWt6dkZ5dw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "장원영, 이제 믿고보는 MC..'AAA' 이어 '뮤뱅 글로벌 페스티벌' 진행+무대 출격",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZzZXdnNIVXZmZDFSN0lIU1dZT3pRT3o3akw5OFExNHhzVkVWSmJIdDJFdkctUTRyYjQyZTljbkVGX3hYLXdHV20yT1pJV3lDNWo4eGJhQUdRYmlNbktiQVNISV9zVTNISUJhRXZuVmY3dXNfQzBaeVJHVWpnQWM2STdRd2Y4NkwzZzN0d1B0SHpKekJpSDA2aDJTdTBtbnV0YzN6UGxlc9IBpwFBVV95cUxNZzZXdnNIVXZmZDFSN0lIU1dZT3pRT3o3akw5OFExNHhzVkVWSmJIdDJFdkctUTRyYjQyZTljbkVGX3hYLXdHV20yT1pJV3lDNWo4eGJhQUdRYmlNbktiQVNISV9zVTNISUJhRXZuVmY3dXNfQzBaeVJHVWpnQWM2STdRd2Y4NkwzZzN0d1B0SHpKekJpSDA2aDJTdTBtbnV0YzN6UGxlcw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "장원영, 이제 믿고보는 MC..'AAA' 이어 '뮤뱅 글로벌 페스티벌' 진행+무대 출격",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQUhSdUtmeFlWWVJmSF84ZWVFWG5icHdXUFdXVDJrQUFWdWU4am9GSVplRnBvOExlc2Q5ZHZZZDZoQ012ME4xc1dxdVQ0TU10RVNjaw?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "장원영, 'AAA' 이어 '뮤뱅 글로벌 페스티벌' MC 출격",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1QWR0cHVBSnlPc01OZEdaaFFrd3pPMzhQX2lSeWc2djNGY1lvbGQyZ3ZZQnJfbW12ZVh1RV96WnBmU2I0V3oxX3V4a3hfdG81a2lHWGQ0TmEtU0JDQkRhVEthem00QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "아이브 장원영, 'AAA' 이어 '뮤뱅 글로벌 페스티벌' MC 출격",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tR3B2dm5fblJmRTB3WEIyb2lEY3pQTU1YN1VLUFotMVZyUGpoT3IxbVFuMDRiTEl2TUYzNUlIQWx2T0VETkk4YlQxQS1XYVlwckRsZjBDQWhzSFJTbkhuVVJqREtKTkdEcG5JUGUzUC1LekxE?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "아이브 장원영, 5년 연속 KBS 연말 음악 축제 MC 맡아",
+     "summary": "그룹 아이브 멤버 장원영이 KBS 연말 음악 축제 진행자로 무대에 오른다. 장원영은 이번 진행을 통해 KBS 연말 음악 축제에서 5년 연속 MC로 활약하게 되었다. 장원영은 시상식 'AAA'에 이어 이번 행사의 진행을 이어가게 되었다. 해당 연말 음악 축제는 당일 일본 도쿄에서 열린다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "아이브 장원영, KBS 연말 음악 축제 5년 연속 MC 발탁",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNm42SkRiNl92TFJDWVJrcmFvLWwyM2M5MUU3Y0JiSTlLVGYzaTVwTnJvT2FWYk9qd21SaGt6U19vTThILVlnUHVfVWs4azY3QnMxSjlySklRZERET1VyV2IweEx0b2NxMWlVTXZB?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "장원영, KBS 연말 음악 축제 5년 연속 MC…오늘 도쿄서 진행",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmbUt6dDZJWi10bTU0TkRnWTJMV244QkRsOGMtQjVSaU16QkJMQlZxZG9ZT3VCMG5xSlFzSnB3ZTd2eUJLNk01b0hnX2FRQjJjaFFZcWpJZW1acWM4aUVlTWpGVWJ5WE9RQ09FRkZn?oc=5",
+       "source": "국제뉴스"
+      },
+      {
+       "title": "믿고 보는 장원영, 5년 연속 KBS 연말 음악 축제 MC 출격",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aSzBwRzQ5VXJ4cGVDWVJkbXBQTE4tNGV5R3VjMU1uVGZfRE1JMVJuN0V6dnpqbWctVHJEQzc2RVd6Y195bWVndkM4d2ZvLTZidXNRa2tSWTJFUmlfeG1rb9IBeEFVX3lxTFBubHQtWllYSU9OazNsZ3lXQUI1RjhsT0FVZlphNDJBNGJsNmR3OE9MNzBsWS1hbXo5Y0NHUDB5RDdjWE5WbDNDdXFGRDI4ZVc5aDRnWjRJdXAySzRKVjVWZElBbnRyRU5tc2duajJzWDhyVDRhVVoyYw?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "믿고 보는 장원영, 5년 연속 KBS 연말 음악 축제 MC 출격",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5mSkJRTWRHbDdpOE44Zkh5eGZKV2JYYkpQSjk2QzFEN3RveEo3VFhtbXY5TC1tVXZ1NTR3?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "title": "장원영, 'AAA' 이어 KBS 연말 음악 축제 5년 연속 MC 출격",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNaWhMUXNENDVXa3c1SXRUUTNkZWtuQW1mbS1jQzA3cGFtdnFscXluY0dTbW9BYXozOEJKNF9Rb1d4WnJDVUFENjNkaTJGMzN5MldWQjk4YVBRN3VkZFhLT05zbl96cFpnOWJV?oc=5",
+       "source": "한강타임즈"
+      }
+     ]
+    },
+    {
+     "title": "리센느, 12월 걸그룹 브랜드평판 1위 기록",
+     "summary": "걸그룹 리센느가 2026년 12월 걸그룹 브랜드평판 1위를 차지했다. 한국기업평판연구소의 브랜드평판 빅데이터 분석 결과에 따른 것이다. 리센느의 뒤를 이어 아이브가 2위에 올랐다. 3위는 블랙핑크가 기록했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "[브랜드평판] 걸그룹 브랜드 2026년 12월 빅데이터 분석결과...1위 리센느, 2위 아이브, 3위 블랙핑크",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LR1dtcWtHLU5sbXkwVkZCN25uTHNTYm1QY0o5NmJwT1EzeDZ4a29yNURYVTI0VXQ2RDF3bUJob2ZIUWxUb2FWQnVhQTg4MFFGc0xSYnFMRmlsS3N5MGFCeG5ndnpmYS1naTlFNA?oc=5",
+       "source": "한국기업평판연구소 브랜드평판지수"
+      },
+      {
+       "title": "리센느, 아이브·블랙핑크 제치고 12월 걸그룹 브랜드평판 1위",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15N3hWYkV4Tk8yNUo1N183YkFKZl9nNEVaRU5WQ3RpTjl3b19EbExELW04Q2oyWUlwdjZpYUUyLW1ycVotNWpFdTQ4MTdnV1NLcmZ1QW1SMkx5dkwxcjlzbFlMLUs2UQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "12월 걸그룹 브랜드평판 리센느 1위…아이브·블랙핑크 뒤이어",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9feG0ydzZNQ19PVmpKYkROc2VVNjVGRzZuNVluZ094WnNQYlR6TUhTVHVxa2ZxUFZfSWhIdGVUbXhEcGUwS04tMVhydTZHUEpyNDJfcjBnYzFIQVZYRExoc1g4NkZ4MkVZeHfSAW5BVV95cUxPYmdQd3RLM2s3aENjMEl6MUgyVTVfOTBpdzdhOGZMYlZ6X3pTSExuNG10bDNmbmlTd2xQbUF4UTB3ajVhQXhhVV9CYzg1MEpkZ2VFUDBneUNUanRXRnJOelg5SU9HT2hPMUxGT1BLUQ?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "리센느 1위, 12월 걸그룹 브랜드평판 정상..2위 아이브·3위 블랙핑크",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9abGRCcnRkd2o3c0tjRFltaWExQmdyMUVZempRdTVySG5UQUpPRy0wOEVIT2o4Wm5wSjZfZ3g2WjlHeDh1cHln?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "리센느, 12월 걸그룹 브랜드평판 1위",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lZVNSVGFjbjFJOHlJTjlwSmpDRXVVemNTZ3BGa19LTmpvN3BUTl85UUdsXzRDdEVhRC1SQ2xDNHQwWDJMejAxZmVsVTFxcGNFRGJiLQ?oc=5",
+       "source": "JTBC"
+      }
+     ]
+    },
+    {
+     "title": "빌보드 2026 베스트 K팝 앨범 명단 발표",
+     "summary": "빌보드가 발표한 2026년 베스트 K팝 앨범 25선에 여러 K팝 아티스트들의 앨범이 이름을 올렸다. 세븐틴(SEVENTEEN)의 'V8'이 빌보드 선정 2026년 베스트 K팝 앨범 정상에 올랐다. 엔믹스(NMIXX)와 태양(TAEYANG)이 톱3에 포함됐다. 또한 아이브(IVE)의 'REVIVE+'('Revive Plus')도 해당 25선 명단에 선정됐다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "IVE's REVIVE+ Makes Billboard's 25 Best K-Pop Albums of 2026",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jMlBHU2d1ZV9Bd2YzZWNWTmQ0RllKNGtibUUzSE5oMWcydVpZajhuaWVJcm1tY2E2WWJsbEI4QzlPdDYxakxPUFMyQUlmd3ZKRzJwTWx2blQzRXlLSnpPWm1TLWkzNzZnNHRrYmhuQ2NBX25OSVkyRWhTajZFUQ?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "SEVENTEEN's V8 Tops Billboard's 25 Best K-Pop Albums of 2026 as NMIXX and TAEYANG Round Out Top 3",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY3cyRlFzMlB4Wk1ZdjY0emR0TEpzNmxwM2NHRndzZlNsSmZETUtjQzBkRHJzX2duRDdQbmZ3bjdmVGU4S203d1FUczh2Z2ZnRV9DNnp0VXF5R0oxVTNCVzZqWDZwRWpwdldhajZIWm84aUgwR0VVRkVtb0RuQ043UER3VEFFTWNSWFA1LXQteTNONVRfZTlPaUd6Y29QVmhoVGREQnJCaWdyTjFYSnRTSXhwejltXzEza00wRVJPRUpwSzFoZ0kxWFJQSTk1OGVkNEJsT1dYclNuUEY5WDhMZDFmSXVGd0VPTEE?oc=5",
+       "source": "NewsBreak: Local News & Alerts"
+      },
+      {
+       "title": "IVE Selected for Billboard's Best K-Pop Albums of 2026",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnl6eHVkNk04Y3d1ZG9VdnJFYTVaTThNMzlmVHE0S2pGdlFFMXlTaFBiYVlpSWdRRzA1SkFnUno0alpoRmJ1N19hQ3ZlbjFnSURIaGdQSEtKYktyaDJrVGZ6LXBnTXl0bzRNQUlxVVpQQnFyemdPTTM3WmV5N2RDdjg2QkFKRkJGSnlyZE5B?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Billboard Names IVE's \"Revive Plus\" to Its 2026 Best K-Pop Albums List",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbW1YY1JST25rY3Q2aWlwekFkM3owR1gwTl9wbEFDcGJyajIwd1FxNkJES1NJUWpWWHRfWG5LX1NSVmhzNVVON0lNQVl4eU9jUTZfalR6bGF5MUhHdDNrc1VjOXZMRVNmaXBKN3hveGR5R1RrQm9aa3RnTzdkSnc0YVQ4M2NwUy04RGp1TmVBTEU?oc=5",
+       "source": "Wisevoter"
+      },
+      {
+       "title": "Billboard names V8's ‘V8’ the best K-pop album of 2026",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVhJYlhDbHZSVF9JTjIyeU13Vk1meG43N2I2R3VBaTZrdDNWNEozd1p5WUhDZ3BMUnZWMGlNS0JVamUxQ3RWRkZwNWV3M0J4eW1pbFdtUTFUV21saWlDRkk3YmdVd1FtdV9OT0N2ZnRUdjBzRDdNb1ZsU2MzVVlKcFc2R1RydlIwMkFteVJyVEYwRmJpdnc?oc=5",
+       "source": "allkpop"
+      }
+     ]
+    },
+    {
+     "title": "엑소 유닛 카이·세훈, 데뷔 10일 만에 뮤직뱅크 1위",
+     "summary": "엑소(EXO)의 유닛인 카이와 세훈(EXO Kase/EXO-KASE)이 뮤직뱅크에서 1위를 차지했다. 이들은 데뷔 후 불과 10일 만에 뮤직뱅크 차트 정상에 올랐다. 카이와 세훈은 유닛으로 데뷔한 직후 1위 트로피를 거머쥐었다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "EXO Kase — Sub-unit Wins Music Bank No. 1 Just 10 Days After Debut",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51S3YyQUdfWVE3UHpfeUgxdTB6TzhUS08tVUtTNnJTZlc2UHdjRS1QR1ltMzRIZW1MWVNxSHJfS1JRdXZvN09DMEctb3NwR0NIcW1iRzVnWGFCTmQxVExZ?oc=5",
+       "source": "The Korea Daily"
+      },
+      {
+       "title": "EXO unit Kai and Sehun tops Music Bank chart after debut",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEJRTFJWTV9VQ3k5WGh2RHJNNHpNMnZNYk9RNUoxYUVoN0tfMjFsOFJSclpIemc5Njd2TnNpNERQN281cXdDcVlkSlZJLThHcWx3Y3IyVC1VaFI5c3dXRkpodXQyRmpaX1VobW1MRk1zcGQwZmNCY0lydlk1ck0tTnVqR1BsQ09Q0gGcAUFVX3lxTE1HYmh2cmdHRkxJb2FYSFN1eEdlRm16YUdfTHNaQTBybndHZVJnZnc0NmRaenk5UUdjaEU2T3kwZm5NUmRUNmRjeUNzYnFCYzU4Z1pPTXY3d2VZTy1BdHQ0MGNBb0NjcjFTMnlzakNBaEVSNmZ3RkVJSjJ5bTF3eHE2UUc5SE1zWHg4ZFY3Zks2NHV3S3ZEU0JIZS0teg?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "EXO-KAI&SEHUN Win Music Bank No. 1 Spot",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUFpBY05WZEhkWDBTdnZCTEcyem5CQjBpdUdvYXF1eFdCcVpQRUhFc2cwa0hQWndwd2E2X1hKZW9CR3RQRHhzd1dnTFV0UDBQNmZIMTBFNU9QdmlnMC1YYTVJcWdnYjhGa2JRZFRvR21lXzd0Z3lYU0dYMVJIQXQ2S0F0UHVNcnQ5djFEQUFR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "EXO's Kai and Sehun earn a No. 1 win just 10 days after debuting as EXO-KASE | KStarTrend",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NOEJHNVFObW9qRVgzV3hfSkQ4b194RFNFd3Fycnoxc1VmSktLUVVPWEg4b3BlWkowVUZR?oc=5",
+       "source": "Howl.Link"
+      }
+     ]
+    },
+    {
+     "title": "DK(디셈버), 13일 신곡 '채로' 발매",
+     "summary": "가수 DK(디셈버)가 신곡을 발표했다. DK는 13일 신곡 '채로'를 발매했다. 이번 신곡은 겨울 감성을 담아 선보였다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "DK, 오늘(13일) 신곡 '채로' 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsRkJYa2FGa0VFcHYtbElHMVhJRURtckluNm81QldvOWpFTkVEeGZ5ckFETXRzeGlqQmxXN0E5bnBzYzFhakdueE84NDE1U3FGOXBwQ183X2diQVUzMFE3bUNKNEJud0NjRWtEYnRhSHktUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "DK(디셈버), 13일 신곡 '채로' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMW1FZHNPRTJrUzNxMlZMTWhiYmdRUHlzV1RFTFJGNTFfaXRsNVpwQ05WalBhT21fOFgydnVwMmxKdlNaUWgzbG9HeFpSNnlGMU9zT2FfYWsxbVhKUEt3cDJVelRCal9r?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "겨울 감성 입은 DK(디셈버), 오늘(13일) 신곡 ‘채로’ 발표",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jUElpdE1MSTJRei14YjhwTEVDeU51cXZMLUl4T05DSWFGeHpubEdNaGlqWDVHbnhPRVlRTFZlS2hRa2Ewb2x2c0lWSVhhbGNhVkdxbHgwUEVBSTdOTV96czM0Q3hyNHhHa19nMGxB?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "DK(디셈버), 신곡 ‘채로’ 13일 발매",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyUC1TSUdkbkV3TFZLMEszajg3LVlzcTFGZ01Mc01LY0Y5V05RMGo2RXI2TzB2YXE4d0RxeXRpRExrRlFiRDBhcHlwZ0FyM3RB?oc=5",
+       "source": "문화일보"
+      }
+     ]
+    },
+    {
+     "title": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+       "url": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Watch Slayyyter play ‘Brand New Chanel$’ and ‘Crank’ on ‘Saturday Night Live’ debut",
+       "url": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713",
+       "source": "NME"
+      },
+      {
+       "title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
+       "url": "https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "“The Lyle Lovett And His Small Large Band Tour” Set for 2027",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "“The Lyle Lovett And His Small Large Band Tour” Set for 2027",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdW1zYldoYm1CQWF5RGdUTEZIZW5qM3Bkc29YWDhYVmRzNFpDSXZqbWx3dHVOU0lzLWZKdWRrVkhQZE5DS0hzUjFDc0ZpOGMyUjR1LWp5M3dDZ2tXdTdSNnh6UTB3Snlpb0tsOVd2cHk2RVktSlhMZ3hPUE5OWGdpWFZEUmF5bjJUOTRF?oc=5",
+       "source": "V13 Media"
+      },
+      {
+       "title": "Lyle Lovett Sets Small Large Band Tour for 2027",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3BRZDhISUxoc0RMRDBKcFpzSXoxcUpVR3VzR0xyT0VFWmpHeUZ2cWYxT2lhc3dlRWlpVHF4akRKa2NQeWRKQnhOLUR3c0xyLV8yRzVjMzByUWRoTTQ4MGlQZmNNMnBka1Vfb0hTMGhpNGNoWnZqUWZ5UExsS0ZmNmRaZFJxQkptTUxxd2c2M0s1Y3RJTHc?oc=5",
+       "source": "The Hype Magazine"
+      },
+      {
+       "title": "Lyle Lovett Announces ‘The Lyle Lovett And His SMall Large Band’ Tour 2027",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jTDN1RDJLZDZKNTdTb0RDczhkN09tMjdzbnB2ODdRUmxfSUZBV1ZtX1BRRTUtZXdKWnM2bHI5VDBKYnNFaExjS2JnVk5Fdw?oc=5",
+       "source": "CelebrityAccess"
+      }
+     ]
+    },
+    {
+     "title": "장원영, 대세 행보ing…‘뮤직뱅크 글로벌 페스티벌’ MC",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "장원영, 대세 행보ing…‘뮤직뱅크 글로벌 페스티벌’ MC",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hUW82eVc0aHZqaThOSHI0cDlrcVVMZU4zWEhpaFhFU0dxazV3NzRJS21VZFhBZENHczl2X1dzMWNhX3JJWFRmaXI4eERKX2FoS0piZEFPNnk0bGU2N1pzOWJKc9IBY0FVX3lxTE5hUW82eVc0aHZqaThOSHI0cDlrcVVMZU4zWEhpaFhFU0dxazV3NzRJS21VZFhBZENHczl2X1dzMWNhX3JJWFRmaXI4eERKX2FoS0piZEFPNnk0bGU2N1pzOWJKcw?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "뮤직뱅크 글로벌 인 재팬, 장원영 MC 출격",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ta0dTeDl3NVRGdi15aHpjOXk2TUtSUEJJSFV4WUM1YklBMjhNUFFXUzlJNFJyZE04OHdRZ0V4QmxWa00yR3NablUtZHhCMlJwai16MkRDZkFjLTA4N0JFN2pFeXk?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "'뮤직뱅크 글로벌 페스티벌 인 재팬', 라인업 25팀…방송 언제?",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51dVJIZ2RrTUV6UDFqLUR0ekhrbnN6bWQ3b1FkUTY2UkFhRjVIRkJINTRQR2U5NzNDQUhwWHVoUWdaSkZMbEtucVZYMnc0V3BkZlB6ZWhvTmFNbzJwTEFGSUdadzA5VVFxWjFZcWxXd1hBUQ?oc=5",
+       "source": "톱스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "'전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "'전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lbkUtaFlUTXktbTEtaXJPbWMtWWYyWmp4Wk1FM3h0bGNXWmpncS1vd0piQ0V6bldFX3YwZERoUERLcDRhc1E0bkZVTGFhSnFLQzc2Vg?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "‘전참시’ 가수 된 윤후…父 윤민수는 매니저로",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40U1dSOVdzdmoyS3RSOFVDNHd0dUdCMkZtTENBWUY4Y3habVNydnhPMkFpSGNwSENzbXFhRjIxbmpEZE50cDMtdVFDaGR5bmJaN0ZSeHJ4NFhoT2JLTHpvNVdPVdIBY0FVX3lxTE40U1dSOVdzdmoyS3RSOFVDNHd0dUdCMkZtTENBWUY4Y3habVNydnhPMkFpSGNwSENzbXFhRjIxbmpEZE50cDMtdVFDaGR5bmJaN0ZSeHJ4NFhoT2JLTHpvNVdPVQ?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "윤민수, 신인 가수 윤후 뒷바라지…매니저로 변신",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wVWd0SFBzelNrdXFrenc5MkE0OUI3RVdVdlZTZnRrQTBtTVZGUjFsWDQ0ang1UlMzc1JraWhMT09POW9XNW1JVk91QWhoTThvSEFGNWI3eENQMVJEWEgxOE5lQW9zckdUNVozag?oc=5",
+       "source": "스페셜경제"
+      }
+     ]
+    },
+    {
+     "title": "돈 맥클린 사망 후 연인 패리스 딜런이 고인의 전처를 비난했다",
+     "summary": "가수 돈 맥클린(Don McLean)의 사망 이후 그의 연인 패리스 딜런(Paris Dylan)이 전처를 공개적으로 비난했다. 32세인 패리스 딜런은 가수가 세상을 떠난 지 며칠 만에 전처를 강하게 비판했다. 그는 전처를 향해 본인의 구멍으로 돌아가라는 표현을 사용했다. 해당 발언은 돈 맥클린의 사망 소식이 알려진 직후 전해졌다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Don McLean’s Girlfriend Paris Dylan Slams His Ex-Wife After the Singer’s Death",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMm9ZUW42QlVkczJoNG1VRUhNRGRrUVhDYTFvRXFzQ1RGQ0doalg4OXlNSEhJVlB2aDlncWhrVjlTNGJaN3pCbVZRRTlTdXM0WEhxVlBaa2R2WW9qYkJZVG5ib21LWWZHd01sU3E2UXBwdTNhTDZzWHpITzZHLWpZT1dXaU00ZFNLR1MyQTZCeWd0X2Z0U1U4b2Nua2c4NFNxWllLZkpScGpSZzBnbUI4VXZQdXNjb3U2RG1VWWt3?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Don McLean’s girlfriend Paris Dylan, 32, eviscerates singer’s ex-wife days after his death: ‘Go back to your hole’",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcy1ZWERuZUpZMGVRbG1kQVQxYmxpSkFNMjZCTlhRWnc2d0hmeTN1SG1Qd3dPLVFNMHVOTF9MUVFYNXJQOTg4Q3h0cS1NYnFRQl83cWtLSWU1ZWZ1ZDhHbGFtTS1KbnR0ajkwbWRBbGhPV0dMakFuaTBwVVRWTmg1WWItLTlJRG45Z2hON0IyQUh3QWhHVXdUeUkwYTZQTGpCRlRRVXJaNjFtd0tVakJ2U05zb1JXQUtmbTBEUTE3OFlOZWJrUnc?oc=5",
+       "source": "Page Six"
+      },
+      {
+       "title": "Don McLean’s girlfriend, 32, slams singer’s ex-wife after his death",
+       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNV0dDVC1GdV9aMWR1NTZrTFd4QktjeWlGNHA3eGNpdEV0WWp4ZUZaVDdiWGRXeXV0Q0IxTGlEUkFKQnlpTGVzQmlYZE9nTTdwUS1RYWV2aUFoVnY4NXZwVDRjT0xwcHcxZWx2WkRhZjBQb1R4dVpNaTloWHF1WWx6X3p2Z09aZFAxZWUweGNhQ1NURmVVOHRxYk5Yd2dkcU55TGJpeVhnTkZzSjJYUDVaVE1lNkUzRnlnSFpvSUVUTkpKMjIxRHFfUjhfWlpCb0tTZkVJMVNjRW1fcWJkdWdBSzBIUFFXWTRkdjYweUtBNHU2dWZpNmE1dnBUeGJOWmVIN2pNOVNlQUFQdnF5c3dNaVI0Ym5xbnAtOVdz0gGgAkFVX3lxTE1ZV0Vyd2MtcTd5NFF5a2dMMkFxWGVUQUZqdlpJQWZRQ2dmYy1oS3Y4WVRrVXVEQTZiYUowSlFQU2RYdUJsb2Ytd3RzUGpXTXVqMmRrYTFSel90RXFLdjZtZzFDNzlXQ1oyQXZ5OTkxZ1JlTnVZNmtyR2ItaFZTRTlGQUNJdlotc0p4WFNNTDhLTF8xNTNDbUFIWVU3Slk1djdVYkNfZVdmaFVKM3ZQZGY0QmdHUVJpbUdseG80R1AxQnQ0OFcxSGpUS3VtWHkyOFVxa0hfNm1NSUFqanJtRjU4MGtiQ1lkY1pGazNYMXRNSWZyYkQ5UHZYLWpGT0ZwUjJJSElVdFRoN29xZjhCaHhTaEdGZWx3VE9FZFhieHY2Vg?oc=5",
+       "source": "News24"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단이 11년 만에 말레이시아를 찾아 현지를 보랏빛으로 물들였다",
+     "summary": "그룹 방탄소년단(BTS)의 복귀 소식이 말레이시아 쿠알라룸푸르 일대에 열기를 불러일으켰다. 방탄소년단은 11년 만에 말레이시아를 다시 찾았다. 현지에서는 이들의 복귀에 맞춰 도시 전역이 보라색 열풍에 휩싸였다. 11년 만에 이뤄진 이들의 귀환에 많은 관심이 집중되고 있다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "BTS return sparks a purple frenzy",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0E2NWdFa29ITmV6c0NpdWlFczlHdU5VbDM2eURna3lYZzBpQmZJUzkzclhsbWhpRlJMOEVKdEVGNEN4S0FhLUxBTlFLSjd5REppQkpZWW5vNWFtR29oN1ZfOWJmcGE3ZWhxMUpzQ0VyajJsVWkyeERJQzZWLUI5WVFJODZkbU5IZWdj?oc=5",
+       "source": "The Star"
+      },
+      {
+       "title": "BTS return sparks a purple frenzy in Kuala Lumpur",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHdnY0FkMk5GNnZBYWFHa0txWTlYQlZXY1I4Xzd3dE5Zcm4tVVVPdFdQWnNwSHR4djljMW1xNHVQXzF1RDNESWZXX0lYeGp0M2NkcVZSam1nNi1yYklPYWstTVpqWjJnM1loUkRFdlVMTnJuNkJYRUNQVnNuNlVnc0RybWEzNEhxU0Zj?oc=5",
+       "source": "The Straits Times"
+      },
+      {
+       "title": "BTS' return after 11 years paints Malaysia purple",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrc2Z2Ym5kVjI5U25PbHJNU2lJeUt5VnNvZHJ5aXNGRXVPZnZFazlPMzEwS2JkendvVXBRR2ZyMkJRUFN2UEhVOWxCXzN2Ry15SzFEaVpVYw?oc=5",
+       "source": "The Korea Herald"
+      }
+     ]
+    },
+    {
+     "title": "아이브 장원영이 일본에서 열리는 뮤직뱅크 글로벌 페스티벌 진행을 맡는다",
+     "summary": "그룹 아이브(IVE)의 장원영이 일본에서 열리는 KBS '뮤직뱅크 글로벌 페스티벌' 진행자로 나선다. 장원영은 이번 연말 음악 페스티벌의 호스트로 다시 무대에 오른다. 이로써 장원영은 해당 행사의 진행을 5년째 이어가게 되었다. 이번 축제는 일본 현지에서 개최된다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Jang Wonyoung returns as host of Music Bank Global Festival for 5th year",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXJzdFVJSmotUW5ZZ0JvRDM0eWlDVndQanpWcDNudGhWMzJ5cEZqMVlWWWpGYzlnWVY5QkVMY2g2OFJMbGctYTFqeVdFbjdxOFFCVXppa2JWTE1uV3dCZk9ULXQ4YjVZdlNFUkFJRlRiUDlyb01idHgxYWNIYXNRdnU2eW5ZSTJC0gGcAUFVX3lxTE9FQ09mLTdlbFdHS2JnZDJmbmRMbFpvTHByOGluTXp4cEV3RzJMbXBnLUVSWmlld3VPRWItRW1PZnl1aF9wWE13a3RwVmlCd2VISXJ5NUpoUDktdEFINVVnWWM0TjhIWjRWenFUbncyMENleEltdlg2MngzUm0xeHBsZ2VrRjVDc0pXcDZzT2ZycWRWWjhMdHRaRUV3Nw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "Jang Won-young to Host KBS Music Bank Global Festival in Japan",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTZsZU5yR25ZNDNhOXVxcTdCQjJsTUZkelR2NUxxYmZpTUtqS2R4VWY3MmdiT256RHFZYmpnY2JfWTg4TGFlSUxrWVRDTklyYmtscWRUYkNVbGxTWGd1VW1xNmdlb3JuN0F3WXJKYkxFZkxHLWgzX293ZFJueVMwcUlYR05uT3J5MlVTeDZR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "IVE's Jang Wonyoung to Host KBS Year-End Music Festival in Japan Again",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mdUdyN3pzY1FzNkJvdTYxNnBRWjVrTnZWSmVyZGdVZ2J6ajhYM0wwSFhfRW90b0FsNW1MSy1UZ3NCZ09PSXhWa3dQbHBnOVJ1Zl9KQlNHNWpSRng1VmtHMThwdDZ6MVJpSFZ6T2NYbUZpUEJOZmFreQ?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
