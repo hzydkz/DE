@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-15T15:03:41.436126+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 855,
+   "issues": [
+    {
+     "title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+     "summary": null,
+     "ai": false,
+     "article_count": 30,
+     "source_count": 28,
+     "links": [
+      {
+       "title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+       "url": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Deen Castronovo Dead: Journey Drummer Dies at 62 Shortly After Stepping Away from Band",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYk5rTlRscl9yUkc0MlREY3M2T2JoNjRsa1hUdmY0X0V4R1VLUDlfbF9RanprX1RONHpGc3ZlMVJiSVV5Nk9PYXRUajMxTW55c005SVdXaGdpa19PX2JGNGlBNExvU09aNmE4SjBXT3NGeUhSd3FyODFiWDh4cG5lLW9CbXhCaDV0S3J6OWJ0eGdhb1ZHeEdTRm1femN0QTRJMEIycWdoSmxNVjNRbnNvYkRfZw?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Journey drummer Deen Castronovo dies at 62",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb21oS2NUclozNXlxdDZOSUdSNjhRY0xjb0dIZlBNOFJCelFaWU9KQmZNdWxYTmRIS0M2enVTMXctWHh6TjJSZGdYSzRndDNuYW9aZzlqaGpqUGpDTWtSX1hObE1nVTI5bERDZ21oQlRPVWstM1BsR2laZUhfRWZxcmYzU29BNDNudTcwX3g3RVhHVU13Y2c?oc=5",
+       "source": "San Francisco Chronicle"
+      },
+      {
+       "title": "Journey drummer Deen Castronovo dies at 62 after exiting band",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckxYTTU1cW9rakJKTDhvRFlKRVRmc3Rkd3pGcnU5b3REYUUwR21nazFBSmRqSFNOUV9QUUV0bUFHLUpSWkhRVTNURXpVbVQzdHpoNWtxdGhvWk5Kd2hrV3o5b09Kb0YxVm5Ycjk0UnYwOEFnU1AwMHVoUm9vVGRSN3djVQ?oc=5",
+       "source": "Yahoo News New Zealand"
+      },
+      {
+       "title": "Journey drummer Deen Castronovo dies at 62 after exiting band",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcG9FSU91bWJRcklzSXZMdVMzZ3E5UndkbFVCcDBTNTRjclBfdGpEaUlkcnlLb0RGTERFblliY1dLZjh1ek1pc05yS1lteWFwY25nSXBoVFBQZGFlUDU5ZjNIQVNYWFFuRnJhT2dFLUoxSHhCLUFCTnVFczVETFhhNk9COHNvRFFnQTdjc1VFWlZJY01tOVpzeDJQQXg0S2ZPZzJ2WTRnNk5tRml2MWNVTlRMN3NkYXdtYnRLNWlvZVZMNTJXMXhDWUxFb1BuaUh0bUEzZE9YUE1FNlllWE8tcGhELVdUc2JYRXFDa05NcXJtRHl5bC1NSQ?oc=5",
+       "source": "Central Oregon Daily"
+      }
+     ]
+    },
+    {
+     "title": "콘진원, ‘코리아 인디게임 쇼케이스’ 성료…20개 팀 사업화 지원",
+     "summary": null,
+     "ai": false,
+     "article_count": 17,
+     "source_count": 17,
+     "links": [
+      {
+       "title": "콘진원, ‘코리아 인디게임 쇼케이스’ 성료…20개 팀 사업화 지원",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fXzEtT182X0F5NVhqTzZSZ2hpSnFfQXp5UTk3MWdqendTRjh4YU9MMzVkMXV0ZHhuSkxLVFVkbWNPM3JubEx4Rk1jX0d5dmRlNi1ZaXZMbTBlT1htZ1FvOFV4azItcTd3T055Zg?oc=5",
+       "source": "경향게임스"
+      },
+      {
+       "title": "콘진원, ‘2026 코리아 인디게임 쇼케이스’ 성료… 최종 선정 20개 팀 성과 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CWHBlcWo4Nm9OQzB5WlZDd2VHaEVYXzQ2V1hsQUdOVnh6UWhSdWYwQWU1Q3Z5cmZLeDJtQXFLRGg3QkQ5TVZMWElJcWR5TFUtQ0U2cnE4YVBCcU5MTnlyNkRvQ0pGT2ZC0gFsQVVfeXFMTlE4WTNOeUFwMjRHb29GbmVIeFZkU0pIUUwwbVY0MEhBVXFzSDZ1SjdCMHRFaVBYYlBFQmtiNmVrbC1HblZpMWRVRl95RGFwWk5Qa205WHFLVmlFVFZYaWprSGJMQUxMaDc1aVdl?oc=5",
+       "source": "스타트업엔(StartupN)"
+      },
+      {
+       "title": "콘진원, '코리아 인디게임 쇼케이스' 성료... 유망 개발팀 20곳 사업화 지원",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTOUw2eXYzMEt3cXFXYWdzcG5mcmdDYUxUVUk2a0hyUTJLQTVnR01kaXU5OXRZbU5aMGtWSXVONERxTGdqR0FQUHd0X21GZw?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "‘코리아 인디게임 쇼케이스’ 성료…4단계 심사 통과한 20곳 역량 뽐내",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FVDJYbWlUdzhWMjVqdWxIY2NKRGdoY1k5emNKWi1vM3N1Y3ZCTmhDRjBPVWV3NllSdjM4empiNGFkd1RKT3lDNUwzMVk1Nkgw?oc=5",
+       "source": "매경 게임진"
+      },
+      {
+       "title": "한콘진 '코리아 인디게임 쇼케이스' 성료",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96UDZSeXo4emRhUWNGcWxlYTNNUVREUmVZU01OQXdOTzJHRUprSzFTQ0RXMEN1ZXRydExTdjhSblZVQVdHdVpYejljOWlHNVdNZDRRY1kzMUR0cWV5Ym1HUFRfV3lLZ3JMaGxGbQ?oc=5",
+       "source": "더게임스"
+      }
+     ]
+    },
+    {
+     "title": "SNS 다 날렸던 아이유, 기습 공개로 또 발칵…‘게시물 1’은 정규 컴백 트레일러",
+     "summary": null,
+     "ai": false,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "SNS 다 날렸던 아이유, 기습 공개로 또 발칵…‘게시물 1’은 정규 컴백 트레일러",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82RHR0cTBOVVoxb2p2UUxEb205NHA2SXVZeExXOUl5NTVZMERvVzF6RThWWmo0bXZ0UUFFUVRDLU1JNG5YR0pzZmNBYUg4R3NMeDJ3NzFVcjU?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "아이유, ‘stranger’ 트레일러 공개…정규 6집 컴백 예고",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90SUFKMGcyVzFvcHREM3lGekx4M1hjTWgweFgycmNPYVJyUElCcEdRWm9lR3FiSWZNTTh3WVpPakFMbElxeldDb3ZsWUJvNVJpYUdDSg?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "아이유, 정규 6집으로 컴백 예고…'스트레인저' 트레일러 영상 공개",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sQWpTMmxCYVQyel85YVZhZHFYZkZxUHhycXBJNkpHYkV0XzdnRFdaRk9KLVZkRXl0djJCdWZtRHZyeV9kU3l1WXRKV1lzQlMxenVMbmZfVzNyNmps?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "아이유, 6년 만의 정규 앨범…‘stranger’ 트레일러 공개",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9iYW4tUVNHM1drVzFxWVZHOWRHRlU5MmJMZWN1YnVLS0JTWG5iekQxLWJxUmN6NUgwVDlVejZWWkZ5ZnVHT2c?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56aFd5RnR1VGIzdmh1by11UGpubTJiRC1iYUpYdXFuTUVBZXNWWXFDdjBkalFVdUVzNnduN3pRZ21XWExXTHBhS1Q2dUI0dU5XRG50T3ZpbE1kbDRmdGZRZDRTVU8?oc=5",
+       "source": "한겨레"
+      }
+     ]
+    },
+    {
+     "title": "아이돌 출신 커플 탄생?…뉴이스트 출신 김종현·에이프릴 출신 이현주 열애설",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "아이돌 출신 커플 탄생?…뉴이스트 출신 김종현·에이프릴 출신 이현주 열애설",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VYVdSX3J0R0NTV2RSUXNCWWpoNGxnbU5ZdjQ1OGVaODdPOTUxa3FhY0Z1NURGNXZzUFItWnZKQWJtdExZa1h6clhxRG1MbG11X0huSjJ4alhvbnM?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "[속보] 김종현♥이현주, 아이돌 출신 커플 탄생…동거 의혹엔 \"사실 아니다\" (전문)",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4ellqN2NvVnpMTTREVDVuX0tvbGlOQjVuTlBIT1ppOXVocGVoNEM5NjhKMkdoWTBfX1R4UXJxWlRZeUVpVkwwcVRfRHF6d1J5LXU1ag?oc=5",
+       "source": "엑스포츠뉴스"
+      },
+      {
+       "title": "‘아이돌 출신 배우 커플’ 김종현·이현주, 열애 인정…“교제 외 의혹 사실과 달라”",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44eWZ0bXV3US00RHdqOUg0V0ZJc3hDb2xhWXpxMjNpY0NLekx1eFJHOC1DM2ZWWjVWUTB5RlI3MXlSd1dNUWo1MDQxb0ZxNDNjQlZLZUJaQU81RG9aTGNWOVZnUUFKXzVKVC0xSEJ3?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "[속보] 김종현♥이현주, 소속사 결국 열애 '인정'..아이돌 커플 탄생 ('공식')",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JMWdsV190Qk9tcXppanFFaFNJVkZCdlYwSUg2ZlJDTU50UFVkTDAyX2ZmTEt4TjZIMzl1ZjRUY1Q1NlE0V1IyNDVQOTRBd3FyT0MxbA?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "[속보] 김종현♥이현주, 소속사 결국 열애 '인정'..아이돌 커플 탄생 ('공식')",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdFkteFpGOHJWUm90eE9uUDdYZGNjNjNOTmZiYXEzYlpOc1hjVjQtTHNiOEhuNTJIN3JZaWx6dDFjdUQ3SzN5RDFuVDQxZFh3TUFIcEpUeWtqSlhHVElJX0wyS1FXS045ZEVGSFlJTkE4c3k5cmp6WDZvb1VVWWJuNU9pcXB4UV9vdEctdUlmNW9qd0hvb1Zjb2d3NHdzS1ZSOFdqUDRRb9IBpwFBVV95cUxQdFkteFpGOHJWUm90eE9uUDdYZGNjNjNOTmZiYXEzYlpOc1hjVjQtTHNiOEhuNTJIN3JZaWx6dDFjdUQ3SzN5RDFuVDQxZFh3TUFIcEpUeWtqSlhHVElJX0wyS1FXS045ZEVGSFlJTkE4c3k5cmp6WDZvb1VVWWJuNU9pcXB4UV9vdEctdUlmNW9qd0hvb1Zjb2d3NHdzS1ZSOFdqUDRRbw?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "[공식]정승환, 도경수와 한식구 됐다..블리츠웨이뮤직 합류",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "[공식]정승환, 도경수와 한식구 됐다..블리츠웨이뮤직 합류",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Kdlo2bGxfWW85MUtEdUJkMlZ2S2hEMVU5bzRsWHYzMi1HdUtwdVBnRzRWUUU2MkJlVU5YRV9MZWZCQ2JuNU1ES1F6TWR4YUlNRXQzWXdRQ2VZZGwtdWJ3Qy04VXhpc2RabzNhaWY2bUtQV2lT?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "[공식] 11년만 안테나 떠난 정승환, 도경수와 한솥밥…블리츠웨이뮤직行",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HUHlScFF5TVZIbXJDV3N6NmptZ2pzRDRsWXZmWkdnV3dkYVNDTlhsZFBxdklmMUZocnBlZHdlVUNRSHhBTGY2Um92ZHlnM0RTZDdoQVBPTS1ZOUlKU3lGbGhCUE1BUQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "정승환, 도경수와 한솥밥…블리츠웨이뮤직에 새둥지 [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FRFY5RS1MYy1qcFhybF9tSkFIMW9pbDZia1VRVERtWFpwVEFfeGdlSEo2cWpxeWNwdEhRX3VLZUVwNXViMWpaNW9rT3ctTUpoQ3NrdEFJY1pjZ0U?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "정승환, 블리츠웨이뮤직과 전속계약…새로운 음악 여정 시작",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVFRVZUxuYjdVVncxU2Y2M2JTMkZNb0xkOWM0MGNUUXJHaWVJazZLNHZyeEF2TlBUMXNEZ2kxdzkxTXNMN3gwMDM1dzZzSk1qVUczUVVubDE2RFpG?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "[공식] 정승환, 11년 만에 유희열과 이별…블리츠웨이뮤직 전속계약",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTbk1JOHRaMjZSbkVnR21TWk5RYjFXRFZnMkxIeDdsRUxYLTJ6YUlsa1pMZ3F6VHJZN3NaVy1oclpNTGo0aTN1b3JYQ1YxMkZHdmVMakJZbVNNQ2JlOXfSAWNBVV95cUxQck43RGpycnV4bFQxbUhqQUFHTWtqSWFLNkNkc1I3ZVJsMHAwZ04yTzZnaTQxMG9WOE9lNjE2NjVwdnRPcXB1Y2R1czczOVJTV0RRY3R6MkN2Rlh2S0dvTHpYYzQ?oc=5",
+       "source": "스포츠경향"
+      }
+     ]
+    },
+    {
+     "title": "누에라, 1월 6일 컴백 확정",
+     "summary": null,
+     "ai": false,
+     "article_count": 10,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "누에라, 1월 6일 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yQjhlVE5CYzRieEUxR290ZnRIUDI5RVNjZE1fVjJFclo4Z0pVMy1YdlF5ckthQVVEY282dEoxM25sWm1HWjVhTnR1VmNpWFluOUw1eS1zQkZJZVhrdDZyTUhuWkI?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "누에라, 내년 1월 6일 컴백…새 앨범 ‘토스트’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkVklYV1lISEwydDJoQXpHdGVWcUdleTZmTVBsMUNGU3dkRkNvVTNpU1gyUXBIWXplRnRacW1mckszUUgwZ2s5S0pNbkFSR3JQUWd0amwyalQzQW1nU2dpNVJqckpqaWZnTk1B0gFrQVVfeXFMUGRWSVhXWUhITDJ0MmhBekd0ZVZxR2V5NmZNUGwxQ0ZTd2RGQ29VM2lTWDJRcEhZemVGdFpxbWZySzNRSDBnazlLSk1uQVJHclBRZ3RqbDJqVDNBbWdTZ2k1UmpySmppZmdOTUE?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "누에라, 내년 1월 6일 미니앨범 'TOAST' 발매…컴백 카운트다운 돌입",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PVkJZNnN5cWFHdzZMeXIzY09mbnRZUTBXUFdmMjBWY3ZpUHd2YWhaeXpMUDRCX3JQRURtMGExb0NnN05BUDRBekh6NEJOejdkbVFhY3BoVkp3RmNQTGRTVTJ6eFlnQWM4?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "누에라, 1월 6일 컴백…유쾌하게 구운 'TOAST'",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92UmFmMWxLcEduMkxPUUNPazREYjFnUlhVajdKcTZLWWw1UGVrV21NWjUxOHNwV09Sc1JKX1VQc2RDc1NHS1RmdDc4OGpGSWpSZTYtUVBNb2J0eTRM0gFXQVVfeXFMUHJWUEh4UU1FSlp6N3kySm1ybWhaTnh1QVN6V0tfRG55NUJWTzJfa0N2QzN3Q0E1TU43M3E5NHV1eHFCa1lPbzFteUhyZzhSS3ZiZ3lZYWNr?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "누에라, 내년 1월 6일 미니앨범 'TOAST'로 컴백…월드투어도 돌입",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ESjJvZE5pVDY4RjUzcVV6NjRGc0lvUEJmb0ZmTF9jUVgzR2pHdGsyd2xfd2Q5NHRzUm9yWEU2V0NvMWRMMkRMbnB1LU83UEQtdGYxZFJTTkg2R2c3VHlKZGxmdUdULXJMNmhKa0EzYW1RZnM?oc=5",
+       "source": "스페셜타임스"
+      }
+     ]
+    },
+    {
+     "title": "민윤기치료센터 ‘MIND밴드’, 두 번째 연주회 성황",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "민윤기치료센터 ‘MIND밴드’, 두 번째 연주회 성황",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuRUxMSXFwNXBwejJJeHJxMDdQLTVySnFNNVZaYnVjd0JQSklCZEczLWozbTgyanVIS05JdDZhS0hxZWdlMDBvX1dndjJhM1gtenY0Yk0wSV81UHlKdExxZGdwTkRzajFkMWc?oc=5",
+       "source": "병원신문"
+      },
+      {
+       "title": "민윤기치료센터, 자폐스펙트럼 아동·청소년 ‘MIND밴드’ 두 번째 연주회 개최",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4teE1aVFFLaHUyZENjbi1VUC1VYTNOeTZKZkdMU1ZOZlZpRXN0VGVBZDJJV3JBdjduZVhpSDFON1duVzVKaWh3QjkzWkRlaENNZ21BMlpQUW44MDhjSnlnTDhtejRXOHlsckhJ?oc=5",
+       "source": "재활뉴스"
+      },
+      {
+       "title": "세브란스 어린이병원 민윤기치료센터 ‘MIND밴드’, 두 번째 연주회 성료",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZTTFqM3JTNEU1Qmtmb2FJUGJuckhWSmt0NXk5NDZsZmlwTENPWUR2X0ZaZmhNZkYyYV9ZRTJrSGhsanU0M0NCdmxWUDBtR0drRDh6V1c5eGxMLW1odTAwNnh6QWpSQkk3cGd2VjhR?oc=5",
+       "source": "라포르시안"
+      },
+      {
+       "title": "세브란스 민윤기치료센터, 자폐스펙트럼 아동·청소년 ‘MIND밴드' 연주회",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PYWgzU045SjdidU1kcVYybTVfNkJiTGNzV0RkUkdTVkNLTERqSlZJXzkwa2I2dVNrNWZENmtLNTJGYW82R19IRjR3SXJmZk92eHFIemlHXzZOLWlVYmN0R1paemVMUnJPbjFYR9IBcEFVX3lxTE1ObjVIRERtSUxSdU9mU21RS2kyUHlhNGlvd24zbVNrWGNkLUJxbWtIb3AwaXRqOHQzcFNwN0tlc1h4ei1obENLUmM3a0piN3QzMGlRZkJrd01uTXFuZXJFbmQzU0d1czF4NkhKRjlucGM?oc=5",
+       "source": "더바이오"
+      },
+      {
+       "title": "민윤기치료센터, 자폐스펙트럼 아동·청소년 ‘MIND밴드’ 두 번째 연주회 성료",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDYTI5aWE3QTRteTJpQjNCOVl2bFdxNDY4akhKbTRFU0JiNmtidjlQT1ZXRkV5cmxZdGVTQTJaWnlGX051b2dPTUVMU0J0MWxLbVAtc0t3?oc=5",
+       "source": "헤럴드경제"
+      }
+     ]
+    },
+    {
+     "title": "[경기도의회 소식] 가수 박지헌·배우 정민성 등 9명 도의회 홍보대사 위촉",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "[경기도의회 소식] 가수 박지헌·배우 정민성 등 9명 도의회 홍보대사 위촉",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTU1Vvd0lmV24xbE1ZaFVqYkZvSmhLX1E1X1otSVdHbmNKR0MyUWxRS0dnN19oSk40NVl4ODdjb0ZDZllObkdwa3h3bl9IWExCdFZkVGRzSTVnb0dkRFN0Y3d6MEV5WlFpTlJF?oc=5",
+       "source": "프레시안"
+      },
+      {
+       "title": "경기도의회, 가수 박지헌·배우 정민성 등 문화예술·방송인 9명 홍보대사 위촉…남종섭 의장 “도민과 의회를 잇는 소통의 가교 역할 기대”",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53bGF3anF0REdfdWtZREM3amRxUzBfMnV0UnkwdUR3OGhaUHFoUVVwTWNTM0c3X0JYMF8xU1RsZVYyMkF0bF9Ba1ljalVnMkt5OHJ3TzRMWEV6Y0c4WlJYTFdsT3lCSlA2QnZzanMzZw?oc=5",
+       "source": "월드장애인사랑뉴스"
+      },
+      {
+       "title": "남종섭 의장, 가수 박지헌·아나운서 김준호 등 도의회 홍보대사 9명 신규 위촉",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54OHMzM3p2ejFnMDdhWE9DLTRuVU1sdVhGY3dXdzlGYlZLUnEzTEZ1ZzA2UkhPRVlZOXFqcEhiUmZSbU0tRk9FSmV4LXk3TmRFcmfSAVJBVV95cUxOeDhzMzN6dnoxZzA3YVhPQy00blVNbHVYRmN3V3c5RmJWS1JxM0xGdWcwNlJIT0VZWTlxanBIYlJmUm1NLUZPRUpleC15N05kRXJn?oc=5",
+       "source": "프레스뉴스"
+      },
+      {
+       "title": "경기도의회, 가수 박지헌 등 9명 '홍보대사' 위촉",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wWUdhOXR3NXpGVGV5bTEzN29HM0Z4OVVsR25randXT3dEYm1HY21UR0pNd3BIS3EtUG5iU1U4YnVhcGpOZElHQjNIOWExZC1ESG1WSDBKU0dYSVpkeTY0Xw?oc=5",
+       "source": "아시아경제"
+      },
+      {
+       "title": "경기도의회 남종섭 의장, 가수 박지헌·아나운서 김준호 등 도의회 홍보대사 9명 신규 위촉",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1aGJ3YjE2NmlmSTE2RlFYbDRRZlIyV0w0alU0bzMtM1VlOXJqOVNobkxJYXVBMUxJa2FSVi0zRmlqRl9NajBwV0RlT3docWY2dHhSYldoXzlxTVczbl91X0pPZUpqYXFZUXNzajhBMXlyZ9IBckFVX3lxTFB1aGJ3YjE2NmlmSTE2RlFYbDRRZlIyV0w0alU0bzMtM1VlOXJqOVNobkxJYXVBMUxJa2FSVi0zRmlqRl9NajBwV0RlT3docWY2dHhSYldoXzlxTVczbl91X0pPZUpqYXFZUXNzajhBMXlyZw?oc=5",
+       "source": "경인종합일보"
+      }
+     ]
+    },
+    {
+     "title": "주우재, 첫 EP 앨범 'my seat' 발매…18일 음원 공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "주우재, 첫 EP 앨범 'my seat' 발매…18일 음원 공개",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CZlBQNXdzZjZVeG9UM29OUjJlNzA5SVpCaFBIMG11bTFiSWVuZWlWSVViSlVOSWN5UXA1VGZTeUk2el95eWd1ckZhREZkQ3I2enc3UGhya1BGQ0xnZkhSU05ZQ3Rtblhld3NqbGZ1bktIOTlC?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "주우재, 6개월 가수 데뷔 프로젝트 결실…18일 첫 EP 'my seat' 정식 발매",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUzZVSk9BbGxGOU1sUFJXVkY0b2NCR3pjR0FTSGtrM0p0WG9GdHZ4Nkg4eFY4RG5Fd1hnZ3BuTXVnNlVwZUZ5WWl5UmgzZEZKVnBRNQ?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "가수 데뷔하는 주우재, 18일 첫 EP ‘my seat’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUdDI3b2dneEV0dTRBTzltcFpZSXcyNjBwX29Zc3hEZkxDVkJYcm1YUGNtbllrSHhGVm1JTVVySWc1dnBDbVNwTnNDTXBpSTh0?oc=5",
+       "source": "문화일보"
+      },
+      {
+       "title": "주우재, 진짜 가수 된다…18일 첫 EP '마이 시트' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KOXNrNzNUN2RJUVN4RVRreHlXdWo5cWNOcDdRb1JBbVY3aHdlQURHMlFwYzFOaHhrYzktbUFGTEZiRTBpcEg4LVFzXy1JblBwWm03SE5qbw?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "‘가수 도전’ 주우재, 6개월 준비 끝에 첫 EP ‘마이 시트’ 발표..18일 음원 공개",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtdXFpQkpBTklXZWJIc1J3bnN5MENNUE9vQU1RdFNqcVpIRU8yS2Z3SGJFaE9tY1FVUEhVMmpfSDJYMXp5Y2hj?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    },
+    {
+     "title": "박지현, 3일간 팬콘서트 '2026 박지현 어워즈' 개최…신곡 '이 밤의 부르스' 공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "박지현, 3일간 팬콘서트 '2026 박지현 어워즈' 개최…신곡 '이 밤의 부르스' 공개",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQellRRHY5eEtScHFnOFdEdmtkS0VleV9tTTg4b1YtNWJ5RkdmQTZST185aWg1dWhCeVo2dktaUVZPa2NzMUJKSjNFVVRMdGxldlhrQmNackFsdVNQM0liREI2R1pabGdJN2NSNm9MREVGcFpB?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "박지현, 오늘 신곡 '이 밤의 부르스' 발표",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jVVNoVjBmemplV0RFdFVGSktpY3p5WXZoM1hnR201Y3FQbjhUNXRaaGQ1NU0xVVNYMXVHTVQxMFZsVUNPVWFaUzluSXFidXJGRkpiT0loc2ZMcW4yTERRVzNkaENucDVQQ2RBM3MyTFQ2Zw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "박지현, 팬콘서트서 신곡 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCUXA5X1JVUjNvVnhLX2ZzVFA2aUIzSXVCZlZUUU1jNzNiZ0tZbTQyYzE5UXBVWWpLZlNyblFHallRSndJOFdMV0JWa3U4X0RKeUEwQzdESWhkODBuUUMxYWVPdFc?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "박지현, 설운도와 함께한 정통 트로트 ‘이 밤의 부르스’ 오늘(14일) 정오 공개",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oVm1xa05oV25PQkxtbjZuZkFEd3ZyRGxXQUpYbjlaaWgzUGo3ZzBoVS1faU1aT2VBT0NWSy1IMmI1ZmJkQTRCbXBEUXpTa1kwV0ViTzhDTS1UV1FkaTR0VWFJNNIBY0FVX3lxTE1oVm1xa05oV25PQkxtbjZuZkFEd3ZyRGxXQUpYbjlaaWgzUGo3ZzBoVS1faU1aT2VBT0NWSy1IMmI1ZmJkQTRCbXBEUXpTa1kwV0ViTzhDTS1UV1FkaTR0VWFJNA?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "박지현, 설운도 손잡고 정통 트로트 승부...‘이 밤의 부르스’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wMGZ2ZTNDSmpKSlhKbnFJU21xWG9YT1BuTEluVjd4RkIzVjNXMzZQTUF1d0hjejc2Zm00VE5icUctczFfdHREZjJibi1UMW5ubkNqbTE1NVZJWmEwVnNXaEkwc0F1dw?oc=5",
+       "source": "뉴스컬처"
+      }
+     ]
+    },
+    {
+     "title": "Azealia Banks’ NYC show canceled over racist Jacky Liang rant as she keeps smearing slain chef",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "Azealia Banks’ NYC show canceled over racist Jacky Liang rant as she keeps smearing slain chef",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTIzM29UQjliblFpeGF4NHpiSHNMZWQ0Q0xYQU16OTZnRmZmYnNpeUQ2QUwtRTR3Y1FVaGloWXhFckVCellCdzF3VV91ZlhZckdGV1Q1LUpkUFFOWDlxTTJZS0wxT1lBcnJjOHFaTGJRZzh3cUhFMktoa1pza3g5U0Y5ZGYydlJPdUN3TUF5ak8tSGxhM3BNRng3cw?oc=5",
+       "source": "New York Daily News"
+      },
+      {
+       "title": "Azealia Banks' New York show postponed after remarks on slain chef Jacky Liang",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTnhmVVllbDZ1Z1EyVHJlVG5VZm5DUERrdkE3SEFZYkpQRnlCUW9nMEp5LVNpWjFDSmpmdEtvNlBtazFDTTM3QU91eE15T0NIazE2T1NFUWthdF9nYXFaU2JVZHlIQ3FsbUFPODhrNURYT3FWaTN6cmdITThZcWxnNGoySnZFSUdHUUFZMUdJbHpLZHJaRGJiZWViNzgxc2xvM2hlU1BnRGNNa0szb3JvRzIzaU5rRHNJME51MlB1emZIVzJyNlI2WlB1R0FJNERUSkpua0JnSTdrUldWRWhDMXVzTQ?oc=5",
+       "source": "ABC11 News"
+      },
+      {
+       "title": "Azealia Banks' New York show postponed after remarks on slain chef Jacky Liang",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFA5M0N0eFRoMWNRbTdWZHpKZXg1TTFoQjVuSW1DMkN3Rml5NTY1cFVwRF9nV3RwcmZyQ1k5dkZFTHdEQXA1d3lWejVyOW1xY3piRzdfUkdHaG5kN2w2czFBZkE4eEJETllZWG85MnZqTkx0ZnZKS2hUMDRxSDBHVTFWTXp4amVzOXhmUE9PNEdQYThVRUtMUGxEWUNMbFZiTVhIb3BlejV0Z0otQTZwVnZrYnRlYk1OWFB6OEN0eEprUDh1YVdURW9fMjZqaDI3OHZnLVhNbGx4ZTdjWHVsS05n?oc=5",
+       "source": "ABC7 Los Angeles"
+      },
+      {
+       "title": "Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa3RvT1ZyZzJzY3JyUGZZRlhjbVZYclZESkM1Q2RLVHRVZk1iSF9XNkNESm9tTnJBejlJdEYtNmN3T01lakNiMnM5Tm0ybWJ0V0swX25oWFE2bzJ5LTlwWTFrR2M0bHZXb0plLUpYOGE5bGlxYks1NUpscHVBSkpkTFlpcGRmMW1fU3h6cU5WWDY3M0cyR0c1cnI4aml4d3liRUIzSWx3YkxqQ2RtdTFYcC1zems3Qmc5cFhTbDAzVU1Ddk51aE9Z?oc=5",
+       "source": "The Hollywood Reporter"
+      },
+      {
+       "title": "Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2eFpFb0xfUUktQ3p4cmFuaGttNW9aUWRZOHNmalk1aWM1aGQ2cTV3bkNFMVo2SEw5Q2Z0d1hGODY2QU10bGRMZ3VZeUJZWjN5SHdwbjg1YlFJRERFRVJwUzRGVDhkZHBTRVE?oc=5",
+       "source": "IMDb"
+      }
+     ]
+    },
+    {
+     "title": "가수 하루, 오늘(14일) 대만 출국…현지 신곡 녹음하며 화교권 시장 본격 진출",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "가수 하루, 오늘(14일) 대만 출국…현지 신곡 녹음하며 화교권 시장 본격 진출",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FeWFxanBybUwzVVB3cDc4b3N1dFM0ME1sMHFGTEUtejRJdE4zaXF5cHJsakc5XzlkNGQyMWNJNlZQOXNNeWQybXAwMGxFOFNOZHVOZ0NOQWVsbTg?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "하루, 대만 음악시장 진출…신곡 녹음차 14일 현지 출국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92eTJzQ0IyamhuUFlWTnBDS1VhU2twcWtlNDlsbThqNU5maFRpN3VQNlBaVjJ6ZVpIaFBkVUhiZl9YOEc5LWFPRXctdTA3SFRhUlZ2dFU1eWNTYi1xM1BURlFNQzJQZHpEbjlDY3FmQTk?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "[TF확대경] 하루, 14일 대만행…현지 신곡 녹음 위해 오전 9시 출국",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81UXd3TEZMMW5hQWhYc3JZbURuZWFsTGtoZmhyN1o0SExRNExrdTllclE2TFJTcV8wVjhOcDZKakFBUmVwNVI3c0ZZQ1RGV3NIQURaU3lKbi13RWNi0gFXQVVfeXFMTThrZzdaV2pHSFdtSEx1Q05yN2FwTTJaMUhWVU11VGNkT24yNnhFWDJFaFRVYTJmZENnMWwwa2RXT0V1dVo5VGZCMmR3WU03QUZrdnpfOThz?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "가수 하루, 대만 신곡 녹음차 14일 출국...현지 활동 본격화",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5laFZJNE9reXBzYTEyczcxLThTakNlSEw2em1RT1M1ZURrNERXYnd4LUxmb3lyQWw1c1J5dHR2MDR2MGlwQ1hTWWVzaU1XS05sUmtFQm1BaGdwNkhhSUM4T09wYlFBS21i?oc=5",
+       "source": "더쎈뉴스"
+      },
+      {
+       "title": "가수 하루, 대만 신곡 녹음 위해 14일 출국...현지 진출 본격화",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yZGdfVjJUTko3ODFKd3pNZkNRdnVxNHJBdWhmTmVGblNJTEV4Q0hlR1B5alJjVW5US01iWlBrTXRxbWxfZklkdjVPOWFSMzhldVV6Q1lNeFQ2UV9oV3BHS3ZSci0?oc=5",
+       "source": "https://www.ppss.kr/"
+      }
+     ]
+    },
+    {
+     "title": "진도군, “가수 션 초청 ‘지금은 선물이다’ 특별강연” 개최",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "진도군, “가수 션 초청 ‘지금은 선물이다’ 특별강연” 개최",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzeHBkVUtBSTF5a0s1UmpHVHZ5SFgwOHBEM2tBeFNhdHdWbF8yVXpNX2RSVEZ0SkM1Uk5INWtMeTlkV09VWFJfUHM2RVhiMnE5aHl3ZmFQU3B2a3JHelIxNVZGbW5ITEk?oc=5",
+       "source": "무등뉴스"
+      },
+      {
+       "title": "진도군, '지금은 선물이다'... 가수 션 초청 군민행복 아카데미 열어",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hcldxMEdmSnlrRVlOU0JtZnhyT1QwZWNzZlNraWF2cEF4eFduQnN6ZkZrckk0QmRMdHRYazRzVFVjNGcwTXhCR1liRGx4Nm9tTV9SMlYzeXZyOGh3NVpibE5DQ1VMd3FHTV9lVnYzQV_SAXRBVV95cUxQem00UERiQ3N1a1RmaVFxcXZzTHoxallHREwtYjRsdzZNS2tzNWtKTXFLWmdWVHRnZTIyZHdyR2JheHpCeEMxakc0RnlldEkwOTNLRkZ1OW9lbXFnelM4bWFQQkhqMm1FNnN2MW9VeVg0RFdpNA?oc=5",
+       "source": "뉴스워커"
+      },
+      {
+       "title": "진도군, 가수 션 초청 '군민행복 아카데미' 17일 개최",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fb01wNXl6RGxMRFBKazVsdTRMbWNRS25aMjdRS05WTjlXYjl0VzRiZEc5bGxtaW9ERktXN09mRnFLMG10cXBaUmRTVHptYWFpYl9HOU93QkhoMFlTTUdUbg?oc=5",
+       "source": "아시아경제"
+      },
+      {
+       "title": "진도군, 17일 가수 션 초청 특별강연 개최",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KMFdLNmU4RDl4d0YwemZRTVY2YkdsRl9FbUd5UTNGLTBaYno5WU1saDZEWWk3R1hoSVozN3E0emVNZnI2dk95MmhPRFFvVmZJUTM1TUJQaHNISWEzYXlJWEpRY2dnaS1EVmNGZFQyMA?oc=5",
+       "source": "전남일보|진일보"
+      },
+      {
+       "title": "진도군, 가수 션 초청 ‘지금은 선물이다’ 특별강연 개최",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YeTRLelZBS0FWM2JQdG9hR1M1VW55OW1aeU1VZUxxblJDS05ndUxwdV9nWGJTcTdENDZrWXpnd0Rta0VwUHVwdmw2Qlg3cE1TdWJhdW5xWVR3UDVtLU9fNmRHYmdxMl9FT1E?oc=5",
+       "source": "전남인뉴스"
+      }
+     ]
+    },
+    {
+     "title": "스마일게이트 퓨처랩, 인디게임 축제 ‘비버롹스’ 18일 개막···전시 넘어 문화 콘텐츠 확대",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "스마일게이트 퓨처랩, 인디게임 축제 ‘비버롹스’ 18일 개막···전시 넘어 문화 콘텐츠 확대",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aMDZNYl9tTTR2VUZWZmliSGltaW1LV2dKYm5wbnJVOWdvU20wdzMycXlaT01lREF3NGY3TzBTN3RoRUNKaWpabkdjRFJHRU9JSWlacHBoWXVuaFUwSFBiUDc0bEVJNl9iRU5TM2lfZzbSAXRBVV95cUxQYTUyQ09WSGFBU2Z6aXYwMlB3b1pQTGV2eG9ob3Z4Tjd1NUNXR1V1UlRHenUzQjg0NTlFS2VWYjcwd1hJejcxdHBlRjRLMzZfUkcxd3pJRTNDUVZIMHFnVFhtNnVIc0szbVBibUlINWZIR3dGWQ?oc=5",
+       "source": "이뉴스투데이"
+      },
+      {
+       "title": "스마일게이트 퓨처랩, ‘비버롹스 2026’ 무대 프로그램 공개…인디게임에 버추얼 공연 더한다",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NRm8xRXA2eE4yWm9GWFJWNHJnN0ZtcURKcDdfd1c1QjJmT2tIZVBsT0FudDZGbjdOb25faWdMZGhLLTFCa2ZjZERVYzNfYUgwRU1aYTg3N0RQWTlxSVVsVl8zemdLX1U?oc=5",
+       "source": "투데이e코노믹"
+      },
+      {
+       "title": "스마일게이트 퓨처랩, ‘비버롹스 2026’ 공연·팝업 프로그램 공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xTFRJRi1uS3YyVlRjRmFDMUlQZnlRdDNTMGFMdEg1TGFfNE10WVh3V2pEQlpKQTdyRVdxRmo2NTQxTDZBZmVZN2lQTV9sRkxhMENFZWh1Q2dfaTl2X3ZJaXBNeDlKUmREak9N?oc=5",
+       "source": "서울타임즈뉴스"
+      },
+      {
+       "title": "스마일게이트 '비버롹스 2026' 현장 계획 공개...'5주년' 국내 대표 인디게임 축제로 성장",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wYzRHZUhQOHBMYnR2anRnbXJjR25vc1pHYUxDcG5HOHFHbWxLS2ZtZGJFQU5nVzJPV1JpZ2ktT2g5Q1ptNjFQOHJuUFk5Z1RnZWllYTBvRVl3TmRKdVJkUF9WRGZ3QdIBakFVX3lxTE9ZWnVWQ3VZcEZlc1RSYkFDZ1BRRzBhOU5TMFk4STlod2NyQW9JbXJ4MDN6bmlLcW9xTWhCVU1zMTI1VUhBeko2T2NRRm5EYnlTSl81dk5lc0F6Qm9kVmdRVHRVQl96WHpwRHc?oc=5",
+       "source": "테크M"
+      },
+      {
+       "title": "'비버롹스 2026'에 공연·팝업 더한다…스마일게이트 퓨처랩, 인디게임 축제 외연 확대",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWXY3bTBfSDU2WXBfdGUwVE5lSXdlMWRHenpUZmhOOXg3eXFRNERlajRiY0x6VVdFWXhTOENEbDN6aUN4OGF6eV9zTmpkVGxZSmlzV0lrd0NEM0ZvMmdmLS1rZUZmeE1hNmc?oc=5",
+       "source": "청년일보"
+      }
+     ]
+    },
+    {
+     "title": "죽어도 아이돌2, 원하오 합류",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "죽어도 아이돌2, 원하오 합류",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MRXJyNUh5VWNVU0x5Y213TlNidGV2TjZ0VUJNTmk1VThvR0dsX3VIWjRuWlgxbkNzcWZGcmdndVNZYVpaei1yUUhIYUctY3Jpd3pEWEtIcXNZbVlFaloycnVLLUg?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "‘죽어도 아이돌2’ 원하오 합류에 5인 혼란 속 팀명 첫 공개",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mdHhLcG5QUGYzQlFyZC0wNmprY0QzVDBxUjAzSDloYTZzdkdXRERXVEtZLXNudWgzZF81MTA3S09mdzhhQkJqZE9KY1dUTkdENC05eQ?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "신인 개발 다큐 '죽어도 아이돌2' 새 연습생 깜짝 합류…4화 공개",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OUlBpRWI1YW9SUjBYQWRGZXE0QjduS3ptY3oxWGVTWTg2MnNoZndHb1VmQXhSRlE5YlJqS1VPWXhmUmRkZl8tSVdBVlJfTjFyNks3YmJaNA?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "'죽어도 아이돌2', 원하오 합류→팀명 공개 '흥미진진'",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42Y0g2ZGVpNDVIXzVZTFhHZHBHTzhZa0ZNakZnbE94WTIyTkJQNHo0a081R0MwY3o4ZjdmLWNaWTFneU1fTW13bHZyZHI?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "‘죽어도 아이돌2’ 기존 5인+새 연습생 원하오, 어색한 동거 시작",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqSHBrM2U4dHlDTFd5WWRCV0hCMC1rV3NvczdLMmF1R1N2djczNWVFeW9sYWJfa2psYzY3YTV0dzBNNHdVazlmNFRvemJuekxIS3FnUTUzQVJ1UXBrVEHSAWNBVV95cUxPRmdBQ3o0VVp5SEdSeGJIVm94bjNROEhXYUxwR2t6T3d6SVVRdDJBcHpXUXkzWlFSeGJfU3RwdmVJMEZuRkczUjZYRzNqNWs4QjhqdHlyV2JRN3hRZG5ZVU9QalE?oc=5",
+       "source": "스포츠경향"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
