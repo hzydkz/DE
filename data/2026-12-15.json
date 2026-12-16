@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-16T09:14:46.025838+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 5,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 711,
+   "issues": [
+    {
+     "title": "디온 워윅, 66년 무대 활동 마치고 은퇴 발표",
+     "summary": "전설적인 가수 디온 워윅(Dionne Warwick)이 무대 은퇴를 발표했다. 그는 86세의 나이로 66년간 이어온 활동을 마무리한다. 워윅은 'That's What Friends Are For' 등의 대표곡을 남긴 그래미 수상자다. 그는 이제 때가 된 것 같다는 입장을 밝히며 무대 공연 활동에서 물러난다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Dionne Warwick Announces Retirement After 66 Years",
+       "url": "https://consequence.net/2026/12/dionne-warwick-announces-retirement/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Dionne Warwick, 'That's What Friends Are For' Singer, Announces Retirement at 86 After 66 Years on Stage",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUXBMdHZZQmhLaThENnRoZGR1NVBHaDN3b2J5Y2k3eVZBbS1jenVTSGNpX29YV19OUlVYQU5KbHJJeFZLQ09DbUZRSUQ3RG84cUZoc3dhYzRCMkdETWtxTVNWZFVyN0V4ekVlZ3BCTlFxbUcwUUYtbERnZF84a2FhZ0FZTHlncHNLNVkyNDlsMTFBczhfdnRtdkpGZVdRWXJ6YTVlWFNnNmNpdjVoUXNBM056R1oxenZJbzJNdHdoNXFCOHFmcmtVSHNwSHdmaXd6WVhDSTR3?oc=5",
+       "source": "Rockum"
+      },
+      {
+       "title": "Legendary singer Dionne Warwick announces retirement at the age of 86",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU3FTUk45MlpqOXFmcXZaWWFOMUpQSTludV9HMTk4b0lITlJfbWQ1Y2szbmtKYnJDUVlGWFRqUk9YV0Z1S0lJd1hyMXRCeVRwRmJDcFVnV2RValFsakt6dzE5cXhyMS1mOHg4Z214SGNLRV8zaEFnaG40dklkQjNRNXMya2p4VTNGN0o0QkJyajAwT2pOVG43YkhtWnpia0JIUE9RNWRkUjg?oc=5",
+       "source": "Face2Face Africa"
+      },
+      {
+       "title": "'I think it's about time': Grammy-winning singer announces retirement from stage after 66 years",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWtFVVEzR0U3SG01WHU2RExVNnlJZmZmc1RHdmtSNGJsdWJaX2gxSlZLaE8zc29qU3lQbGRqbnR1QjkxdDBLSURmS0FxNklLV2c0YUtkY1g3Z0dsVzlvQ2tSaEZvblE3Umx1ZmcweUplNy1ZdEZjdnRmVmF6YWtvT1ppZXkxWnBXU2VPUE5vSmlLRTEtMnoyVzZCRVMwdmJE?oc=5",
+       "source": "KCRA"
+      },
+      {
+       "title": "Dionne Warwick announces retirement from performing",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTk2WFZvYjN3RDV0TnNsMUxGaE1yRm9JTTJsdVpUNk5lSk9ZNDNZaDJoVEo3ckwyM3NNTXh2bzhVRTdDcXl3U0ZBZUlaUS1IenlZSFczdWhTeEQ2YTBjUEZ4bWxRQk1IVTNnTFVPemhQYmxlVnlZSlJUUnBBRllsR0p1OWstdTVPdUpUaFBzekZqaU1jR2d4WFNUdW5ZYkF5TS14Rng3VXRSSWxxbUdF0gHDAUFVX3lxTFAxV2Y4UzctaWd0TWJLUVB6TFppY2FVcUFNMUJtclBMZjB4WTh0NFBhTkpvUTQ1eEp0N3NlUXhJWk4tYUR0N0h3QUljRzloYzU1M0hJZE9Zcko1THUtcVFTM3dPQ1kzOEVHdFpkY3A4ZFBVUWZXb2VsRjVNM1lISmZIb3ZJclJKR3UtRmluNjk5UHo1Sy1vamVidjQ4TklEbkRRaGc1RndhQ25zMFY3UmJiQ1hjaUZ1TVRYRDIzNzFuSnZoVQ?oc=5",
+       "source": "WSB-TV"
+      }
+     ]
+    },
+    {
+     "title": "포 시즌스 프랭키 밸리, 병원 입원 후 중환자실로 이동",
+     "summary": "그룹 포 시즌스(Four Seasons)의 가수 프랭키 밸리(Frankie Valli)가 병원에 입원한 후 중환자실(ICU)로 이동했다. 프랭키 밸리 측 관계자는 롤링스톤에 지금쯤 귀가하길 바랐으나 치료를 위해 집중 치료가 필요한 상황이라고 전했다. 현재 그는 병원에서 입원 치료를 이어가고 있다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Legendary singer moved to ICU after hospitalization",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXU1cDZ6ZlBINE9scHZ4bG9UT2prRl9iU25VRjNVaW5pZlBzWEJaakZPc19tVTh1UVlBam1tSzNHSnNMWHItMDVsTVJBcXg1NUt4c0ZCVUhnbkw3Q1ktOHZlNnRiTV9GUzlLd3V5STdtRFRyejhfMUd4c0RYUkJlYlpwSjBqWkJNdG5HbHlVbEtsQQ?oc=5",
+       "source": "AL.com"
+      },
+      {
+       "title": "Legendary singer moved to ICU after hospitalization",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNlVDM1ZNX3NCMUJ0alV5WDBYSHU4TWRjaWlxaE1CTWtRYUJtZFJKeExxOFVGOFFpVHQ4aHc1bXNuMFNUb2J6N0ZHMHpnRllwMWVmV0NzUzRsM1I1SmJpekQyNVhxLTJJaTgxb2dXV3B5UE9wSHlzU0RPbXVoemVGeE5aVlp4aGZaOGRicFprZlFPamZtVnU1ekU1TlpXaTJyX1JIS3pGNG1WMzdZNnNYWUljQlNXUGlJZGJOdTdPNGRpUHZqUkhwZUxB?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Four Seasons singer Frankie Valli moved to ICU after hospitalization",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdWtfb3BGSEt3TEhVUEhJMzBnM3NrQzNjczc2UEg4dTZHc3NRdGFjVmEzTTBqbVNhOHltWHhLdkhhNnFtaWpXS3VpQS10aHdZbTVUYVJGd1B1SmQwU1c0ZGhwTkplUnNOWnZ0YWt3RmRXVkV1QWs4X2hIbl91R2F3VHpraDczbEY0RmFLQWxmUXFQbVZFVG5vUDF1RW9wYzBaTjZNUEpmazN2RkE4VFBEdkZ3SW5rTFZGSWt3Ym5fUVVGV09BVG5fNNIB3AFBVV95cUxQY3cwS1dxSnZVemhGbTljNUdqZFhJUjM1NjdDZVJmY3JCMDBFdFBqWXBkTTJmNkRwcW1yTlJ6MVhpUno2OUZoRkE5YWNyWGhFWWJkaWx1QVhJNGpReTBQaVpXeUd2blFBNDVoakFQOE5BWmdCS1Zuc3doRlJRM3pUZDBONGtTOTR5SHR1LVdIVTV6WVNfYUdhYURULU5fM3pleDRYeVVfRHdfNm5YQTA2ckwxb2dPSmVaXzlhR3hRSktFSXdDSk9jM2hJajhFWHhyc2prZldHamxJM1dM?oc=5",
+       "source": "WSB-TV"
+      },
+      {
+       "title": "Frankie Valli in ICU After Being Hospitalized",
+       "url": "https://www.rollingstone.com/music/music-news/frankie-valli-hospitalized-icu-1235676135/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Four Seasons singer Frankie Valli hospitalized",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjVQeENiU2hQenJjNTcwTE1tS1d1X0FBOEZvWDhUYU9Zams5MENVTkVqQmtwaDBDdk9BVkhSZWdYSy11SlBPZ182bDJaZi05UzdyVVA0NGo3UTY2YjlCS29tZWNYUVJneDJLUEtrQlZaS1p2ZTdpTFh1RUkxbDM3eThBc3lSQUp1NzZ5cU9vMjQzRzBYME5mTWx1UWU?oc=5",
+       "source": "NBC News"
+      }
+     ]
+    },
+    {
+     "title": "아이유, 내년 1월 4일 정규 6집 발매 및 월드투어 발표",
+     "summary": "가수 겸 배우 아이유가 내년 1월 4일 정규 6집을 발매하며 컴백한다. 소속사 이담엔터테인먼트는 15일 이번 신보가 6년 만에 발표되는 정규 앨범이라고 밝혔다. 아이유는 앨범 발매와 함께 신규 월드투어 타이틀인 'A Known Person'(어 논 퍼슨)을 발표하며 투어 일정을 진행할 예정이다. 보도에 따르면 그는 이관개방증을 딛고 신보 활동을 확정했다.",
+     "ai": true,
+     "article_count": 17,
+     "source_count": 17,
+     "links": [
+      {
+       "title": "[공식] 아이유, 내년 1월4일 정규 6집 컴백 확정…`A Known Person` 월드투어 발표",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1R1B2blVYUzE1c0FUcUxJdUNhSG4yRENYZzhiaDNqRzY1bDl1RWVSMHVfNExXT0Z4TWNydHpyR25qdzh2MFl1NjdGUE1YbVZwcGppVGowYnlPOVgtWDc3ZURKQWM2dw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "아이유, 이관개방증 딛고 돌아온 '음원퀸'…1월4일 정규 6집→월드투어 확정",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3BtN0NpMU1vOWowZURZZFo0d21kSXJNb2ZlQWtSeW5lLUxOYmdoRmZ2N0gzU3NPTDVvUGU5NE11Y3RjNEJfd1VSR3hUb29FNF9ldHJjVTkzLVJMQXdnSmlOYjM3VnNyWC1jWmxyYzFkaXdfY2VfZXFrbkhnekZqT2tXMTI?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "아이유, 내년 1월 4일 새 정규앨범 발매…신규 월드투어 타이틀은 ‘어 논 퍼슨’",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sSUhnUi1KMlc1dEdTRDFUOFNIb3JORVRoNW9wdE5TdU9IQV9mRThDUlY1U09FX2xjNzRnU1pUXzREcHQtbElFa0pTbmxWYVY1MGRnb1FpUDZFYm1mVmZKOWx6ZGpGVWtrZFd0OXVR0gFrQVVfeXFMUHBxVEtUR1hXUUNoV0Z3eV9SOWhqTmhydklpa0lEMlhrbGtoYy1CTHE4dm1qXzhVNTdmLXR5cGhVVm14SnVDSEQzb3ZickdsVHBjcm9BS3RrVEJMaUhNSGkzcDdpazN1WTlManM?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "아이유의 귀환…1월 4일 정규 6집 컴백(공식)",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqYmN0UmctVGY3amdWYkthNk02dzdSOXk1Tnc5eW92SlU4c3ZuRUhYVHNlVDY2Y1NpXzMxZm03VmIyOXdzOElTYno0YUI2SXc?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "아이유, 내년 1월 4일 컴백 확정…6년 만에 '정규 6집' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KYXVFdTduVGhCeVhuM1lvZ1Q2Q0ZTeU4wOUlzbXdHemdlc1BlRGNjUnNDWFpsRGZVSkdiYkJ3TjlRM3B0R2JVMWstNUJ1TDdyR1d3Z2g2UQ?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "강제추행 유죄 판결 유재환, 가수 복귀 선언",
+     "summary": "강제추행 혐의로 유죄 판결 및 벌금형을 받은 작곡가 겸 방송인 유재환이 가수 복귀를 선언했다. 유재환은 사과문을 공개하며 음악인으로서의 길로 돌아가 책임을 이행하겠다는 입장을 밝혔다. 그는 음악 활동을 통해 피해를 변제하겠다고 밝혔으며 헌법을 언급하기도 했다. 아울러 현재 약물 치료 중이라는 사실도 전했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "`강제추행 유죄` 유재환, 헌법까지 언급하더니…가수 복귀 선언 [전문]",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZng1XzVQUW5IM1dUWHpZNmlYZzRHdWpKekRmZUZZNXZJb2pGdHJkbGVNaWRqcUpwa1lDcXFvSXZhalppamRITXN6MkRzeUtVOHBpVWlJY3JXaU52ZGk2MQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "‘강제추행 유죄’ 유재환, 가수 복귀 선언 \"책임 이행을 위한 과정\"",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oak5PMl8zZ1d3LVFpUWU4dXk0ZktsSzBzRjJZd3p2ZzB2WC1ZejVWNEpQemNFQWJyaEFmakdRSlV5SXVObTVKN1JMUHhaZDVrQTdrSw?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "‘무도 작곡가’ 유재환, 강제추행 유죄→가수 복귀 선언 “약물 치료 중, 음악인 길로 돌아가”",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90TVlDTEIzcTgyZXd0X09kUVBxWXZxSjhzTXNiZ2lzaDNFekl5Z2ZOcnVhV3c5RWNtLXJOd2lPNFdRbUFOY2tFZTZKX3Y4bTU2OGhfTkpqOWhBRWNIOGZhV0lyZlY2QWZpU0VWRnZKWUE2ak1jZ1p1X0Z0RQ?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "강제추행 벌금형 유재환, 가수 복귀 시사 \"음악 활동으로 피해 변제\"",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBOWNKZXJ0aDhRRmZFa1pMc2NkenV6cVlYQjQ4ZFgxbFlBY1JsTTFqOEc2N0pNSWtSSFZwOVlLa01pa1ZhSTIya0gySG1zbEx5SWM5aWhvd3F1MGdmb09tWGhiRk10SS14aEtaaGpRTkdSYVnSAXNBVV95cUxQQTljSmVydGg4UUZmRWtaTHNjZHp1enFZWEI0OGRYMWxZQWNSbE0xajhHNjdKTUlrUkhWcDlZS2tNaWtWYUkyMmtIMkhtc2xMeUljOWlob3dxdTBnZm9PbVhoYkZNdEkteGhLWmhqUU5HUmFZ?oc=5",
+       "source": "한국일보"
+      },
+      {
+       "title": "'강제추행 벌금형' 유재환, 사과문 공개하며 가수 활동 예고 \"책임 이행할 것\"",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TTzdfaDN1MGJpUFRod3dISFJKOE5JUUoya0ZiWlFPQUFOdXphSmlMS1JVMFdPalFBZVRRQi1EMmxfMmZoSS1CeURXVmR1Vk5LaHRJ?oc=5",
+       "source": "entersia.net"
+      }
+     ]
+    },
+    {
+     "title": "뉴진스 'Ditto', 스포티파이 10억 스트리밍 돌파",
+     "summary": "걸그룹 뉴진스(NewJeans)의 곡 'Ditto'가 음원 플랫폼 스포티파이에서 스트리밍 10억 회를 돌파했다. 이로써 뉴진스는 스포티파이의 '빌리언스 클럽(Billions Club)'에 이름을 올리게 됐다. 이번 기록은 앞서 10억 스트리밍을 달성한 곡 'OMG'에 이어 뉴진스가 기록한 두 번째 10억 스트리밍 성과다. 한편 뉴진스는 컴백을 앞두고 있으며 내년 상반기에 컴백할 예정이다.",
+     "ai": true,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "NewJeans’ ‘Ditto’ joins Spotify’s Billions Club",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ubmxZLVVPLWRWRlcyUnhKQ1IxMnlrTW00VGJudGQ2Zmp4NndVYlZNcDdBVVp6aWhQQlo5MWdPRnlMc0VTZUxWR3h4YUFvOVdYRXMxMA?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "NewJeans′ ′Ditto′ surpasses 1 billion streams on Spotify",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16NXFYbWlPOWctZzl6ZTMtSFBGR1A2TWZtcmlXcnZ5UVNIeE9TUzJDUWlSc1h6WkV0bFZGcGRxdW9qMlp0YkJVQmJFQTVINncwQmNVaWFUcGRuY1Ro0gFXQVVfeXFMTUtfb2NKTEtkY3M2LXdTT3JqRFh0YjNHeUkzWG5LUmlyMzFjdk4wMDZLQkJQV1RPQkQ2a0hMbFRpYkJiTVdZUFdSSl8tbUR1WjJBMzJ4SDVr?oc=5",
+       "source": "K-VIBE"
+      },
+      {
+       "title": "NewJeans scores 2nd Spotify billion-stream hit with 'Ditto'",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUnFObXF1eFBFTDB4UmlHWk1BSS04QWNhbUxMUVFaNy1jY293M3lCTElxNmNuSVdZZWdTVmFUcm0xWTJLRmhza0RpZ0Y1S0JSNDdCMjZ0MDJFdzVYT1h3N3VmMm8zRURNQVhGZjdRMnUyMW9KVFRvVTNqU081TGI4VVFGY09qWVpwMXlESkl2VTBRQUZEMFFRNTVfVFNOU2t4NWdheEpQT2xFakE5dDMyS3NaN3FwZ9IBuwFBVV95cUxQS3NtbkpxdWZ0R3JueHNXWV9CNmV3VmJpQTEwcno0Y2FzZzMzVVhoMGRuNS1qdVJHSFVoZ21SczJsQlRQamVFOVB1Y0trMFBSRVI0aUFpTVVyaVJZU19tM1I0N3UwMDJsSVlFTWFNUW12amQ4SDhhS0kwcE8wblRpNGFidTRsZ3BjZEFkWkdvd1lpZV9fckFoVTdlVHg1cjNGdFIyY29rZzFYVkVJcFFsLVNEZGlPcTUtWWRV?oc=5",
+       "source": "The Korea Times"
+      },
+      {
+       "title": "NewJeans' 'Ditto' hits 1 bln streams on Spotify",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82eE52dTVhZmE1SGtQbVByYWZ0ZWxKbkZ0eFJnQ1lkanY5cnFpS25xdWN0anRLLTZGRmNib0xuTS1NaGgxM0M0bTJqOERQNXZfWTdySGtTaFhsdw?oc=5",
+       "source": "Yonhap News Agency"
+      },
+      {
+       "title": "NewJeans’ ‘Ditto’ joins Spotify’s billion-stream club",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2tRMDBZMHFUM1dXRXYzbkdrYUJfTXJmWmpqWU1YWDFnYWRIRnFnQkJTSnZsZHpmZFpPUHZaOXdzc0JrMmZCRExiUkJCYlVEMUNhYlVCMjJnTjEyeU9mTmFFYThEVll6THp5dG9DR3dFQVF2WVJsTW5VQkVVOWxxRHBkWEJFNXFIWnB1YXRjRG1DZ3pYM2t4YnFvQU9FNy00RlE2U3lyYlpuQQ?oc=5",
+       "source": "Korea JoongAng Daily"
+      }
+     ]
+    },
+    {
+     "title": "아이돌 출신 김종현과 이현주, 열애 인정하며 동거설 부인",
+     "summary": "아이돌 출신 김종현과 이현주가 열애 사실을 공식 인정했다. 두 사람은 3살 차이로 현재 좋은 만남을 이어가고 있다고 밝혔다. 다만 일각에서 제기된 동거설에 대해서는 사실이 아니라고 입장을 밝혔다. 양측은 열애 사실은 인정하면서도 동거설에 대해서는 사실무근이라며 선을 그었다.",
+     "ai": true,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91Z0UxSmxkMFpuTWI0eTBab1I2NkthREF2ME9CZTBnVmY0azJyRWhHNXREZE1wbFV0RUF2NHNHUnZ3ZWtoWnJHNGNTcVlCX21RLVFYYWIzWUJVdw?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "아이돌 출신 커플 탄생...김종현·이현주 열애 공식 인정",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zTG5PU1c5ZFlBTTlIRi1ndHpsYUFjc3VSeXhkU3BVTWFYN2pwendmSFBNaTFRUkpLaEw3NU13dE5Ybm5mRHFkaDRfSW5wTzA4ZE1TVFBzc3JmbWs?oc=5",
+       "source": "경기일보"
+      },
+      {
+       "title": "\"동거는NO,열애는 YES\" 김종현♥이현주, 아이돌 출신 커플 탄생",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEgxUS13V0JTdnBLU2J6MTFVVEliLVVQYkFnNF9VU1BPZ0Z3anI4TVllZmp3ejZxWFBkbFRFUUdDcThwV1NkRk1ZZHZLWVNVelFuR0FkLURHdjFjUzN6QzZsdkR0UmJ3WE9CMGxUbnM3bzd6MDc0MVJaMkoyU0UzZ3pKYzVuMmhWTnRIQ1FMTjdtR04x?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "김종현♥이현주, 3살차이 아이돌 커플 탄생…열애설은 맞고 동거설은 아니다",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tRnpKMlFmYmRZbHUxWTFiWDBuMDc0T2NoVFNyWF9WX1BOQ2VrRmpKaHVPUWx4T096aDZfUVFUY2QyUmJrLV9rZFBNaEJoZnA2VXd0TmRRUnRuS1pjMzFFdUwzTTI1Mkh4NnY4ZHZSRzJMa2FtSFdmMC1n?oc=5",
+       "source": "픽콘"
+      },
+      {
+       "title": "김종현♥이현주, 3살차이 아이돌 커플 탄생…열애설은 맞고 동거설은 아니다",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWZNejhmQnZ1czdfNV9zYmNycGRxaUxUVWQteVFtYkd0RHdOS0VENnN3UFc0YnBHczVqSUlZSXppR2JqWmZEVjJZd3JFdEJZaklGN0VQaXJGRWxWb0x6d1gyY2VveVVFQnNscXNreGpwaV80TDhHdVBvajBDb0w1WmlKNHpWX1hjOVEySmpLZm9kUWfSAacBQVVfeXFMTVhLNGx5SlVFOUp2enhiUk0zck1EN3poRUR0QnZxQTlPMFJCdGNBOVRpVi1rQ0ZZcHFOTk8zZHN5UzRLZVVaLWlQdFVxZTNyRVhhd01OdE8wUUJ3elptV0xuZ3NaMzMwbzhIbW5lc0RpOXpDeFY3bUZRYUhRRktaczJsVGQwT011MjYwd0gzOUstNDhfbnlVU29OOFBfcjdpT0h0dFJJbW8?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "김건모, 10년 만의 자작곡 '솔파미레도시라솔' 발매",
+     "summary": "가수 김건모가 자작곡 '솔파미레도시라솔'을 발매했다. 이번 신곡은 15일 오후 6시에 공개됐으며 김건모가 10년 만에 선보이는 자작곡이다. 신곡 '솔파미레도시라솔'을 통해 삶의 풍경과 음악적 진심을 전하며 음악 행보에 나섰다. 김건모는 신곡 발표와 함께 35주년 투어를 병행할 예정이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "김건모, 자작곡 '솔파미레도시라솔' 오늘 발매…35주년 투어 병행",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIaDd2eGhkRzRTMnlDVnFtVzFIZDVnM2c4YkNvSDA4Ty1lbWtRX1FYdDlZZGNPZU1BS0pPdWo4TW9nWVltejlSUnprQTRTaDRvN2lMbnNlZ0VkcThPZEl6RnE5bVR1d2I3Y1RhOEtOOTVMelU?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "김건모, 10년 만의 자작곡 '솔파미레도시라솔' 발매…15일 오후 6시 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wNnFzVk8tQUJlREdYb2pRSkw5YWRzVDh4d2JOQnVrSGRJLXZsVXNIYXpULW5tbndubnMzYllpaS1TTmprSnZRY0UyWVZzendsam5kWE51bFpYbTRqb0JWcVVxNE1VS0F3?oc=5",
+       "source": "공감신문"
+      },
+      {
+       "title": "김건모, 10년 만의 자작곡 ‘솔파미레도시라솔’로 음악 행보",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12eXZ4ckR2dFdwN3RjWFktOG1wR3ZOUm1EM2N5SDVxUm5iNHI5LXJHcExGb3dqYmVmWUV3VjdxQXBfUVZSTmZNWGFId1Z2ZGg3bFl6UFhrbklCUlNUdlNFZU1XUS13T3d5M21RWWVyMnd6SlnSAXdBVV95cUxQTHhqS2tocmtGajNsdXVWWG5hWXZZMVJPZWpEdE5VM3VxazJJMEpUUHJKOXNRSmFxelJwNFY1M2pxZnA2cUxJRlQ2WVpOUzNrWm5aOXZ2ZW5YdDBpMEp2ampIUElZMkJqcV9KbEFXNUppSUlneFVhTQ?oc=5",
+       "source": "뉴스프리존"
+      },
+      {
+       "title": "김건모, 신곡 '솔파미레도시라솔'로 전하는 삶의 풍경과 음악적 진심",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JMXNRb1J1bGUyOW84WDR1MzRGV1YtYVN5N3BOeV9ZNzVHUGx5Tkw2WnRSQlowUXNNR3otOVFhZmQxeHFOOUpzbHk1eXFFcTFnUE9EYzdMckUyVk1Ob1ZnSWFEUmw1c3hHT1o4NmxB?oc=5",
+       "source": "www.famtimes.co.kr"
+      }
+     ]
+    },
+    {
+     "title": "스트레이 키즈, 2027년 월드 투어 앞두고 신곡 예고",
+     "summary": "보이그룹 스트레이 키즈(Stray Kids)가 새로운 음악을 예고했다. 이번 신곡 예고는 대규모로 열릴 2027년 월드 투어를 앞두고 전해졌다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Stray Kids tease new music ahead of huge 2027 world tour",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQm80ZXc0Yl9tWktrM1NBRkM5WnNkSW1EUUxHYXhadU9CQmpod1F5bGRkQnRJczZ4LW1sd3ZkdW5WQ2pLYVNJSElaUEkzbUdIOXdONnVoX0JaSktaMVB4dXFjX2NiZFBtdldpUVJfMENLTUx5WWhOSmhrYjRkZmlSVWpEaTdKVU91MjlKMnZ6cnpBdFBwc2tuRUxWZWhwY2plODZ1RHJRQTFsQQ?oc=5",
+       "source": "USA Today"
+      },
+      {
+       "title": "Stray Kids tease new music ahead of huge 2027 world tour",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnS0lWSklJVk5tUi1sbGF4a281eXB4TWRlem4wMEhhTnVEUC1NeTI3cnN4VzFqaGxOQnJpc1k1YjdnV2RXNEtMMnUyWVk5ampWc0ktTWZXN243R3hVVmtLaVVEeDh2cER6eVZsWg?oc=5",
+       "source": "The State"
+      },
+      {
+       "title": "Stray Kids tease new music ahead of huge 2027 world tour",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02WllENUNqTjktNFdDVmM2NkJTV09LcDZ3MTFscWJXekh2bTc1VFVRZnl3aXdOb2hKWHlfNTdjNlUwVHBMV2JLYnpLMDU4TUVkZXh5SFB3bDhyU040SWgtbU5ZVUJtUWZ0Q0E?oc=5",
+       "source": "Wichita Eagle"
+      },
+      {
+       "title": "Stray Kids tease new music ahead of huge 2027 world tour",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCVVNyQm9TR3l6YmM2M2dQUWFXb29zOWFrNTFKc2tFUktjcjNFLVVHMXZWRFJVcGNpS3dZQUZ2V3RGclllZW9XN1BQQ05wNTVRdlJWUldPbXU3ZF9NREw0QzdmM3ZaSHd6?oc=5",
+       "source": "Macon Telegraph"
+      },
+      {
+       "title": "Stray Kids tease new music ahead of huge 2027 world tour",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ySjROaTlIQlZESXhTMUE4RGVlbHJLbUdMYWlST2poZV9pQ3BoTkRKWXdfMWxZT0ppRHNkYkV4eTJ1TU5kQnp5NnlDamRfZWU5b3psWWtSZU9rOGdjdVFVV2I1VmZKYnpmWFAtdkZ3RzlhYjAw?oc=5",
+       "source": "Tri-City Herald"
+      }
+     ]
+    },
+    {
+     "title": "제19회 서울재즈페스티벌 2027, 내년 5월 올림픽공원 개최 확정",
+     "summary": "'제19회 서울재즈페스티벌 2027'이 내년 5월 서울 올림픽공원에서 열린다. 행사 일정은 내년 5월 21일부터 23일까지 3일간 진행된다. 이번 페스티벌의 상세 라인업과 티켓 예매 일정은 추후 공개될 예정이다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "'제19회 서울재즈페스티벌 2027', 내년 5월 올림픽공원 개최",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0N2t2OG13d09NYUhJc2dBMnB6SUFKNE1NakJuQmhNUHZGWHFPcXRMbVA4dXgwdGN6MDBUUFAwcHJCUkx4OUdnWnVxaDFteHpnYkwxRm9wTmhtMFFR0gFXQVVfeXFMUFFIa0doNmhPWGJLVzVQOEtlZkxZUG5mTGlTVU9Ub2stN3l2MVBybVV4dVlTem1ROXZQWEVUS3FIc2p1ejNYcDNNWHVXLUY4Q0F1WDM2bzM4?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "제19회 서울재즈페스티벌, 내년 5월 21~23일 개최",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoTXVYUUhKemdWUVprZ1hMQ0VRY01Sd3Q3akdaTERLNVhiWGRob0dja0ZjT1B2ek41WUItdWdXOWZwRmtRVW5nWG82RzVlR1kyZEpYelpqYU1fOUpvQnc3VGJnTQ?oc=5",
+       "source": "쿠키뉴스"
+      },
+      {
+       "title": "[가요소식] 서울재즈페스티벌, 내년 5월 21∼23일 올림픽공원서 열려",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aVlBDcmNwcXc4VnRWdnFvR0d1WU94RGtXQU1lUW8weFVraUNPY0lxXzV6X0h1OUJDRDFBTkN0cG96OGFieHo5WDI4NmZGVXJ5dDQ5dWF4WEUzZGvSAWBBVV95cUxONkhoXzJGMjlNWUd5SUluUThhQ0RyWXJCbHBvRHp3V3hkMlpvNGRKSHQwM29WcjFzdEFUVnh2N2tsMEJYalNOWWNFOEdQQ29kUFNtd1ZOb2FXSFlPemZUR2w?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 서울재즈페스티벌, 내년 5월 21∼23일 올림픽공원서 열려",
+       "url": "https://www.yna.co.kr/view/AKR20261215126400005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "서울재즈페스티벌 2027 개최 발표…라인업·티켓 일정 추후 공개",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Qc1ZuV3V2R2JsbjU4NVJSXzNQS1JvRnN4bHBrbmtqblU1VUlUbVpWdWFmMHhBcXpTMGEzVkZmNGVVQWpha1dWOW5JWGJiMWl5bGR2UEJpOVBDOHhtQ2x1NzZMS196d2ZPMUh0am9n?oc=5",
+       "source": "국제뉴스"
+      }
+     ]
+    },
+    {
+     "title": "츄·아린 소속사 ATRP, 내년 1월 첫 신인 걸그룹 론칭",
+     "summary": "그룹 오마이걸 아린과 츄의 소속사 ATRP가 첫 신인 걸그룹을 선보인다. ATRP는 15일 해당 신인 걸그룹이 내년 1월 데뷔할 예정이라고 발표했다. 소속사의 1호 걸그룹으로 출격하는 이들은 내년 1월 정식으로 가요계에 나설 예정이다.",
+     "ai": true,
+     "article_count": 17,
+     "source_count": 17,
+     "links": [
+      {
+       "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wTTBKMUxaaTFvZVZ2MUtqa2pUbnI4bGl0N0MwbTMwVVkxcHZlS2htdlpjVVFWRWxOcGJKbXViMjlQMkZKZHBxd21Oc3ctSW5pRXkwRmpCcHl5Zw?oc=5",
+       "source": "한국경제"
+      },
+      {
+       "title": "‘아린 여동생들 나온다’…ATRP, 내년 1월 신인 걸그룹 론칭",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfMWNwbXM2Z2RyYUtFb1RkMldLbnB1TUZqZW9nREVMMHN0Nnc4bnEtMEs2enRhSmZlckE0bFYtb2pnenA1bTRHU2ZScGtSU2VXZVBCRVZOaURVaUZ5TlHSAWNBVV95cUxNQVh4VkJuTi1rYmNPYVBqbWszWkVsUGZmaV95cmw4ZGtQRkZwUUpIWWNrSUZmVzR6bmhCR1V2TWV6Ym40Nk1YTXNxc0dTSEtScWFuSFV0WjdwR2JCZUVIWldFVVU?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "츄·아린 소속사 ATRP, 내년 1월 첫 신인 걸그룹 출격",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBcHJGSExhQVI3VTNMNmJZNFdMS1EyU2RVVXB1Rk9KWHJpTUlReEs2WndEMVo3cERuaVpOQlNxOFFOTF9EcHM4QUxseFF3UWZzVW1VdElrWVp2b3M?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "중소돌의 기적 또 일으킬까…아린 소속사 ATRP 신인 걸그룹, 1월 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYOWJadXAzT04yN3ZlblhTc2RralFTZnZaZUFPdkY3UkNPWElCWlo2cU1ZbjJLMTV3TGVsNkV6LWRQOVFrdFFBUlVrSGdCMUNsT1pQYTRCeW14UDFuQmxQUXJlSGZzalVDUmlR?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "'아린 소속사' ATRP, 내년 1월 첫 걸그룹 선보인다",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XQ1N1SWtUZW80dTk2WGZUVW5IWUY2SEx2Q2s2S1J6SFZZMlEyYi1yQlhKZHB3VFlvZXYxUHc4V3pQMDlqcXlXTTY0bkFkVVlneVBqVkJvYw?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "베이비몬스터, 브라질 상파울루 월드투어 공연 1회 추가",
+     "summary": "그룹 베이비몬스터가 브라질 상파울루 공연을 1회 추가하기로 결정했다. 이번 상파울루 콘서트는 티켓 매진에 힘입어 1회차가 추가 진행된다. 베이비몬스터는 이를 통해 월드투어의 공연 규모를 확장하게 됐다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "베이비몬스터, 브라질 상파울루 공연 매진에 ‘1회 추가’",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NY21qTlRCTXBCa0Z0SWhZMlFKQ09FekVwcjdjdE5ob0sxbUExaG84QThTTmlRcTNCSkxsLXRYVFpaandQaW0td25Sd2tLQjUzdDRxZmJMdVlMNXNlM2NTQnJRTENFcWZNWlNF?oc=5",
+       "source": "맥스무비"
+      },
+      {
+       "title": "베이비몬스터, 상파울루 공연 1회 추가…더욱 뜨거워지는 월드투어",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BY21IU1dGV3dqR2Z5Q3dBZnpMNUxkZjZ1NW9jRGdiTTRaWlBPenhuNFBsbmxNTkJjMTVpcEpWdHMxc0pMZUg5LVdjZy1WSjkwVjFXX0xHMEJzMmhXQUxudUgzVnBYNzNuLU42Y1JLelo?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "베이비몬스터, 열정의 도시도 난리…공연 추가 결정",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiWjBxVGY1eHpRMHJhQ0twaWxnU3hHZm9EeVFXUm9ZTEk0aUs4U0N5c2ZtdXRCQzhEVGhNU01LYS0yUGRfLUFFU3NOQV9DVW4wRnVCN2RtU0QyVHlT0gFXQVVfeXFMUHZieXdWUk1tcnNIMkFrbkIyMEdqN2dCaFNYQUNiRE9CbXJGZldZb1NmUWVldGRPdzVyYXk3cXc2dWQ3X0ZqWklFU2IxSTNIT1BSZUpLdlNn?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "베이비몬스터, 상파울루 콘서트 1회차 추가…월드투어 규모 확장",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BeFlHemc4T2RJakRPQnk0UzQycENZX1RreDgtRGRTNTZld1lDVHJDYm9vbFlLNHF2ajJvb3I2eEdsQ0F6Z2d5SUdoMG9FYmZhYmc0LTBrNTczc1o2UlJqOGxVdFBRdjBVeUZscHpXX09jZWc?oc=5",
+       "source": "스페셜타임스"
+      }
+     ]
+    },
+    {
+     "title": "19세 컨트리 가수 조 헨리, '더 보이스' 시즌 30 최종 우승",
+     "summary": "19세 컨트리 가수 조 헨리(Joe Henley)가 '더 보이스(The Voice)' 시즌 30에서 우승을 차지했다. 앨라배마 출신이자 전직 농구 선수인 조 헨리는 라일리 그린(Riley Green) 팀 소속으로 우승 트로피를 안았다. 그는 이번 우승으로 상금 10만 달러와 음반 계약 혜택을 획득했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Who won 'The Voice' Season 30? A teenage country singer takes the title.",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUpIOTZmTDJ6eG0yV21NUkd5U3RSNlNOZ1N3bmdmdGxUTm9RQmFIMGc3djJ4ZXFNeklrTW5ieU54aGhqMTNFY0xPSlA5emFkUEozWVExVUlmTk0wa3RleUt3a05Fc0JyQW9DTEl4SV84Nl9QTnVsUnp6YlgwQXZLbEJHelA2ZFVuN1VZd0dmQXFjSnJoajl4c2dVeG14Z1VYUVVhcDhYNEFmYUdiZ0lYRVNldGlFMlFsNDZDa1MtMV9IVXhxTml5Ujl3?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Who won The Voice season 30? Teen singer claims $100,000 prize and recording contract",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDZHc1N0cG5pcU5sT24yUmVnSW1uZG8yLUJBQ0JtVnVXMURLOFJ2YlJmX2FIZVlMTWpRRkZrSTBld21zN01qVnVfOERBQ29WU0c4bEFHcGU3WnZLWlNUaU9NUHN5SWM3YVAzRjh0U2dkVHcxVGx5WEJxTG5rV0JCbmFtaGVmRXJMNzg5NTVsWTVHLWc?oc=5",
+       "source": "The Independent"
+      },
+      {
+       "title": "Who won The Voice last night? 19-year-old country singer Joe Henley wins Season 30 for Team Riley Green",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQREJ0WnlYTkhfNkVCdVNiWUdEVVI5Q3dJV1ByaVJTdnQtbDRacUZKMVRlTVMxYjNhM1BfbVVJTjhLY1kzQVFVSjJ1eUVsanB3d2Zrb0o2TmpnRG85SHdJZDdrQXFVMFc3NUNtMWtTempVS2c5RXVrdDVZTmt5OUtVSTh0QkZlZEtUTnRna3dLbmJsc1lJTUxLSTFGamo2bmVUNnoyZGJib25FQlQ0SHludU9CVmJWeFl2aGdyUGxCVWExSnk5SGNia3ZzWXRlZ19TbER3NVR5TUdHZ2xIWXFwTndXbG1MQdIB6wFBVV95cUxNb1R6clFuNFJKQk9DLXRXdVhQMXRBc3dSeTNBMjE2bUQ3dzVQRXJEYWd6NGF5bElDcFN1ekNoTC1wQUtQaklvZUtNaXRvLWVGU25qVjBCMVMzc1NNZFp1TzZfQjdaSE1nZ3NPSWd4bVlkWExLTHlEdUYzeU9jbVZZYm5GdkJqVnpqMVlRdGNXdG1yeDFLZjBHVjdWeV9TQ2lhQnVPMENnTDk1UnNZdkNSR25PX0ZtX3FkQmJBT1RWQkI2Y2VjZ3lPcHk4VzhCLWU4a2pFTkpRQTlCTTlGYS13YVVtOUZpeGZNcXdB?oc=5",
+       "source": "Clarin.com"
+      },
+      {
+       "title": "Who is Joe Henley? Meet the 19-year-old Alabama singer and former basketball player who won Season 30 of The Voice",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOTJmX0UyNk1ZR1hoRG1STW9jVlAwWUZQV0p0eGN1ajFJOXhEZ21leFdnT2NPeG03Y1dXc0YwQUFPWEFKbjZLS3BoWmJReGFxU0FscXFqY0I5ZmtxSmR1ME11U1ZsMkQ1bC1kMzcyaWtCbGRZQ190VkZrMHhENFpWTjRMdHFWNU9tdzJUaUdHeE5LWU1oc2NWeHo0MTUzR2hmUHkwZEt5Q1h5enU1amstOGdDWm5ISXRkY052U01yYVlwMk1Sc3FBWkwwV0lPS0JEeVI3bmlIYVlTbDUtS1FBQlowQjJGUWcwTU5KM3lWREVwTzlw0gH6AUFVX3lxTE42UzhJYzBHcEtydXVRSWwwalo1RGY3TmZNRGR0SGdFWi1BTVRFNzQwTDNadDNjbVVZNnhicGRNVzBLa2pjUXNTcEgwRndsVkJMZUJXRE03N1JIejVmSW4walJqUHRKTGsweVNKcGx1bVNONDNVXzJkY2ZHRlVXUS1jTmtQUENpU3dVWk5BQ2Q3RGVQc2wxWTlCT1FHRjNJVzV6R3ZmeXFOcV93NHg3ckV0ckVvcW1IWUJMZGNRbE5JNTdlOWpqbmwwUjV1a0V0M19EcnJPaFVOYS1EdVc5TmpLWHp5UzZlbWZhQ0k4ZGo0bk1FbWNRV3V5VWc?oc=5",
+       "source": "Clarin.com"
+      }
+     ]
+    },
+    {
+     "title": "솔지, 자전적 신곡 '아이야' 발매",
+     "summary": "가수 솔지가 15일 신곡 '아이야'를 발매했다. 이번 신곡은 솔지의 자전적인 이야기를 담은 곡으로, 어린 시절의 자신에게 건네는 위로를 표현했다. 솔지는 곡의 작사에 직접 참여했을 뿐만 아니라 제작과 작업 전반을 주도했다. 이번 신곡에는 박근태 프로듀서와 데미안이 함께 참여해 완성도를 더했다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "솔지, 신곡 ‘아이야’ 오늘(15일) 발매…작사·제작 참여",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IbmxrMXVRUkxZVkY0eGZQbUYyNXNWTEJyMEZQWXVIaDRyRmtXR1hzRG05YnotQTc4V3RCbkhUZjF1dGZHQk9sbTRncjBCVTBXYlVUTjU3SjdVZnFYUmJuTVdR?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "솔지, 자전적 신곡 '아이야' 15일 발매…박근태·데미안 참여",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95eDZDc29xWUxZd3M4RzROOGNWUVlaeHFyWF9nOGVxM3p4QWhhWEplSmxMOEx5a19UYVRmWVU1UjZnRU92V05LQ2tld1hCeHU5UjFOWHJvZ1ZhcWMtaExCVU9YcXNZb3NPSnBEMXJPSXd3SEE?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "EXID 솔지, 신곡 '아이야'로 음악적 변신…박근태 프로듀싱 참여",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3Y5UGFEZzMwNlkzX0VvLUpPdXdVMC0tNzI0M1ROaF9BMUpveWVqVWhpdWFQSE9TYkZSSTFVYzVJaU94X1JGMnVYUFg5bkVwNXRpTW5wSkN4SFhqSWtJZ0IwWWZ6RmtnV2JPVTA2VnNMSDJMdnphWlVDdWlGY3JCbllYdnRkQlRfT0tKWmJhVkI?oc=5",
+       "source": "Queen 이코노미퀸"
+      },
+      {
+       "title": "솔지, 신곡 '아이야' 발매…자전적 이야기 담아",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16YlVON3ZhamFLTDZHcnRIV3RlbVNxQ1V5WExtSkRZREhGR3VWcDZpTG5vejYzU1dJZ3dLUUFnTWVYVDY4aUFCLUtDeExhVjhQRnJKWExNV2ctV0pq0gFXQVVfeXFMT3ljelJIYTJsWGJPQzNRSHgwMWhIcWtha0VVRDFvdU1TbzZyeGNLTHg2UkFNR2J1N1JxemVjNHBndUNRenlCa2JGT185LUVpSDVtTUFIcTdn?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "솔지, 자전적 신곡 '아이야' 발매…작사·작업 전반 주도",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qR1NuNjJIcTFxMUtWWlowUlFHVGVPZ0EwYmlDOGtTaEhPMmdZZlhBdWhmVjdWUmZ5RXN2VU5OQWNhenVWdzJEVHBUaGlmSFpWdUNtcElB?oc=5",
+       "source": "비즈엔터"
+      }
+     ]
+    },
+    {
+     "title": "최수호, 내년 1월 첫 정규앨범 '솔라스' 발매",
+     "summary": "가수 최수호가 내년 1월 21일 데뷔 첫 정규앨범 '솔라스(SOLACE)'를 발매한다. 이번 신보는 최수호가 데뷔한 이래 처음으로 선보이는 정규앨범이다. 최수호는 이번 앨범에서 위로와 안식을 주제로 노래할 예정이다. 최수호는 새해 첫 정규앨범 공개를 확정하며 컴백 활동에 나선다.",
+     "ai": true,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "최수호, 내년 1월 21일 데뷔 첫 정규앨범 ‘솔라스’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RTVhNc09ZWGNIajFKbHEtTUZtaTgxRzFWLWdNZXZSTzEydDVBWDE3OTZIYmVnZTZwbXVyQ0RjaU52MTVlMGZGYmpPS216akhPT1RrTTlvSnRrakVqcWxGR2w4b3hhZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "‘트로트 차세대 간판’ 최수호, 내년 1월 21일 첫 정규앨범 ′솔라스′ 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSXBITkV2a0d5dlJBMnZpRjhMX0JGTmRxZUJrbzhBY3lLX2wyU2ZMc2VIUUtoaHEta0xOMmh2M3ZIWUFyeFF3ZEJmaHpMbE45dWxTWjRpUUJwQkUyVC02bldwN0lCVThfZEdV0gFrQVVfeXFMT2VJcEhORXZrR3l2UkEydmlGOExfQkZOZHFlQmtvOEFjeUtfbDJTZkxzZUhRS2hocS1rTE4yaHYzdkhZQXJ4UXdkQmZoekxsTjl1bFNaNGlRQnBCRTJULTZuV3A3SUJVOF9kR1U?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "최수호, 내년 1월 21일 새해 컴백 확정…\"데뷔 첫 정규 'SOLACE' 발매\"",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhckk0LWkwUVRrMEZHMEY5a1lHdThMYVd2ZnlVS0dlQlBITWtjTHhENkt1VTl1YlNEeWVMWHpLY0xYRnRZdWZFVE1NeG1faS0wWk1lRVNveVRqN3ZIbndybDJhZDNPZS1UbWhkcQ?oc=5",
+       "source": "뉴스버즈"
+      },
+      {
+       "title": "최수호, 내년 1월 첫 정규앨범 ‘솔라스’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92elNxVnJkQllsbmdYdDdlTDFuMlNpcmgyTlJnUzhyVk1QbHZEQThyYk5OQmNCMkRjbkgyeDl1Qm0wR3BiN0Y0NlJlSHVxbTZoZTZnc0pkYTZjckF2UHRQdnk2WktBWHlJbkJwYmxB?oc=5",
+       "source": "뉴스인사이드"
+      },
+      {
+       "title": "최수호, 새해부터 달린다⋯내년 1월 21일 첫 정규앨범 발매",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GMmtqYlBPZ1JBbGcxRGRYekIzamJtVzdadUdxLTJoMlJ0b0xWSGRIWDY1dkctOFVFU1h0X29WY0x2cHR6WjU1SjZQOGg3M3M?oc=5",
+       "source": "조이뉴스24"
+      }
+     ]
+    },
+    {
+     "title": "웨인라이트, 컨트리 가수로 '더 보이스' 출격",
+     "summary": "미국 메이저리그(MLB) 통산 200승을 달성한 투수 웨인라이트가 컨트리 가수로 오디션 프로그램에 도전한다. 웨인라이트는 NBC 방송의 '더 보이스: 셀러브리티'에 출연할 예정이다. 그는 이번 방송을 통해 야구 선수가 아닌 컨트리 가수의 모습으로 새 무대에 오른다. 통산 200승 투수 출신인 웨인라이트는 가수로 공식 무대에 나서며 새로운 행보를 시작한다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "'200승 레전드' 웨인라이트, NBC '더 보이스: 셀러브리티' 도전…컨트리 가수로 새 무대",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DdU5VWTRHMTVPaEU1R3lUYWZ1NmNFNmxwLUxmWnJxemQwSjlaOW44Vl84cF9oSmlyOU5fZEQ3QjVxR3RDTjRTSEJEcnQzQ1VsaHlIejN1aHdmaFdjVndNNTFjTE5ycHZCRnZTdkFZMlVNdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "[MLB] '통산 200승' 웨인라이트, 컨트리 가수로 오디션 프로 출격",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9USkowdGZkNUxQRzA4NEo5bWd3TlgwbWc4R2JNWjA4MEFPa3JVMXhoZ2JyZEJkalZjeHRkc3gxeTV0dDRaQ1NzeWVXMjVneWg4NEowMll1LVJpajBX?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "웨인라이트, MLB 통산 200승 투수에서 가수로…더 보이스 출연",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rX0lScjQ4aGEyeGU4TExEeUpfX0hjT3A3RlVXbUh0clg0Z3ptNmtiOUZzQXhfUEhTaXpVYy1BQnJ5cXpoWTB5N2V1UzJ3RndqenRqNU0tcVB0eldRSVc3TFYteTJjdzVqR3NKa1NoLTlpUQ?oc=5",
+       "source": "중앙이코노미뉴스"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
