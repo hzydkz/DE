@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-17T01:32:32.631741+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 6,
+ "llm_errors": [
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 855,
+   "issues": [
+    {
+     "title": "섹스 피스톨즈 스티브 존스 병원 이송… 공연 취소",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Sex Pistols’ Steve Jones Rushed to Hospital Minutes Before Show",
+       "url": "https://consequence.net/2026/12/sex-pistols-steve-jones-rushed-to-hospital/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Sex Pistols Cancel Shows After Guitarist Steve Jones Taken to Hospital",
+       "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+       "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "훵크 밴드 카메오 창립 멤버 네이선 레프테넌트 별세",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Nathan Leftenant, original member of funk band Cameo, dead at 73",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVJNQW42U1hGdHpILTJWRnphSUxfbFZTOUkwb2VMOEhrS05XaE52enRjOXY2d0pKaUNOOTNrYXF4TDBGQV9acGM0ZVlGMWw3SFBkREpUX1pNd3lEd1JBaEJsSTZCX3RERkItZF9MeDVub3FjSXRtbXd2X1VMcU12RHRCdThnSmlNN2dtWW1PV0pnTDJCQmZFeGktMl84NmFzSk1tNmE4U3NLd24xWkVYQkpXT1NxRm80aEpTNGJES2xGYklNd29N?oc=5",
+       "source": "Los Angeles Times"
+      },
+      {
+       "title": "Nathan Leftenant, Founding Member of Funk Band Cameo, Dies at 73",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXdUbEZ3RUNHNnhHNi1NeHZiNUhVcTI1eGFYUUstNGZmQzdXcjlOMW5HYmE5ZXgzVnZLbTlTc01seHhKRnROaFlreGt6ZWthNVlsVlFtV0VyenRrUktRS0VheVQ5TzljdXBuRVJtckJla1p1My00SUZIdUowTnMyeVNpLVRKWi0zNGlsbUc5VEI?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
+       "url": "https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/",
+       "source": "Billboard"
+      }
+     ]
+    },
+    {
+     "title": "엔하이픈, 美 빌보드 '핫 100' 첫 진입… 보이그룹 4번째",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "엔하이픈, 캐럴 공습에도 빌보드 '핫100' 첫 진입(종합)",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96bU9felFNdGM2cks5X0VaQktjWXZsUTBqYWkwekk0ZlJKU005NHpza0dfTjFnWVZsRk9IZmRNT2pjd0tzQmUxUmx5bzZoMkxaSUU2M2FTT0ZMeXpOdTBNQ1ZQU19oMFp1UzB1SzktdTM0dlR4LWlyd9IBeEFVX3lxTE96bU9felFNdGM2cks5X0VaQktjWXZsUTBqYWkwekk0ZlJKU005NHpza0dfTjFnWVZsRk9IZmRNT2pjd0tzQmUxUmx5bzZoMkxaSUU2M2FTT0ZMeXpOdTBNQ1ZQU19oMFp1UzB1SzktdTM0dlR4LWlydw?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "엔하이픈, 데뷔 6년 만에 美 빌보드 '핫 100' 첫 진입…케이팝 보이그룹 네 번째",
+       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLS05V2VQVW1sNFpER3MtNkhDRW5sY3ltMTRzU2lCbFR3a2ViMUJHNnRKMWhUZ2JOVWoyZlk0WENCaGY4VjV4UW51TlozdHd5bWJzOTFTZDlxNFI0UGRybUZMaUk0SDJSLXpnVXhqa05ELUluT2g3ZUtsU0thc1ZtcEIwRE9kTVpUSDc0a1ZqTDZtNl8wTU10ODY3WF9uZDVYak9LcXJ5Ymdsd2p0cDBsRmI0TnUtSWpBRHlFRWtDb0RYRHZIcDZscVlKVU1OUlNubW9zXy1UX2dWakk2SFA2VUxpMWlNT0RYU0JfM2ZjSS0ydUR3MU9DWE5YamE2SG45VVE?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "엔하이픈, 美 빌보드 ‘핫 100’ 입성…K팝 보이그룹 역대 네 번째",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FWEVyeVUtaEhVNVd0TG9iSGpad3U2SjlsRS1lNXpnSVZ1ajJQcGtJdlAtVnZDRjhrcjl4OFlyRTZRQXdsMjNEUWVzZ1h6b3VUQzg2dHpyOEZZUzA?oc=5",
+       "source": "일간스포츠"
+      }
+     ]
+    },
+    {
+     "title": "코드 쿤스트·BTS 정국 협업곡, 美 빌보드 '디지털 송 세일즈' 1위",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "`BTS 정국 피처링` 코드 쿤스트 신곡, 美빌보드 디지털 송 세일즈 1위",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4eU1iWjZWamY2WHE2ZFYwMGNhMWhhSmJpRVZYcGRKcmNEQ052NGRGaXRGUHkydXJEZGNzTlJiajY2NDMzV2t4Rk9vSjN6NHJXUnRWNWx5dDE4U3FrMWoycw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "코쿤·정국 '러브 이즈 블라인드', 빌보드 디지털 송 세일즈 1위",
+       "url": "https://www.yna.co.kr/view/AKR20261216166900005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "’BTS 정국 피처링’ 코드 쿤스트 신곡, 美빌보드 ’디지털 송 세일즈’ 1위",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMWdVbDN3SGEwLTlpNmRnbGE1RU9FcFI2RnFOYWMtNTNsV2xvZ0R6QkQ5VDZFNExlM1BGeEh2bWdvWXhsRmRWeHphMEpuTkxJdzQtbGFwU2VtcFZBRmtJTWJTb0tuUEE?oc=5",
+       "source": "연합뉴스TV"
+      }
+     ]
+    },
+    {
+     "title": "세븐틴, 美 폴스타 연말 투어 차트 37위 기록",
+     "summary": "그룹 세븐틴이 미국 폴스타 연말 투어 차트에서 37위에 올랐다. 세븐틴은 K팝 보이그룹 가운데 방탄소년단에 이어 2위를 기록했다. 이번 투어에서 기록한 세븐틴의 티켓 매출은 1019억 원이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "세븐틴, 美 폴스타 차트 37위…보이그룹 방탄 이어 2위",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wMlhTWDg4OHFZZDhkZERsT1llSF93RUhjTExVb3NENE85bnpSSW9iTzg1R3ZTS21QckZjQ2pCNmVyd2wzSlFVN05BOHB6VE5WaWo2V3RfNUxLSC1OamJ2eFVRcFF3Zw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "세븐틴, 美 폴스타 연말 투어 차트 37위..K팝 보이그룹 2위",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zVFFTbnYtNWNvWEdPcVY4bjhQWFhzMXpvMGdFNnVfZTIyTFBTeC12TV83MlpFRDlUWE1tZURfbGJtQ0NYZzRGag?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "세븐틴, 美 폴스타 연말 투어 차트서 K팝 보이그룹 2위…티켓 매출 1019억",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93SGc3MDJtbWJLUE1IRGlNaC04anF4YlloZl9SWmpqckFuQ3AtX2NnUnk1ZFdlTWNqblYxS09EeWx0YTlRanRHN0hQSFo5Q2R1UUt1b3E4TnFEbGpWWURZa0IxT3kwcDJnMEZn?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "세븐틴, 美 폴스타 연말 투어 차트서 K팝 보이그룹 2위",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TLWcwX0ZrYW9kay16ajNMR2U0c2g2Qlh5Z1V4UkZwUEtOX0cyc3N6RVoxQVlHNmhteUM4YmVqQkFKYmNXLUJTT0x2NzFpRU9JdThucg?oc=5",
+       "source": "JTBC"
+      }
+     ]
+    },
+    {
+     "title": "르세라핌, 폴스타 월드 투어 차트 71위 달성",
+     "summary": "걸그룹 르세라핌이 미국 폴스타 월드 투어 차트에서 71위를 기록했다. 르세라핌은 4세대 K-팝 걸그룹 중 최고 성적을 거두었다. 이들은 트와이스에 이어 걸그룹 투어 2위에 올랐다. 르세라핌의 1년 투어 매출은 592억 원을 돌파했다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "르세라핌, 글로벌 투어 시장서 4세대 K-팝 걸그룹 중 최고 성적",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ORVJNRXgxLVNiVmdleS1Sbzg0TnIxdEpkem5pLXlRQkhRck1zV25xWk1BdHY4YWs2Mm5FRmJ2UjVFeENjM1haMGlXY2gwQ0Y5blVvcXFpdFFjc0s3cVHSAWNBVV95cUxQbTRodENHdTBVOVJpTHlIdWl6a2hGQjNPVlVfUUQ4eV9YWV9KWjd5c2FSQzdXbmRocVJQQW56YzNrSEVxeTRSaEl0ODRPOElYdGRZTUd3ejdwSjhGOGpYLU94Vkk?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "르세라핌, 4세대 최강 걸그룹…트와이스 이어 걸그룹 투어 2위",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LcXdEMmJvQ2tibHpCU201aE82TVY2RDB3ZXpObU54cm1HQzFTd3BWR290WWlycGYxT3RGS3d2Q2FWYm5Odld2ZlpOdW9GSEdQRHlDaWUtLUNIdWw1MHZpQkpqYUxBVWs3MGZv?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "르세라핌, 1년 투어 매출 592억 원 돌파…4세대 걸그룹 최고 성적",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wYm8waFVRMEJMTjZqMy10M0xIMDV5bXFfb0ROeXpmOHp2RHRkcDk2ZUVSaEIyV0cxNl8tSm9NSVhFcDVreHgtN0dISVNGUmFRdm1v?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "르세라핌, 글로벌 투어 성과 빛났다…4세대 K-팝 걸그룹 최고 성적",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RNWxxQl9pc2VJTC1RUGprejVDcU02NFNCM1kwd3BKanlyTHg0RG5MTzI0N0RPQkgxcExzZk1SVUloRFlnUS1lT2hOMFVBTmNUQ3ZR?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "르세라핌, 월드투어 성적 71위…4세대 걸그룹 ‘원톱’ 티켓 파워",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCcnNzVk14eUFLTFE5bTByN1ZiWHRmd0JHYlFtZ2hVbWpSLUQ0aGdRQ08zNlZLeHNGb2RWSHdfWHFMb2xfSGIyTFkyMmZGTWpUSktVZ0F6dl8tUFdjS0p5VThJUl9XM08xTVE0?oc=5",
+       "source": "맥스무비"
+      }
+     ]
+    },
+    {
+     "title": "엠씨더맥스, 7년 만에 정규 10집 '파문' 발표",
+     "summary": "그룹 엠씨더맥스가 7년 만에 새 정규 앨범 프로젝트를 시작한다. 엠씨더맥스는 21일 오후 6시 정규 10집의 첫 번째 파트인 '파문 피스#1'(波紋 piece#1)을 발매한다. 이번 신보는 7년 만에 선보이는 정규 앨범 컴백 프로젝트의 일환이다. 멤버 이수는 이혼 후 활발한 활동 행보를 이어가고 있다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "엠씨더맥스, 21일 신보 '파문' 발매…7년 만의 정규 앨범 프로젝트 포문",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzSFFrYUlrdENPWFlwTWszRXVqdlpPUjZGZ1JNbDAxWDI1aXYxSEpNMFcwVjJjVHVWUDJhNHpaTmw5aThOMkVQaHIxU0FZeGFLcmhNT0xHdw?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "엠씨더맥스, 정규앨범 프로젝트 가동…21일 '파문 피스#1' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RbjlYYmJXQ2J1NWJTWnFMSzBtQU4wUFl3ZHBBWDdXTDFWaTBZXzB6UnZndGJfNkhkOU9vOHF4NDRqNFFzYWNRYlhMc2pmTFZBTTVDOGdudEU2U3BD?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "엠씨더맥스, 7년 만의 새 정규앨범 '파문' 첫 번째 파트 발표",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdXdZV0RlNk1iUmFZTjhvanRIMlZSYzV2ZFZrdktiUnpSWURpRVlSLWZxeFNjM05JaFhwWUpUczMyY0ExblNOR0Q3bHdPM3lTRzlqVE1hZWwtUmvSAWBBVV95cUxPVThDa3BSZlo4VWx6Z05PZV9ZdnFEbWlSQzM0Zm1VUzNHZmF0ZEV4Qkl1LWJkMmJNNldaVnBIZ3ZxZzFiT3BsZlFOV0Fhd01BMnEwcks3b3VZQUpnWEk2S24?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "엠씨더맥스, 7년 만의 새 정규앨범 '파문' 첫 번째 파트 발표",
+       "url": "https://www.yna.co.kr/view/AKR20261216055700005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "엠씨더맥스, 7년 만에 정규 앨범 프로젝트…'파문' 21일 발매",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DcTFjdXdwVU11bWlOTHRTSlBCNTlPeHFSMkVjRHFiVWt2cUo4U0V6SzIxbEd3dTdhVlRkV2RySVRrLVpwN2cyYVpIalFROVpuWjJV?oc=5",
+       "source": "entersia.net"
+      }
+     ]
+    },
+    {
+     "title": "스트레이 키즈, 신곡 '이리플레이서블' MV 티저 공개",
+     "summary": "그룹 스트레이 키즈가 신곡 'Irreplaceable'(이리플레이서블)의 뮤직비디오 티저를 공개했다. 이번 티저는 팬들을 위한 연말 선물로 겨울 감성을 담아 예고됐다. 스트레이 키즈는 오는 17일 새 앨범을 발매할 예정이다.",
+     "ai": true,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "스트레이 키즈, 신곡 'Irreplaceable' 뮤직비디오 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oNW5xSm1fcnk0aks2QVBZTTJHbjJLdnNXdjg0WlRjdFMydHh4UUxvSVAxWjU1OWc0eEI0R2lYcVd4VG1OQTVDS2d0RmxuQ2p3MnBUc1lUNEo5d3UtZFBzV01DcnJqZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "스트레이 키즈, 신곡 ‘Irreplaceable’ 뮤직비디오 티저 공개…연말 선물 예고",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSTdtNnJLTGpZdkdnbVhYdXlwSzkyRVc1bXFFanBBZ21Cb0htX0tUUFZtcnhCaTJuSUwtNmVlMXdIdEE2Vk1EZ2lWU0FzX19rVmdsZFl5RVB2cXByaTBKNFQyc1hnNlEx?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "스트레이 키즈, 신곡 ‘이리플레이서블’ 뮤직비디오 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqT1ZMS2ZMQk5iMlpIdlF4ZndmdFUzSGt6NkxYaElzZGR1WlNMV1ltcXBDLUpNOGppUGtLTFBtTFlyV1JGTXdFYmtBS3VWUFhwYUFaZi0wY2tyU2EwbEpCY2d3OHQ2amtDRHE4?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "스트레이 키즈, 팬들 위한 연말 선물…신곡 ‘이리플레이서블’ 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBST3RYaUh4aFpMd2VJNzY0NzlWcGNTVjllNGZTRjFWS0h4OTl5VkY1SDhXNl8yS1ZURlBveGRjREhEM1lkb19hRDlURkJmbHJHVGJPVGpPRHVEQjJESmNJcnB3?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "스트레이 키즈, 신곡 ‘Irreplaceable’ MV 티저 공개..겨울 감성 충만",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoUm9YS082YXFNRF9fSHJMZXRScE11ejNyMjhwMWRaOVd6NTJLdHVSaDM5dkRxanp4N1Z1dUQxYW9SMmdyVGVhTU5MeUFKa1ZJeFpfMw?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    },
+    {
+     "title": "베이비몬스터가 두 번째 월드투어 3개 도시 전석 매진을 기록했다",
+     "summary": "베이비몬스터가 두 번째 월드투어에서 매진 행렬을 기록했다. 베이비몬스터는 첫 중남미와 유럽 투어에 나섰다. 이번 두 번째 월드투어 '춤'은 남미와 유럽의 3개 도시에서 전석 매진을 달성했다. 현지 팬들의 성원에 힘입어 티켓 매진 행진이 이어졌다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "베이비몬스터, 두 번째 월드투어 매진 행렬",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjcHpyWU1qWlhNQ3J1NF9VcGJXcVpPMVo2NkVxWHpGSUZET3NiOE8tQzlTMVJueERYU21CeGc5TXJUcHk1c042SFhYMktRMi14OWliWVBkWjVDQmdFNFFyNHA2dXczVWtNZlhRQlo5OFJuSUdfTzQtUTJWU1o?oc=5",
+       "source": "비욘드포스트"
+      },
+      {
+       "title": "베이비몬스터, 월드투어 전석 매진 행렬",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xLWtBb2hDbklabUhFYTNWS3lYaDByd2wyblY4d3p6VldKaFgxTTZXQ0tQNmhUTGlrcmo1UzVlWUlSMmdkMjlnRjd4ckVzWXZJeFFEQjdDT2xGTDBaVmRiTHMtUHY?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "베이비몬스터, 첫 중남미·유럽 투어도 통했다…3개 도시 매진 행렬",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15VjZwZWdPVjVUQ09kYmZtN1BVU2VZdEtHRUkyMzlwSmFDTG93QnBnZ1l0NU50MHlTLUI4Uy1ybThxN0hpd0tDemE5amFJQ2xIdDNFR2JHb0JzZDI4bVpwcVhn?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "베이비몬스터, 두 번째 월드투어 '춤' 남미·유럽 매진 행진",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFVUgzVVVhaFdJVlFLc0djM3JoS1NUSnRFZnprMFlQblEwNXZIY3p5eV9FdmRaT0RFY3ZFOHZ0WWZzdUl3Q2RsZHpIMHoyV2kzSzk4RXZmeDZybEJ3NkUycFpOSThFM21mWWpqNA?oc=5",
+       "source": "한국사회복지저널"
+      }
+     ]
+    },
+    {
+     "title": "정동원이 군 복무 중 팬들을 위한 신곡 눈사람을 발표했다",
+     "summary": "가수 정동원이 군 복무 중에 깜짝 신곡을 공개했다. 이번에 발표된 신곡의 제목은 '눈사람'이다. 정동원은 팬클럽 '우주총동원'을 향한 선물로 이번 신곡을 준비했다. 그는 팬들의 기다림에 화답하며 군 복무 중 신곡 소식을 전했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "“우주총동원 선물” 정동원, 군 복무 중 깜짝 신곡 공개…팬들 기다림에 화답",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DekRGM1FsVDlXc1JjS3lEb1NmZXBZdG5vQWJua3dHMmpaMGRJTExLZUdNb21mWEc2bDRaWE1TQnNVT296MnRBN2NhTnZKYkxvRmpUM3AzSUNPZmVKOHfSAWNBVV95cUxQbWlFcEt1SS1sczZKTWhJdWlleHlfTXphU2lSaUZlWXlxRVBzRlVYbTMyYUg4ejNOSnZrZGVBZWduN0F6NjZUZG5NNTE5VzRsWDRGX0FaZ2JxR25USE1DOEJVRUk?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "정동원, 군 복무 중 신곡 깜짝 공개…팬들 향한 \\'눈사람\\' 선물",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNnBOeWtjS2YtQ2xmTy03MUN6dXRpUUtMcl8yN1Y2Q19YMGpCUXBRUWpib2U2ZzBzRGxVXy1VNGYxQVVPQjJjY3F6VkIwdENwUzMzekZmSXdiU0RacnQteGhILURlWDRFV2FJ?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "정동원, 군 복무 중 깜짝 신곡 ‘눈사람’ 발표... 제대일은 언제?",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GZ2Q5ekJFTnQwVmE4RDFIaEwwVUxFUmZOOWg0eWQ0eVBkS3NYajg1b3dMWTM0V0lHeEhkekpZejN5YjJzdTdMdzRvSkNRTHRsZjdBNmRNT3ZjbEZ1RS1GbndkTmtFZnNnRUE?oc=5",
+       "source": "금강일보"
+      }
+     ]
+    },
+    {
+     "title": "김종국이 박원과 협업한 신곡 마음문을 발표했다",
+     "summary": "가수 김종국이 싱어송라이터 박원과 협업한 신곡을 공개했다. 김종국은 16일 박원과 함께 작업한 신곡 '마음문'을 발매했다. 이번 신곡은 로이킴에 이어 박원과 손을 잡고 완성했다. '마음문'은 'KJK Original Series' 프로젝트의 두 번째 여정으로 발매됐다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "김종국, 박원과 신곡 ‘마음문’ 협업",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1raWY1TVVDaUo3bjA3MGplSjVleHh1ZUtNbnc2eHhDWVk4N3VHaURiRWRHZ0VkaXNhUzlqQ3JqZkwxT3dXZG9qV2dzUXRKMHVVMFA0dFlqbGpFQjMyZ3BOOFZUWUpRR01MaVl4RXVyY0VSQQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "김종국, 박원과 함께한 신곡 '마음문' 오늘 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZkxvN0lsbkdSdkhzUy1LeFlFZmFzS2lRdnVXcWhRUWhKN2lsRDJ4YVhuQnIxTWtFc1JnSzlTYnBGSTFMOVk1MXZRYU5MM2lqUEJkY2VxQmEtbGdDSUxJcmh0LWc?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "김종국, 박원과 함께한 신곡 ‘마음문’ 발매..KJK Original Series 두 번째",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XZm5HOWdzRnJQb094YVdoVkt5S3AwQkc0NXBNMmlfclp1RldrTkYtamh5SjlCNzdRMHJMMXZHamlYQ00xelcw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "[가요소식] 김종국, 박원과 신곡 '마음문' 발표",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40T1JRWTRlOXdCUkRfbHMwS2tVUE9DLVhJTTRFV01uMW0wSDRlb3NCTkg5VEx4MkNOMllpOHJWXzJPSTh3MXZ5bGtTbWhCMEdIMEV2NDYwWWswSXfSAWBBVV95cUxOa3dEZEwwa2ZKY1VJVzNMeU9UMkpBOWMxOE5rX0J0TTA2bHNIbUVuSmt0N1hzZDI4QU02aV9wZnlaMnZqOXIyUm1Sel81Tk1lMTRzY0VhNVU1NUtSTThNQzg?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 김종국, 박원과 신곡 '마음문' 발표",
+       "url": "https://www.yna.co.kr/view/AKR20261216157200005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "나얼이 드라마 두 번째 시그널 OST 그때의 나를 발표한다",
+     "summary": "가수 나얼이 드라마 OST에 참여하며 깜짝 컴백한다. 나얼은 tvN 월화드라마 '두 번째 시그널'의 OST 네 번째 가창자로 나섰다. 나얼이 부른 신곡의 제목은 '그때의 나'이다. 해당 신곡 음원은 오는 21일 오후 6시에 정식 발표된다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "나얼, 21일 신곡 발표…`두 번째 시그널` 목소리 더한다",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VUkUwYnZZc000U3pPR0ZmWjlkTFNBY2ZlRTY5OE5CUWg2TWc0SU1qbmtaVFdxVzg5WXpQWmRUb1ZudExPWW1JNS1IdVZCWXhEVFUyQ1VvNTVTaENLYlVmQw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "나얼, '두번째 시그널' OST 네 번째 가창자…21일 음원 발매",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Mdmt2UndZaWF0UlFSMFpEZHNUMDQtNzVuVm52UkFuUkNDLUpwRHk2UEV1Qll0cDNVRFJHMHp5dGd3dDVkQXVXZVgxNks2NnhFMTlLLXBEaE9zWVJHZkxzZFV3VlViOERQR3piSEt6aGdVcDhtYmc?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "[가요소식] 나얼, '두 번째 시그널' OST '그때의 나' 발표",
+       "url": "https://www.yna.co.kr/view/AKR20261216049100005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "나얼 깜짝 컴백…'두번째 시그널' OST 불렀다",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bGRRaVpuLW1TdnpUeEZLQ0pxQV93VHluQjNQSGZYaWZoTkNZTDVDaVpLUmdLY0ZGVFJjRHVsSjNYRDVCckhxSUJVVFFSTDdzdmU2RA?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "나얼, '두번째 시그널' OST 참여…21일 신곡 '그때의 나' 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iTFFvQzR4a3NVa0pERElILVQwTHAtLTJ5aTljdzdjRTI4d2ZUeEZ3MHhxd2sxSVQyNWV1NGRKbnVsb0NoMG1UMk5vMHNpa2luSHYwc2lMNDM2cEdlRVp0c1VUQnV1RUNiY193?oc=5",
+       "source": "대구신문"
+      }
+     ]
+    },
+    {
+     "title": "피비 브리저스가 미공개 데모 앨범을 공식 발매했다",
+     "summary": "가수 피비 브리저스(Phoebe Bridgers)가 57분 분량의 앨범 'Lost Demos'를 공식 발매했다. 해당 앨범은 이전에 베를린 콘서트에 참석한 팬들에게 USB 스틱을 통해 먼저 전달되었던 보너스 앨범이다. 브리저스는 이번 발매에 대해 자신의 휴대전화 관점에서 이 앨범을 만드는 과정이 어떠했는지 들을 수 있는 기회라고 팬들에게 밝혔다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
+       "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Phoebe Bridgers officially releases ‘Lost Demos’",
+       "url": "https://www.nme.com/news/music/phoebe-bridgers-officially-releases-lost-demos-3979051",
+       "source": "NME"
+      },
+      {
+       "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
+       "url": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "앨라배마 셰익스 등 록 밴드들이 2027년 투어 일정을 발표했다",
+     "summary": "여러 록 밴드들이 2027년 미국 및 북미 투어 일정을 일제히 발표했다. 앨라배마 셰익스(Alabama Shakes)는 라일리 다우닝(Riley Downing)의 지원을 받아 4월과 5월 동안 미국 남부에서 8회 일정의 투어를 진행한다. 주다스 프리스트(Judas Priest)는 인 디스 모먼트(In This Moment)와 함께하는 2027년 봄 미국 투어를 공개했다. 프라이머스(Primus)는 아미고 더 데빌(Amigo the Devil)이 서포트하는 2027년 봄 미국 투어를 알렸다. 어거스트 번스 레드(August Burns Red)는 커런츠(Currents), 말레볼런스(Malevolence), 시네스티아(Synestia)의 지원 속에 4월 2일 시작되는 2027년 봄 북미 투어를 개최한다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "Alabama Shakes Announce 2027 US Tour Dates",
+       "url": "https://consequence.net/2026/12/alabama-shakes-2027-us-tour/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Alabama Shakes Line Up 2027 Tour",
+       "url": "https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Judas Priest Announce Spring 2027 US Tour",
+       "url": "https://consequence.net/2026/12/judas-priest-spring-2027-us-tour/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Primus Announce Spring 2027 US Tour",
+       "url": "https://consequence.net/2026/12/primus-spring-2027-us-tour/",
+       "source": "Consequence"
+      },
+      {
+       "title": "August Burns Red Announce Spring 2027 North American Tour",
+       "url": "https://consequence.net/2026/12/august-burns-red-spring-2027-north-american-tour/",
+       "source": "Consequence"
+      }
+     ]
+    },
+    {
+     "title": "베이비돈크라이가 일본 데뷔곡 선공개와 함께 현지 진출에 나선다",
+     "summary": "걸그룹 베이비돈크라이가 일본 진출을 앞두고 신곡을 먼저 선보인다. 베이비돈크라이는 18일 일본 데뷔곡 'DAYBREAK'를 선공개한다. 이번 활동을 통해 현지 데뷔 예열에 나선다. 그룹은 워너뮤직재팬과 손잡고 2027년 1월 정식으로 일본에 데뷔할 예정이다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "‘싸이 걸그룹’ 베이비돈크라이, 18일 日 데뷔곡 ‘DAYBREAK’ 선공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzc1dtbjVNSTJwMGpjZGJpX3lxYWN4ZTN6eU9JSVA3RGVrdnlGbTZ5aXptYzZlR2d2ek9GZHYtM056Q0RHaVBHdmhFTFVyVUs1U0dQSjF0bDFLWUtaN2lLSWVTTVM3Uk0zWU9R?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "베이비돈크라이, 일본 데뷔 예열은 신곡 ‘DAYBREAK’로",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0YjhhaEkxeXV2RlJLTlFfOTJfUG5aRWhPQWprRzdLcko4XzRqQ0RZNGs1YzZhRndBZWxCd1RMcHRMWnN3cTRQcEhqMVA2UGF3YTlpckk3azllbmN1RDktZWptcV9fektMZ0HSAW5BVV95cUxQSlV0ZzdkWENoNmFOTExta3cwMGtYYmFRS1lkOTBBdlB3ZHA5blVjOWVZelN4R2N0NHRNeDZ2QmJSdzJyVmRBVmxTWDNfR2xmcHppMHdrazYzU3VGUG1JUlJtLXpHR0ZsRE95RnF1UQ?oc=5",
+       "source": "앳스타일"
+      },
+      {
+       "title": "걸그룹 베이비돈크라이, 워너뮤직재팬 손잡고 2027년 1월 일본 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQZU12QVN3OFdCNnI1NDRzU2JjY3pCYjFISlRmc1lJS1F5YUMwS1JKV2tpOHk0b3FqQlR6dHN2Rzdqdjl3T2FPR2xLOVAzM1p6TlFvYzJxSjJsSmRSdGpkYXY2Q2M5SThpZi02V2stMjhJZzQ?oc=5",
+       "source": "스페셜타임스"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
