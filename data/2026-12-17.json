@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T23:43:09.013335+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 6,
+ "llm_errors": [
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 897,
+   "issues": [
+    {
+     "title": "이하늘과 정재용, 김창열 제외한 듀오 DOC로 신곡 발매",
+     "summary": "이하늘과 정재용이 김창열을 제외하고 듀오 'DOC'를 결성해 새롭게 출발한다. 이들은 17일 신곡이자 첫 싱글인 '보일러'를 발매하며 활동을 재개했다. 이번 신곡 발표는 8년 만에 이루어진 컴백이다. 기존 그룹명인 'DJ DOC'에서 'DJ'를 빼고 'DOC'라는 이름으로 활동에 나선다.",
+     "ai": true,
+     "article_count": 23,
+     "source_count": 23,
+     "links": [
+      {
+       "title": "[공식] 이하늘X정재용, 김창열 빼고 `DOC`로 새출발…오늘(17일) 신곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtbVV3eFJic3dLZHpnVWlzWGNGRUVubThDZDVIVHBhMG1rcFowS3NWMmZYdjFYT0NaSWtOOVBOSHNqZDN5WmdHUUpKV0l6dWtxcUhrQlhxb1VKZUhaakRDVW1MQUF1UQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "김창열 빠진 DJ DOC…이하늘·정재용 ‘DOC’로 8년 만에 컴백",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XZEtTOWRRa2JOV2FDaGVLal9xZzVDMDZyM3NhQXY0eWY1R2U2VVVkSF9xQnI0YnowZ0pOSGEycC1NVUdOd2EyTmF1eXRXOGE5aTEwUGtWU1dkeEpNUUo2RFByQnNtemF0bjVpaW13?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "이하늘·정재용, ‘DOC’로 활동 재개…오늘(17일) 신곡 ‘보일러’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SZ2M1U2lrbGEwd2JDWWJjTjBTMk1TeHR2YW4xZ0lmU0lZNUFXOVlueW11a1pRbmxPeWRHMjM5VHlZM1RLNklQTnlocGJDcWVXOEFSeEVBendiU0diaTVMVC13M1BHQnE3ak9zTDg1cUJIbThF?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "이하늘·정재용, DJ 빼고 'DOC' 결성…신곡 '보일러' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OSWIxdEhCZ2tVVzNVS0FjMHQtNWwyaGZlXzRqSXBrUURacTQzRmNxNUlnM1VOaFRlaU9YMkM2bjN4SU5WUlhITGZZSWFQUC1mVWJRTHB3OFo0ZDZQ0gFXQVVfeXFMT0pudFVuWWN3YmQzcHRnOUE3THVyTTUxUjJGUDI4bXpaTkN3SjFFU1YwZldxVVJER0tZdEJRLTkxVTM5ZmFoMzdnYnphT1g5WDhkeVRud1A0?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "이하늘·정재용, 'DOC'로 8년 만의 신곡…김창열은 빠졌다",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qNENNbncwVm5OR2lKQ040Z3JobDh0Zng4QllyLWs4NkdCTm5jeUNXQ0hwcEVMVnBHRldmODVtUWpzX3BURWNDX3ZNMnIyb2xnM1hqM3M0WGJqUDNsTjhFUDFmSDBaeUxsUFBNeDRNUXpHVmfSAXhBVV95cUxQQXBUb2NrMmNKV1RJSzJlMjNiOXhSSW1LWnVyRDRCOERic3lrZHkyTnZSUlZYcGFZeFF4OWFRd3NUNGZmN0tUMi1HWjBMMXpvb0VGUTlFdC1mWTNjSFIyYmdUS3RzOU9DYXlhUW1ZOFl3T1VKOGJVQlk?oc=5",
+       "source": "뉴시스"
+      }
+     ]
+    },
+    {
+     "title": "섹스 피스톨즈 기타리스트 입원으로 공연 전격 취소",
+     "summary": "1970년대 전설적인 록 밴드 섹스 피스톨즈(Sex Pistols)의 71세 창립 기타리스트가 병원으로 긴급 이송되었다. 이에 따라 밴드는 예정되어 있던 콘서트와 쇼 일정을 마지막 순간에 전격 취소했다. 구체적인 환자의 상태나 병명은 알려지지 않았다. 기타리스트의 급작스러운 병원 이송으로 인해 추가 공연 취소 여부 등이 주목받고 있다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Iconic ‘70s Band Cancels Show as Guitarist, 71, Rushed to Hospital",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYnlvSHg3SDBqdk9kWlp6MGptR0UtNTZjaVFRYTl2bWZaOVIwSnJmSHdmZHdwM1U5NHR3RjBLMGpWVG5qS01heVRHUDZ1RUh3SVF5Q2VmanVWYzQ1bHE2eW52Yi1sTlJXRi1SN0t0elRzQ2xQYjBUb2hYUE5XTksxRElWY2tLUS1DaTdhN2tOMnRuNnFhU3pudmRkNlgzWjY1OW4zUE5BcHJlUQ?oc=5",
+       "source": "The Daily Beast"
+      },
+      {
+       "title": "Legendary rock guitarist, 71, hospitalized as band cancels concerts",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTkR1QjJyZnJhYVp5bkF4a01VT0NKYy1ROHNKbVFHNExvYXFESUlvU3NmQ0VldEpodkc1a3cwZDFqV3JwU0tMRU1sYTc2d2pTdmJZUmtCeE43QW5EZHB4M1NJSXFYRmFzSzVHTDlkaHNiY0ttNE12SXZwZV9VUlQySWhWQWlmV05uQ01IdXlLOXhpUVkwYXhueDU5VDRWNHlzakxKUlh4bmJXcTR0RHRRdE9JUjJRaGdsREE?oc=5",
+       "source": "Lehighvalleylive.com"
+      },
+      {
+       "title": "Sex Pistols founding guitarist rushed to hospital as band cancels shows last minute",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0wzRjdIeTBnM1lqa2Y3Wml1U1d3MkpPRi1wVTg0TTkzRG9RR0g2VG9UbHg1QnotZmVPdTZaeVFLRVJTNHoyX1MzUlNVbFI0bHVwU1B4aXk4ZlNoX2N3blN3YVhvYnJqQTNGS0hrbzBsbWMzeW0xODEzZnBmTTZfR1FTN1paSVE?oc=5",
+       "source": "KCRA"
+      },
+      {
+       "title": "Sex Pistols founding guitarist rushed to hospital as band cancels shows last minute",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdjRrVHlkVTlYNGp6ZFRTZEEzTFZXdDN5M1dYWjE3VmZNREtsOUFQWlotdGtfYUpqYk5fRlVKNVU4V3BXaG9hZk5obXZ0UE92TXR2ZXJsM3hvZEM4WnJvaWh0NzZfWmd4VmRsbWloQXNjZDN6UmdzeE5aU1lVSTBSdkg1cVRJS01qclA3QWEydnB3Mm9JalBaWFZQanJ4RE9WXzN4Z0Fibw?oc=5",
+       "source": "WBAL News Radio"
+      }
+     ]
+    },
+    {
+     "title": "도치 측, 고티에의 샘플 소송에 캐피톨 레코드 책임 주장",
+     "summary": "래퍼 도치(Doechii)와 소속사 TDE(Top Dawg Entertainment)가 고티에(Gotye)가 제기한 'Anxiety' 샘플 관련 1,000만 달러 규모의 저작권 소송에 입장을 밝혔다. 호주 출신 가수 고티에는 자신의 곡 샘플에 대한 대가를 받지 못했다며 소송을 제기했다. 이에 대해 도치와 TDE 측은 라이선스 대행사인 DMG를 통해 서면 승인(clearance)을 받았다고 반박했다. 또한 이번 사안에 대한 책임은 캐피톨 레코드(Capitol Records)에 있다고 주장했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Doechii’s Label TDE Responds To Gotye’s “Anxiety” Lawsuit, Says It’s Capitol’s Responsibility",
+       "url": "https://stereogum.com/2542125/doechiis-label-tde-responds-to-gotyes-anxiety-lawsuit-says-its-capitols-responsibility/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
+       "url": "https://consequence.net/2026/12/doechii-statement-gotye-anxiety-sample-lawsuit/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Doechii’s label responds to $10 million Gotye lawsuit: Singer had clearance to use sample for Grammy-winning hit ‘Anxiety’",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYklOQTVSXzAxZFpSeDJ2TlR0aUdaSG56MHVydHhUWjloZ3gwMXpiYXpJYmI4c3hPWWRpamUxOXNFZzd2RVJZVVNmZlExZE1jTXl3UEJkcTR4bnJtYlhDS1YzX1JpSDUzb19pbjkzYXZDRzNOa2o5WkxTVzB4SUFZS1pxNW0tN0I5SWxsb094RWhENTlhcWRNczNlNXlKMk5pMU9MeUVSWk5TbVA5RVhSLUFEM2dud2xGS2FaSWhPNVdZZnJHWjdLNUVKUnJGVVFnM09Ha1BkOXJWa2FEcEZVVjN6TEtFRmI5YnNSeTNmM2VGSDVRY2tlYUpKQWlwUWJNN0R5NHl5bGhXYmdkOVpB?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Doechii responds to Gotye’s ‘Anxiety’ sample copyright lawsuit and blames Capitol Records",
+       "url": "https://www.nme.com/news/music/doechii-responds-to-gotyes-anxiety-sample-copyright-lawsuit-and-blames-capitol-records-3979177",
+       "source": "NME"
+      },
+      {
+       "title": "Rapper Doechii responds to Gotye's lawsuit over Anxiety sample",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSTZPVWV0NHRnUm80cjBwNFlGZ0EwblNoOHkySDhCbi00R3g2M2NMcFBYaHNuTWYtRkNYdkdlSHVYLXdLVFhOM1M0N2JWTWVvWmRRMzFuSUhtZXJQRk5JVnZ6R29PSGJfOGh2QWh1Q3RNQ2h6R25wQnU3R2xNekExajM1OWxkaDBjb3lFNGdQUl9ROFJmSEdBWHZwckhEOGljYThwbENEdw?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "스트레이 키즈, 디지털 앨범 'SKZ-REPLAY 2026 Pt.2' 발매",
+     "summary": "그룹 스트레이 키즈(Stray Kids)가 팬덤 스테이(STAY)를 위해 새 디지털 앨범 'SKZ-REPLAY 2026 Pt.2'를 발매한다. 이번 디지털 앨범에는 총 21개 트랙이 수록된다. 앨범의 타이틀곡(Lead Track)은 'Irreplaceable'이며 발매에 앞서 뮤직비디오 티저가 공개되었다. 음원은 2026년 12월 17일 목요일 오후 2시(KST, 동부 표준시 기준 오전 0시)에 공개된다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Stray Kids release the “Irreplaceable” M/V teaser ahead of 'SKZ-REPLAY 2026 Pt.2' on 2026.12.17 THU 2PM (KST) | 12AM (EST).",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aZ1UtREJTWE0xNFVfYTFGcTZZWEpIWW1PMVlJaGozeVl3aVZwSkJzS0xFbFRXWlQyeExFdTdreDhwR0FsSHg5WFU4ak9GUmhqaENsYjcyVGFhVVdwdkJqS2FJaktPZlVwYlhaMU9iRGs?oc=5",
+       "source": "Complex"
+      },
+      {
+       "title": "Stray Kids release 21-track album SKZ-REPLAY 2026 Pt.2 for STAY",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnhTVjZvN0lGVWwtd2pZZ3dMemJPTGtMSUt3SzZtOFhvMEwweE90N082MzlKaUQ2QjNqb0dOUTVMNzFNYTlHa0xwTHNvUTBxVEQ2NmNLeUFVXzZCZ21fdTBPR0lXVlU1U25ZUFhyOUN0RWZ5ZXNaaTVHR3QzVENhU2RBMVhmSks00gGcAUFVX3lxTE9kTFJtdlVXQTlWLUpmNTFwZV9xWUh2MmY4VHdkbGNmRkZ2U3RieFhJNVJoQkdUenp0OHJ0cU1nbnFyRU5ES0Nkd1NsZ2pOVDJUZWVxNG1GUHh4WnRscGdNcmZ4SzVudmxESGJPcnktYkZaYU0zZTlFZFdWejN5dUgySFhmZFA4dzVmSTl1Q3QzR1lORURCT3lwTXlRMQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "Stray Kids Releases New Digital Album 'SKZ-REPLAY 2026 Pt.2'",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmFiUlVLR3NnR1dVR0U1aGljNTZSSHNLTDlWY2Q4SXNsVGF3Nmljd0cydVRCdzNNYTc5V0RpYWVqakpDcU1NTEdWOTF5ZFdzT2x3T2U0bUM5VzlmUGlFeWtJU1AzMUZLempqdUZSS3NIdzUyb3RLNEY3TWFKNWZkM00yYXdDYUJMUXZBTWl3?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Stray Kids to release 21-track digital album 'SKZ-Replay 2026 Pt.2'",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbU82UVB6UUVfbmJaWWc3bWhaUFRCNUlGVy1CN3E4X0d4QXpWakQtX3FoU05zWDZDY2R1QUMwYklwRnRVMDFNV2JqX3FGbGZSNUF6TzVwVVVxamNEbVpCekJDMDQzMU1UM1BJQ0VGdmRHMlpTUWM4Y3piWGRUY2JpazRpVW0xNVpWcWVnQUZjSF95MzZ5SXFEcmJIZDZTanNFVzBfNTRqdDhNWnVvZDB5WnY3SEQzVUlSUUhiOQ?oc=5",
+       "source": "Korea JoongAng Daily"
+      },
+      {
+       "title": "Stray Kids Set to Release New Digital Album \"Skz-Replay 2026 Pt. 2\" Featuring Lead Track \"Irreplaceable\"",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmVabEJEcDc2T3JQY2FDLXBTVm8tXzdZbWlFSkRjX1AtRUVKWTU0M0dXeF9UN1BCMGdNaWFCTkVjVjh5dGM2MDk3bDlWbDJJY3lHSUpyODYxMmk4Y1pIVWIzMXdQWjhKd3l2RkVTbHZ4Mk9SSlVJU3k2VHZCTmRfNUV2ODZuQTM5ZEhUaG9zbk84UFRQLXFyWm4waDIyZGJwSzJjb3dMWkFMckwyUUp6T3dPN3l4eDJldHpSakliWnoxcVUyLTl5aWNtMA?oc=5",
+       "source": "hellokpop"
+      }
+     ]
+    },
+    {
+     "title": "테임 임팔라와 제니의 'Dracula', 그래미 어워드 향한다",
+     "summary": "테임 임팔라(Tame Impala)와 제니(Jennie)의 곡 'Dracula'가 그래미 어워드로 향한다. 보도에 따르면 두 아티스트는 해당 곡이 거둔 거대한 성과에 놀라움을 드러냈다. 'Dracula'는 예상 밖의 큰 성공을 거두며 그래미 진출을 앞두게 됐다. 이와 같은 소식은 다수의 현지 언론을 통해 보도됐다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys",
+       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQei1UTXJORDgway1Ra2dGdUNaTnVtNHRscHRCV25DcEI2ajFvbUg1ZURaalEtNzlJY1lfdDRRWGFZbml4Nnh5c2s3Uy03NGo2RFpzOG52TWVvODhxUUx5VGxPVEJNTlQ2QUdlcWpIOWJVbU9jRDMzeGh0aTZVb2NaeTgyTUl1QU1nSlV4N2hvdzBFX1gwVnNCQVJ3RTJ1b1VTWWlDS2twRWxiNnd3NEtOazQxTF8ta3pjUDMwcVJDRmZYbi05YnZpRGh0X3p6SVNtMVJ1UHhyR2tYOXNEUWh0SkhMSWk2OWxPZzdxUGtSQy1tTFpldFdxcDdMb2VVQWVONnJGTVJWandMNW9RRkZiNA?oc=5",
+       "source": "Bozeman Daily Chronicle"
+      },
+      {
+       "title": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1NBSWd0ZWRvSF9OeEF0ODRTd1Rac2JoM0l5WldVZGg0LTBaRkMtUFRjVTJoUU9TdXBLMG9UYWQxQXEtUWhGVld6SHV2MWVtRWJhQmp4cG52QzVOVkpfSEotVVViVGJnNUFFSzBPR2swS1R5Q0VpTlZLTjB5MkF5bDBLNHN4R1VVMmV1LUw2VFZBa0ZjRDM3ZXM2T0JkTzdPS2ZKRmtpclFGUnNxTm5uN0JXWmhBeFNUeGVoaFg1UnlmUmhTUkFkUERRMEVFc1BnN3dnanhhWXpYRm1vMHMxNkRwZDZuQzdnRmxUQm1ScTBRREVhTF94N1pJTGN2MFFpSUVDcw?oc=5",
+       "source": "GazetteXtra"
+      },
+      {
+       "title": "Tame Impala and Jennie are shocked by how huge ‘Dracula’ became. Now, it’s headed to the Grammys",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVkwyMUtNWnhORnpRa0pmblV6Y0tjODNadmNSOGNwZWNzN1kyYzQtZXJwb3dmRC1HZzhYTXVKb0FkSlBUVDVOd0FNR21hblZsWnBPblF5Y0NKNktFNENvQXZiQ0dhZGZiTlZiMVdoZFFYZkxCeHdxVlBhY0NlR0xOX3lBamFHNWpncnRWaTdjMXRFbXpldW8yaFo2RHFnNlF0Uk5FNW1LTEhfZjN3bVVIb1d0ei1zcUdjR1RPdE5ZdDdhc1BnRHRIV0N0Ynl3aUdPRUdwSktwcmFtSndnTktwSGY3d1dYQV9RSkt4MExlcGdkaXB6NG5tOGd30gH6AUFVX3lxTFBWTDIxS01aeE5GelFrSmZuVXpjS2M4M1p2Y1I4Y3BlY3M3WTJjNC1lcnBvd2ZELUdnOFhNdUpvQWRKUFRUNU53QU1HbWFuVmxacE9uUXljQ0o2S0U0Q29BdmJDR2FkZmJOVmIxV2hkUVhmTEJ4d3FWUGFjQ2VHTE5feUFqYUc1amdydFZpN2MxdEVtemV1bzJoWjZEcWc2UXRSTkU1bUtMSF9mM3dtVUhvV3R6LXNxR2NHVE90Tll0N2FzUGdEdEhXQ3RieXdpR09FR3BKS3ByYW1Kd2dOS3BIZjd3V1hBX1FKS3gwTGVwZ2RpcHo0bm04Z3c?oc=5",
+       "source": "DC News Now"
+      },
+      {
+       "title": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWF2YllpcmMydU5yQ19aZjVtU28tcWJuRHh5WWstNlhjMl9zdG9TN2RSSm5QQ0dqdmYxa1hqb2V2Z2s2eGN2aExmbFhvWjh2aEZDSTBocDh2UjhrX2o2SnMxNGtVTjZCOVZiLXJYd0xaOW4wRVRIc203VUlKQnVucklJamc1MTZmckp1NGJ6NzlvQ1hYOVNWZzVzTHJrS3RQanBoWG14RdIBrAFBVV95cUxNeHk2NGg1Tnh3aHVvUlN0YjJzYXlJSng5aVdJWjBNOXl2ZkN2T2NPa0hoTTNNb2RteGdxTl9Lcm9fdE9yOXQ1RFZQMVh3Q0dPSFE0VnhUVXJpUWZVTFBqOEhJLWtOYU9Jd0lHZGNVdW1YNHVlek9mREY2N1JrejFCQUJmNWVBTHlsWlZ6M2pUcTFrenhSUzZlNmkyNTVkRGZHOFp1Y2xBRm1uSlEy?oc=5",
+       "source": "ABC News - Breaking News, Latest News and Videos"
+      },
+      {
+       "title": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSmVockFvNlRqOThtcDAtT2V3MGUyZmM0TDgySnBEOU9RaHVBa1prOG5yWC02akFPaG54VEJrLXVXeEdEcGRUM3E2cGUwekFsZTZZYnB3U05HcWluRl96ei1CaU9xMmcwdVl6cEtYeE9qRWE5Sm83c212RmRITHJvYTdCNXhER3RPUTV3YnpKYWRuNGFtbklkUzFkcFlvQzU5SmFEVklyVjdVZmE5UmZrMEpIZWVPUjZ0anotZWphRW9FbV9CRE1nRW1sc1B1ejNVQ0YxLXRfeUNNSS1rYkJSWWhIMDk4aGlRaldwaDJ4Q25WUXZGa2JtelpOdnV6RTBzSWJJYlhhWQ?oc=5",
+       "source": "Idaho State Journal"
+      }
+     ]
+    },
+    {
+     "title": "김용빈, '트롯뮤직어워즈 2026'서 '올해의 가수' 선정",
+     "summary": "'트롯뮤직어워즈 2026'에서 김용빈이 '올해의 가수'로 선정됐다. 이번 시상식에 앞서 성리와 장한별, 김용빈 등이 참석한 레드카펫 행사가 열렸다. 시상식의 'TOP10' 부문에는 박서진, 박지현, 성리, 손빈아, 손태진, 이찬원, 임영웅, 장민호, 장한별이 이름을 올렸다. 행사는 시상을 진행하며 성황리에 마무리됐다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "성리·장한별·김용빈 등 '트롯뮤직어워즈 2026' 레드카펫 행사 열려",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZeXplM29VUzdmODRxdi1VVXhIZ280VEJkZ1pXZjMwd09fajRoRHNoR0x5M2t2LWJ6ZVpzMTZvY1pjeEdZWkZuVXRTajdxNnJPanF1X3RfN01LblJPWlNxcnVmOENDcWs2MzhuNi1mMA?oc=5",
+       "source": "전남일보|진일보"
+      },
+      {
+       "title": "김용빈 ‘올해의 가수’, 박서진·박지현·성리·손빈아·손태진·이찬원·임영웅·장민호·장한별 'TOP10' ('트롯뮤직어워즈 2026')",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05RmpqSEphTUxLZUE0RWZyUFQ1U25CUmczZk5mTEdvcjdoM29wdUZYSnVEeGhVS3V1cmgwbThid1lRSl91OUxoVTBvMk9ZX00yWjBXaVJSOVozMXlCMW4zYTZNNGxOUQ?oc=5",
+       "source": "뉴스컬처"
+      },
+      {
+       "title": "김용빈, 올해의 가수 선정…‘트롯뮤직어워즈 2026’ 성료",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazh3aEtQYnpFOEp0S3RVOVR2bVJ5M3hkUGtfbUNaSy1rMXNIcUxma013cDFDTnp4bFJMSEdwMmJBTVM3a1FLc05FNmZmTm9sQnU0bl9VYVJPc0JVbFlRZXBvRVQ5a2RYMWNGd3dCWjJaSzRhSTgyLWhPeG15N01ZZERoeWF6bGhZaUc0TmtnSXl5ZUnSAacBQVVfeXFMTUU0MUpjS2hPQ2VVUVNKckFXTFdtVmp6T25tOEp3Y3BlLVFYZzVJdGtiZThVSzRpZ0tPYkdLUjN4WFJOdm1CY3RkTm5IMm9fRFJVd09sS2ZjbTdNSXgxTWx1WXBkdkQ3M24zWVRZbWhlT0pIN3RFVkFrV2p6NjZXNEtRRkJOTE5jc2U2SE9rZnhQQVdaNGxFVjZ1OTc0TGctSUlTYVBWVlU?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 원, 6년 만에 SNS 계정 다시 활성화",
+     "summary": "래퍼 원이 실종설이 불거진 지 6년 만에 SNS를 다시 활성화했다. 원은 그동안 6년간 잠적하며 활동을 중단해 실종설까지 제기된 상태였다. 이번 SNS 계정 활성화를 통해 원은 오랜만에 근황을 전하는 생존 신고를 남겼다. 6년 만에 전해진 그의 깜짝 소식에 대중과 매체의 관심이 모였다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "살아있었네…실종설 불거졌던 '6년 잠적' 래퍼, SNS 활성화 '생존 신고'",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LYWUxXzV3aHVGejBtbmM4X3V2MERXZFVnc003cnRUV3lYSU1tSEthbnpyZXVmUGNRb3R3ZGVabEpFV2VDUXhDaHBBanZxZ0dqYVZNZEIxbTB1cTNSUUQ4NWdGblRqV24ycm1mVUs0MkU?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "\"살아있어 기뻐\" 래퍼 원, 실종설 속 6년만 깜짝 소식..SNS 활성화 [스타이슈]",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BWTVWemluZndUZ1BpYmlpR0E0dWdqN2pMLWtEYW1sSjYxZElheDMzd2E1SVFWd0NVZHJHNGZPaXZDSlNYMU1CQ0J5M01YUVZlUHpoN1U5aHlKVzJidk4tMVRLZlgyeXYza3J3WEpFcXBYZE0?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "'실종설' 래퍼 원, 6년 만에 SNS 활성화",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NY1dFTXpVSzdBMXZ5RVFOM2Z0NTZEMUl6aHNqbGttSmY5ZU16UndMTTN1RTgweWpaVFpxVVk5Vm5fLWdmejFRT0Z6XzVlb2hwUGV5YQ?oc=5",
+       "source": "iMBC 연예"
+      }
+     ]
+    },
+    {
+     "title": "젤리피쉬, 신인 걸그룹 '앤무아' 내년 1월 정식 론칭",
+     "summary": "젤리피쉬가 신인 걸그룹의 팀명을 '앤무아(n Moi)'로 확정하고 1월 데뷔를 알렸다. 이번 신인 론칭은 그룹 이븐 이후 약 3년 4개월 만에 선보이는 것이다. 앤무아는 내년 1월 정식으로 가요계에 데뷔할 예정이다. 젤리피쉬는 이번 신인 걸그룹을 통해 음악명가의 저력을 집약해 선보인다.",
+     "ai": true,
+     "article_count": 22,
+     "source_count": 21,
+     "links": [
+      {
+       "title": "젤리피쉬 걸그룹 앤무아, 1월 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tbVdpc1g2STU1NWh4RFc3VkFlb0xVb3NhZEd2NFZKVkRBU0k0b2J6YmdGTkZYRGdHS1ozeGctdHdsejMwcW82VEVZLUU0cEQ1WWI0bEtyX2g1VFBtQnQySEZ1aUc?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "젤리피쉬, 신인 걸그룹 ‘앤무아’ 내년 1월 론칭…이븐 이후 3년 4개월 만",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUUV4Rm5lOUtQYmR3VU5UYWJuTFI5aERUUjkzOTloYXFOT052TEZNanUwLUZySVVIZTljZEdDcFhneXM4cHk2MVJoT1pJd1dWQ21UTlM5NXJib0R4VTRudEViOV9KUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "젤리피쉬, 2027년 첫 신인 걸그룹 데뷔…팀명 ‘앤무아’ 확정",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUTF4c3ZYWlh3TmJLUGFuZm56eHNoWTZpNVUtaFI1dzNIbXZiZTBRdzJWYzY1NFBXc21mMnlsNi1OTEEyaXBnU3YzbDAyc1NjU05EalBCaDJia2UwOG41WTNoR1R6M0hrRU1z0gFrQVVfeXFMTWVRMXhzdlhaWHdOYktQYW5mbnp4c2hZNmk1VS1oUjV3M0htdmJlMFF3MlZjNjU0UFdzbWYyeWw2LU5MQTJpcGdTdjNsMDJzU2NTTkRqUEJoMmJrZTA4bjVZM2hHVHozSGtFTXM?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "젤리피쉬, 내년 1월 걸그룹 '앤무아' 론칭…이븐 이후 3년 4개월 만의 신인",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PcTBrdUFJQVN4RS1XcVdvdjh6dFFwRUtUX1pSaWJJeHRrbm5KNGJjeU5mNGpWeHBpa3B3eVc4b2I0dmdPWXNZTFRNdjcwTHZveURTNHhDMVgzSTZt?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "젤리피쉬 신인 걸그룹 온다…내년 1월 '앤무아' 정식 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU29EVXhLb3QtYTlROW9IVGhKV2VwVmhoZzhOSkFWZFJOanhPanhqaG5nMFVjRDlHbkdzcWJZLXAyUGVnUnVsdkozblZ5YmhTSmJkejZRNA?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "더윈드, 내년 1월 5일 미니 5집으로 컴백",
+     "summary": "그룹 더윈드가 내년 1월 5일 컴백을 확정했다. 이번 신보는 미니 5집으로 발매된다. 이는 이전 활동 이후 약 5개월 만에 발표하는 초고속 컴백이다. 더윈드는 새해 시작과 함께 활발한 활동을 이어갈 예정이다.",
+     "ai": true,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "더윈드, 1월 5일 컴백 확정...새해부터 달린다",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkXzRpc2R6RHA0Mkd1ZFdILWtvVHFadHZPZ3FFVHFvM2ppVnNSV3M4cWFjMHZZT09aQzR3cDFuN19ZYzE1aFR5XzRJRlRzRDVBeHNVMUhCWTV0UjFhNmZMYWZqdW15Zw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "더윈드, 1월 5일 미니 5집 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05a3pHekVkbC16cDg2ajB6V053UlR6eTJ6RlN3OHU0SmpQbnE0b3lPd3B4Z05saWZIUUU5TjBlUkZVX1c0YmpqOG1yNDVaZEE4ZWRLOFg2Nzh1dkdsdjRrc0hxcFRUM0pwN0lzMGtZaWJxZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "더윈드, 내년 1월 5일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wVkpJMDQtWEF1bDlDWnAtZEh1TVRXV3JzQnVldGdmd09UajNLUjlpWnhmb3Q0T1JXekZqRVVqZFlUSTQ4Y2Y0cFM4bGswMnl5a2ZtMy1UUUZHTzdKN3JDRV83ZWs?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "더윈드, 새해 바람 타고 온다…1월 5일 컴백(공식)",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iYVBPaEJCdnFBY0xab3hrV2w5TWdPUExwd2hjU3lfM1FWbzNnYzR5RF9PV19OV0Q3TGJxMDI5S0NjX3ZDeS1nbU5qSUFSekU?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "더윈드, 5개월 만에 초고속 컴백…1월 5일 미니 5집 발매",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UNVgtMDB1ZjlOVGQ2WHRNVVl5XzkzZEdxRmF4X2thSzlLbjZINTdodk1BM2tLVFRpY2Roc3VIdXNhZmQ1VUpxZm1LUDFmSU81Q1FobVRVZ2NQU2lx?oc=5",
+       "source": "뉴스핌"
+      }
+     ]
+    },
+    {
+     "title": "배진영, 29일 첫 싱글 '26' 발매",
+     "summary": "가수 배진영이 오는 29일 첫 번째 싱글 '26'을 발매한다. 이번 신보는 약 1년 2개월 만에 선보이는 곡이다. 배진영은 29일 음원을 공개하며 컴백 활동에 나선다.",
+     "ai": true,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "배진영, 29일 첫 싱글 '26' 발매…약 1년 2개월 만에 신곡",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FMnpUdk12V3NsLTJpSWhWSlhxcE52MHZIOE5ZS290V3VVOTZsU29SNDdxelNOV19iOV9aeDhwZFFwVFlGUlI5bGxfQnVlV1pjZTVzZ01iNUFhVTZfQnRhTUVsWG1SdnhiV0dnel9UbmRZOVRo?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "배진영, 29일 첫 싱글 '26' 발매…1년 2개월 만에 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9raS1KT3FRV2dKdnd2d3ZfRnNsLWVibFB0SjFfbHdwRnpZVHl1ZTBiNjVqTE1LRXpKbFN1NXBUdUNwcmdqUjN3ZDh4bTdOc1Y3S3hqOUdzUXVOQ2gw?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "배진영, 1년 2개월만 컴백…29일 '26' 발표(공식)",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zek1yZjBEa2NJbHh3UlN5M3JPUS1kLWxYOG83TVkwbzVFeWdZRDFxcUFhaUdxUXZYUHh3bDJVbXhCZFlQcG16dVdfSVVoMG8?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "배진영, 1년 2개월 만 컴백…29일 싱글 ‘26’ 발매 [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdUpQY0tHQnI2YmM4ZEQyTXdTRTFqRUVnVlpwYlBReGZjeVdzQTJKQkNSSHhhdFdzVlFtbmRYMjdham9lc09OSURlTFg3TFBLVGgwN1o4cHEzTkk?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "배진영, 오는 29일 첫 번째 싱글 '26' 발매…1년 2개월 만의 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01dGJVMmpyQkV2dVhoQ0pTbTJHUGVtbDhFR19xTTdBYWRJY0Fwb3lfc3JjTXJER0Vrbml6NWdNVzFOSUVYRExHYkZ0V1pEMFlIaWJyc0hwZ1FJaHo0SmdGdC1lSDVMdXVi?oc=5",
+       "source": "CBC뉴스"
+      }
+     ]
+    },
+    {
+     "title": "한일 지원자 5000명 몰린 '밴드왕', 내년 1월 22일 첫 방송",
+     "summary": "오디션 프로그램 '밴드왕'에 한국과 일본에서 지원자 5000명이 몰렸다. 공개된 현장에서는 윤도현과 이홍기가 참가자들의 무대에 기립하고 환호하는 등 열광적인 반응을 보였다. 한일 실력파 참가자들이 베일을 벗은 '밴드왕'은 내년 1월 22일 첫 방송된다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "밴드왕, 한일 지원자 5000명…윤도현·이홍기 열광",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LN1lQUDdsNEcyME03NXltOW4tXzVucU1WY2VHOWNhellxRWlpclN5alRfRjhKYTNBZ2owQzl6by1JVVg0QXRqcW5PNXRUOXUtUkliWHRHdFpDWHRveHg2TUNXMUw?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "‘밴드왕’ 한일 지원자 5000명 몰렸다…윤도현·이홍기 기립하게 만든 무대",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUXk2aFFKUHo5LTV4QU85anVhZWp5a01lV3YxS3hXRmZpUGxZM212ZXFjaTBrb19DWEtSWmxMdW9BdGRZNTZKRUdJSjZtMU5KamYwUGl4R3hScWxCUXhBTFFLcDE2Zw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "윤도현 입 쩍·이홍기 환호…'밴드왕' 한일 실력파 참가자들 베일 벗었다",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wODF2alh5aUxSR2Rjd2ZFbVFKRWp4d2JEZHZJZnVCOG4wSnotelRuT1d1SG1qSWVYc2l2Q2Rsb296cG1FQjRwNHdWNElpQThGMVlqaGo1RTJfMl9YMGFudQ?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "윤도현 입 쩍·이홍기 환호…'밴드왕' 한일 실력파 참가자들 베일 벗었다",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1X1VEYnBLMkJ4M0F3eVJ0LVZtbl8zQS1XRU1DSFNGOGhMRERUaTFWcHpUNXdtMUhQd3RqNGp4Q0MwM1dVZ0ZoS1FnVE9nam9aUTVkeC0yWmluQQ?oc=5",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "윤도현도 입이 쩍…한일 5000명 지원한 ‘밴드왕’, 내년 1월 22일 첫방",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrWnduMWlrTHJhV2JvVWp1eXFITmRicjZ0eUxpSzZEektZNlBldnFYUnlUN3dvWDNNSzFILTFQV0YzY1RMM1VxdGFia2c5UEYtcGVMYzU4VzFyWkU?oc=5",
+       "source": "일간스포츠"
+      }
+     ]
+    },
+    {
+     "title": "아이칠린, '윈터 센트' 성료하며 정규앨범 신곡 최초 공개",
+     "summary": "그룹 아이칠린이 7인 완전체 공연인 '윈터 센트'를 성공적으로 마쳤다. 이번 공연은 정규앨범 발매를 기념해 열린 리스닝 세션으로 진행됐다. 아이칠린은 현장에서 직접 작사·작곡에 참여한 곡을 포함해 정규앨범에 수록될 미발매 신곡을 최초로 공개했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "아이칠린, 정규앨범 미리 만났다…7人 완전체 공연 성료",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1SnFTc3UyOXJXMHhCN0dTZDZGQmZYdW9IYkU1b2NzOHpNdk05RUxsME5XOWVoaWZFRXBUeHM5TTJoWV8tTWgxZktSZlhKazdEeUhBTmgyQWNsS2VySlpCbzNxa2VtZw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "아이칠린, ‘윈터 센트’서 정규앨범 신곡 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oMlNjbF9BNUtsc3kxdElNdTkyM0tZaEZXVnFiOXlfbktJQlE1cVR2WG5SeTRVYnRGRTlhUVVIUWdvRGdjclJRMGZtamNJVzZMUlg4Ymx6X280SkprUlQtTWFJTmxBWWFQVHA4bjVtTXlJdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "아이칠린, 정규앨범 발매 기념 리스닝 세션 성료…미발매 신곡 최초 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6S1dlNUlKUjI1clZscmVOSm00WU9NeGpLS1JhSGtrMHAza3laS2tybzJBNGgzbmJDMC1zSlRNdHRIQmRSVm0ybmxvVU16QWo0dE9MaVhtX2hGeVRsRWh0UGEyVUFNdmVo?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "아이칠린, '윈터 센트'서 정규앨범 미리 만났다...직접 작사·작곡한 신곡 공개까지",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFYmNCQThpMEl4Y0N1Y3U2VUFpbFhsUVp5eVZ6cHN1UDByaWVwbW94X0puRml5WHhHT19nUmYybkUyX0YxbHdtRGtNRVNhRXhZNUc0?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "아이칠린, ‘윈터 센트’ 성료..정규 앨범 신곡 첫선",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FdTZzU3pBblBpZDljVzdONlM0d0JFbHFqNVpoc29uV3NwVkl5R2hPMnU3S0FHQ09TQ3doc0Fod3BxQkdTNDM4?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    },
+    {
+     "title": "김다현, 자작곡 '마이산' 20일 발표하며 3개월 연속 신곡 공개",
+     "summary": "가수 김다현이 오는 20일 신곡 '마이산'을 발표한다. '마이산'은 김다현의 100대 명산 등반 경험을 담아낸 자작곡이다. 김다현은 이번 신곡을 통해 3개월 연속으로 매월 자작곡을 발표하는 행보를 이어간다. 이번 신곡 발매로 김다현의 창작 역량을 다시 한번 입증했다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "김다현, 100대 명산 등반 경험 담은 자작곡 ‘마이산’…3개월 연속 신곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xV0tFQ1hSRU5JNU4tYUtsQTJ1MlZOZS1XaTJNejB6aUw0ZG5feTRMTUdxRlJhcTZJZnBhUVlnSkd5VDlKajZnZE9oWmpGeUNDNHItSk1TU2ppWTluM3dKSzg5UGR2UQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "김다현, 자작곡 ‘마이산’ 20일 공개…3개월 연속 신곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5Q3FtOUFTNE14NVoxeXBXX2dfTFQ4RUQyanY2dWprdllzeFlBSVhFTlNlQ2JZaWI2T3F3UnJsNUY1LWZHUU00Z0lLRDh2U25NNkZFZFpGZ1VPYW54RTJxRk53dDZScHlHdDhlZVJvbjFwSG43?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "김다현, 20일 자작곡 ‘마이산’ 발표…3개월 연속 신곡 행보",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PMVBmc2NsTHJtTk43aHh0N3Q3V0EydTM0LW9vT2VvTjVCdEhTUlZlUF81Tms5eVVpMDgyaFF3Q3dXRFVOX0FsR3dxRHpwRHgyZkxoSFZwOFRiN28?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "김다현, 20일 신곡 ‘마이산’ 발매…3개월 연속 자작곡 발표로 증명한 창작 역량",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85RFVkejY1Z1NTVFdpdzNXaEc0aFcwRzNkY1hBRHlNcTNhUGhBVXVUTVEybjZKZWdRempsLS1ndkRYQVhDMV96NlFual9xc21SMjdnWlpXMnNCX0FhZDk2b1QxSQ?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "김다현, 신곡 `마이산` 20일 발매…3개월 연속 자작곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ua0tNeXhsR012WVFBTE1USThJOU1mTUJQSVVaekFzLWZXam9KanBiVUZwYS0wazBDSjFzRG84ZHNnWmNrQ05LTkJHOVNLZmthV0ZwNDFFNGEzcXBVMlM4Ry1qalhzZw?oc=5",
+       "source": "마이데일리"
+      }
+     ]
+    },
+    {
+     "title": "신인 가수 코이, 신곡 '블러프' 17일 발표",
+     "summary": "신인 가수 코이(COII)가 17일 오후 6시 새 싱글 '블러프'(Bluff)를 발표한다. 이번 신곡은 기획·제작사 브로큰을 통해 공개되는 딥알앤비 장르의 곡이다. 코이는 기존의 어쿠스틱 감성을 벗고 묵직한 딥알앤비에 반전 사운드를 더한 변신에 도전했다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "코이, 오늘 신곡 ‘Bluff’로 딥알앤비 도전",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WVBDRGpTWFB4Q21yNkZINzBEVDVmUTVJc09ycHdTdHMydGVtLTRQMzk1QVhpV1VfUXVNdmpqWEVINmNLRjdBdXJpcUp0MHJ3T1MzRGpKMW1UWmtwTGlYWnVnaU5NWklJbmhJV2JOeGMyZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "코이, 17일 신곡 ‘Bluff’ 발매…딥알앤비에 반전 사운드 더했다",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZVlVSC1lWWdtWFNiMTIyYVZ5T2U0a2lkUHlLMGMzR0hKd21lV1BYQ0ZDSWVLUFJXQ05EbEt2bVdyMGFKVE9sSWZjOGhwR1ZVYUxMTkZTb1FLT2FfRW9IY3QyUVhoQlNBYm9TRWdzUVFlaDVU?oc=5",
+       "source": "아시아뉴스통신"
+      },
+      {
+       "title": "코이, 신곡 ‘Bluff’ 17일 발매…딥알앤비에 반전 사운드",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFak5XbDJLWk52Tm8xaVRHTHowTHBSMklIQk14T0lIMG5OblkyYjlMM2xGUFAydmlMM2ZzOHViT3R2ZHRLQnBSSVRaSUozV1N3TzByUXJ6OXlUS0k2Sm5weGJHSnhBdGRQVnBZ0gFvQVVfeXFMTWI1R0xXbm9YSThRMi0tMzhlcmdmaktHVDV4aVlzV3prMlJKbjRrSEdjUmlSUGdLTnphWWt3OXh2SEllQUI2ajZFN0dwMjFwY3A0YmpXaTZiUV9zTzlkdklMalpoZzU2NXBCZDZPZE0w?oc=5",
+       "source": "한스경제"
+      },
+      {
+       "title": "신인 가수 코이, 묵직한 딥알앤비 신곡 '블러프'",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOaUtDbV91aTlLbnJHRXJ4WTlieWxwVFItQmdZT0ZoX1RKYnRIOVNwX1NTX3F1Nkcza0tZb3BZN1U0WWd2Zm5yQVlBR2lWUVU3b1BnQXZpRkF1ZzTSAWBBVV95cUxPRXVRZVFOSE4xby0tN1JaNmxqQlJSdkN1UWFSbTg1djlxajBBRnE0T3pjaU1QMEFyZjROQzdXZWE1OGZpZ0hqemFEV21mcGFoMDgzX3RCUWlSM1NrS1hTcVQ?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "신인 가수 코이, 묵직한 딥알앤비 신곡 '블러프'",
+       "url": "https://www.yna.co.kr/view/AKR20261217082300005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "김남지, 남편 향한 신곡 '당신이 나의 행복' 17일 발표",
+     "summary": "가수 겸 노래강사 김남지가 17일 신곡 '당신이 나의 행복'을 발표했다. 이번 신곡은 트롯 발라드 장르의 곡이다. 해당 곡에는 암 투병 중인 남편을 간호하며 부른 아내로서의 진심이 담겼다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "김남지, 신곡 '당신이 나의 행복' 발표",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvM0U3Z1UxZVg2aEJsaGhKYWNKaXROZFNhaFprRFdMdVZqb01laUdkMXNqTHRULU1zYmlXWUtteEZ6cUhqNVV2Mi01d0ZORmRxb1F4alBwUVpEV01HWTRQRlJSR094MFZCUVQxOWhFRU9GZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "김남지, 암 투병 남편 간호하며 부른 진심…신곡 ‘당신이 나의 행복’ 17일 발표",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pdmlVU2pzT29RQVFya00xcEhyTWdSUldRWFJVWUFKaU9uZ0lTS3BBWE11VU9rTWc1ckNpcW5abGN3SHg5SzBYQzhDNE9wVno4cmxpWnRHM3ZrRWd0S3BhZ1hMMG0zNDRMN09yM09PZEU?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "김남지, 신곡 ‘당신이 나의 행복’ 발표…암 투병 남편 향한 진심 담은 트롯 발라드",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zaW5KRmZDLVlzeGJKWWNiT1ZZQzllM1NEODl3OWdPQ2dnSktDbGdYaGtleFd3aEtiWFJ1NWlISWhBcmpCWmJaYW9laGdieFZwSTRSS21US2EzR1E?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "[가요소식] 김남지, 암 투병 남편 향한 신곡 '당신이 나의 행복'",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82TTJ3Qi1uaHN4ajNpR2ROa3pSZWM1cUlwdjN2T18tVTFEREY2d0RybVFWVlVuaDFacldqWE5mWWI3aGlUNnJIVERVZzgwZ1hLZ1htZUZkZWlQQlk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] 김남지, 암 투병 남편 향한 신곡 '당신이 나의 행복'",
+       "url": "https://www.yna.co.kr/view/AKR20261217088100005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
