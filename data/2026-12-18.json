@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T23:48:41.388147+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 7,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 1000,
+   "issues": [
+    {
+     "title": "저스틴 팀버레이크, 3세 때 탁아소 목사에게 학대당했다고 밝혀",
+     "summary": "팝 가수 겸 배우 저스틴 팀버레이크(Justin Timberlake)가 유아 시절 성적 학대를 당했다고 밝혔다. 그는 세 살 때 테네시주 프레이저(Frayser)에 있는 한 침례교 탁아소에 다니던 중 해당 시설과 연관된 목사로부터 학대를 받았다고 주장했다. 팀버레이크는 다큐멘터리 시리즈를 통해 이 같은 사실을 털어놓으며 당시 가슴이 찢어지는 듯한 감정을 기억한다고 전했다. 또한 그는 이번 다큐멘터리에서 대중의 많은 관심을 받았던 브리트니 스피어스(Britney Spears)와의 관계에 대해서도 언급했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+       "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Justin Timberlake Says He Was Sexually Abused As a Toddler",
+       "url": "https://consequence.net/2026/12/justin-timberlake-revealed-he-was-sexually-abused-as-a-toddler/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Justin Timberlake reveals he was sexually abused as a toddler at daycare",
+       "url": "https://www.nme.com/news/music/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler-at-daycare-3979271",
+       "source": "NME"
+      },
+      {
+       "title": "Justin Timberlake reveals he was sexually abused at age 3",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmxLbkdrSzFtMWltTi1vV0U5TGN5cURwMkQ0eElRZUlyamdrT0o1aFpOWWpoZ0JrTjEzaHlRclgzUFMwTDduTFRWckxHcDJYYm9xaTdvd195a3NlLWl2OU0xdmxyUE8xbE5UbE9qeklodDE3a2U3VXBsRk5YSVQ1a2hoQmxVQUROUzRpRnZ3em8yZmJDMFUwczVTakdGUTRpMzBCejFCVQ?oc=5",
+       "source": "France 24"
+      }
+     ]
+    },
+    {
+     "title": "뉴진스, 혜인·해린 2인조 컴백 앞두고 악플러 추가 고소",
+     "summary": "그룹 뉴진스가 혜인과 해린의 2인조 컴백을 앞두고 악플러들을 상대로 강경 대응에 나섰다. 뉴진스 측은 악플러 다수의 신원을 확인했으며 현재 경찰 수사가 진행 중이라고 밝혔다. 또한 추가 고소를 진행하며 악성 게시물 작성자들에 대한 법적 조치를 이어가고 있다. 멤버 혜인과 해린이 컴백 활동을 앞둔 상황에서 이뤄진 조치다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "혜인·해린 '2진스' 컴백 앞두고..뉴진스, 악플러 뿌리 뽑는다 \"경찰 수사 진행 중, 추가 고소도\" [공식][전문]",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02VmNvVXctY0h5eWtUay04T0tvUndKYzRiWGFudEg1aElGSGFJQ2UxaHpoOWZFR0xCSnIyTElmSHpOUnBYNGltaG9FSVlYQnBTZld6WTkwb2tnYW11VDh0cHVwSWItVERidWFLUUxxSkNZNE0?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "뉴진스, 해린·혜인 2인조 컴백 앞두고 악플러 추가 고소 \"다수 신원 확인\" [전문]",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzRDJWZmpjOG15NkpXTmJ3aFVGMTBwVzdqTjFQTmQwNW9ud2FXWWlWc0NmN04tRUZPRFNFTTl2Q082UFVsYUo2NXVvdFExTk96Sk1LOA?oc=5",
+       "source": "엑스포츠뉴스"
+      },
+      {
+       "title": "[TOP이슈] 뉴진스, 2인 컴백 앞두고 악플 대응",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDBOTDJ1Z3Itb3hFR2dxeEd5ZTJ2NWhKNGQ1NFZsRE0yVEwtUHg4Ql9DaVEtbUpwbVZfRG0xNktxODJCeGtBWkVVMFFrRDhBTGh4aWhfRmpMbmJNM0M1cE81d2RHSGNyOVR2cWxnMnFCUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "컴백 앞둔 뉴진스, 악플러 강경 대응 “다수 신원 확인…수사 진행 중”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xN203dW4tTFZuRmFxSU9KY2UyYjBPeFlDUzFPQ3hKcFRBTVpaY0YtZ1J3bVl6S2lhOFRkSG1zSVFKU3lManpSYy1DYkY5YUUxWFBISkJ3?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "뉴진스, 컴백 앞두고 악플러와의 전쟁 \"다수 신원 확인…수사 진행 중\"",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdmtiZ1dNd0xLRno2bUlHOWtWSUNRUDJZV2pWTkxVWnd2S0Jtbmw0LUhheGJ2WEwtMjFUQWxVMHkyOWdnRktoMXE1bmZMamtBSUtNeA?oc=5",
+       "source": "JTBC"
+      }
+     ]
+    },
+    {
+     "title": "2026년 한국 K팝 음반 판매량 1억 장 돌파",
+     "summary": "2026년 대한민국 내 K팝 음반 판매량이 1억 장을 돌파했다. 이번 음반 판매량 증가세는 방탄소년단(BTS)의 '아리랑(Arirang)'이 이끌었다. 복수의 매체는 한국 내 K팝 앨범 누적 판매량이 1억 장을 넘어섰다는 소식을 전했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "K-pop album sales in S. Korea top 100 mln copies in 2026",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UZ3VUbmJ3dU5KQy0wOG55TjZweDZSYk9jMVZZQVpERy1Eb2tjd3VBaklkWDJBRGZuVWVrem01QV9ySTh6VGg4Z1pBejc5WTJnRTllRmhWYUQyNkFUSGlrUnJSVEtzTEdSYnZwM3BRbGpYRmEwbGlr?oc=5",
+       "source": "Yonhap News Agency"
+      },
+      {
+       "title": "K-pop album sales in Korea top 100 mil. copies in 2026",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNejVWWVBTUWR6ZDhqTVZLaDgxaGFVVzVRTEJkNUJ3Vk5aN3Yxb2NNeHlfeHJSYTctZ1FreUhSSWhDUUNtN3pIaGlkVE9YMXNNclhxMGFDTm1TYXhOUlRTUGZJVzk4WXM2SEJCTWJyZUQ5M21jUWZIWFRUaW1Bb185OFotb3FrSTJ6b3ZULW1uTGtmeDhRWHJlVGxIQW9zdFFsX1p0YlNRQmFBUHhRRDQzNNIBtgFBVV95cUxNMEpSajByc0JnQmIzZmlHbTB5Ylh0T2U3dWRsX2pSOTJ2MG1fbm1xbl9aUnJFRmdQWkw4WmxOMWUwYzRLOG1jTFhQbnFFU2dBamVvR0ZyVEJJUXBqNDVrb0FCeDd3WGw3aHVBem9HVURZbUVzOTF4ZHFUOVBZQV9LbXRqSVFIVXU2RGVicE85djlhWFVNZno5S2MyVFR5OExyR21FU3RKRFBlcmhfRDRXbFpwdm5Edw?oc=5",
+       "source": "The Korea Times"
+      },
+      {
+       "title": "K-pop album sales surpass 100 million sales in Korea with BTS’s ‘Arirang’ in lead",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN21tcUI5VUZ0alBNcmM5MTl4QWduMWVENEQ4S1lzaUpxZGtoaEdLT29nX3p3WEpkSFlPNFUtNjNfN1dQS0xTS05XLUJxeDh0Zlh2bDJMNkNIck4xYUh0LTBQS1RRN0cwYzllVDZZRkN2MTNsZE1HeG9FOGx5ODByV0ctNTl2enBaMW5KcDExak5kMEw0b3BnZTZhZEZ5bFFwTEs4eUIyNTJVN0pIekVSVW9DUHQta0dvdzI3V1lDRWxTcE5yelh4Ym16ajR3WHRi?oc=5",
+       "source": "Korea JoongAng Daily"
+      },
+      {
+       "title": "\"Arirang\" Leads BTS to Surge in South Korea’s K-pop Album Sales Over 100 Million in 2026",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmtSTVJ6ZWxwQUhqTVJuNmV3NDZXVGhQNlRxT1hhSG5DQ1NWTS1aQzZBN0xnUE1KMk9sclBQbGdlU1FGZFVZUXd3czYtbUNsckE2ejRyMG00LWJqVGozM1ZDRDNCbzdaZkg1aC12OF9VVGYwbE43RVpqUjhqNlFULVhHME1xRkZqRURMdl8wTnYzZlpVUjIxbEZCaTRRckFMcHA2Rm5rWndwcm9ucWFuZDZHOU43czNh?oc=5",
+       "source": "hellokpop"
+      },
+      {
+       "title": "K-pop album sales in South Korea surpass 100 million copies.",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWlxdmRGRjJobmdkOG5SdnpMT080VjVtUGtHWXVJLXpOUEJWSGhJX3dSQWJvcHVlR2ZzNmdqWFc2TF9VRE1sRUZUVVc1MjB6YW1RUmhzbWo1OGpyVkhxNTJTMnc2YnF6dU9MWU5wanV6TXd6bWdfbHZOWEI1NU90SFdmZWN6MTdUQ0E?oc=5",
+       "source": "Vietnam.vn"
+      }
+     ]
+    },
+    {
+     "title": "키스 리처즈가 2003년 토니 블레어에게 보낸 이라크전 지지 서한 공개",
+     "summary": "롤링 스톤스(Rolling Stones)의 기타리스트 키스 리처즈(Keith Richards)가 2003년 토니 블레어(Tony Blair) 당시 영국 총리에게 보낸 서한이 기밀 해제되어 공개됐다. 리처즈는 밴드의 도쿄 콘서트가 끝난 지 몇 시간 뒤 블레어 총리에게 서한을 작성했다. 공개된 서한에서 그는 '토니, 이제 입장을 고수해야 합니다(Tony, you must now stick to your guns!)', '누군가는 해야 합니다'라며 영국의 이라크 전쟁 참여와 침공을 독려하고 지지했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
+       "url": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "In Unsealed Letter From 2003, Keith Richards Urges Tony Blair To Invade Iraq",
+       "url": "https://stereogum.com/2555069/in-unsealed-letter-from-2003-keith-richards-urges-tony-blair-to-invade-iraq/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Keith Richards sent letter to Tony Blair encouraging Iraq invasion, declassified papers reveal",
+       "url": "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "아이유, 신곡 '릴스 테니스' 티저 공개 및 1월 4일 컴백",
+     "summary": "아이유가 정규 6집 신곡 '릴스 테니스'의 뮤직비디오 티저를 공개했다. 이번 공개에 앞서 아이유는 SNS를 삭제한 뒤 티저 영상을 선보였다. 공개된 영상에는 '넌 나 어때'라는 문구와 함께 팬클럽 유애나와 주고받은 랠리가 담겼다. 이번 신보는 6년 만에 발표되는 정규 앨범으로, 오는 1월 4일에 발매될 예정이다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "아이유, SNS 삭제 후 신곡 티저",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01X09aQzEtd1hPOVltaEFwZGhDdW94dzl3UTRBNV9Nd1VzLVFlU1E2V1lJbzZMU05PVjYydElqT25KY0pTUHMyUmE4Z3V1aDY3b3ZLV1JXbFNXSWVwWDlKdHNUOTlqcWxiVVBHd3dlOEMwUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "아이유, 신곡 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SZTR6OEtnWUQyNHp3YjZ3blBadTBRVms2Nno0cnYxZE9RZldCakdZM0xuUFl2cHBGbUljNkJ2Wmg1NXpXdHlSZUtVeDFYV2NtSGhIQmZ3RUlmVlJYWWtnZ0R5ZFM?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "“넌 나 어때” 아이유, 신곡 ‘릴스 테니스’ MV 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fVzl3QTA2V2NoZ2lnNFFCYjJVckhaRHA4T1Fha1hhUmlBXzY4T3d3azk4bDNwYjdIS2tZaVNJNks4bHh4azhyTzA0UjFvakhxcHNUbXRmZ083UjNoMTdWNkExTVB5V0JGeW81YjZ3?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "‘유애나’와 주고받은 랠리..아이유, 신곡 ‘릴스 테니스’ 뮤비 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5teFgySXIzWnBfbFBKTTRxVzdPOFhCMmFBX0xjN0VFRlp3SEt0by1FbHZmRGRNbjBfOVJsdFpaLUJkdw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "[문화 이슈] 아이유, 정규 6집 신곡 ‘릴스 테니스’ 뮤직비디오 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZc2hBVVlUTGpmVk1nS24xcHZWbi1CYTl6cnBiSF9VX2lOeHlLSU5KVEZBN2ctNmQ3UTRMZkhHUVBxU0swRW92RDZJdGFYRUdmeXVIam8ySlBJamtoZ2ZnWS1VUnE3aHBsTmw5SWdpWFlZZ2JKMGZfeDZGdzQ?oc=5",
+       "source": "비욘드포스트"
+      }
+     ]
+    },
+    {
+     "title": "이수만, 2026 KBS 가요대축제 개막 선언과 A2O 그룹 출격",
+     "summary": "이수만 키 프로듀서가 '2026 KBS 가요대축제'에 직접 참석해 개막을 선언한다. 이와 함께 A2O 크루 3개 그룹이 해당 행사에 총출동한다. 이수만은 \"A2O 타임으로 시작\"이라며 행사 오프닝을 열 예정이다. 가요대축제의 이번 오프닝 무대는 약 18분에 걸쳐 진행된다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "이수만 키 프로듀서·A2O 3개 그룹, '2026 KBS 가요대축제' 총출동",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMU8wSXd5eGhvWlZlU09uRERELXFpdjFqdExBLUdWdWZWTGo2b29HUUVNMjJ6bHBaWUM5VzNOVHNGdjdyRWtHMDhlYU1jMmxfWVR4X1NaU3pLVGN3TnNQYXVvODN6dmc?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "이수만, '2026 KBS 가요대축제' 개막 선언… A2O 3개 그룹 총출동",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JeDNqUmd0dWNEaHRQM1poVkF4bGVfdXFrVm9VdVF3eFltVktiMjd1akJoUXBhMWxpMjRuN3JuUVd2YUk5aWViYkkyVEljME13UXYzQnZ5QjdTbTVyVklfZzZqYVdKb3J0QXc?oc=5",
+       "source": "금강일보"
+      },
+      {
+       "title": "이수만 가요대축제 개막 선언...18분 오프닝·A2O 총출동",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qOU9SaEtzdkozRjQwQUo4SjhjZnBhMWlCUldNOW56eHJKWGpVczFzU1h1LXZKRkFqOXUwY2pnNjY3QzlXSEwyelBYWXhMclVGV2JvVXhvOXpvOER0V3k2bksya2NYYzgtaGpaOVhQTQ?oc=5",
+       "source": "내외일보"
+      },
+      {
+       "title": "이수만 \"A2O 타임으로 시작\"…`가요대축제` 오프닝만 18분 가까이 [MD이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeFdQRXp2TEJWM2k0dk5mSmt1MWxJWFliU3o4NEJoVlV2bUlQUFVNQ2RvTHhhbnZuRThhVFBqYXF3MTN5REdoeEItM2ZyNHdGbUUtd3NhTGpfXzZfZVVaZg?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "Lee Soo-man to Appear in Person at 'KBS Song Festival'... A2O Crew to Turn Out in Full",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xTGFQU2puUnZaWWx6SXNsTzR1RkdtVHZyckdVc1gxLTB2d3Z4Um1mOGhNS3YyYUtFTkptZXZIUUpEdUg3S01KWnRCNFluMlpyMmd0LUhLdXpRM1BxNi1mMkFfOVcyWjVmX1dXTHFHamU3YTUyNU9qbEJqcnZhdw?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "엘튼 존, 런던 스포티파이 콘서트서 롤라 영과 깜짝 듀엣 무대 진행",
+     "summary": "엘튼 존이 런던에서 열린 스포티파이 빌리언스 콘서트에서 롤라 영과 깜짝 듀엣 무대를 선보였다. 두 사람은 무대에서 'Don’t Go Breaking My Heart'를 함께 가창했다. 엘튼 존은 노래 'Messy'를 부른 롤라 영의 초기 지지자였으며, 이번 일회성 공연에서 대표 히트곡들을 불렀다. 이번 무대는 엘튼 존이 3년 만에 영국에서 펼친 풀 밴드 공연이다. 엘튼 존은 공연 중 2027년에 깜짝 소식이 있을 것이라고 예고했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
+       "url": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Watch Elton John bring out Lola Young for intimate Spotify Billions show in London",
+       "url": "https://www.nme.com/news/music/watch-elton-john-bring-out-lola-young-intimate-spotify-billions-show-london-setlist-footage-3979256",
+       "source": "NME"
+      },
+      {
+       "title": "Elton John plays first full-band UK show in three years for Spotify, with surprise Lola Young duet",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM1FBdWFGYzItVFpYRjd6bndZZmZjaG0wajFsSjljM2pqNURkbEdKNnFMZ2gyRzBUSUxxb2NieUMwUVRqZjd0NXFnSWxjTkxvbm03Q0wyc3VrV2dOSFdhNVR4dlJUQlBmVi0zbTNmOTczRFZjblhxNEhZQjJreW9sOWxGZ3U2RGRkbEVQSHNsci12dWFHUXdabkNXb0Z4dW9kUEZwdGkybEFGbGNudnRyNEF3dm5tcDE3X0tXZm9zdWhMQ0R6ZWFmb2JBdTdzS2hUSHlnMVhMTXM?oc=5",
+       "source": "Rolling Stone UK"
+      }
+     ]
+    },
+    {
+     "title": "건즈 앤 로지스 액슬 로즈 측, 시드니서 발생한 팬 마찰에 해명",
+     "summary": "밴드 건즈 앤 로지스의 보컬 액슬 로즈 측이 시드니에서 발생한 팬과의 실랑이에 대해 공식 입장을 냈다. 액슬 로즈의 대변인은 팬이 신체적 경계를 침범했다고 밝히며 가수를 옹호했다. 대변인에 따르면 당시 팬이 액슬 로즈의 등을 붙잡고 쥐어짜는 행위를 했다. 이에 따라 시드니 현장에서 가수와 팬 사이에 마찰이 빚어졌다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Axl Rose's representative defends Guns N' Roses singer after fan crossed 'physical boundary' in Sydney",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYzdrMnc1VkNIUm5IMmNndTRqaTRRWl9saG1xV0NQbnVWNXJrUUdvWTkybUxGRTFPbEotajlHU1h0eDhVeUlXOFM1R2N1UklQazJZVm1KQlV3cTBKeER5UEZaa0hQYURDYWVYVDZwZFQ2QVRBWVNHbllxa013TFlXQVZrNjY5TFIteHd6TkExSmhESGVTYU9iUjNXZFp0MVNvSzNPVXdIUk9DRFJQLVlvTktsdTB1UXNtUlVMeXBHcjRqVUFiT3kyeDVOOUx3RkJxQ2ZubE4xeXNOazBfRVEw?oc=5",
+       "source": "Female First"
+      },
+      {
+       "title": "Axl Rose's representative defends Guns N' Roses singer after fan crossed ‘physical boundary' in Sydney",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0xPM3dqZlRkWGQtc0E5ajlKSnoyeTN1VDlTUFc1S2t0cFpYRGNNVVBLWU1KTUh2UEVQWTlsSUhULTYyaEdJcElDSHdZNTE1eEJPdnFiUWV0bmpRT1BNZmZUTV9vQXZOSzZXVldCSW1uVHIyVXR5ZjdKanhnS1FpcTAweExTdw?oc=5",
+       "source": "Yahoo Lifestyle Canada"
+      },
+      {
+       "title": "Axl Rose’s team speaks out after Guns N’ Roses singer’s heated fan altercation in Sydney",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVFYSjJIZUkxbGk0RHNKTXVmSXpjRWVNM0x3SWdaSzVOOUtzNjVzUWlkTm1KdnVRdUpUZGVOZXM4aTM4eC13NHZlUU9Oc2xsWVo3MTFoNy1BT0NRZXZlUktnS09JZzBiQmlPS3ZOR1hyQ2xwNVk5X3M0c2hYOUZTOWRqOHBYYjY2TWJPWGJ4UHBGQ2xMRC1jMmhYUmRQaVpSNGR5NXlxWQ?oc=5",
+       "source": "The Independent"
+      },
+      {
+       "title": "Axl Rose’s Rep Explains Altercation with Fan: “Physical Boundary Was Crossed”",
+       "url": "https://consequence.net/2026/12/axl-rose-rep-explains-fan-altercation/",
+       "source": "Consequence"
+      }
+     ]
+    },
+    {
+     "title": "섹스 피스톨즈 스티브 존스, 입원 치료 후 연말 공연 복귀",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
+       "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Sex Pistols guitarist Steve Jones out of the hospital, band’s final gigs for 2026 are a go",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmVLX1FDTVNMTHdoR0QtOTQzMmxsc3dVRnBSbF9DNGVhZWNudUx1M1R0Qm5zSUdSQnNMMVFnbmdLZmpwa01PeE1DQnk2Nm5jaVZIVzhiaDllcGhneEoyeGcyWm1tTHdGR1JVMzJ6VE5LUFFsTFRqd1RFVWMtTVZ6U21HVTBISm9YWnV6Z0tsRDVhV3FmRFE?oc=5",
+       "source": "Paste Magazine"
+      },
+      {
+       "title": "Sex Pistols’ Steve Jones Will Perform in Band’s Final 2026 Shows Just Days After Hospitalization",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXdZS0hTcHR0U3VGRlpmeUloeDRqeFctYXZMX194SGVyNWFXcUxoM0VTbkFIQ0t3WXRqc3FieTRicTNQWVJZZktmRHZVckxvTEpIV3FITWhsQWxOMVA5cC1MNS1VZTN4bmxhTE1TaUd2MXZ5UDZaX1lJRmxXS21jZmh4ZFlrR0IzaXhvSUFSZ2pfN2ZjZWJzTmx0VHZ4Rk1QWndJazRFRUUzQzFOUW1sek5SRGU?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+       "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "베스티, 13년 만의 역주행 힘입어 '가요대축제' 출연 확정",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "베스티 ‘2026 KBS 가요대축제’ 출격 역주행 열기 잇는다",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MdDZ3U1B1eTZaOEJ6eGdWeGVfdFJBV0pydVIwY3MxZHJaSFJHUmh6dW9fMFhyS0RmcVN6SVl6b2VKbTNLLXBoaFZnX3ZpV3RrSzlQelpDUHN2djZxLVpqQ2tVaFdFSm9SdUZZamhqdi0?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "베스티, ‘연애의 조건’ 역주행 열풍ing…‘가요대축제’ 출격",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hQ0hwTTBoVldaY3N6YmV4V2NsSVp3MDBPLW54ZmNLcjg0WTV0ak9HN3ZoX3doY0JVVWNZRHZtSURZazRQQlJBSGRTZHg2MlF3SU84OVljXzA0Y01hTG4zVzB6ODBxYWIyY2w5bXlB?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "베스티, ‘연애의 조건’ 열풍에 ‘가요대축제’ 출연…13년전 곡으로 다시 쓰는 전성기",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SWFRPRjg0aTNLY3FjRDBicnI2b2RlTzV3M1NOYmQ1YWNRZXZyc0dEXzN0b3lqNlBYMW5na1phY0NXaWIyek9LSXdOUXc5d1o3UlcxeDR2eDNVMDFRclg4cDlWTG9kZ01IRi1KbXU4aHM?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "베스티, 13년 전 역주행곡으로 ‘가요대축제’도 출격",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SUFQyRjRHalJNT1VsNnJNTVN4UW5pa1RJbXR2Q0hhSDhNSm50VlpkYlVHOUJfOHdldGhoWXU0U2ZqdHBSd21YbkJLMDdrQzNUQThz?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "베스티, 오늘(18일) ‘2026 KBS 가요대축제 글로벌 페스티벌’ 출격!",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Sem1qamc0MXozRmRPTmNYTWlLYUxxVXRpSEJ5REhHaHNKOWtBakh2ME9sSzFzZnRGbTNHeVUzUnFUNWxfcnNQbk1FaFlxU3JvNXd6MTgza1FaWUdVYmtSZkp3?oc=5",
+       "source": "RNX뉴스"
+      }
+     ]
+    },
+    {
+     "title": "화사, '굿 굿바이'로 데뷔 첫 연간 음원 차트 1위 달성",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "화사, ‘Good Goodbye’로 2026 벅스 연간 차트 1위..커리어 첫 음원 연간 차트 정상 정복",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVQVVsdFp0SG95bWIwcDdaLWI4UUFmUE5BYTFLOUFDTXc5NS1ueThESXRTS2tjMFRKYTNUNG12N084TzU4Wmx3WU80RkRQeEhpR09nRFpTX2pZRkdPb1lGYVJ3WVgxNmlkay1kSVVGVQ?oc=5",
+       "source": "서프라이즈뉴스"
+      },
+      {
+       "title": "화사, ‘Good Goodbye’로 2026 벅스 연간 차트 1위..커리어 첫 음원 연간 차트 정상 정복",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zVFkzU1ZxYWx2M2FoWkFiek9MVWp1Mk9vTFpsZElhaUpyTDRtUkFOaW1xMDlCYUM0V2p3X3J0b1RLb2VYeGpXRkNGZ1VkbkV6X3NNWWFreEhSbm5lY0pQNFlQdDRlazBn?oc=5",
+       "source": "IPC종합뉴스"
+      },
+      {
+       "title": "화사, ‘Good Goodbye’로 2026 벅스 연간 차트 1위..커리어 첫 음원 연간 차트 정상 정복",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13c2gwTXpERTBkT0hqT1Q5TWk3enBJMGZ0VUJHS0k2SHZEcnBhYTlJWTdJRTY0eTNCWENfdkxKVzNRQ3dLNThKTWNJMGUxNUV5NWo4b2F0bnVURDBuS09zbEVpU0xCb0JyQlR2aHRHMNIBc0FVX3lxTFBFblY3LW44UDdmaXl1S2JXUF92Ym1IdUZIQVdkS1FTeGY3Ump5S3RLWDlsSVVkbkVHalBBUTZreEJUVDdVMUNIRXRvQ0IzZko1RE8yY29zTVdpSWdtaEF1RlJrYlQwdFlIVGNtVUNxOEU1LWM?oc=5",
+       "source": "현장뉴스"
+      }
+     ]
+    },
+    {
+     "title": "김성규, 신곡 깜짝 발매 및 15주년 투어 예고",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "김성규, 신곡 깜짝 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FalZpWEZEWWozbkJMSzBGLVVqUVU3d05WUE1pajhaR2wxTUZOUDhBd28tOTBUdk1OSGFETm93aTltMTJZaTFOcS1GSVJyTDRXaXVCUTZNcHQ4WURBQ2pldGJyUi0?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "김성규, 신곡 '브레이크 더 사일런스' 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40N0x3SFNiVGRJOVlIRVBObS1DY2NqVTVoczVtYmk0anJhczRObkRNakU4WnBQenV4a3JRbEx4bW9ONFpYVWNUQldUY2dXY0tQWlhHaHRiQnJ1WkZKQy1RR0dSU1FCWXE0eXdIQ3REVHhXQQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "김성규, 신곡 '브레이크 더 사일런스' 깜짝 발매…'프로젝트 27' 및 15주년 투어 예고",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUNzlQN0xxN1FoMEc1bUhnQnhBRE9ES0N4T3Q1NXIyY25FdlZtUGFnZmtoMEdxWFBpRXJzRGRmdExvbHdGRkhsUTBEV0pEODBtVV82bG1uYTJweHoyVzBEdlNUaUpyREtu?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "김성규, 신곡 '브레이크 더 사일런스' 깜짝 발매…새 프로젝트 예고",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ORG9BNzg0eGJSLVk1ZzZOaDZma0VVT05QMEtmenRoUEI4NEg3V1Q3OUR0QjF2S0p6d2pZcEt5REF5dEJXaWNjMkhsM1NjekxzSjZOaG9LOGYyVDBX?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "'솔로 데뷔 15주년' 인피니트 김성규, 신곡 '브레이크 더 사일런스' 발매",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xRzlpS1pDVFpOZHJ2YUQwdGVGVlVjX2U5eVI0b05nQ292OWVPMEVIampDV0xXRldpMERuNVdJY0YzR0FTQkFlZEFQaTg4R1FkWVhUTVo1T3Jpc25VVm5mRGhIMU5Wcmp5RVdF?oc=5",
+       "source": "티브이데일리"
+      }
+     ]
+    },
+    {
+     "title": "주우재, 첫 EP '마이 시트' 발매하며 가수로 데뷔",
+     "summary": "주우재가 18일 첫 EP '마이 시트'를 발매하며 가수로 정식 데뷔했다. 이번 앨범에는 10CM(십센치)와 이무진이 참여해 지원사격에 나섰다. 또한 선우정아, 최유리, 소수빈 등 다수의 아티스트도 함께 힘을 보탰다. 모델과 예능인으로 활동해 온 주우재는 이번 앨범을 통해 가수로 영역을 넓혔다.",
+     "ai": true,
+     "article_count": 17,
+     "source_count": 17,
+     "links": [
+      {
+       "title": "주우재, 오늘(18일) '마이 시트' 가수 데뷔…10CM·이무진·선우정아 지원사격",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcDdWWUxUd2dMcnlzcXJzbHVfQzVMajZ1X1BjZWJKUzBmTmR6V2VjMmd3aG5Db2tlaEVoRjNOeTZ0N1g4NmxyZXp3NS1FSUl6bVMyRXpPRFhldjNXZkFkSm54QXpEUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "주우재, 오늘(18일) 가수 데뷔…10CM·이무진·선우정아 지원사격",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjBYVlJicGxkejZIWXJXV1pVSHhrd1J4aTR5NnpVT0F2UDd1V0NzdU9DTWNkUUFIWDZNQlp6eVFwVkZ6VUxTT20zSW11ZUwyTWdET3JXYlBIc1Y4SDZEZGJacm0zdGlGeVNmUm0zZzVEaDNVZG01b2h5cFRrZGF0VHlhNUc?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "가수 된 주우재, 오늘 첫 EP 발매…‘십센치·이무진·최유리’ 등 지원사격",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93N0wwMHoxZ2NqRUhtV0hydWk1Y3NnSVQtc2U0OE9ucmFLUk9IZHJDY1ktTkF5QWhfUi1wdHVpUmU4VE90RUJRRWs1V2pDd1p0WFJV?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "주우재, 결국 가수 데뷔한다…10CM→이무진 지원사격",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yU2RaX014dGg3OXBfYnJ4SE9VUmNBN1MwTWE1cU1wdkhCYlpPbjJRZFJ2ZlE3YVVmX1M5blpaNk95cjNpcVFrWHhXT1hVSjZ5dUpsa2FhZXYyUXZiZ09sd0E5aWpiTmotbUc2WVJn?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "주우재, 가수 데뷔한다고 지원 빵빵하게 받았네…십센치→이무진 참여",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4MVdMZGdQT2RSbFJaX0M3djVfWnB4MVo5WTJQb3RSNHVrZjNkQmhHcGotSXBsYlY5V3k4QkdPT1dfdkxlOVhBRnBuMlVsVk5DZ1B5eXQ0bW5qLUFNbFhPVw?oc=5",
+       "source": "마이데일리"
+      }
+     ]
+    },
+    {
+     "title": "하이브재팬, 글로벌 보이밴드 발굴 위한 한일 6개 지역 오디션 개최",
+     "summary": "하이브재팬이 차세대 글로벌 보이밴드 발굴을 위한 오디션을 개최한다. 이번 오디션은 한국과 일본의 6개 지역(도시)에서 심사가 진행된다. 하이브재팬은 이를 통해 새로운 보이밴드를 기획하고 육성할 계획이다.",
+     "ai": true,
+     "article_count": 18,
+     "source_count": 18,
+     "links": [
+      {
+       "title": "하이브재팬, 글로벌 보이밴드 발굴 나선다…한일 6개 도시 오디션",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wNjE3QjVYOXBSbzdDSWR6NUx5S2Z0bTBXcGdqVVVmSTdPaUN4OEhlZU1jbEY5dDM2c3NETElsMzgyTGYyTUN1Mlp4NEVnTUE0bXk1cndUc2cyYzVkeU9UcDM1a1F3QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "하이브재팬, 한·일 밴드 오디션 연다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wVWVKZ0wtMjJBZ3BmcnE0VElWSVRiT3RsOE4zaVhWazFfTFJLLWEwamNBVDdnOGlKR00tX2dIWlRRQml3V0hpdGkzamZUY0VRUFh6OU1ZZlN4bFFDVkZyRWxseUdYMF9KNW5peVdIV0RBUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "하이브재팬, 보이밴드 오디션 개최…한·일 6개 지역 심사",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5meFVKQzRPVFk5dWEyT2JzMDlrRGRlMklyYXdOU0YwdE5rLVhaMkRfdzloR3FBRXZjUEdzb1pVODd5V1VvLUZMSFQyaUliNWNvSk1hclBrQ0JVc1FEdHN3R2x1Z0U?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "하이브재팬, 보이밴드 키운다…한·일 6개 지역서 오디션",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tZFlLRWJtaDA3V2J5cXhpYmxfWVU3WTNpWWdyTDJvZElUSGxGSHNyWWoyOExzMjk2eUZnZnZFR0txVldDUk5xUnVR?oc=5",
+       "source": "디스패치"
+      },
+      {
+       "title": "하이브재팬, ‘밴드’ 오디션 개최…韓·日 6개 지역",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYYTU3UzB4M2UwaXFLWS1zTXdMUFkxcklsZnZNQ0FJR3Bad05VU1JhOF9GSVNGQU1pRS1MYjA1aHFjdGI0aTUzV0dNSzUxeW1O?oc=5",
+       "source": "문화일보"
+      }
+     ]
+    },
+    {
+     "title": "윤산하, 내년 1월 12일 스페셜 싱글 발매하며 8개월 만에 컴백",
+     "summary": "윤산하가 1월 12일 스페셜 싱글을 발매하며 솔로로 컴백한다. 이번 컴백은 지난 활동 이후 8개월 만에 이루어지는 것이다. 일부 매체는 컴백 시점을 2027년 1월 12일로 명시하기도 했다. 윤산하는 새해를 맞아 새로운 음악을 선보이며 활동을 이어갈 예정이다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "윤산하, 내년 1월 12일 솔로 컴백…8개월 만에 스페셜 싱글 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VSEh1OUZuZ19mdWhqMXFNT2hybnZUREVjLU56RVFFOS0tamRuWmhyX2tvMkZqXzQtbGMzZVZBNHVVMlVVdlU3MVRPakpISmJESmx1ZkQ4WlQ0TXdVVl9fN21sRHNsdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "윤산하, 2027년 1월 스페셜 싱글 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRZHkySi01UWFBZnA5ak80ZEFRbmxxajFFMGMxSk1BcGkxaUgyYndKT1JOUWozVnpuM3MyMjM1Zk54Rk1TMjJPRkoxc1oxdHR6SlBRNmN5Sllzc3BzM0VvbGJkZ1l0MEJqNl9ZekhwY0dUdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "윤산하, 2027년 새해 첫 음악 선물…1월 12일 솔로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVmVUMjI3RkYtclAtZHJiZjMyR1ZKREszN1FkUHhEZEhOcUNXcVdib1VqTWdMZW5kNHBNSC1GMkpqZ2Q0Mi1QTDU2a2pCN1Eyel9zMUhrQ21oWUp5RGVpdXEyZTBMeGozNmxCaHZn?oc=5",
+       "source": "https://www.frame-less.co.kr/"
+      },
+      {
+       "title": "윤산하, 1월 12일 싱글 발매…8개월 만의 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZMHpPU2FDM2dIRHRCcFk4dnBOdnYzZGlsb0haYWhxUUY5Znh6Qmt2N3hZWEhlS3VfMF9hbWR4N3NZUnNzSDhsblZUUUZHRDVGaUhnOUhkczU5NnV60gFXQVVfeXFMTWlwSFNfclhGN0hmSzJNWFFYRS0yRlFpSTY3c0dpSERFT2luMU43bHFaY3hteElfTU9sal9icmY0MFB3RzR0a1BXYkljd2xwVU0xcVNVanRZ?oc=5",
+       "source": "더팩트"
+      },
+      {
+       "title": "윤산하, 내년 1월 12일 컴백…스페셜 싱글로 새해 활동",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hZk5wakRrTi11Sk5taWZodGhQYlpTeTJXYjg5UTZ2a3hLbzFnaVNIblBGemh5cXF2NDB5WkY4T2hXZ1ZlelpCQ1R1SUotMkF0YXFiS3Q1cw?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
