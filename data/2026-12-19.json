@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T23:07:37.277663+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 4,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 676,
+   "issues": [
+    {
+     "title": "저스틴 팀버레이크, 유년기 성폭력 피해 사실 공개",
+     "summary": "가수 저스틴 팀버레이크(Justin Timberlake)가 다큐멘터리 에피소드를 통해 어린 시절 성적 학대를 당했다고 밝혔다. 그는 3세 무렵에 성적 학대 및 성폭행 피해를 입었다고 전했다. 아울러 브리트니 스피어스(Britney Spears)의 낙태 관련 주장에 대해서도 반박했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Justin Timberlake Reveals He Was Abused As A Child, Disputes Britney Spears’ Abortion Account",
+       "url": "https://stereogum.com/2571305/justin-timberlake-reveals-he-was-abused-as-a-child-disputes-britney-spears-abortion-account/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Singer Justin Timberlake says he was sexually assaulted as a child",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0VuNElna3lsbll3ejBJekVhYlJzZ3dsdzdQTHBnNTVLUGxqekMzRzd5MDZyRUNLZlRiMndnWFFaVHdFLU5WVG0xcnp1QkdzdjQwVmYxWkp0VUNnNXZTaGEtVUFtQXg5M09KR0hvLUdNVkJabUJUSDZwQXRvNmI2MDI4VWxPa3hGX182b20tTy1LWkJ0clFDbzJoVnJyZw?oc=5",
+       "source": "Washington Times"
+      },
+      {
+       "title": "Justin Timberlake Reveals He Was Sexually Abused at Age 3 in Bombshell Episode",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPald1YUotN2dEYVZ6b1JQT3VPcFRkZFpuU1Izd1ZMUk9nU2tQRTMwRGFKaDBKYWZYMTl6WjFwZWstV1laQ3BWcXNqRGhOanhfMGhwYmJwdENpaGE3V2VUMTVRdnVfMktFVUpMWUdSMzhjeURUVEh2ZlhNWnctSWcteDFMVDlCN1lodWpGRVFKWkJUUzJmakVydHVYMlR1M1hIalFPYjBJOW1qc1V2X2lueUFOcGlnMHlKeUlYVA?oc=5",
+       "source": "LAmag"
+      },
+      {
+       "title": "More Justin Timberlake doc bombshells, singer reveals he was sexually abused at 3 years old",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHNSeHRPcjFFRzhDRmF1SmFxSVM4cEFPZ1VmTDlCSFFYd3N1UG5UX21ic2EyMXN4OWxsY195OTA3cHIzVmxwNE5wQkw5ZW11WkVCVXlkTHpVNXQ0NW5PRW9ZTXB4RUR2UnZDcDM4cWlIaWw1cF9GbXBhamVnN0Rkc0pmNGJyNW1VLTdBb1ZWTGotNTlqTndXVDdaX3A3b0xNMVIyeFJZazByVl81Ym50ZWoyakFuVzNU?oc=5",
+       "source": "Page Six"
+      }
+     ]
+    },
+    {
+     "title": "엘튼 존, 53년 만에 영국 싱글 차트 1위 기록 경신",
+     "summary": "엘튼 존(Elton John)이 아일랜드 가수 CMAT가 피처링한 'Step Into Christmas'로 영국 싱글 차트 1위에 올랐다. 이 곡은 아마존용으로 새롭게 녹음된 버전으로, 크리스마스 1위 발표를 일주일 앞두고 정상을 차지했다. 발매 53년 만에 1위에 도달하면서 케이트 부시(Kate Bush)가 세웠던 영국 1위 최장 소요 기록을 경신했다. 피처링에 참여한 CMAT 역시 이번 곡을 통해 첫 1위를 기록했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+       "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Who is CMAT? The Irish singer with her first No 1 on Elton John's Step Into Christmas",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMURpYzBXR1RpM1d5cjRMaTRlMkNuUkN4cnBiSHhZaW13MEppMVYyWjZOZ3lmZkVpZVA4TFdfcTBNME1sWVpxSTRwRlFWenhYd0Q0RFU1RzNJODVLMUgxMmgzM1RDdnhfSDlGcG5vQnl0QUxUbVo3Ml9IMkhhZ2Nqc1dmbVF3MlNETWpCa0dLQTFNUmpDUlNONFM3Z2ExcG1JcnhxNg?oc=5",
+       "source": "Nacionale"
+      },
+      {
+       "title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+       "url": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "이하늘과 정재용, 김창열 제외하고 8년 만에 컴백",
+     "summary": "이하늘과 정재용이 김창열 없이 'DOC'라는 이름으로 컴백한다. 이들은 8년 만에 돌아오며 불화설에 대해 직접 입을 열었다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "[단독] 이하늘·정재용, 김창열 없이 'DOC' 컴백…'불화설' 직접 입 열었다 (종합)",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96dHRCRFNwY21ra0NUSHpZQ25YSDVqTzkyb3E3Sk83VERfWDVkc2pHeE1lZ013NVpGQmNrUHF0bHA0WklsWHZzN2xwTV96ZUE5d1dIVA?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "[단독] 이하늘·정재용, 김창열 없이 'DOC' 컴백…'불화설' 직접 입 열었다 (종합)",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWtKeEF5VTc5WXRQVTBNRGhYODNNbnFod01LSGsxZWQxc1FIODdEWThzbm5qVV9tRUxqQU1FdmRwRDVTRGFsWEJ6YnRTa2xBbl9mZWJVRlR4T05OVldTYUhjcGozMTUtd2dtNmo3MnZ6Ulo5aURkTGdHT0p5ZVVFQ2dVTUVSNUtYU2c?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "'DOC' 이름으로 돌아온 이하늘 정재용, 김창열 빼고 8년 만에 컴백",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tVFdIY3JFUjNBSkc1WFVXbmFmT1RTTEVpNmlQRXVIcWdoaE5vd1dPZTNIdDhxd3BmQ3phaGpwZkhhNXR2OTVHN0ZPSVRkdzJ3MEktd1hSNVlVQW1yVFVld18yNll5MGdEeG9F0gFvQVVfeXFMTkV4ZkthamZCMXdfOXNDU2txb3ZZR0xScHo0UExwek4wQVI0bldJWVNEMS1GSFFlSXhILUIzYTk4d1JWS1poN1MzNkpJLWNMM0IwdWZsLVRZVVFPNWk3NlNqejMzdFhsbS1HVnhHY3ZV?oc=5",
+       "source": "1분뉴스"
+      }
+     ]
+    },
+    {
+     "title": "베스티, 데뷔 4900일 만에 음악방송 첫 1위 달성",
+     "summary": "걸그룹 베스티(BESTie)가 데뷔 4,900여 일 만에 음악방송에서 처음으로 1위를 차지했다. 베스티는 곡의 차트 역주행에 힘입어 데뷔 13년 만에 음악방송 정상에 올랐다. 이들은 곡 '연애의 조건'으로 음악 프로그램 '뮤직뱅크'에서 1위를 기록했다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "'차트 역주행' 베스티, 데뷔 4900일 만에 음악방송 첫 1위",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDU1eGw0UUJzSTZzc1RzdGVnbjFUa0pWWExnZUd3dkVWUE41b0NWOHNuRE9acWN4aWN1ajZUS0VWMTIyRTJBVEZMenhRazYybkQ3dHdvZW5ieWZCNGZ3bV9uSXlNY080NkFUdlhaSlYtUjRhZURFd1d3cW12b0hlZA?oc=5",
+       "source": "이데일리"
+      },
+      {
+       "title": "'차트 역주행' 베스티, 데뷔 4900일 만에 음악방송 첫 1위",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWUwV3FQVXBMRnlHMUlJNWw4bzNjUFpYYUs0OFBWRWNsNnFHNFZFdVZmN0FCMkFYeXR1YzctNkY0cEdsZGhQT3IyWFk4UXV3S2k0bVppd2RiMmxEckZ1STZrdEJ5NWtQZXhCUlFaYm9BODZqMGxJUlBfQmE2ZXI2Zg?oc=5",
+       "source": "www.edaily.co.kr"
+      },
+      {
+       "title": "데뷔 4900일 만의 첫 1위… 베스티가 다시 쓴 K팝 역주행의 공식",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Od2xQMnpzbUx1V2xGU2hkNDVqeTlnaUFLNTREVmF5VzZSMlhvNXFjX3pubGh0NF9hSVZ0VktGSjY4dFprZnhjSnBNUGNxZlhkbDNISk10aEpzTE9sS3AtQTJEdmR2R2lBWFpJWlZOSDcxbVVX0gF0QVVfeXFMT053bFAyenNtTHVXbEZTaGQ0NWp5OWdpQUs1NERWYXlXNlIyWG81cWNfem5saHQ0X2FJVnRWS0ZKNjh0WmtmeGNKcE1QY3FmWGRsM0hKTXRoSnNMT2xLcC1BMkR2ZHZHaUFYWklaVk5INzFtVVc?oc=5",
+       "source": "OhmyNews"
+      },
+      {
+       "title": "BESTie earns first music show win after more than 4,900 days",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVkzWmhKR3dNQUFOamJhaXY5OVNVdkp0Z2tpWjVCX2xxWGs1czRvQXN3WGI3T2pBc3FvMUk4TTdNeWxKVlY3LVJRci1fUi1wd2p3NW5wQW9VQU5iendHSjlnMXkydUhlQXlIUzBwNGo5cWR2WHBKNHJHNi1OR2xtSDlQcFRsZXNy0gGcAUFVX3lxTE5zMmlVRHNGd0xGY280al9xV1I3YmVaZTFhMWRpM1NLWFB1Rlo0S2dsdzNqNFdEU2VtQ21KTi01bkFYUEN1OFJrNW0yZ2FseTNjemxiUGNBYTZMeE1JUWFnMjA4U2FWNmxjRzZmU29aVFpfQWRPTEZ0SV9CdjhWMzJlVWRJUFRiQ2RESGo0akpvWGV6TUtKdE9GWnk0ZQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "BESTie — Girl Group Scores First Music Show Win After 4,900 Days",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NNHl4czFUQnBXTlhZaklTNzV3RnlMeE53cTNMVmZSUEFEb3c5YTZNckVIZkVfZG55MHh5c0oxaWFvNy1hX1hnc0dUNzk2cmhwZW9OZmhPQjVHbFlsTlBoREZvVjdxSDBZenk2SnQweEZZUQ?oc=5",
+       "source": "The Korea Daily"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단, 뉴욕서 피살된 중국인 셰프 애도",
+     "summary": "방탄소년단(BTS)이 미국 뉴욕 지하철 폭행 사건으로 사망한 중국인 셰프 재키 량(Jacky Liang)에게 애도의 뜻을 표했다. 멤버들은 인스타그램 스토리를 통해 '몰지각한 폭력'을 규탄하며 메시지를 공유했다. RM을 비롯한 멤버들은 'Rest in peace, Jacky'라는 문구와 함께 고인을 추모했다. 이번 사건은 뉴욕 지하철에서 발생한 폭행 및 살인 사건으로 알려졌다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "BTS shares condolence message for Jacky Liang, Chinese chef killed in New York subway assault",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcTF3VzNyVVZtSFhnOC1IdGR2NzRuWnV1MlRZc1hjcWQ1OTA0aWR5TlVnTWhTNTVtYTMxeFE1MlRlenFIXzNiblRiME9feVhhRFdnX1N6SXBkUV9vZHBfWHFxZ2p3R2hUYTdqUm5lVDRjLWE2UnNqTU94eGR2aV9HWkxDRFdwQW1qcnRVaXZpSU9UZzBGbmJWNkRsTC1XcllnbWFDeDY2OTJYUjVtTTE1em1zdUdLdUR0eEY5S1QzOF95SUxuT2ZnUU9EWHRPemFsZUc1UnozZTFEX3Bj0gHiAUFVX3lxTFBjM2NzMU9HMkFfeE5wc25Lbnc0c2EtM3lDWDdUb0hhblAwaW9CZDBDLUl1NS1YYXpHQmpYOVdsVjFIT2Nyd1AyX3J4aXMyN0tJREYwTUlZWV8yUTZLeWtlZ1dUbVJnamxtUnFzUU5zQk1ESG5PVG5uWFdzdHVVWmswZ1FXa0ljNUM4LWZNNzZQVTZMbXVhR1c4YTNVTFhZb1dYdGk2RUh4Q1JPSzVrQ2ZrOU9ZV2NOTzVYNUZwZkp6MEZaTUVxcnVvODBPcEduME9JMnpMRGM4UzBNUURnYWtfYkE?oc=5",
+       "source": "WION"
+      },
+      {
+       "title": "BTS pays tribute to chef Jacky Liang killed in New York subway attack",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc096TUp0T0dCdV9BUW1XMFlCTFhoVDB0QTV4c3dPd0Vsc1RLdEF0eTJCVGhzNFJqMHhoa1J5TUVpU01RWTRCVlY1VVVESjNlUFduNXVLU1cxU2hHbFRRNFpkLUlUN3VUQ0JfMTMxYnZ1S3d1ektCM1NUdmpsVFByVHpUWmliTV9td1dzYVEzWU43U0lnSXh6MDhzVW1hbURNYnprVzVlVnhTQWZULXlnZDBCTTNRVWIwN3pNQ2RlVG1KdC00WGc?oc=5",
+       "source": "Korea JoongAng Daily"
+      },
+      {
+       "title": "BTS members share Instagram message condemning ‘senseless violence’; RM pays tribute to Jacky Liang",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcUdGUEdXOWZYMmZRTnVCVThoRkVuQWpodk9HVUNRZm5lb3B5YzBtakZibHJKenlVTXliamotVFJYVFBfY3VxVEhMZHlUMkVOSTNid1laMElTX29WeTVhQWNWWjN2SFY0T19kOUJNTVNKQVc0THNHTENlaEJwNmItYlIxelcyOG1JdDcwWF9xaWRiTDlJVkM0TE9jYmpORjNleEVfOGRGWG1CRUx3anMyN2lLMUJwRlVwLU53MW9FaWtLWXhUaVBDbnZldlcxZzRfRUNJSVRlN0FQV3lEZ2xJeE1Yd2JXdw?oc=5",
+       "source": "The Straits Times"
+      },
+      {
+       "title": "‘Rest in peace, Jacky’: BTS members share Instagram Story condemning ‘senseless violence’ in killing of New York chef",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzdlcTMySG9Ic3hBNGtKb2xVSTNRSUd3Y3RkRXM4WTVfQnp1bEZSek5uUmpxdUN6a1pUVGZwWHdsUldkSkJTam1EOXZySjIzOFVvWTZwSkJWRTdOLUg2MGhHWjdZNGJtZU5nRzV2TllRMmdXMm5lUXV1ZHA2djIwSFBKWGk5TjBsLXd4dVZqdEJGZw?oc=5",
+       "source": "AsiaOne.com"
+      },
+      {
+       "title": "‘Rest in peace, Jacky’ – BTS mourns Chinese chef killed in New York",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2RjNySGE1WlJfczFhWEE5Wlk2UERUSU5ldENhZzQyaWdrZjRtcm1VeGVlVkljNG5kZ19HQU4xUVdQelVjOEdPb2tyZWdmdzVVQndmaXFSTkM4NVc0M29SVFlxRFE5Si1jTEN1TGoxWVU?oc=5",
+       "source": "Kursiv Media Узбекистан"
+      }
+     ]
+    },
+    {
+     "title": "레드본 창립자 팻 베가스, 향년 85세로 별세",
+     "summary": "밴드 레드본(Redbone)의 공동 창립자이자 가수인 팻 베가스(Pat Vegas)가 85세를 일기로 세상을 떠났다. 그는 대표곡 'Come and Get Your Love'를 부른 가수로 널리 알려져 있다. 여러 외신 매체들은 그의 별세 소식을 전했다. 고인은 85세의 나이로 생을 마감했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Pat Vegas Dies: Redbone’s ‘Come and Get Your Love’ Singer Was 85",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pWTNsdlprXzBNMVg2RWh0Q21ZUEFXdXRhLVg0SkhPUmIwZlFRenlzN2lwR1V2T1Jjc2lneWZOeXkyNlQ5Z19JX0hPU3Zja1VfSU0zY2RCZEFkQ29EWjlIZVYwRVAxRVlPcWROZXJzZkhnWmJjclpzU09Tbw?oc=5",
+       "source": "AOL.com"
+      },
+      {
+       "title": "Pat Vegas Dies: Redbone’s ‘Come and Get Your Love’ Singer Was 85",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1FnbzBrR3ZZZENWZHVSbHhBSHRFc3FxbzZFN2QyekIxcW9qeHpBMklQZElrX1ZvdVVFUllPcUFnVEF5eWFfemk5eDV1OGc2REYzQTZYSUY1U3dVRTZLLTF3TS1EZzBpcV9NcUlHUkZYLXZoU0FZOXRNRFBLczBUSkJFUE9mRWVOTTgyX3lwQmNSSF83TVdOaDh3?oc=5",
+       "source": "TV Insider"
+      },
+      {
+       "title": "Pat Vegas, Redbone co-founder behind ‘Come and Get Your Love,’ dies at 85",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1pPTURQcWhxUmh2TGlLWV91SWxFZFVzZmZTRkx5ZEJIRG9VUWhXZm9SRFVNbDRTR3d3dUZFcmx5U0tiVFZfTXlkUGdXQkFsbzgwYmk3eDNlLW55V1ZVVGNsbVlMOVJCV1h5RG9hUFBvMjBjeGRjcDcwOGRFTlJsUnJ1TjNMY1l3NUNCcmpNYWgtOGl2Mmc?oc=5",
+       "source": "San Francisco Chronicle"
+      },
+      {
+       "title": "Pat Vegas of Redbone Dies: \"Come And Get Your Love\" Singer Was 85",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEp3Rl9DQkJRSC1LQmFjaFJPSVpNNDBuSXNFOWNSUGs1MHo3Y0VyS05VV2U4OG5KRlZ4ZlFUbXVINzdPT0taMjRneGhyVlpvRWE3THdBNk5WeFRMU1g2Z05uYndYb2V3b3M0WGc2emRYdDl5V1pEdnZWa19yQmlhVDNwMHAzdU5RUUhyNV9DYw?oc=5",
+       "source": "Rock Cellar Magazine"
+      }
+     ]
+    },
+    {
+     "title": "마마무, 4년 만에 '가요대축제'서 완전체 무대 선보여",
+     "summary": "그룹 마마무가 약 4년 만에 연말 완전체 무대를 성공적으로 마쳤다. 마마무는 '가요대축제' 무대에 올랐다. 이들은 이번 무대에서 '4 Flowers'와 '별이 빛나는 밤'을 가창했다. 마마무 멤버들은 4년 만에 함께 모여 연말 무대를 꾸몄다.",
+     "ai": true,
+     "article_count": 2,
+     "source_count": 2,
+     "links": [
+      {
+       "title": "마마무, ‘4 Flowers’·’별이 빛나는 밤’ 가창…약 4년 만의 완전체 무대 (‘가요대축제’)",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wXzE1clRDWHZuajNWaFRMWDV0dTIwcGFvM09HUGJ0cUlONGt1WnA1RUVyeVNibU5TcTFZNnhfWVRyc1FrYzlSYUNmY0N1Qm9lRERrSkFCQTFyQ1U0ek8waFNhbw?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "마마무, 4년 만에 완전체 연말 무대 성료 (가요대축제)",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DRHZyS3NreTVDMkg5RlBBd01qVzA1dE9HU2NTRHMzMXJJdnBCbkQ3THVXTGRXRDdIdEdwNXdCa1dfZ3JOX0RQZDBTV0JqeGkxTlBUVQ?oc=5",
+       "source": "iMBC 연예"
+      }
+     ]
+    },
+    {
+     "title": "놀면 뭐하니, 95 서울가요제 음원 수익금 전액 기부",
+     "summary": "'놀면 뭐하니?' 측이 '95 서울가요제' 음원 판매 수익금을 전액 기부한다. 이번 음원은 19일 오후 6시에 공개된다. 프로젝트에는 로이킴, 거미, 도훈, 유노윤호, 김민석, 십센치, 미나미 등이 참여했다. 방송에서는 거미의 댄스 무대와 김민석의 힙합 무대 등이 펼쳐지며 대미를 장식했다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "로이킴·거미→도훈X유노윤호…’95 서울가요제 음원 수익금 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aOUNaTjk5X1NSMEk1cWV5SVVESXY5N09VZnVCbmRKZVlDQnVFeTFVTGlfNnBGdkJJRzFsdjVFMERuZ002WERZNEFxUUZCNFRESkNySVJxR2ZuVXVOejNSTFdOS2ZPQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "'놀면 뭐하니' 95 서울가요제 2부 음원 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Q1RIcDlQN19KV1RjMGlKclZYLVdGelpyNkdnZlJEbUtNb1hIaFpFcU9mSWtHTmVhczdHcXVWR3lValFZYkdHSUxIeGQzeEpqVlZhYVN1WGZaeW8zTnBnLXF6TzB6VlUzQVZIR0ZnX3hYZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "‘놀면 뭐하니?’, ’95 서울가요제 음원 수익금 전액 기부",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JZ2I1ZGV6TFBmN2tsTnFvdlczcXBYam1NU3RoenVMY3NHNllHby1vaVZfM2IzWE4tSDdTUXVhYWVETjlId0dhVzFNUkJ1TjNTRElSeEo1RTZULUZYX3RVeTFfVHNSTW9xbWxpb2Zn?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "거미·십센치→미나미·도훈, ’95 서울가요제 대미 장식 “수익금 전액 기부” (놀뭐)",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wWlpWT291c3FtX3hEekpnNlBqWkxhUEV6WjZoWVlrSjBWSUhtVHJHM1FEOENCdV94WkszZFJ2V1lpNlRNZ0JnZ1pPZVdIdTdyUjVLSA?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "거미는 춤추고, 김민석은 힙합하고..'95 서울가요제 음원 수익 전액 기부[놀뭐]",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3Y3WEJad3YxQ3d1S1F2VFB4dWJhN3ZqbHRROXJCeFB6b2dxSFA2THh6SW5HcGRLWjd2dDRuOW93dGc1dFdJU2FJMno1RDd6T2xjUnNWLUl5bjVkSWZUUG5MUmxPcElJNUg4YnVXVkRHbng1VjFienZFelIwSFJxTjB3?oc=5",
+       "source": "스포탈코리아"
+      }
+     ]
+    },
+    {
+     "title": "루 리드, 사후 송라이터 명예의 전당에 헌액된다",
+     "summary": "밴드 벨벳 언더그라운드(The Velvet Underground)의 프런트맨이었던 고(故) 루 리드(Lou Reed)가 사후 송라이터 명예의 전당(Songwriters Hall of Fame)에 헌액된다. 2013년에 사망한 그는 로큰롤 명예의 전당(Rock & Roll Hall of Fame)에 두 차례 헌액된 바 있다. 헌액식 일정과 관련해 매체별로 내년 초 또는 2027년 시상식에서 헌액될 것이라는 보도가 나왔다. 시상식에서는 루 리드의 미망인인 로리 앤더슨(Laurie Anderson)이 그를 대신해 상을 받을 예정이다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Lou Reed Posthumously Named Songwriters Hall of Fame Inductee",
+       "url": "https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
+       "url": "https://consequence.net/2026/12/lou-reed-posthumously-inducted-into-songwriters-hall-of-fame/",
+       "source": "Consequence"
+      },
+      {
+       "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+       "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "이수만과 A2O 사단, 'KBS 가요대축제'서 15분간 무대 꾸며",
+     "summary": "프로듀서 이수만과 A2O 사단이 'KBS 가요대축제'의 포문을 열며 15분 넘게 무대를 선보였다. 이 자리에서 이수만의 A2O LITE는 발라드 곡 'AO'를 처음으로 공개했다. 'NEON' 히트메이커로 언급된 이들은 이번 무대로 데뷔 첫해를 마무리했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "이수만 직접 등판하니…A2O사단, 15분 넘게 `KBS 가요대축제` 장악",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZEVUS3JZbkMxQkgxVHpQLW15WkZoeEZyT0RBaE1DblJZUExiZFBDVTZNbENqMjF1OFRFcm5DamFmVnduOGh4dlRRQm5CY2ZJYVZ6SHRveFhWVkNjX0gteA?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "이수만·A2O 사단, 15분간 '가요대축제' 포문 열었다",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJYldmYTV0eERMRkxKcHBDVTV5bmp0YTBaZldPVUlGMU9XWTdHaHJINTFBRGJ4cXNFRHhOdThka2lqODV4dm9MMWZWbFk4NlZYOG9obg?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "Lee Soo-man's A2O LITE Premieres Ballad AO at KBS Song Festival as NEON Hitmakers Close Blockbuster Debut Year",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91X3UxY3k1YURHdlRJT1lBNFUySGRZTU1vYmo3M3BPZEdPQmJ4NlBnYkc4ZFppWElXQVg5RjlFTElrLXBtTFVnd2NPVXZPM0IxWDJsbl9OVkRVbVlJSW1GMVNsMWVPXzhDQ3JmZmNjczRkdk8wVnRUMWJYSQ?oc=5",
+       "source": "International Business Times Australia"
+      },
+      {
+       "title": "Lee Soo-man’s A2O LITE Premieres Ballad ‘AO’ at KBS Song Festival",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16enU2bi1IVl9NcUo1MzBYM2FlV2dMNUFtQlJmdnphTjVvcG1EdGs5S3dJdzk2ZE9GbVY5aTVjSk9fVGFHYmdWb3A3dC1MaFV4b0RpWS04UXdVTnFYcnI4bFhQUW45UkRN?oc=5",
+       "source": "International Business Times"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
