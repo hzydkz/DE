@@ -1,0 +1,541 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-22T02:16:17.105400+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 6,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 763,
+   "issues": [
+    {
+     "title": "인디게임 축제 비버롹스 2026 성료",
+     "summary": "스마일게이트의 인디게임 축제 '비버롹스 2026'이 사흘간의 일정을 마치고 성황리에 종료되었다. 이번 축제에는 인디게임팀 100곳이 참가했다. 관람객 수는 1만 8000명을 기록하며 역대 최대 인원을 동원했다. 이는 전년 대비 20% 증가한 수치이다.",
+     "ai": true,
+     "article_count": 22,
+     "source_count": 22,
+     "links": [
+      {
+       "title": "\"축제 끝나도 성장은 계속\"...인디게임 축제 '비버롹스 2026' 사흘간 성료",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPYW5SMUFZOGFtSXp3TWpWNk9mZnhSdUE1T3BCX0puY19QbDhES1Q0d3RaMV8xVnU1ekg2a1dDc3hNVHgxSk9IS3VRaTVwX2M5YjB4Q0xUcjF3WmdMdHFlRnJZZmE1NUdZQWc?oc=5",
+       "source": "소비자경제"
+      },
+      {
+       "title": "인디게임 축제 ‘비버롹스 2026’ 또 한번 성장…역대 최대 관람객 기록",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VOU04MkNYVGtPd2RBWUhwQURVeEhXZnB6V0h4bmI3eERKc2d2Mlk1bmxEQ3FlMG9Hdk1OVUZ5SnVJUUx6dTZoWjVHRHU2R3d5VmFJMldJTUgxWV9vRVHSAWNBVV95cUxQZ1pCUXVZQVBQUW1fOTdxRi1ycFZVOV91TS1Yc2YxOHpaRHVCS0dmTndnQnlvaUtBVjBrbDY2Y2x6aGxxQWttVXBrWFk5emc1OUNJRzc5VzYwSmhCZEVMN1gyX3M?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "스마일게이트 인디게임축제 '비버롹스', 역대최다 1만8천명 관람",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rYjFGYThoRExGWnJjVWFoeFJxTzZubnE0Y191X21WYzZsVHc1RmtfMXhWSWZaQ1ItQnJod2drVHNsSmVCQUJHV1dTR2FCY3ZQS1dGX3FKN1JJZkXSAWBBVV95cUxON3lRR0pNMUhnTXdBT3E5WE52bUdPWmE2SWNGVXczbHQwUFEwSVBhUzllcGVUSVRDLVFmMkFGdnkwS2pQZlRnZkxrTzhqSzNNczRyLUluQkI2S2tjSnZuczk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "스마일게이트 인디게임축제 ‘비버롹스’ 1만8000명 방문…전년比 20%↑",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CRmpBSE81TWVZMFhCT1JxWmFyR3FVVUVVemlzYjgwOFNOYlF5S0JvazBYSjY1b2FqS0o5MFNoU042WHhBbjJSQ2F5UEswVUNQQzRnbA?oc=5",
+       "source": "이투데이"
+      },
+      {
+       "title": "인디게임팀 100곳 모인 '비버롹스', 올해 관람객 20%↑",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yRzNUblV1S05DXzAybFhkcW56WFRyc01uTW4xemdOeDJmMjcteU9FN0lhTnBuTDFZdUstMkpCN05ITjRpZm8tb2ViMHlET2ctY0tkMENna09LQjNYcHF5M3pxMmZoTDN0M0RFN2xxNDTSAXRBVV95cUxPXy1YUVdMVWNMMnpwTjlVOC1pbFVWTkhibkd4YThHLWJDM1Mwai1VdjlOMlVPSXZtRXI2c2ZhVU9HbkR4YkxmdExiNEQyQmE1Y2JYQ0RrSXFodGFNVlNQRW5aQW9MeHJ3ZXRYRzJYNXhGdjVqZg?oc=5",
+       "source": "IT조선"
+      }
+     ]
+    },
+    {
+     "title": "트로트 가수 스토킹 및 경찰관 친 50대 검거",
+     "summary": "유명 트로트 가수를 스토킹하고 출동한 경찰관을 차로 친 50대 여성이 경찰에 체포되었다. 이 여성은 공연을 마친 가수를 차로 뒤쫓았다. 이후 현장에 출동한 경찰관을 차로 들이받아 다리에 부상을 입혔다. 피의자는 현장에서 검거되어 조사를 받고 있다.",
+     "ai": true,
+     "article_count": 19,
+     "source_count": 19,
+     "links": [
+      {
+       "title": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxZERHTk1rODBwN2ExSkpqS0VINmJJcWFxTmphTEQxX2VLMkRKVmREb0M2NTM4Skx4TlppTGJTczBUVDJYWXlPanV5UEU1d0I2U1ZFRHczMHBBRTTSAWBBVV95cUxPMmpPc0g3SkR4WmJIbzhLZFZRM0ZYMmUzOF9QalI4THB3U2MzSzN0dm5kcXFvbDlNZ3diWDBGeEoyMlEyZ0Yxejc0VkJlSzFURjlRZHZqQXVXZEYtdWtPWXk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "유명 트로트 가수 스토킹한 50대女⋯출동 경찰까지 차로 쳤다",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aeGZRalVVRFRsQ0d3TDhneGN1cEFoeU9XQ1JodURUSUQ2RU5EV0xTODBUMGVsendqbmZheGU0MHdEY0ktVlYxZzVtQQ?oc=5",
+       "source": "아이뉴스24"
+      },
+      {
+       "title": "유명 트로트 가수 스토킹·경찰관 차로 “쾅”…50대 여성 검거",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBUGpqMWRkSUk3M0ptUGFWcGZRRGlPZTU0Tnd3Wm9NSW93b1NwZEtzb2ZxeFg2WFQ3U2oyTzJ6cWtycjIwaFphNlh6REY4SkZScFEwUTJxd1J4dGc?oc=5",
+       "source": "KBS 뉴스"
+      },
+      {
+       "title": "트로트 가수 스토킹한 50대, 출동 경찰관까지 차로 쳐",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVoyOS1PQlhBRUFhdEZqZk1hNHJ6dENOZUhDWl94blJobUtNaDRGRzVHMHBtODZyT1JTQmdOMW1CeE82MHQ0NE1kNkphMGEwaWNfdDNJZGtDMDRoWWZZeHhpLXBDUmlpZjFjODV0ekg2TFdKS1dibU9qdGxoem0zZDVQZ3dsNWJfblHSAZ4BQVVfeXFMT2hHeDJOYmVnbk9yeElfUHNSNndPZGN4Q0VvT1RMT3RLNUM3aGZKd25SMUI5blZwWkhsbnhJbmpZSnV3T0szVmFCQ3lzWHMtNm9HLVB2cmFCUXh6VllZTHdVRlZUMm56MFJmTmJtRmUyU1d0WGpCUTNKN0Q3M0JwY0wwM1ZTUmdxdkdTUnhRMkFfNFFEaDh5OXhNeXlBWFE?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "유명 트로트 가수, 차로 뒤쫓은 50대 여성…출동 경찰관까지 들이받아",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQVDVJZEpVMmFpM3pGMkFoWGRvdHNKU1pQakdFSVBaS19tUmE4RjVvSlVlX1A2dWx2bFlkSXlLdmdhOFFpclYwTFRjbkRVRllyUjdUcUxNaUJiZ1REb2txaw?oc=5",
+       "source": "KBC광주방송"
+      }
+     ]
+    },
+    {
+     "title": "제로베이스원, 1월 18일 미니 7집 컴백",
+     "summary": "그룹 제로베이스원이 내년 1월 18일 완전체로 컴백한다. 이들은 새 미니 7집 앨범 '파인 컨트롤(FINE CONTROL)'을 발매한다. 컴백 소식과 함께 새 앨범의 트레일러가 공개되었다. 제로베이스원은 이번 앨범 발매와 함께 향후 월드투어도 예고했다.",
+     "ai": true,
+     "article_count": 15,
+     "source_count": 15,
+     "links": [
+      {
+       "title": "제로베이스원, 1월 18일 컴백 확정…새 앨범 ‘파인 컨트롤’ 트레일러",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vbmpYQWtVOWYxM3RmZnpQdnJ6ZV9NcXNBTXctSWpqYTNmNWVSM2NRTVV1Y2NQRWhoRjRGLTY1LWtWNjl6QnlNLWxXdWozR2ZCakVzTWJmYlpWMDROaHBfNHlyZjFwUlpt?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "제로베이스원, 내년 1월 18일 컴백…미니 7집 ‘FINE CONTROL’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4T1l5ZndNU25qVnJYVktMTHBTbVN5NlJBdmstRHpaOTcxeXROZlVrd0VJanNqVmpmSmxGSi1HMDd1bHpDalNYNEN6cFlDUVppOVc1NFdtUjZ1azhXbWowbjJsNS16QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "제로베이스원, 1월 18일 완전체 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ub01ZcGRqTTZwT0taSzFHWHRiQjdiVEdUeV9yQzFMS2hzZGNhNXlpMmZLMFZpSlhDcmUybDVrcGJNcXVqU3lzeDh0bUxLLXY3aDBrQWhtSVN0MWhlZVh2SWhoblg?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "제로베이스원, 1월 18일 미니 7집 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrUGc3Qkd5SExjSWlLRnBKWWUtZzFaQkxlU0d1ZFRGNjBVRGtpdUVwb2FnakxybXlVZ0QxS1VtT01VeVR2VU5Nd1NKOVVuNlVzZUNndElqeVg4Y0IwWE5RVGFrTHo2NWtIU1JOaHlfZUczdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "제로베이스원, 내년 1월 18일 완전체 컴백…미니 7집 발매 [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwTVVaSks4SDAwWVQ5T3FkTGhnWmY4MWZTQ3NGWFBPa3p6RU1mY3J5V3NUbk53dmJObVl2LXNlTGRFT2tIa3REeUliWm1TQ05pYmVBQXN2cUlVX2lmc1pMZ3ZWeHVYdw?oc=5",
+       "source": "마이데일리"
+      }
+     ]
+    },
+    {
+     "title": "포시즌스 리드 보컬 프랭키 밸리 별세",
+     "summary": "밴드 포시즌스(The Four Seasons)의 리드 싱어 프랭키 밸리(Frankie Valli)가 92세를 일기로 사망했다. 유족 측이 그의 별세 소식을 공식 발표했다. 그는 대표곡 '캔트 테이크 마이 아이즈 오프 유(Can’t Take My Eyes Off You)'와 특유의 가성 창법으로 널리 알려졌다. 또한 뮤지컬 '저지 보이스(Jersey Boys)'의 실제 영감이 된 인물이기도 하다.",
+     "ai": true,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "Frankie Valli, Lead Singer of The Four Seasons and Inspiration Behind Jersey Boys , Dies at 92",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54UUhCbk9KMVAzaXZmUzk5U2RRYkNvQ01EVjlCOVdCZGxZN08zMm1rYTZXQUtpLV94UlFRVC1OX1FQY0RSaWJDU2ZsdS1Nb0JUeW01eldpTjVtQjhwMXJpdm9NRWVaTWVVYS1HOXFPN05QLWtocFNEZzZIMkE?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Frankie Valli, lead singer of The Four Seasons, dies at 92",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVTVKSm14U2tvdXRockEzeFRZcG83RVRuUWYzQ0JULUYwMjNNQWhISVpobnJoQ0d2N0pGMW12Z3B1VS1JbkF0LXVXT3B6T0dnLWFCZFQxMHQtWXlXMUl6VmI0elFCc1dYcmlaT0hRektUR2x0ZHlLZ3lSamdLUUd3Z3RpbkR4bVRFd1hNaTY3eFFjeWUxSzJPLTNR?oc=5",
+       "source": "NBC News"
+      },
+      {
+       "title": "Four Seasons singer Frankie Valli dies at 92",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQm9JUk1faVNyMHpYcWQ3aUpYajJEbEV5Z2RxTEZ0dUlHNHdGLVN3a1F6WHBXQnU4dW5nNXM1bk9GU1poaGNBbjI0THk2ZmtNMVRjT2szb3V2TDRIaDNnMWFXSHNKRnFVbnJrUWxUYmN6dGo0NVhVTFJqZVJjQ05yT1lfWDVrOE9ZNURaMm5KU1FUd9IBmgFBVV95cUxOZTJfZDk3YWt2QS1xcnZwVS1jbFY2cUJnQWQycHNWbUtkRnp6YVFaUDZUUHh0elM0Mm9OaFdzLWFxYkVCbDFhN3FjNXJudE9TOTFERVZXbVFGYlNrbFBERVZmUWNpd2I4eXc0ZlY2VDlWcmI5Um9UN1ltZkRlVk1icjd0S2F1cl9lVzRtRW9tN0RYck80bWN4Mnd3?oc=5",
+       "source": "NBC Los Angeles"
+      },
+      {
+       "title": "Frankie Valli, Four Seasons Leader and ‘Can’t Take My Eyes Off You’ Singer, Dies at 92",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjFwclVIRlM2WkdUd3Q0clpXNC1jUkZZOWE4MlRic0p3TDFHU1dtOFlqRTZXTWRvOEllM0xneWJKSG96RjBfaXFCNlVRYmFPQ0RXZUNUZTVSVEI0SUJEemduR2t3LWFmRDFQaHhMZUw5b2lwb1RkdEFpdFl2aGZuLXdGVVlDaWZBUFV1VjJHOTc?oc=5",
+       "source": "Billboard"
+      },
+      {
+       "title": "Frankie Valli, legendary Four Seasons singer, dies at 92, family announces",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjhONGxTVUFtZEN6dlV4T3VTNmc3YjNVMTNabGY4ZFhWcmtqVlNOVVlUU19vQ2Q4VjZOWlRnUk1LTWZxM09ZNnhpc1pfRkR3azhaTnFTZktoT2dIUTdPbHpRcDIwY1dEVDVQbkxqN0Rjd25jZzJzMVVNOHVYczdxY3JCUmQ4YXEwbUJYMjI1UjY2a3NsZ3VVcWdjNm5sY0ZwQTB2Qk04TWtCZTZFUnfSAbMBQVVfeXFMUEU0Ti1JV25aYlBDMHllcGRXNC1RT0lMNjBXMkJvUEJ0QXRUXzh6U2lFbTEybFFXMVo3R29WUkxpa05GaEFwTlVjYlBKOUxWTGtuV0lQNGhUMkx4Q2hFa1pMZEVWZFcwSTdNTWVkNG1VYm1XejQ5c2tud3JUUXJDQklKaEl6Q3YxQ1pBTkU0aXFKZDVFem1Rc0ZwZUNoMjVSNlZ2UkJpVkxmbWIzWDNpVDBZNjA?oc=5",
+       "source": "ABC7 Los Angeles"
+      }
+     ]
+    },
+    {
+     "title": "가수 홍진영, 1년 6개월 만에 신곡 '잘했어요' 발표",
+     "summary": "가수 홍진영이 1년 6개월 만에 신곡 '잘했어요'를 발표하며 본업으로 컴백했다. 이번 신곡은 21일에 공개됐다. 홍진영은 따뜻한 위로와 응원을 담은 곡으로 긍정 에너지를 전달한다. 가사에는 \"오늘 하루 힘들었나요\"라는 메시지가 포함됐다.",
+     "ai": true,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "홍진영, 1년 6개월 만에 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RS2RiMkJpbHpmblBQQXFGQnNkcTNkN3l1MUZFMFJSZ2d6WFU0OVMwak12ZVhhcDZMejlMdWlGREtBLUhReExicmFkazlQYldCSmF0NXF4U0R5MzI2Nm1DX3dkMlQ?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "홍진영, 1년 6개월 만 신곡 낸다…따뜻한 위로 담은 `잘했어요` 오늘(21일) 발표",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QSXZBcFhsZHVWS1FhTERkNFZpbEJhcnZGcXhtWjNTNVRMeXlzd2hSZ3MxNHg2ZndrT3RIbHVKRUxOM3l3ZXRidTBiVGJrT3FGQVNRLUxzUzNMUFpid0Y5TnZneG9fUQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "\"오늘 하루 힘들었나요\"..홍진영, 1년 6개월만 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40OXl4QmRlNHZpQUFoV1dxX0hnZVkyNXVBSXlWYW5qYW8yRE40TFQtX2RxdHU0U3AxSk9zM1hQTUN0a3R4d1Y3MmoxbVNKSGhDZUlMMEE3U2IyTkxMOTdtcm01RzNIOTI0bW5KOFdvR0Z5Qm_SAXhBVV95cUxNaFZuTzY5Nkc5MUlSZUsxb1FKXy1EMDdGZjBjWnRUZWNockhXMG9Cekl2LS1za2ZDazI2cmpJNTJKbU9aaVlZbHRMXzNuTkZNblktX3Mzc3JvUUpLTWtRTTFfQS0zU2UtSGpMZTZCeHFuY3JUZlV1STc?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "\"오늘 하루 힘들었나요\"..홍진영, 1년 6개월만 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zUW1yRjdVV01vOWpUUFFZM0YyVTF0R2dNbThIVllwTE5DS2FVQS1BMlBqSTF1R2tsZ2hSbVltT2dFOEt2cmZFRkJ5MmdNNG1LZGxRQ093VGJyNkEyem5oaTlnRzh5UQ?oc=5",
+       "source": "아이즈(ize)"
+      },
+      {
+       "title": "홍진영, 1년 6개월 만에 신곡 발표…위로 전한다",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01eVZTdFY1UHlfMDNrenhEQzRXSlJ5SzZqOTNLbDZKY2FJSkZDM21raWRQd2Nyc0dCaTVxclVoc0ZfN29qc3VNY3RsOXF3b2NDMmdj?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "캐나다 토론토 음악인 피살 사건에 두 번째 10대 용의자 기소",
+     "summary": "토론토 현지 음악인 마이클 에커트(Michael Eckert)의 사망 사건과 관련해 두 번째 10대 청소년이 살인 혐의로 기소됐다. 경찰에 따르면 에커트는 자택 침입(home invasion) 사건 도중 사망에 이르렀다. 이번에 기소된 또 다른 피의자는 16세 청소년이며, 2급 살인(second-degree murder) 혐의가 적용됐다. 현지 경찰과 외신은 주거 침입 강력 사건과 관련해 기소 사실을 전했다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "2nd teen charged with murder in death of Toronto musician Michael Eckert",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWVXR0VyMzdKVjZMRjJpU1J6U0kzTFVsbzdqZ05HNXBLdm0xOVV3ZUxRcTBibllPRjB4bjRiTVh0czNZUUluN3oxR3EtenNBZ2w0X3JZUWt6U0RGSF9pNGhxNmplMGdVS2ZaVVluV2hpM3paZ1E4d0VfUHZDcG5VRUlFOEpVUmh5eWlDTTdvWURFZS11WG1mbzljdUdoNmdPNXREMl9zYUl2MkNqRklzNEV5bTAyb3VjS3dBMERjUm0?oc=5",
+       "source": "TorontoToday.ca"
+      },
+      {
+       "title": "Second teen charged with murder of Toronto musician Michael Eckert",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHdDN3eWQza0VVSUFHTUtsS3prRGFTcE52QU1lZ3oyUVZhM19EcFlfc3VVNG84clFOV3pJeFFjcm1NbkVpdzdtWkhLSDRma24wMUtaTzMwdDB0bncwcDNjWTZ2SVM0d0Z4N00yTmdvQXcyeU5DYWVzT0ZB?oc=5",
+       "source": "Toronto Sun"
+      },
+      {
+       "title": "Second youth charged with murder of local Toronto musician",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzZpb05HOVI3YnhINDA0RHBZNWJMeGRMSk94cERQVWxRdHhZR0dOOWQ4LVNxcG5ZVm9URmtaazI4UnF3TUZWMGYzcF9COEV4YWNrX3F0MFRtZDRKcTNqdUluOXlTNVFWTExKREFFaUZOSVlOWjByNTJPY0VnNFVFUXYySVJpMHRBQVY4MjJNd1dGcHZRcnpxT0Z2aVVnMG8?oc=5",
+       "source": "CityNews Toronto"
+      },
+      {
+       "title": "Second teen charged with murder of Toronto musician during home invasion: police",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaS0zMjlCSk5Dd0dKcVAtZDRhTFd0eUEtUWg3SzJRZ3JucTBud0JsVDVaeTg1YjlkMWpIcWsxcFlGRXBxdV96bDE3UUZYVVJiMERSbm52cmlKcXlIZFd0c0o2THBvSmNEcTE3SXhOaE1BSTJkVXV2MG5xbVRwWnlYRjBqazdOckFaQkJFX1VQZk5sN0gzU0o3LWp3Yk1MMGdrQkJBX2lYNA?oc=5",
+       "source": "CBC"
+      },
+      {
+       "title": "Second teen charged with murder in Toronto home invasion that left musician dead",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXpyNkh3T1F4Znd0NnVjRG5JVU1qRTBUakZmdEJQNE5qQURGLVJkZzl2WGVIQi16ck00RmV0c3RwUGtYTVFqX3kyUGctM2VmbHYxRW84UEk0b3BicTJtYXdrVTk5bC1KUktVVWg2QzZCQXFlSXozd25QN0VQRU9FbGQxRTJLOGhweXVwV1pwRFJlX0Nkc09F?oc=5",
+       "source": "Global News"
+      }
+     ]
+    },
+    {
+     "title": "광주 서구, 홀몸 어르신 1000명에 24시간 스마트밴드 지원",
+     "summary": "광주 서구가 홀몸 어르신들을 위한 스마트밴드 안심돌봄 체계를 강화한다. 이번 사업을 통해 만 65세 이상 홀몸 어르신 1000명에게 '24시 안심 스마트밴드'가 지원된다. 스마트밴드 신청 기간은 1월 15일까지다. 서구는 이를 바탕으로 내년 스마트밴드 돌봄사업을 확대할 예정이다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "서구, 스마트밴드로 홀몸 어르신 안심돌봄 체계 강화",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByVFVyekVxX04zaUstMjRnQmw0d0N4T29NYWtLNnFDaE5ld1ZEY09leHgzNm9hTWZMeVBRQnRTUlRpZnpaZWE2X2RoUWNEaDB3b090SW5BTW1kemlQSllqT1dDWWhYb0xhalE?oc=5",
+       "source": "광주데일리뉴스"
+      },
+      {
+       "title": "전남광주 서구, '24시 안심 스마트밴드'... 홀몸 어르신 1000명 지원",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ic0hKcHV4T1VFcF9IM0hHNEZuN2JPTG55M2g2TFU0MlFORW8xSFVId09mQlpRaDEtbV95cWxqRktMQWZfRVJ1REx0d3VlRW50Y0o1Q1JVaDlnaEVhTldud0Q5emh0WlVYZEU5U0trZjfSAXRBVV95cUxQRjJ4VGhVMldYc2JVX0k0dHVybERudW5SdGpZUnlsUnE1cWFMRXFZTXN4dnk4dmczUTZlazdpeUhTTnBUeWM3anEwRUlodWtVeENraHRyZDg2UkJqdjhGV3RFT1YzVFpQMVlIbVVPLWpOTlNuYg?oc=5",
+       "source": "뉴스워커"
+      },
+      {
+       "title": "전남광주특별시 서구, 스마트밴드로 홀몸 어르신 지킨다",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4waG45NjB0akwta0hvZFpFM0h1cW8tX1hmWDVDWEMyall3RHcwUDhRMmx2aDZvb0d4ME5hRXdjQXNFNzdHUUtUekRwcjlFYk44RXVrMV9iSXE0YlpoZG9jby14ZjM5YmQ2S0hhbXpQZw?oc=5",
+       "source": "웰페어뉴스"
+      },
+      {
+       "title": "광주 서구, 홀몸 어르신들 이젠 ‘스마트 밴드’로 돌본다",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UMXRfVnh0Z2F1ZnAzbDdYcW4ydFh5TW1DZFB0TEVqOHphczVRUlhGcVYyUF9xODJ0M0tyN2p2aHNFX2FQVTlkeVZBLUk0U2E3blZqTEFiTE5HalVtdTJB?oc=5",
+       "source": "MTN 머니투데이방송"
+      },
+      {
+       "title": "광주 서구, 홀몸 어르신 1000명에 스마트밴드 지원…24시간 돌봄 강화",
+       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uS3NRMk5YRkNPUWFkQjJ1a3NlUGEtN1dnUm14RXpwMmU3NE9wLVlMRm1kQV9xa0dpTk8zQzVXb3F1eHU3?oc=5",
+       "source": "일등방송"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단과 임영웅, 올해를 빛낸 가수 연령대별 1위 선정",
+     "summary": "한국갤럽 조사 결과 그룹 방탄소년단(BTS)과 가수 임영웅이 '올해를 빛낸 가수'로 꼽혔다. 30대 이하 응답자들 사이에서는 방탄소년단(BTS)이 1위를 차지했다. 반면 40대 이상에서는 가수 임영웅이 7년 연속 1위로 선정됐다. 세대별로 30대 이하는 아이돌 가수를, 40대 이상은 트로트 가수를 선호하는 경향을 보였다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "올해의 가수, 30대 이하는 BTS…40대 이상은 임영웅",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xMjV0UTZrN0hjMnpBS29XaTUySk50eGFlUzhrX3ZTVktGSDN4dnlhejlMdk1RZVJDYnFCNUtNNC00R0pEbElMVjZhMUJGQzhNdWRoaDlZNGFLbVFSWGZ5QQ?oc=5",
+       "source": "아시아경제"
+      },
+      {
+       "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
+       "url": "https://www.yna.co.kr/view/AKR20261221143300005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sV0luQ2pzb2o0bmlPNDBScDR0VUpkb0FKUG1NeTIxVGNNOTlBT2xwR29ybmc0cmYxRm9yOXVBR09uVEFVVUlUVWNhSDJ4WW9DdWM4QVVSYjlSUEXSAWBBVV95cUxNaTBRaUtjczJaVUNWeVpTaFEzTUFIVEFyYTBVX0NReDNWYnVLeWMwWnByb3RoRVU5RWRJak5lUDgtcG1nVmJBWG81SXFDVXVnaEJRdmdYSW5zdVprSXdfTm4?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "30대 이하는 아이돌, 40대 이상은 트로트…BTS-임영웅 ‘올해를 빛낸 가수’ 1위",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85Yk5VV3p0Q04wN2hiYTVKVHRTV2ZhU0s2dUN1OWxFdlZ0MGJfUDUyeGVvSXFrZ0RmQVVwbTVrN2xmVjFSY2xCdzJva0JwNnNkRjBBejNUMUVPQ18yN1BmdFNPY3lyY1FSX0xGUHNoNXZfNmd4Y3fSAWZBVV95cUxQMUJDUlhFaXdyc2JGd3V5ZjFsWm5wOGV5OTNTaVpnSTdLMS1oeEptY0pKODRjcjRpSE1pYV8yY1NiMk1tOEt3U1hjTUlBWU5sVXlaS21uN1NkZmhwcFU0OEhvRmdCLVE?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "올해를 빛낸 가수 1위…30대 이하 'BTS' · 40대 이상 '임영웅'",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WSFAzdGVRdWM1YkZ0UzBUWnJsYWFmM1I4VnJjeUg0aWgwWGMxRTZEN3JBejB6TUZWN3hwZktrelB1TW5jVzVOR1EzVndPdEx0LTcxd0NudmTSAVhBVV95cUxOVkhQM3RlUXVjNWJGdFMwVFpybGFhZjNSOFZyY3lINGloMFhjMUU2RDdyQXowek1GVjd4cGZLa3pQdU1uY1c1TkdRM1Z3T3RMdC03MXdDbnZk?oc=5",
+       "source": "SBS Biz"
+      }
+     ]
+    },
+    {
+     "title": "한국관광공사, 日 큐티스트리트와 방한 캠페인 전개",
+     "summary": "한국관광공사가 일본 아이돌 그룹 큐티스트리트와 협력해 방한 캠페인을 시작했다. 이번 캠페인은 K뷰티 등을 연계해 일본 내 방한 열기를 이어가기 위해 기획됐다. 일본인 해외여행객 중 4명 중 1명이 한국을 방문하는 추세를 활용해 방한객 400만 시대를 여는 것을 목표로 삼았다. 관광공사는 큐티스트리트를 앞세워 다양한 현지 프로모션을 진행할 예정이다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "한국관광공사, 아이돌 ‘큐티스트리트’와 방한 열기 잇는다",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BVW03RVFwUmRKRlIyaW12eXFRUnBWaExSbks0eWxMUTYwUmJaM2w3bGFzV2NWc3BzNEZ4N1RxZXFaRGNrR2Jpcm9LcDNfd19jdkl6N0UxZmRScTM3T0oxQnFGNmV2bDJTUW9Haw?oc=5",
+       "source": "메가충청뉴스"
+      },
+      {
+       "title": "한국관광공사, 日 아이돌 ‘큐티스트리트’와 방한 열기 잇는다",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cVREc2NEbk1KYk1xeURwUUp5Ym9nYzF1a2xiZ25fQ1BMdWZueGlLVWN5aTE3ZWhqdTlpWWh1YkVpbHROeDk0TFloRThjV3dJTWRHTTFpVGFjX0xTaTk3bWJWVDJBems?oc=5",
+       "source": "바끄로뉴스"
+      },
+      {
+       "title": "日 아이돌도 반한 K뷰티…관광公, '큐티스트리트'와 방한 캠페인",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhTUFiNUJteHFtcUJCblY2OE5CSHVhcTJjYXpNc3Y3MzNpdHhVQmt5TXp1UjNzM0x5TjRsZkJUNDg0WGdMSlNremJpTFpoM0JqT1ZveTRRRVNVUQ?oc=5",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "한국관광공사, 일본 아이돌 ‘큐티스트리트’와 방한 캠페인",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04N2ZFeVZaNE5MTkcxMVhHUzA4WUVGT1YwdmxibmpLamlrRk51bHlocC1DUFRUUENkMm5WTzRmYnhFekRROXlxVk1zT3Z5bm1vZDVKN283ZU01RTZhMFI5Q3hNcTVKaWdzRTdMU0ViQUl4UThE?oc=5",
+       "source": "글로벌뉴스통신GNA"
+      },
+      {
+       "title": "한국관광공사, 日 아이돌 ‘큐티스트리트’와 방한 캠페인 시작",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWV2Z2WnNOdFRnUER5SWZJVmFyS3ZXUUNfbVowcUtZbnpOdFJ0ODkwOGhjb0YxdWNJTmlfLTJhT2Y5d3RyTEhQTnhYSW1HcFFJQ0pkd1ZKWC11Zm84Um9jV2RhTHdNV19PUVJWc0pKZw?oc=5",
+       "source": "이코리아"
+      }
+     ]
+    },
+    {
+     "title": "클래식부산, 부산콘서트홀 2027년 기획공연 라인업 발표",
+     "summary": "클래식부산이 부산콘서트홀의 2027년 기획공연 라인업을 공개했다. 발표된 기획공연 프로그램에는 푸치니의 대표작인 오페라 '토스카'가 포함됐다. 세계적인 클래식 음악가들이 참여해 지역과 세계를 잇는 무대를 꾸밀 예정이다. 일부 매체에서는 이번 공연을 내년 기획공연 일정으로도 전했다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "클래식부산, 2027년 부산콘서트홀 기획공연 공개…푸치니의 '토스카'",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FN3JURVVsRXJYUkdLY3RvbXFoNGdKVnpOWldoZG1aMW1ENEdRZGhnaFY5eEpzWnhKZnJ4M19ucnRrUW4wQmd4ZHdWbDhWc0Q3dDNWOEFUVGlKN1Jm?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "클래식부산, 2027년 부산콘서트홀 기획공연 라인업 발표",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCRVpxeWM2LThGdnMyeG5qV2w3X0NBaDJxT3Z3LWpfYXBPazlmUGk4T3FPYV9aRzhiWVdjV3R3QkR3NUpxbWtMUjJLbFVhaFNNLUhSbVFyMF94SXZLblhDVzNhcF8?oc=5",
+       "source": "정안뉴스"
+      },
+      {
+       "title": "세계와 지역 잇는 클래식 무대…부산콘서트홀, 2027년 기획공연 라인업 공개",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00bWZLWDNjZVZpSWxmN0dGWmhfMkZsS2s0ODZ5bEExWVdsZEpHZDJtZW5hanVERFdTbU8tMHppQ21LdVE0UERvWWVRODhSQjZrNVVzVGtJYnhQTjY4V01FUUZYX1BHNUUx?oc=5",
+       "source": "복지TV부울경방송"
+      },
+      {
+       "title": "부산콘서트홀 내년 기획공연 공개…세계적 음악가 무대 선다",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rSkhsS3NXbzZ2eTljbXpySGR0LURFVjBVOWZ3ZHg0ajYwX0dIVWlUcEhqZjB3RjdhSjlfendmV2s5bzBlV1lHSkpQWl9ZMWZXaFFaWkJBVVFQSkdYY0ZVMNIBYEFVX3lxTE9rSkhsS3NXbzZ2eTljbXpySGR0LURFVjBVOWZ3ZHg0ajYwX0dIVWlUcEhqZjB3RjdhSjlfendmV2s5bzBlV1lHSkpQWl9ZMWZXaFFaWkJBVVFQSkdYY0ZVMA?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "부산콘서트홀, 2027년 기획공연 라인업 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWUFNnUHNTc2kyUnI0RU9Sb0UzaEZ5d3ZUX2xPYkVYZlNKLXZZejRteFBlN1NrclliWWZJcV8wOVVfRmhWdm4yUThoYjNmWHFjcEVQVjNpRFNiZVF1bkgzNk5tdzd2LVk?oc=5",
+       "source": "문화저널21"
+      }
+     ]
+    },
+    {
+     "title": "하츠웨이브, 美 빌보드 K팝 '업앤커머' 선정",
+     "summary": "밴드 하츠웨이브(hrtz.wav)가 미국 빌보드가 발표한 K팝 '업앤커머'에 선정됐다. 빌보드는 하츠웨이브를 새로운 사운드를 만들어가는 신예 K팝 밴드로 조명했다. 아울러 다섯 멤버 모두가 프론트맨 역할을 소화한다는 점을 주요 특징으로 소개했다. 하츠웨이브는 이번 선정을 통해 차세대 밴드로서 주목을 받게 됐다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "hrtz.wav, 美 빌보드 K팝 업앤커머 선정",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02alNMNXUwdFA4ZnRSVjk5czdVWndaTkxKTjdaSzctZy14M1I3WF9oR0ZseWhRXzBaRk9oSl9NN0xGYnNBczBjc1lVRExtWXhjbVd4Y3lsNzB0cENUdjhnS3dIWGh6OC1sVGQ5aVFNVF9ZZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "하츠웨이브, 美 빌보드 K팝 업앤커머 선정",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wUmU5bkV3TUFGcjZ4ZzJ6LTZIVzd0Wnd0bG5fd0dIV1hhZ0g5dy10cS1STzBmM2psX3RhTFpDQWk0b09UM0d2T2JLOGdkcXlzX1ViSkpoMllCLUZ5eFdBWWl0Y0E?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "하츠웨이브, 빌보드 선정 K팝 ‘업앤커머'…\"멤버 전원이 프론트맨\"",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CbEVGZ3k4QmhQTEJoOWYwSUhOa2w1eF95NEZpR2lsTlUwTDdKdnM3Nm1NakZ4TkFRZUhVNV9QbmVtOFZBdDRHYTMtRmVHRXJUWUtnWFBn?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "하츠웨이브, 美 빌보드 ‘업앤커머’ 선정…“다섯 멤버 모두가 프론트맨”",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KbHZIS1dFUmM0VEZPc0hsVXJESjcwUkN2MW1TSWJZR2dHaVpjcV9kQWdxMEU2V1poOEFQYXIyYXdPeFNLeWd2TW1DZDQ0OWRlV1dwVlFEY3FJNVVFOXhXMlZB?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "하츠웨이브, 美 빌보드 K팝 ‘업앤커머’ 선정",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xOUpoWW1QWG44eUVVdk9OR0llMVhxSGdTUW52eXlJQnE4NGprRzdBY2Rxb0p4cEwzTUM5TTJ6QkdoaE5SU2ROZFNvcTBqdmk4R1h4dlNldm9YRHNrQl9Hcw?oc=5",
+       "source": "라온신문"
+      }
+     ]
+    },
+    {
+     "title": "옥진욱, 24일 신곡 '콜링 유' 발매하며 가수로 컴백",
+     "summary": "'참교육'에 출연했던 옥진욱이 오는 24일 신곡 '콜링 유(Calling You)'를 발매한다. 이번 컴백은 약 1년 만에 선보이는 신곡 발표다. 트로트 가수로 데뷔했던 그는 연기 활동에 이어 본업인 가수로 복귀하게 됐다. 옥진욱은 신곡 공개를 시작으로 본격적인 음악 활동을 이어갈 계획이다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "`참교욱` 옥진욱, 트로트 가수였다니…24일 `콜링 유` 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85SEY3WkFseVdQU3RJYUgxdWJoQTh5Uy1hOGhqOHl5NVhyMWNJSnpBWm9iRjNGUExFcHJZZzBlbS1HRmJNMGswWDFkMEpFdU4xdkR6QWt2TkstLWhTUnZuQ3dEX0E3UQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "참교육 옥진욱, 가수 컴백…24일 신곡 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kZHZUX0FaYTNjVW9tWW1IQjFmd21Xd0xmWG5zbHZrMDZEX0l1QmRIME1BMzR0VUcybUtLMDM5VjRCMzRoVTJ5UldHZmx2ZGhCRlZveDgzUUFkTFFJbE9GemExZjA?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "옥진욱, 24일 신곡 'Calling You' 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMnliZENVSzFCd25PdzJHNEpvYkF4eUJrbFBndy1fMmx5MGNSZElhRVhOYXlQcFhGZ0dHaUJGV3J0VEg2cUJpemx6QldiOGpGSnRaRW9MNGlZZEkzMXZqR3llM2o5eUJsY2FxUVZPLXhldw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "‘참교육 걔’ 옥진욱, 가수 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IMFRHd0ZpRVVqcVV0Z1FjSDRrMUgxVldqSkZHREx2ZE44bnB6WkUydzV6WVRGMHpQVXI1VWxaazZFWl91N3pMMklyOU00MlZoN0VhTzB4Vks2RUlUelHSAWNBVV95cUxQTXFRUXVvUURPUmdaZl9pTzFHZnQxY3JsSGFBa2hCLU9sTkhQR2wxaDBHVWVUQlVOVnNzSXp5NEc4TVhsMExqY2E1UTdkUG1VeVpDVUIxSmFrMzYwZTRvWDd2dGM?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "'참교육' 옥진욱, 가수로 컴백…1년 만에 신곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TOVRIbkNQZUVqelN4aXVJVURfazhBb2Izc1NneE9hZHdkOWtMMXVlNmp2WlRkcXNQRmVEbWZYV2Z4ZnIwQ2U2TTluMUxEY0x6X0VWVFB3?oc=5",
+       "source": "비즈엔터"
+      }
+     ]
+    },
+    {
+     "title": "온앤오프, 미니 10집 'NOCTURNE'으로 내년 컴백 확정",
+     "summary": "보이그룹 온앤오프가 새해를 맞아 미니 10집으로 컴백을 확정했다. 이번 신보의 명칭은 'NOCTURNE(녹턴)'이다. 온앤오프는 컴백 발표와 함께 'NOCTURNE' 트레일러 영상을 공개했다. 이들은 내년 신년 컴백을 확정 짓고 본격적인 활동 준비에 돌입했다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "온앤오프, 미니 10집 'NOCTURNE'으로 컴백 확정…트레일러 영상 공개",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NaFVKQUJXSmRJdklLMVhaZklNS2xoR1k2d2N6WVlOX2FQTUlUQ3pzamJoSFdRUl9ObHZodGZpb1Rjcmc4dlFRSHh6NGJoZUZTSk5ocVI0b0JkQWRLdkRMVQ?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "온앤오프, 내년 미니 10집으로 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01X2pmZTlDRFplaVBULThQalNhNFJSMjhSNzg4Y1E1Vnd1MkNfaXNQSnZFZHozbFI0NXVnT3JIak9qZHNRLVItQnlGRkJCS0g4R050VQ?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "온앤오프, 미니 10집으로 컴백 확정…‘NOCTURNE’ 트레일러 공개",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lM1J1LVhJNTFMZTF5WjV1SE5Yek1kVF82N0d3a2xyaWtfbzY2UTY3WTdTeXdCbWhjRmhLQWIyWXdVdWwwenYyS3NGc1Jaejl5MnFNOVJvVW9ZOHFRZ09EN2hNOHhPTzRyV081Tg?oc=5",
+       "source": "메가충청뉴스"
+      },
+      {
+       "title": "온앤오프, 미니 10집으로 컴백 확정…‘NOCTURNE’ 트레일러 공개[공식]",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sTXJZM1lwOGRmcFB3QkJrbHFOWFc3bFpuSnVheVZIZWdaYmszU2JaOEtpS3ZaSVhOMVppNndiajBWU1k1VjNBejFWZHNmRzBXNUljbE5aUnM?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "온앤오프, 미니 10집 컴백…'녹턴', 트레일러 영상 오픈",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Ma0J4TDdVN3BHakxYSXdGSDhfLXhhVlhmcTExZ3UyYU1UdFkwSk9rbUNKaUUwdld1UjQ1dEowWENYTmRqUVM0Sml3?oc=5",
+       "source": "디스패치"
+      }
+     ]
+    },
+    {
+     "title": "노을, 연말 콘서트 '노을산장' 마치며 신곡 최초 공개",
+     "summary": "보컬 그룹 노을이 연말 콘서트 '노을산장'을 성황리에 마무리했다. 노을은 이번 콘서트 무대에서 미공개 신곡을 최초로 공개했다. 아울러 캐럴 등 다채로운 세트리스트를 선보이며 관객들과 교감했다. 노을은 감성적인 무대들로 연말 공연을 채우며 성공적으로 콘서트를 마쳤다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "노을, 연말 콘서트 노을산장 성료",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrbWg1SDJTbGI1NFpndjNwcTRXdEc1QjVibzVoam4tRklXakRqU2pLUjJ4d1QwWmNhRWJUVVVEQ2lSMEp3SEFmUFc2Y0dsR3FQaFlzaHQyb0RDYUd3aUNUeUp6WTE?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "노을, 연말 콘서트 ‘노을산장’ 성료… 미공개 신곡부터 캐럴까지 다양한 무대로 '따뜻한 교감'",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Kbk0xZllGdDBvSXotTjVVVmlscUpsZmd2RHprU3VJVm12QlozV3gyQ1pYcVppdjI1V1dGRUJBTzFnMXdIOG85SVpIVFNFOGRlWTJONTFZWG0xUEFQUWw3UkNxdk5XSE5TLW1qSnRvdUk?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "노을, 연말 콘서트 ‘노을산장’ 성료…미공개 신곡 첫 공개",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sS3ZudUExSnJRZW5YMk9DZnFMQlpJbXB2Sy14eXRKSmVpakxGUnJua29abGlGRndodzA5TWdYYy12T3o5VUoxNGlxeHJRR2RCZ01uSGRpRVk2bmk5X0dYZWpNMjZhVV9xLVB4eUNfSDJHZw?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "노을, 연말 콘서트서 미공개 신곡 최초 공개…감성으로 채운 연말",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81bldVR0JwQU1kR1JtQUJWNFpNdW1GOG42R3EwU2tTTVo1TWUyWHBlNUJ4QWpmaU9mT3c1bHN4T0xGN1FVZ0lNakdBR01kcGk0MmotcDZJS1ZlM1lrRUpMcjFn?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "미공개 신곡 첫 무대…노을, 연말 콘서트 '노을산장' 성료",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84NTduNzRqeHotVDdnX0RORmpqTnF4RmM5bXhpZmk1RFJDejdsbV9FUVRsQWJuLVVlVWxKdmUwSy1teW1aUVNNZGZtbkR5UQ?oc=5",
+       "source": "전자신문"
+      }
+     ]
+    },
+    {
+     "title": "방탄소년단과 임영웅, 한국갤럽 '올해의 가수' 1위 선정",
+     "summary": "방탄소년단과 임영웅이 한국갤럽의 '올해를 빛낸 가수' 조사에서 1위에 올랐다. 방탄소년단은 4년 만에 '올해의 가수' 정상을 탈환했다. 임영웅은 이번 결과로 7년 연속 1위 자리를 지켰다. 두 가수는 세대별 조사 등에서 각각 정상에 오르며 높은 지지를 확인했다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "방탄소년단, 4년 만에 ‘올해의 가수’ 1위 탈환…임영웅은 7년 연속 정상",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QZ1RRSHZHSHFYTVlCSmJUSVBVZ0ZGWmNpNGpyemZKc2pqWmE2LTlJWklSSGQ0eDh5a01VbUJwU3hKWktqQkFJT2NlMnNnaXFzaFdvdzJxOFU?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "방탄소년단·임영웅…2016년을 빛낸 가수 1위",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBza2xzSUtoUmVRYmVTT0kwRDVNSEZUcjZLNXVmVTltUkZJeUNBSUxHaENqdW9UbW84TGNqM09oWm5kczdmdVBlQms3OXF0d0dS?oc=5",
+       "source": "문화일보"
+      },
+      {
+       "title": "BTS 4년 만에 ‘올해의 가수’ 정상 탈환…임영웅은 7년 연속 1위 [갤럽]",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnN3JFdGVXMy1qRlJVclRFckc5NEpZOXh1Y2hqbzFQb0M3Um1mVVhuWmk2OWVwWm00QUcwT0hqellubHpmYVgyNHdhcnVnVEtLMWpKQUQ1QVNISHlxTjlZMzZPS1B6S1E?oc=5",
+       "source": "강원도민일보"
+      },
+      {
+       "title": "방탄소년단·임영웅, 세대별 2026년 올해를 빛낸 가수 1위",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40am9TcEwyUUQ1X1FNSmEwenlYSDBkX24ySzhjY1F0LW5pQUZpaUJVUmtMVHliQU41MUllVHZxSE9oVlpSWFZpaTZYYTRDbWpVM0hRelVId0pXV3ctelRrSFR2YUM?oc=5",
+       "source": "https://www.entv.kr/"
+      },
+      {
+       "title": "방탄소년단·임영웅, 한국갤럽 '2026년 올해를 빛낸 가수' 1위",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tUmVrQVI1VmNuZ20zeGFoQUtrZnY0RU82VDdQSml6bjg0ellMajF4XzN1NjR2c253VkZ0Y1o2Q1U5OU9SUDJBSWhJWVRlVEE4T3ZIRl96MFNKN0lHcXlWVkItNFE3V0lKLW5MUk80aXlKNzVsVWhHMdIBeEFVX3lxTE4tUmVrQVI1VmNuZ20zeGFoQUtrZnY0RU82VDdQSml6bjg0ellMajF4XzN1NjR2c253VkZ0Y1o2Q1U5OU9SUDJBSWhJWVRlVEE4T3ZIRl96MFNKN0lHcXlWVkItNFE3V0lKLW5MUk80aXlKNzVsVWhHMQ?oc=5",
+       "source": "뉴시스"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
