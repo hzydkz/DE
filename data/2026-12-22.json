@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-23T00:37:49.745924+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 7,
+ "llm_errors": [
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 844,
+   "issues": [
+    {
+     "title": "포 시즌스 리드 싱어 프랭키 밸리가 92세로 사망했다",
+     "summary": "그룹 포 시즌스(Four Seasons)의 리더이자 가수인 프랭키 밸리(Frankie Valli)가 92세의 나이로 세상을 떠났다. 유족은 그의 사망 소식을 공식적으로 발표했다. 그의 별세 소식이 전해진 이후 미국 뉴저지 등지에서 추모가 이어졌다. 고인은 슬하에 여섯 명의 자녀를 두었다.",
+     "ai": true,
+     "article_count": 26,
+     "source_count": 26,
+     "links": [
+      {
+       "title": "Frankie Valli dead at 92. Singer had soft spot for Detroit fans",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTlZYZ2oxLTdHaTZvQ0t0d0RGVElIclQ2X3VOeW9Uak1jLV9qYldPMzRGTFRSVE9PZnhGemwzalphUUxsbGdyeUxnejdrR2xyNXNiV1BnbmM4ZHdJMzJvbWZGSTh2eGdMZDZScC1rcUNmQW55RV90ZHJCZGJHTTZTblNaeDBYVkRKUE8yVzNkZVVmVEl6V09JMU41VTFXY1ROdEdNN2tVUnBoTFlJR0oxaVJhQnBoQXRkV3ZxN29WdU0tbUo2?oc=5",
+       "source": "Detroit Free Press"
+      },
+      {
+       "title": "Frankie Valli Dead At 92",
+       "url": "https://stereogum.com/2575413/frankie-valli-dead-at-92/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Frankie Valli, legendary Four Seasons singer, dies at 92, family announces",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Bd29HVHp4dnREWFNVOHQycVdsbVQ3MGhkX1k5SE95ZzJGYWJSQmJGUEZ0eU1Pc3M5OWppMnNrNm1BQnhGWkhWR0dPTzVSS2c?oc=5",
+       "source": "ABC7 New York"
+      },
+      {
+       "title": "Frankie Valli, legendary Four Seasons frontman, dies at 92",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1yUXpKaG5Nc09qOVRlYkRPemJFaUFQUUNNQXRRb1NndEd3dWJZTHdoMlltbmUtWWh6Tld3MU4xenJKbFRycmQ5YTQyMDFUempxQmtTaWV1aEgzcEN3WHFuT0lXUmRpVXJVbEZpOXQ3VUtMcjBTVTJXRC13eWFBeTRsWlZXV1BMd1FLQ0IzcznSAZYBQVVfeXFMTmVxZkdIaTBSV0JWZTQ1T1lzVVRKVHdDRGMzaWFhRkx0dGpzanlUcGVWSFhmWjFvT05KQ3pUeGM1cmFhVFJzOFA2LVZEWndXcjZ0UEd3ME4yTjFja3ZIMDdDNEhiTkVLd0hCSHNhN2diOHJFY0pMNHp4am5DR1REcWJVLUt0dTdrazFXQXYwNHNlZ2ZicDJn?oc=5",
+       "source": "NewsNation"
+      },
+      {
+       "title": "All About Legendary Singer Frankie Valli’s 6 Kids, Following His Death at 92",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNGlDOC1Kd05SMThmZHNUX0JCejJ2SF9idVUxV2Vqb0pNdngwcmVhQTBpODJXMUpuNHlTd2N6a193SDlPZUVLZ1I5S2tOcVA3ejd2WU5zLUZpdXlrSmVRNA?oc=5",
+       "source": "InStyle"
+      }
+     ]
+    },
+    {
+     "title": "이집트 가수 무함마드 무니르가 72세로 세상을 떠났다",
+     "summary": "이집트의 대표적 가수 무함마드 무니르(Mohamed Mounir)가 72세의 나이로 숨졌다. 고인은 누비아 문화를 대중 주류 음악으로 이끈 인물로 평가받는다. 그의 히트곡들은 누비아 멜로디에 팝, 재즈, 레게 등 다양한 장르의 리듬을 융합한 형식을 띠었다. 그는 독특한 음색과 현대 음악의 결합을 바탕으로 아랍 음악계에서 주요한 음악가로 활동했다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "Mohamed Mounir, renowned Egyptian singer who brought Nubian culture into the mainstream, dies at 72",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5",
+       "source": "AP News"
+      },
+      {
+       "title": "Mohamed Mounir, renowned Egyptian singer who brought Nubian culture into the mainstream, dies at 72",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdDBLYzd3M1c0blBGclVtYkEtMlFqbkphMTRXZndJRVVjYk5yWGREZ29VNUE4UExOeS1fS0tEWi1UcEtZc2V2eXpFRGpHR3RJRERlR2YtbEhicEtpZXk4YkdDNzBweUNPUzNCcmxjdzFmMTdDLVIzYVNZOHNvWUhubDJvMnh6ODR5OVNrRXVtbVlselhBMnJ3MEpVWVdHekNZcWxub082MmFtR0dPaVRKX3Fra1RpRHZLUlE5RExLMTNOSXp6c3diVFZMdVVjVnRQbFdiUWVPcTRpQU5HNS1RR3Vpek9kQzV6VDB2R012amZKaTlub3VCTzdXRE0yRktsTlJaNkpoaW1sRkZ2Umc4MGE5MXg2TGpSYUM3cQ?oc=5",
+       "source": "Oskaloosa Herald"
+      },
+      {
+       "title": "Mohamed Mounir, renowned Egyptian singer who brought Nubian culture into the mainstream, dies at 72",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZmluTGw5ZjNMcWhCdmtUcGVxUUFzWXJGQkFINkhpeUZRVkQ0UDlNUTFxTVpMbTZBalJBZ3h5STgxRlAtUDVrOWNpV2VpY0NiTDI3cjRJY1NnLVI3V3BnUEY5UzI0cWxHTW9nMkFFd19jY0llNUppZDdUVUEyb2FOMWpJbEtuQllJZ3poMjFFTzZ6OFhIRlQzMGxzQl85a0lqRXFObEpYbG95YTA?oc=5",
+       "source": "Chron"
+      },
+      {
+       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+       "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Egyptian Singer Mohamed Mounir Dies At 72: how 31 outlets framed it",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXN0RWlQOHIzbi1iSnVmaVhYbWpwMjRpMnJOU1lOSzhwN0RGRVB4dFZnVHZZY0NLWGdGclZoOXd2TXFtUVJqczMzT1JDX2xTU2FLdkNlN0FSdm1vS1VQNXpSWWhyYkZncWx4SGhpN1R4Wnp0X2tTQ0VDR2NaeTJTV2JPanpaQVZKOXpRLUZublF4NnhGRHVuU1dtNGJPT2tzTzltTl90U2x0Zlh6ZWJ4cUxYd0lMUQ?oc=5",
+       "source": "NewsCord"
+      }
+     ]
+    },
+    {
+     "title": "오스 무탄치스의 세르지우 지아스가 은퇴를 발표했다",
+     "summary": "브라질 사이키델릭 록 밴드 오스 무탄치스(Os Mutantes)의 공동 설립자이자 기타리스트인 세르지우 지아스(Sérgio Dias)가 공연 은퇴를 선언했다. 그는 2024년에 신경 질환인 비전형 파킨슨증 진단을 받았다. 해당 질환은 그의 기타 연주 능력에 직접적인 영향을 미쳤다. 지아스는 음악이 자신에게 아름다운 삶을 안겨주었다는 입장을 전했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Os Mutantes’ Sérgio Dias Announces Retirement From Performing",
+       "url": "https://stereogum.com/2575644/os-mutantes-sergio-dias-announces-retirement-from-performing/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis",
+       "url": "https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Os Mutantes’ Sérgio Dias announces retirement from performing due to neurological condition",
+       "url": "https://www.nme.com/news/music/os-mutantes-sergio-dias-announces-retirement-performing-neurological-condition-3979597",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "가수 에일리와 배우 최시훈이 이혼을 발표했다",
+     "summary": "가수 에일리와 배우 최시훈이 결혼 생활을 끝내고 이혼을 공식 발표했다. 복수의 매체는 두 사람이 결혼한 지 약 2년 만에 이혼에 합의했다고 전했다. 일부 매체에서는 결혼 유지 기간을 1년 8개월 또는 2년 4개월 등으로 보도했다. 상대 배우자인 최시훈은 예능 프로그램 '솔로지옥(Single's Inferno)'에 출연한 바 있다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Breaking: Singer Ailee Divorces Choi Si-hoon After 2 Years and 4 Months",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGNwNGxYR0ZJb3pUb0pLQnRINm5xY2pfMDJ6a0dGanBkUl84N1dxcGJFMXhfbW4zMGU4LWY1SWlUUGZfQ0pGc1RVczVvU204cDVKdlRIdVJ1NTZ3UjFZSGJTX3Zqa2dkQ3JOeGVKX2g2dG85UjB4Q1dhLXJ4Ul9EX0Y4VEFLd2tGSzRkTVln?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Ailee, Choi Si-hun divorce after 2 years of marriage",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3bXVrdU9kdkZ4QWhfeDVGMFJ6ZjNpNkVjQlc4SFR2UlE3ZUxicVZWaE5rdEZOOUd6NE8xdl9oUFBwd3BvMUhRbXd6OEk0cG1PUHlOVndMNkcwOFFL0gFXQVVfeXFMTXphMms0VEFLQUVlYVcydWZRbk9ZUEtrX2ppUm54YkNMN2twZEtkYnRyU2xHdHlUT2p5MmZ3bGJKQndwbVhrT2g5UUZQSm5jSmFNS0N0ZWZZ?oc=5",
+       "source": "K-VIBE"
+      },
+      {
+       "title": "Ailee And Choi Si Hun Announce Divorce",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkktX0ZTck9XNjdxRUtDUkdnMUFUTDJpbk9uTThsWWNqS3FUYzU3d1ktRDNhWEI1Rzd2TFpidnFkMzlVUjhEZnkzYlRhUzZhTmlhbmVFMnF0M2FqOGY3NzdTWk9TdWI4OWpJQTZVekxyVU53UHVESlFXMVRCX0JJMjZZUFRRMkE?oc=5",
+       "source": "Soompi"
+      },
+      {
+       "title": "Singer Ailee divorces 'Singles Inferno' husband after two years of marriage",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWl94OU5ZakRoOUVUMHJDcUlpSkpNMEVGOWZvNlFLeFRkNmhhWGJuSjJNeUNPcGZnVnNCZUgyVUVxS01pSFFzUDYyNUgtUXQyR09aNVdhWUlGZVVPX3dXeG5zdnN2eThMT3MtWEtUQ212a2kxOGN5b1RJTUkweS1EN0NsV1J6Q2NCTDFFYXdjQi1SaWJCNXZMbDhTY3FVOGkzcmI2TlhUY2dyUWNNbF9nejBwMEswRE5TWEs2QnNoanlRYmxSR25lcVRBUQ?oc=5",
+       "source": "Korea JoongAng Daily"
+      },
+      {
+       "title": "Singer Ailee, actor Choi Si-hoon divorce after 2 years",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IdEw4SjYxNHRSY0tNbmRRRnhxcjFzZXRNcDFWTm1WbmVtVlVOSi1XTm5xNTdfbzhnd0taejVWV1pZUUlNSWVQakV0Mk9ZWVhKeGNBRkxBTQ?oc=5",
+       "source": "The Korea Herald"
+      }
+     ]
+    },
+    {
+     "title": "챤미나, 애쉬 아일랜드 외도 주장하며 이혼 협의 폭로",
+     "summary": "일본 래퍼 챤미나가 남편인 래퍼 애쉬 아일랜드의 외도를 주장하며 이혼 협의 중인 사실을 폭로했다. 챤미나는 파경 사실을 알리며 7개월째 딸을 만나지 못하고 있다고 밝혔다. 이에 따라 한일 래퍼 부부인 두 사람 사이에 진실 공방과 갈등이 불거졌다. 입력된 보도에 따르면 남편의 외도로 인한 갈등과 자녀 접견 문제 등으로 이혼 협의가 진행 중이다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "‘日 래퍼’ 챤미나, 애쉬 아일랜드 외도로 이혼… “딸 7개월째 못 만나” [왓IS]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RVU5jYjgzalBUd3lRSmNTbXZrMXBtYTNBSmlwaDVKTDBQSmhmX2t5bXkwSFV5Sm5RMG5vWTB0ekJieWxybEVFS2NCSGZHdUo3d0J5bjN3WWNvc2c?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "[스경X이슈] 래퍼 불륜 논란 또 터졌다…챤미나, 애쉬 아일랜드와 이혼 갈등 폭로",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GOXZ4VUM4OWx1WmdoR3ljbGJjTDFrQlQ3VGU4Q2Jjd1lqRG9RcFZJYThVWWRpNXBvYXNaZ1JzZVYyWGJ6bklOU0xqZzFld1pHVG9FSDJXUUFybk1xWmfSAWNBVV95cUxPanZVZWRNeHBKdWhWMmYwaE8tN3AxUWhmYTBhTVNFVk91SnZJNzBCUlQydXRIb2N4ZGFYZjlPMEtVQzE0emp6YXJSbzczVndraVJxVnlYNE1Sb3ROTmR2VktacEk?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "“딸 7개월째 못 만나” 남편 외도 주장한 유명 래퍼, 이혼 협의 고백",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3bkhRaEFHcTNlWERHSzhrcS1OTTVlNTBKeDFuTElTeTRnTDVxYmtCNnpPbHppNlU5eFNBcEJ5U1R0LU1hWmFXeXRvZ1REakdHSnNMaGZn?oc=5",
+       "source": "위키트리"
+      },
+      {
+       "title": "챤미나 애쉬 아일랜드 이혼 협의, 두 래퍼는 누구?",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yd2tzaDN3YWVxd281LWIzNTVGOUNUdUMwZ1RZSDlnc1FWMVQ3WEZjaGdXSktJZUFuOVZ5cE5oZU5fWHBmRFVmdGtEWQ?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "\"남편 외도에 이혼 협의\"…래퍼 챤미나, ♥애쉬 아일랜드와 파경→7개월째 딸 못 만나 '오열'",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDdBUkFnOVhCNEt1TnpLRVBXRUVPTjJoYmp3UlV4MlZGZ1VPM3BWcGJJSHRVRmhzYlQxVkxjdHVZQ3MxSGVVNzVDR1B6aXdyeFRzR0VnV0VqMHRLTVZDVGxHbU9ab3JoaW9ILThoZ1M5X1piNWpLQ1VQSFNzbmpQUnhtNk4?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "이승환, 윤서인 상대 손해배상 소송 1심 패소",
+     "summary": "가수 이승환이 만화가 윤서인을 상대로 제기한 손해배상 소송 1심에서 패소했다. 윤서인은 온라인에 이승환을 향해 \"이혼이나 당하고\", \"이혼당한 선동꾼\", \"선동꾼 인생\" 등의 표현이 담긴 글을 올린 바 있다. 이승환은 자신의 사생활을 비하하고 모욕했다며 명예훼손에 따른 손해배상 청구 소송을 냈다. 그러나 1심 재판부는 이승환 측의 청구를 받아들이지 않고 패소 판결을 내렸다.",
+     "ai": true,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "가수 이승환, 윤서인 '이혼이나 당하고' 발언에 손배소…1심 패소",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNzFNdUY2UmJxWUViaVJ1TVJoXzlrTE5tZ21jWXRJeWZ6WVFDMWFod29kSURKcHVaRlFUd24wUnZKUXd0VEFnV3ZYaFVQeXVhUHRDXzVRcDNNTTRtdGNTU1ZCSm4?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "이승환, \"이혼이나 당하고\" 글 올린 윤서인 상대 손배소 패소",
+       "url": "https://www.yna.co.kr/view/AKR20261222120700004",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "가수 이승환, “이혼당한 선동꾼” 만화가 윤서인 상대 모욕 손배소 패소",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PSTZQZkNrSmdOdFVoU21yX3hmYl80Wk54SjZYVkpwZmNrTGRqRm1LTEFwc1QtdU9acWZ0cWZDdm5fc2tfbEMwbUQ0UEVFckpoTzVoMEh3?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "가수 이승환, “이혼이나 당하고” 글 올린 윤서인 상대 손배소 1심 패소",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hVXhVWTNjSUo2RUdTWHpwYWRfNS0tNkxiTkRtVmhFNlltV0swbXhFMTNHSWRlX2NMQlQwcHBQenZPRHFLenJOTmZORnQ1WWNxSDNzZ0FyOF9BUdIBX0FVX3lxTE1GZXdrMW5uQjdzUjBoQmhXOXA5RTZYdjhORU5rZUJBZVh2emJDUFZmZWJTNEFxSTlNZFI0S2REdFU2aDVHNjdPdVNCT0ZiVV9Lc0o5VlM5U19ZNDRMV0Jv?oc=5",
+       "source": "경향신문"
+      },
+      {
+       "title": "가수 이승환, 윤서인 상대 명예훼손 손배소 패소",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DYkV5Q3NCazNCQ0VHWFJPT011aTVvR1hsb1ZJM25meVBTaHMxd2tGVWE5TC1zMVVweHp1aWFTazNJVG1ISkFQMjR3VDBpcHNKckhaMDhsbmwzaXM?oc=5",
+       "source": "KBS 뉴스"
+      }
+     ]
+    },
+    {
+     "title": "가수 이범학·스트레일리, 고액·상습 체납자 명단 공개",
+     "summary": "가수 이범학과 전 롯데 자이언츠 투수 댄 스트레일리가 고액·상습 체납자 명단에 포함돼 공개됐다. 총 1.1만 명의 체납자 명단이 공개된 가운데, 이범학은 2억 원(2억 5800만 원), 스트레일리는 8억 원을 체납한 것으로 확인됐다. 개인 체납 1위는 705억 원을 체납한 인터넷 도박업자로 나타났다. 당국은 고액 및 상습 체납자들의 신원과 체납 액수를 공개했다.",
+     "ai": true,
+     "article_count": 22,
+     "source_count": 20,
+     "links": [
+      {
+       "title": "가수 이범학·전 롯데 투수 스트레일리, 고액·상습 체납 명단에(종합)",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UcHg3aFhhWFRzTTVUb0NITnZYSFpINmp4Sm1McWQwSVZ5WlFweFhodTJOSURVa2xJRW1vNC1HQTRsR2lNZmRHS2JQQlpyUG9FZEV1U21iR0UtZzTSAWBBVV95cUxPMHAwR1l0a211MllLY3dzYkk3VGZYbjBlZWlFTTZuSlBqTFlZWWtfbVdhcVVLY2QzV0NCXzlCaWJkdktCenlibDZtdkNhd05BSjRYa0s5YzJLb0JUM1ctN3E?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "가수 이범학, 전 롯데 투수 스트레이일리… 고액·상습 체납자 1.1만명 공개",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EOXd2dDBRZHZxVnM0cWcxUHlVNzYyb3g2U0dwLUkxZVY2VWhZM1B1V1BhRnNwanoxOXVBSFVoQXR4cnZUTlJVWEdRWlUzSWhSQzdHQmxOOVpYaGxuU1lYYUtn?oc=5",
+       "source": "미주중앙일보"
+      },
+      {
+       "title": "가수 이범학 2억, 前롯데 투수 스트레일리 8억…고액 체납자 공개",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43YjdNR0Q0SkFnQTBaTVdwYTMtYnRMRjNpeGtPdHhVWFdfZEI5TzBXQkVKSE41STgxZUVjYTlYMFJhV1VqbjlMZFkyWEI1Q1pwcGROS2RR?oc=5",
+       "source": "중앙일보"
+      },
+      {
+       "title": "가수 이범학·前 롯데투수 스트레일리도 ‘고액체납’…1위는 705억 도박업자",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmTVZqY0NLLU9WQWxCTzZoYS1vdkJZNExHZWNyM2FGYnc5QnVBS29kWi11NU5Cc19yamJOOUtIdmpjZmNodWJoX2EzU2tmbXhKNTZ2emFuVXlaZEd5UXNGMUNiZnZSRm5fTW1CajRVUjlMLUtSYlE?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "개인 체납 1위 인터넷 도박업자 705억원…투수 스트레일리 8억, 가수 이범학도 2억5800만원 체납",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTzVqbl9JOU1JbFptbEhmMmZWV1FLWF9KdG8wMDBRV0ZhNHhPZW53LUNqOFRFY0JqWkFaYUF5YUZlQnU1YURwMmJubDJaRC1idzUya2tCSy14Mk5XNktqa2dIMXJsYTZ1?oc=5",
+       "source": "강원도민일보"
+      }
+     ]
+    },
+    {
+     "title": "체인스모커스 드루 태거트, 페스티벌 공연 중 드론에 머리 맞아",
+     "summary": "그룹 체인스모커스(The Chainsmokers)의 드루 태거트(Drew Taggart)가 페스티벌 공연 도중 머리에 드론을 맞았다. 사고는 인디언 스니커 페스티벌(Indian Sneaker Festival) 무대에서 발생했다. 페스티벌 주최 측은 태거트에게 충돌한 드론이 팀과 무관한 무인가(Unauthorized) 드론이라고 밝히며 거듭 사과했다. 태거트는 페스티벌 공연 중 발생한 사고 이후 입장을 밝혔다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
+       "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Chainsmokers Singer Hit in the Head by ‘Unauthorized’ Drone During Concert",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkJXdl9oZXlxMGpxOGoxRExzZzVLbnMtX0xtbHZTV0FuSC1vQ2VqcHVPS1B5WlVTc1A1al9VeUd5Q1J2SUFSc1diX0I2bFVfeEVqWEJmNGpMWHlIZTVZTVFnbmJtek50Ty1ncFl2TGYxb3VJQVVUWE43Y3hSUlNVekd3S2l3ajdlY0ZfM28tMm5ORXlhX0l2b195MzRjcHFFVk95anl3SjVEZw?oc=5",
+       "source": "PetaPixel"
+      },
+      {
+       "title": "Popular singer sounds off after drone hits him in head during festival performance",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUWpQMWl5bDREUHFVLTM0RjhSd2lmaTN3Y3gwZDZJX0lBSTIzU19FaG80V3o1bDVRUUZjOV83TEhvcE8xMG9Xc0lBV0dJb3NFSUtSOUJzTVNxRkpVUFRPSzF5NTRWUk03X19fY3ZyTXRJYndndFZCRkNRMFpnNm9LakttSlRLd0dvRWRSYkpEUFAtMUs5Vjd2SHMzbWRiT1pud0NBQW9va0MtTG9Zc2NDb1ZMWGhIeFZZbVpv0gHPAUFVX3lxTE9qWnlfRDBjZjgxYWJUWHZXU1NleVpsckpBUllYekJaVkJTei10RXhsV3hNZTRZb3hOdWlkVXNBbUdySkZ6Y0ZyM05xblBqalRHalB4dlk0RHd5Rl9ic3ZuU1VnMnMyRE81UEpkZHZzbjJkWXhaVU9HMUtPS2hjaUFYd2l4cHpkeGpucWdWXzd0WmtFeTJGYXV3X2cxV1JXdGVqUEdNLXhQcUVna0kzMy1wVEdRc0JMNHNqLXhTSC1ubnJEcXBYN25YR29ESFd2WQ?oc=5",
+       "source": "AL.com"
+      }
+     ]
+    },
+    {
+     "title": "크리스 버틀러, 그웬 스테파니와 캐럴 저작권 분쟁 밝혀",
+     "summary": "밴드 더 웨이트리스(The Waitresses)의 크리스 버틀러(Chris Butler)가 가수 그웬 스테파니(Gwen Stefani)와의 저작권 분쟁 사실을 공개했다. 버틀러는 스테파니가 자신의 곡 '크리스마스 래핑(Christmas Wrapping)' 요소를 곡 '셰이크 더 스노우 글로브(Shake the Snow Globe)'에 도용했다고 주장했다. 현재 양측 아티스트는 해당 문제를 두고 합의를 위한 논의를 진행 중이다. 버틀러는 상대 측이 그다지 친절하지도 관대하지도 않다는 입장을 전했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+       "url": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
+       "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "The Waitresses’ Chris Butler reveals copyright dispute with Gwen Stefani over ‘Christmas Wrapping’ similarities",
+       "url": "https://www.nme.com/news/music/the-waitresses-chris-butler-copyright-dispute-gwen-stefani-christmas-wrapping-similarities-3979601",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "이지혜, 딸 특혜 논란에 걸그룹 리센느 합동 무대 취소",
+     "summary": "방송인 이지혜가 걸그룹 리센느와의 합동 무대를 취소하고 고사했다. 이번 취소는 8세인 딸이 무대에 서는 것을 두고 아이돌 지망생 특혜 논란이 불거진 데 따른 것이다. 이지혜는 이번 무대가 특혜를 주거나 아이돌 데뷔를 시키려는 의도가 아니었다고 해명했다. 관련 논란이 이어지자 이지혜는 결국 무대를 진행하지 않겠다고 최종 결정을 내렸다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "‘미래 아이돌’이라던 딸, 이제 막 8살…이지혜, ‘특혜 논란’에 리센느 합동 무대 고사",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RHBTVHJzYjZxRFZ4UFdMNWJuendTS2FxMjdXV0M0RXE2NU1LZTBONDNybEVac3B4Vk9SMWphTkVGelY2MGtOdEVhN0hmRHNnemlBM1pzOA?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "'아이돌 지망생' 딸 특혜 논란에…이지혜, 리센느 합동무대 취소 \"특혜 의도 아냐\"",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Y3A0azJmbU5QcGR4QlRBb3VxcFo3UDh3NDREdWttaW5VZ0VMcC1wMDFOYUtvZk94LWxlbjJyejJpcW1DSVJSTGtrWG9xNnFZZnQyQTdRR1V0ajBuVUNHYnpMYUU4em9BMEtydEFQRXg?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "“아이돌 꿈꾸는 이지혜 딸, 특혜로 리센느와 무대?”…논란에 결국 “안 하겠다”",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QNnZrY05vNkozYWtyZjAtYVNkY3Q2MlNhMkZNWG5sc0NqZmZCUFBWU3Y2UGE2ZXZtakx0eXJ1RWZtY0VfZTRnWl9rQ3lKZVJocVhlY2RKTkM2eUxWcFFrcDF6NXJjMnBGa0NQNUNySGI?oc=5",
+       "source": "서울컬처"
+      },
+      {
+       "title": "“아이돌 꿈꾸는 이지혜 딸, 특혜로 리센느와 무대?”…논란에 결국 “안 하겠다”",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1B3THl3bElqOTMwNGw0YlBhcE54aGdYd3NaWWdDX0U3MkxJb3AxWUV0UUxPcWowbnRBckJmR3FWTm9vSElTNTh2XzUtSmlReUYtMXBuN1hMejgyWWZDdWtISzR0ZW5oeUU3VWNHUFJfeEVFeFE1WDNVZzcwX2FubnVnQXI?oc=5",
+       "source": "www.twig24.com"
+      },
+      {
+       "title": "이지혜 리센느 무대 취소…딸 특혜 논란에 \"아이돌 데뷔 의도 아냐\"",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVG03Qjd1LXNSZkZmX0NWaHJZeUtlM1kwNWMwOXRZSURrM29BeGlLX2hKMGxhcE5MZUlaVlpub1J5WGVPTnZWa3FtR2lUT090VXhGOW41RFBPdkZ0TmVPd3NWMWJfWVEtZmVqcElaMXBnMHVLcXNNWDQyMmotYy1GcmRMeUFPaVB0Vnpn?oc=5",
+       "source": "글로벌이코노믹"
+      }
+     ]
+    },
+    {
+     "title": "큐브엔터테인먼트, 내년 1분기 새 걸그룹 론칭 공식 발표",
+     "summary": "큐브엔터테인먼트가 신인 걸그룹 론칭 계획을 공식 발표했다. 큐브 측은 내년 1분기 데뷔를 목표로 걸그룹을 출격시킬 예정이다. 이번 신인은 소속 그룹 (여자)아이들과 라잇썸의 후배 걸그룹으로 이름을 올리게 된다. 이로써 큐브엔터테인먼트는 6년 만에 새 걸그룹을 선보이며 가요계에 나선다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "[단독] 아이들·라잇썸 동생 나온다… 큐브, 내년 1분기 걸그룹 론칭",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vZEVRUERaTldPdF9Zd0tYQkRDNzlMOUdWVG44bWpidUhRWjI2Ujl5aWlSRHlrYXljRnUwbno0aTY5Y2YxQ2RsdFlVd1lqb25odjJPQUczU0hLM3d4R3kzemVWVlZ3cVF0Q250YlFB0gFzQVVfeXFMTjU0cTV0dEVCRFhRNXNIazMxSW5lX0VHeGVUVHhIQTItSlJ0QWVfVWVMWnVMallTUG1EN3BpQTJlWXhfU253ZjB2SGVvWkhETXd6Y2hybFdCSnFfQ0VFUEV1MHJaSFhvclhnLUp2QVRLcjVNTQ?oc=5",
+       "source": "한국일보"
+      },
+      {
+       "title": "큐브, 아이들 후배 걸그룹 나온다…“내년 1분기 데뷔 목표” [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhcjdrZlFzVGxQeGhvdHFMa1JnSE9KVzBaZk5CcFA3LVhiRVdfd1hYeHF5aDdYWUZ4RFpueXRFZjEwb2ZyNGRjSEsyS0dGUUlUcWZvYmhuRG8wWnM?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "큐브, 6년 만에 새 걸그룹 승부수…아이들·라잇썸 이어 내년 1분기 출격 [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUUFsTkJMVTl1QXFfWm0taXIzUmg0VzlqSHRCS0JISlMzRnp0V0gtTU40V0h4dWFoZFdERXo2MEhEaEFYOXZoYk84N3ZNTVh4RFZScGsyeDJfazk0bDFOSVQ4MHMtdw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "[공식] 아이들 동생 걸그룹 나온다..큐브 측 \"내년 1분기 데뷔 목표\"",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzc2MnZTeGxLcGkxTzVXLUh4X3Vyc2Z5bkJPak51RG15LXZIOTMzUDRVWnB3ZXhJVnV3dnN1RzBPbTI5MC1BaDVMSW9lSk9tV0dfLUljU3JVNGV0bUtURmFZQkVBVFkwU3pKanpUZ1ZOY3IzSTU4TVpkMTd2OHB2MlV3?oc=5",
+       "source": "스포탈코리아"
+      },
+      {
+       "title": "[공식] 아이들 동생 걸그룹 나온다..큐브 측 \"내년 1분기 데뷔 목표\"",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnODdDYzJxQndrTUhkUFBzcTZHdVA2SG4zQjZNSWNlblJsQnhwUnRMWk5FZHBZYlY4VGdTaXZMMzJwYmlpTWduMXlVMnpRUjVqODZaSWpja3J6bVVqa2pqMnlSR2UycHcySEZEdnhTbG1rUFJD?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "더보이즈 상연, MUMW 엔터테인먼트와 솔로 전속 계약 체결",
+     "summary": "그룹 더보이즈(THE BOYZ)의 멤버 상연이 MUMW 엔터테인먼트와 단독 전속 계약을 맺었다. 상연은 이번 전속 계약을 통해 MUMW와 새로운 행보를 시작한다. 소속사는 상연의 뮤지컬 출연과 연기 활동을 전폭적으로 지원할 예정이다. 상연은 향후 음악과 뮤지컬, 연기 등 다양한 영역에 도전할 계획이다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "'THE BOYZ' Sangyeon signs with MUMW…to challenge music, musicals, acting and more",
+       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4VXlmMm95WDhrU2J0MHc3LVZMeVFnTEx2TU5TbDZhUHNEbGhmclNLbnVxS0V6VllMRFozTkZaVkR1QU1F?oc=5",
+       "source": "DIPE.CO.KR"
+      },
+      {
+       "title": "THE BOYZ's Sangyeon Signs Exclusive Solo Contract With MUMW Entertainment, With Full Support for Musicals and Acting",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQak9fcU5JcV94eDkzeHp4c21pS3dWLUFYZFgtdThGSm0yMDI0dFhWNlh1N2c3Zkw0cUdhbmxjdkF1VE5UQzhvQjlKb1pfdy1EQVBaMWlfSnZvMU9ENjV6b2xybmtvN2NKN1VRdlNDRm9XZkd5YVAzT2JESjZRYVFOZU9Wbw?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "THE BOYZ's Sangyeon Signs Solo Contract With MUMW",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd192TmVjVXJIQlZKUkh2M3FRdFFjM1pBMHVEWkk3QzZNVS1QUHdfNkpTRlF1RV9UNEVfeDN5d1MxWUFVbmI3UmVWSE81RWlFVm1WdGdJenljb3pPRWNKZlh5a3Mtc3J6MGMydEd1d1FUMVMzSnFmRm9Zb1JlZzJpQUFxWi1ucHBwTHN3RW5R?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "싱어송라이터 이무진, 내년 1월 데뷔 첫 정규 앨범으로 컴백",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "이무진, 내년 1월 12일 첫 정규앨범 ‘?’ 발매…새로운 음악적 변신",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JaFJFWE9zNkhWb1B1cnJTMERSOWZVeFhBc3VJSkEtd2Z1ajBGbG94UDdORGhkc01CbU5IT3hmbC1kTGNYQ3V0T1hvWGxUc2NsOUtxaTcyV3M2ckNITnVYTkIyb1VQUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "이무진, 데뷔 첫 정규 앨범 '?' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3RFpQSDFOdUl3cHVpSDJrX1NpV3FDek50MUh2UTg3YzFxQ2ZSWDY3N0M0VXdmV0pUVHFEUlZ6b3VJUmk3X3FOa1RJWURXVmtPdFp1R2ktd0EyYWxPMHBZODRaLVg?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "이무진, 데뷔 첫 정규앨범 들고 컴백…'물음표'에 담긴 의미는?",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZ0FHdFlHUDYzd0tCektYeTZySFFhZVJ5bVA5dHlEaXJSbFFkYXdOcjF3ODFLTWdMQ19ERURLU3VfSmFLZzVrMXBHcF9tZkxCZms0cDdTUE40NHJna1dlTmpnS2p6cjB4ZlHSAW5BVV95cUxNdUFyb1RZaUdKcmZsUFBZTUUwUFN4cjhNQUlMVXFPQWdxS0J5V0puVkRpX3V3ekZhRzBEeVgzcmJIZHc2UFViSEF1Q0c3S3FLTEJSYXUtdVNRaXBleFd5ZmJibXoxRUMzZjVJX01Gdw?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "이무진, 데뷔 첫 정규 앨범 ‘?’ 내년 1월 12일 발매…과감한 이미지 변신 예고",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yRG9VOHhEWHpsRzBjcGI1bVpteHUxTDRGUk9US3cwQi1wWWNKaEQtS0x4Z2NzMWlpbjVHMVQwNHRtX3NWdGR4TXVfYm1tQjY2Nk9VRDJmUk9YV1Nqb0ZLbXBqOTd0M1ZNQlg40gFrQVVfeXFMTTJEb1U4eERYemxHMGNwYjVtWm14dTFMNEZST1RLdzBCLXBZY0poRC1LTHhnY3MxaWluNUcxVDA0dG1fc1Z0ZHhNdV9ibW1CNjY2T1VEMmZST1hXU2pvRkttcGo5N3QzVk1CWDg?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "이무진, 확 달라진 비주얼…내년 1월 12일 첫 정규앨범 ‘?(물음표)’ 발매 확정",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RWnNDcnRUMEJmaEcyZXFlak5SUDA5VFFiaGxPNVUyNU9lal8yRl9MbnRzMFgtQVBraTMyQTh5VEp4NXk3NUlVRE1HZE5sS0d5MHpoQw?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    },
+    {
+     "title": "보이그룹 온앤오프, 내년 1월 11일 미니 10집으로 컴백",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "온앤오프, 미니 10집 ‘NOCTURNE’으로 내년 1월 11일 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIMVc3V0VDZjZBX1pzMmlCWkdOa1RnR29WV2VjdFBDZ25xM01pUmhLaERWYWpJdUJxalA1RXlLWjNQZU83UEo3TVFVV285QmItNkNUUEJfeDAtU21wbV8zc2ZPN3ZuMFNwNGxaOXlhaw?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "온앤오프, 미니 10집 ‘NOCTURNE’으로 내년 1월 11일 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81dklIak9nenp5TEs1Z3dLVS1QQjZaQjBFSDd3RmhLd2wyamlsVDJsSVFCdVRyNzRyZ0M4aG1FMEplR05TV2dzYl94Ri00RmNtNElTSU9jYmViZGxyUmRXVHRiUC1rbzZtVGc?oc=5",
+       "source": "전북제일신문"
+      },
+      {
+       "title": "온앤오프, 미니 10집 ‘NOCTURNE’ 1월 11일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tcUZGaGZKVUpRRWdLV2tfd0hXNU5rV1BzWDBRVFlxZ3NTU3paRFdGbEdzd2VyczBVaWRBS1g2NXZhdmQ3eW5mcGl0cjBDcWpWa2tvT2k2Tk9FWWRnd0ZzWFI1OG93OHQ3N2pMUU0tdWw3Zw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "온앤오프, 1월 11일 새 앨범 '녹턴'으로 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HOXlmS3ItVmctelVlenVHZTNjTkNkZ1FkdEUzVm9SOTNIWXBwdzh1aEZrWHVQY1h6OXRuX0ZXSml6U3FCYkhuWVlIVkIzZk43VXhaQzQ3TE1SYzZW?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "온앤오프, 1월 11일 컴백 확정",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zblhicndWOHk4WEEtdm5OeTFNMzQyRHA2VnlVTHd3VVpBb0d6TW1GeHpDZ21EbDlHYmQ0aEVzd29hZkEtcXQyajRDZTU1TERiM2d6cUtQQ2lwakVwSDN4bW9Ma0s?oc=5",
+       "source": "bnt뉴스"
+      }
+     ]
+    },
+    {
+     "title": "아스트로 윤산하, 내년 1월 12일 솔로 스페셜 싱글 발매",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "윤산하, 내년 1월 12일 솔로 컴백…‘SUN & GLOVES’ 스케줄러 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nSlc2TTFOS1RicE5Oa0tkMzZETUFJZnY5cFptNkxWLXVIaFBURHRYMkZQUmllX1hueWZobDV5QkFOUEpXclJsVHRRaFI0ZmZtTWk0dkdMZExHRWREV2xydGxLRmNNQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "윤산하, 내년 1월 12일 컴백…스페셜 싱글 ‘썬 앤 글러브’ 스케줄러 공개",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90LUZKTGxMWkdHSzZCVXl0ZXhtTXFCbks1UWJTVzdsLTV0Q1FYNHkyMnVvRWpaTkltaVZCQVJ1dm9SMjZkRXNxUWh3QTNRSWZ2cGpGN3RneDFrcUU?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "아스트로 윤산하, 새해 솔로 컴백…1월 12일 ‘SUN & GLOVES’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SUhMZVFpS0NOaG4tdlRITWpVSGJIOVVIVm5yNS0zRkpySGVHX1BNbURya1lMakhlS1FaOFVTX1FFMzdUYUZhM1hpa2c0T1FURS1Fb0ZycDlwUQ?oc=5",
+       "source": "브릿지경제"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
