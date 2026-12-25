@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-25T00:19:24.353750+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 5,
+ "llm_errors": [],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 786,
+   "issues": [
+    {
+     "title": "아이브, 해외 가수 최단기간 일본 국립경기장 입성",
+     "summary": "그룹 아이브가 일본 도쿄 국립경기장에 입성한다. 이번 공연은 해외 가수 중 최단기간에 이뤄낸 신기록이다. 국립경기장은 6만 7000석 규모의 공연장이다. 아이브는 도쿄돔 공연에 이어 내년 7월에 해당 경기장에서 무대를 선보일 예정이다.",
+     "ai": true,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "아이브, 日 국립경기장 입성…해외 가수 최단 기록(공식)",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44ZGlaZ2JlcWxoal9RNUdoWF9oeTFPWUhyRkhKYndRZGp5alBlLVdQYzNpZjl6OHVObnZhVkt6dGlVd0xUV3hWS180TGxfOWc?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "아이브, 日 국립경기장 입성… 해외 가수 최단기간 신기록",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORVpUVlhTaEJSZlN3SnFtNFphemVhX2F4M25xbHVFV3loTVpzcW9IZHRHTDFSSmczVkFCTEVFSWFkbEhyQ3Z6YU45blAyODBIMTlabzRHY3MxbWktcERzdGpzMUwxZlhOYmNPeTJWV2RGTzN1UXhZcFMxQV9zQWdZYw?oc=5",
+       "source": "이데일리"
+      },
+      {
+       "title": "[공식] 아이브, 日 국립경기장 입성..'해외 가수 최단기간' 신기록",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aYlFHU1NLdnJUdmdiSnJ0Q0tSUFM5THhDaThSZE9iUUVzNVk2YjR2RFhIWHA0Ulk2VldSWUVSaGVnZ1RHa2tISnJlMmZjWGFZVXVv?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "아이브, 해외 가수 최단기 日 국립경기장 입성",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TUkkyRVYzQ0JKVHVKblM5UU9IZDdmUm12emVfRzJyemlnWkpYZ1F1aHhjbTJKaEMta1FBdThkcDcwNS11Q2NRVFZlVUREUVVvVzVSTDRESUpfSHVkd2M4WXV3Mkt4ZXdoOGxBNE9jY3FWb2J3c0ZTWGdqMNIBf0FVX3lxTE1KUkp1V3RSSk1PSG5JV3kyMWhvaVJHSWNLNWxGTFhjQ3pERk9BTDMtendjV3FHQTVtX2tmLU91ekc3Zm9UQzZVVG43b050NnRMU1FrNFVCMmZzcFRIYlZ2ME1YUGN6Q2x4QklVVHU1OWtfWmZBR3dXRFNTY0xnWHM?oc=5",
+       "source": "데일리스포츠한국"
+      },
+      {
+       "title": "아이브, 도쿄돔 넘어 日 국립경기장으로…해외 가수 최단기간 입성",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UVXFYSVc1dlNCWmYxZGNqV2xkZDY3SkhyTUl1c2d6cEtyQ25jeHRoSVJzQ2ZPbVBWR2xDXzJwV3hqTmNVai1iZXNuVXlDQW5Qc3JtQm5kbVpnXzE4M0NrZ2tvNW1sVC1SaEJJQi1R?oc=5",
+       "source": "알파경제"
+      }
+     ]
+    },
+    {
+     "title": "핑클, 22년 만에 완전체 컴백 및 예능 론칭",
+     "summary": "그룹 핑클이 22년 만에 정식 완전체 컴백을 준비한다. 핑클은 KBS 신규 예능 프로그램 '핑클컴퍼니'를 론칭하며 활동을 시작한다. 최근 티저 영상을 통해 완전체 컴백 소식을 예고했다. '핑클컴퍼니'는 내달인 내년 1월 15일에 첫 방송될 예정이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "핑클, 22년 만 완전체 컴백 준비…KBS \"핑클컴퍼니\" 내달 첫선",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGQnY2Tzg4TjlzdFJaMlZzM1hGQXEwSU9ycUlOUDl0OUNOeVhkb05fenJhUEEwWlhOX04wMEk2SzNvOXRyRENNUUpyUnRLQ1g1ckVHRlp6aDlhNEdzV0pJenhIZ2Y?oc=5",
+       "source": "라디오코리아"
+      },
+      {
+       "title": "22년만 컴백 핑클, KBS 신규예능 '핑클컴퍼니' 론칭...내년 1월 15일 첫방",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkQmJ0aF82MktiR1Q1dUgwMXdkRmpMbnotdXdoa24za0NlS2VLRDM4cXFxbEl0c1hEUzhOTU9IVEJZQ3ZqRGd4MUswdG1VRWNYcFJB?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "핑클컴퍼니, 티저로 완전체 컴백 예고",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnoySXZnS1Nibk5vWXowd0x6T2ZMaHk3aE94cS14eEJiLUQ3RjJ4MWtMVDdFeEN6enVaN3NXYzVtNkpVN2lnVHpDVm9vOVhGeFlQaHJ4LVFUQUozbnpncVF3eExSNnBnVm1JRmF2VEpfZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "핑클, 22년 만의 정식 완전체 컴백",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80dlVSU09mMUlGaFlzQ2QzWVNOTnB1aE5GNVVwbUlKUTVBYmdQR1NZQTMwaUhTbFZKY1ZQUTZqUmh5dlRiRzd1c2MzaWpmT29xQUxDdGwyR3Fqck9OSkYtM2IwZHRjNEcyV2NQd1Rn?oc=5",
+       "source": "국제뉴스"
+      }
+     ]
+    },
+    {
+     "title": "댄서 가비, 3세 연하 싱어송라이터 로브와 결혼·임신 발표",
+     "summary": "댄서 가비가 임신과 결혼 소식을 동시에 발표했다. 예비 신랑은 3살 연하의 싱어송라이터 로브이다. 가비는 '가비걸'을 통해 소식을 전하며 예비 신랑에 대해 멋진 친구라고 언급했다. 결혼식은 2년 뒤에 치를 예정이라고 밝혔다.",
+     "ai": true,
+     "article_count": 26,
+     "source_count": 24,
+     "links": [
+      {
+       "title": "[속보] 가비, 혼전임신→결혼 발표…상대는 싱어송라이터 로브",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3X08tamNCYnFTZ3c4dEZSeEJmWnZaMkpDcF9VMXdzNm1vSm50dEp0bEd0OWVvYWZJWWZLYVlmUzNTZGY5ZFVRNklsZS1SQ05OYk4tNlNFNDJvLVhzOUlkYUE0MA?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "‘혼전임신’ 가비 “예비신랑은 3살 연하 싱어송라이터, 멋진 친구” [전문]",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xN3RVUzRYeHZOdm5yVVdPLTJQZmdIbDZIalJ6Tl9EOWZod0J3NW96ckYxRzZpcHlMUEZQNkEwVWZhTy1SRmQ0ZXdRVW5tVjdEVGNwWW1qZXhMQUl3LUdzaFFuNEY3NDFzcnpEbnZiWHlUTmhDY1VfSjNHMA?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "가비, ♥싱어송라이터 로브와 결혼·혼전 임신 겹경사 \"식은 2년 뒤에\"",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGNmOUZEQW5WRUI3SEhxOVNvbzRVbE8wT0xTZlRkazFfdnNoa3RLZ3doOC1ITDZrNW1TOExIOXk5S1ljS1paWDhnZjNWZmRzZFRZZUdXdTBkb3B4akR0SXRtZG52ejFzNnJ0aUdYUXpKYWZFUDllRTZFNXdRSW1XaWllUVk?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "'혼전임신' 가비 \"예비신랑=3세 연하 싱어송라이터…결혼은 2년 뒤에\" (가비걸)",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FY2pJdm9nN1dCVGZJdFozQ3AwN3IwSEhxZWlzWk85TUw3NDhBVlZUZmt6YVpIaDJPcTdOS3A4UUdFRXFIc2pIWVp5Smd2NDhfQTJIXw?oc=5",
+       "source": "엑스포츠뉴스"
+      },
+      {
+       "title": "가비, 결혼·임신 동시 발표…\"예비신랑은, 싱어송라이터 로브\"",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GSXRRWUk3Z0FlbktNMHNKQWV5YlRsbm0taGZsTHl6SUF3QmJDRnVUTm8zc1BEb1RuYXRMa0huZXZJNFJPcU83SUh3?oc=5",
+       "source": "디스패치"
+      }
+     ]
+    },
+    {
+     "title": "뉴욕 주지사, 래퍼 50센트 과거 마약 혐의 사면",
+     "summary": "미국 뉴욕주의 호컬(Hochul) 주지사가 래퍼 50센트(50 Cent)를 사면했다. 이번 사면은 수십 년 전인 1994년의 마약 관련 유죄 판결을 대상으로 이루어졌다. 호컬 주지사가 단행한 뉴욕주 감형 조치 명단에 50센트를 비롯한 여러 인물이 포함됐다. 사면을 받은 뒤 50센트는 감사의 뜻을 표하며 이에 대한 입장을 밝혔다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "New York governor pardons rapper 50 Cent over decades-old drug convictions",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckRNeHc3dHVQQ1FTX2VCdVliejROMVFsZlVka2lpR3FFWkwzZ2stR1g3ZXBVN2tDWlhpMFhKVmV2YV9OSzFtdm9KTzk5Zlp3UDdESjdUZmlkU1EzQWhFVXZwMmFZSnR1b3RYOFhRcmhDM1U3WlZDQ1NWR2t1Vmg2YzdXaDhtUnRDNmdXOC1tZ1I5ZjhHc3R4U044ZmpLdFFjSUxUbGNtTVBTX2Q3SEFWRktn0gHCAUFVX3lxTE54NmhtUTJ1Q2NhN01VeDRMMlMxWFFYc0Z0S2U5LVctYnJEY0pBUkJ5MEFFa3c4aXliQ2VzWWw5dkdsTEJMWVlITFJ6bTgtTXYwLWZwbno0RklzUElqM2djeHJSeWMzMk1tY1o5SjA3cXM0MGktSnljSGotWWlUTzdyZDI3QjFTNVU3c1RBSlFjRm5sbGpnUTJ3al9hWi1IUEhGMGNLNTJUc25kd0htdG9xb25XdEY3b3JOR3FxWmNic0R3?oc=5",
+       "source": "US Muslims"
+      },
+      {
+       "title": "'Very real barriers' | Rapper 50 Cent responds after being pardoned for decades-old drug convictions",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUkRmMUVubnVNdW5YQ05GdWs5ZUMwZ0RIbXV1LTNQZmEwMUNGVEI2cXVORVZpS1p0UzJ3dS11UXBMRkszTHZiTVV5c2c5RWc4bW5BeVRIbXpteUpEOVItNTdlb1p0UUxtRnJuV0lNa3lTUTBNenlCMHZYbHJGcHBkUkpiSXpFeVhrZl9namVzNzZzbjM1RV9qb1hTNkFyOVBwbnlBNFJPd2lkNXpkV29CcUFxc3ptZElIRTY0OE01TVNCUFF6cWMzaW1YanRGSUZaWWpWekJFRXhid0EydkMxeGt5QQ?oc=5",
+       "source": "WKYC"
+      },
+      {
+       "title": "'Very real barriers' | Rapper 50 Cent responds after being pardoned for decades-old drug convictions",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQVdDLTByTDhPM3AwR2NMSGlDOWxsT3QtZUl1V2lYSG5jcGczcTlJaDJVbDFMdnNmR2RGVWdYQklOdmFfS2ZUYUg1TnJOV1N4cU5uY3RfS192NmZtUE5kYXZsaTJkekJoeXlERUpZWGJjWWtnZEY4V2xQZ2hqWkljTG9IVjU2d1ViV1lnMGliNEw0bUFRQnZBRExrX2luTUc3aDFGYTJMOFY4WnFaajlabVgwVjJ6YXZmNW16eEdZaFlFTGg2WDQ2TWsyek82RG5GRnFidXhfVk54ZnRheVJCSDluaUY?oc=5",
+       "source": "fox61.com"
+      },
+      {
+       "title": "Rapper 50 Cent expresses gratitude after receiving pardon for 1994 drug convictions",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmNvMWZ3TFlLZXJZMzRBUk1XYV9jaUtDc0NSTGlLNU5zd3hFNjdRT3dXVTVUSUJuaVAwc1k4TVQzamI0eV9uZWpVZ1BRaEVNRmFvaC05VVEzajlfbnY2SkMwVGNQRWl6b2ZwLUZnNW01N2RCQTRHRmM3OGNOc0sydy1FSUF4M2pEeVV6WGtoV095UFJuQ2dMUElOQTNPbVQ4bXotUE5GYnNnd2NFSjlzbE12X3cydEtwcnF5ZGx5cmtrcEFKTzFocmZOdHZ4cWlPUUg2NFlrRQ?oc=5",
+       "source": "Mid-Day"
+      },
+      {
+       "title": "Hochul pardons rapper 50 Cent in wave of clemency",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDJxanpXM0lTR3BVQTdqT2J5SHUxcnNSSkVFVEJtOGFZTkVwX09ZcFVVVWdOSWtBeVR5TklXU2ZKX00zaXpJWXZYNnlrMHRoOFVTbTNLZzFCRE45Mi1xb29FcXZLVk54N25xdk51N1MxTUZWNVZCSi1tZFBPbkEtLU5UZmtYQm1Zc3lONTBEdWJGLUw20gGaAUFVX3lxTFB3c29Uek1PSURPUmJQQXFCY0xINlJDQzJyNkY1eEY3VnNSeWFwZlJkdXVqRGV2aEY1c0hPZUNyak5ZZGhvelFLTDZGaG52QVVGOFNqVjBkUnNUR1A5bGVXbzlrUTAwSTR3NXNWVkh6X0Z6VDI3ZGZTQXdYMWQzZTJIWVlTUDBUXzBCWk1yMXFHZzZ2YWUwR2VwVkE?oc=5",
+       "source": "The Center Square"
+      }
+     ]
+    },
+    {
+     "title": "아이유, 선결제 요구 악플에 컴백 앞두고 SNS 댓글창 폐쇄",
+     "summary": "가수 아이유가 컴백을 앞두고 소셜미디어(SNS) 댓글창을 닫았다. 아이유는 컴백을 열흘 앞둔 시점에 SNS 댓글창을 전면 차단 및 폐쇄했다. 이는 2년 전 700인분 선결제에 이어 또다시 불거진 선결제 요구와 강요성 악성 댓글이 잇따른 데 따른 것이다. 아이유는 잇따르는 선결제 요구 악플로 인해 곤혹을 치르며 결국 댓글창을 닫았다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "2년 전엔 700인분 선결제…아이유, 컴백 앞두고 SNS 댓글창 닫았다",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56UW83YkR6SUVzNF9Hb3JjSndRU0hzbEVqdVMyUDdGSzFTMWQzUlRvajJJZ2pJdDlpaWNmMGxfUXFkZ01iZmc5c2hEODlMQUJ5M3FZXzdTREM?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "아이유, 또 시작된 '선결제 요구'…컴백 열흘 앞두고 댓글창 닫았다 [엑's 이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DOS1XVThWUWtnd0tTajF1bUNxZzgyYjVYWHQ5WkhGa1FTOTF2T1duTUx1VldBV1FwNTZOSDFuVG1sMTdKOXYzcG05UEFKMXVTcjFUMw?oc=5",
+       "source": "엑스포츠뉴스"
+      },
+      {
+       "title": "아이유, 컴백 앞두고 SNS 댓글창 전면 차단…또 불거진 ‘선결제’ 요구",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTSElzTjZlYlNnSVB5TnVWWXJ4QkdUQVpWZ1dMTDBBTVNaUGxXaElVTUdrSGxIbXJlZy1oU25JWm5mU1N4dVNueVlUYzlUcUgyaFpzVVR4VnI2TDg1TkJzbm5RTW9PX3U1bGZiUg?oc=5",
+       "source": "메디컬투데이"
+      },
+      {
+       "title": "아이유에 또 ‘선결제 강요’ 악플…컴백 앞 결국 SNS 댓글창 닫아",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SQTFkSDZlY25MVkhjQW1jWm41WlpmQ1R2MGE4UEpTRWN6Ukk5VGpyOENoU3lUaFJBSE5TM0ZqSW1PY1JhMFpiWHN2TktYaWlNeS1qRGdncmVZRmVaclZkVGhyRThGX3hhRU00RXF5ZGY4dw?oc=5",
+       "source": "한겨레"
+      },
+      {
+       "title": "아이유, 컴백 앞두고 악성 댓글에 SNS 댓글창 폐쇄",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BY251cS0xZC03T1VmVE9UZVhEZmdFV2k0QWFlN3A3bFNVMjRfRmprdW1BdVlneGQzcHQycjZWWWI3STFPd2kzQm85blV5eU1fdHB4VUlpTHJDMnVQaDdHMS1Gc3dIZk1WWS01N28zQzBCZw?oc=5",
+       "source": "톱스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "성시경, 적재 작곡 참여한 겨울 발라드 신곡 발표",
+     "summary": "가수 성시경이 24일 크리스마스이브에 새로운 발라드 신곡을 발매했다. 이번 신곡은 24일 오후 6시에 발매되는 겨울 감성 발라드로, 닮아가는 사랑을 담은 곡이다. 이번 곡에는 싱어송라이터 적재가 작곡과 기타 연주로 참여했다. 팬들은 이번 신곡 발매를 크리스마스 선물이라 부르며 기대를 나타냈다.",
+     "ai": true,
+     "article_count": 16,
+     "source_count": 15,
+     "links": [
+      {
+       "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LcVRuWkhvbEZVSzFZNUdRSHM0SUM0N0pIZk9CX1U4QzVhY09WV0tvb1NwRlhidkJxck5MZXQzLXUwVTFRcG4yWDVDRUdmdG10UFRDa0E4c1VBenM?oc=5",
+       "source": "KBS 뉴스"
+      },
+      {
+       "title": "성시경, 크리스마스이브에 돌아온 '성발라'…오늘(24일) 선물 같은 신곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10MmVmbW5WN2lHVUlxTnFmVkxNbFQ5WU41YzdUbXNTcGNfX0dtWWQzZ0ZpVENQb0lsUUhFa2MyeGptZzFROV93dHUycnRuWFdzbWcw?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "성시경, 크리스마스이브 오후 6시 신곡 발매…적재가 작곡한 겨울 발라드",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uUnl3ckpOMmdONVFsOE05LV8yVlJHNjhpTFVYSU5IcnVMMm5oSzFHRWtvaklNQjVNSUJ1dVh2UFFScGlBQTB3b3o5SlY4dGs?oc=5",
+       "source": "이뉴스코리아"
+      },
+      {
+       "title": "성시경, 오늘(24일) 크리스마스 선물 같은 신곡 발표..명품 발라드 '기대'",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aM3FBRy1JbmdnWllXVVpldlFpSkJNT0txbzNjT2c5MjlPOE1vckpDM25Ja2JVZFlpMVZRVC1vQ1RCRGtKY0lHbU00X05lVG1ZQ3FNUg?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "성시경, 오늘(24일) 오후 6시 신곡 발매..닮아가는 사랑 담은 발라드",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiV2tYbTNIejRtam9iZDBNcGZVN25KeFVERmU3VnFjT29sR3BzcW1aNHJtQ3pvRENSUWNnUUVhZlljQQ?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    },
+    {
+     "title": "스트레이 키즈·아이들·트레저, CNN 새해맞이 특별 방송 출연",
+     "summary": "그룹 스트레이 키즈(Stray Kids)와 아이들(I-dle), 트레저(Treasure)가 CNN의 새해맞이 특별 방송에 출연한다. 이들은 CNN의 '뉴 이어스 이브 스페셜(New Year's Eve special)'에서 공연을 펼칠 예정이다. 보도에 따르면 스트레이 키즈, 아이들, 트레저는 이번 방송을 통해 2027년을 맞이하는 무대를 꾸민다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Stray Kids, I-dle to perform on CNN’s New Year’s Eve special",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zU3ZjNUJzNkF5N1lWSWM5Y2tSaUpyb2dpcklYNm1vMHdsdXVRRWFVcE1YNVB1RFlQeGRqOXA5UzJEejZVS1ctaEhzbmZ2NWhEZlQycFpPZw?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "Stray Kids to perform on CNN's New Year's Eve special",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRRndyQUZaaTg4OENRWE5jdnM0WmJLLVlmMnd5TUJWN0FGQ2g2empncDRSWm1LRERaWktvVjE2TXlpSmtXTFAtY3QzbUpYbHlIVWNJWWlhQW9tN3c?oc=5",
+       "source": "Aju Press"
+      },
+      {
+       "title": "Stray Kids, I-dle and Treasure to ring in 2027 on CNN’s New Year special",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3VmtTalhxQjY1UWtRc1VSY05oNW54ZVhhX3JnbFZnZWVNMUt4NUhDZU53YU9MZDFRTVM0TlZhX215RTJqWk1wUGV0U1lDcTJtUmxyUGZXQzc3VFNHMElyeWtXRzk0dFZvZXJUcTRxQQ?oc=5",
+       "source": "Kursiv Media Узбекистан"
+      }
+     ]
+    },
+    {
+     "title": "타이거JK·윤미래 부부, 크리스마스이브에 깜짝 신곡 발표",
+     "summary": "타이거JK와 윤미래 부부가 새로운 신곡을 공개했다. 두 사람은 크리스마스이브에 깜짝 음원을 발표했다. 이번 신곡은 별도의 사전 예고 없이 크리스마스이브에 깜짝 공개되었다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "타이거JK·윤미래, 신곡 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SYWY1RVRJelFzUkMxSlpFRWx0WTlNU3drTy1pSDJpNkFvbkZSSmEySVlVYUE2VEowWGtpT1Bid19wNDVXejFQQnIyNzFqWFRaOE1qNzhCR3ZNMmJOOWZaQzNuZGo?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "타이거JK·윤미래 부부, 크리스마스이브 깜짝 신곡 발표",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GTVBCVTlQLXRRNk55NEk5Si1nME9QSGdtWUhwbWVBSnY2LTVkZTdwQW9IejZjRzRlWU54TG1vbmlMM0NuRGw0cTFvd0h2SEFkcGRMeA?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "타이거JK·윤미래 부부, 크리스마스이브에 깜짝 음원",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWkVQVzZIZ1VaUUtjSHdoc3VXUTRmSGMxQ1JaSlJBeDE3OFo0c3J3T3hGQ2tyODJBNk9LZFZaRllmX0E1cEozcWJTV3h6UzNla2tDbTBtcXFaLU83Mm5rYnkzeWx6RkNiNlpNRGJmeHdGeDktTUFNVFVRWVlVMUNxOQ?oc=5",
+       "source": "이데일리"
+      }
+     ]
+    },
+    {
+     "title": "제로베이스원, 이머시브 연극 '디 인비테이션'으로 미니 7집 컴백",
+     "summary": "그룹 제로베이스원이 미니 7집 컴백을 맞아 이머시브 연극 결합 프로모션을 진행한다. 제로베이스원은 이머시브 연극 '디 인비테이션'을 열고 컴백 콘셉트를 공개한다. 이번 프로모션은 이머시브 연극형 컴백 시어터 형태로 열려 팬들과 교감할 예정이다. 제로베이스원은 이색 컴백 방식을 통해 신선함을 시도한다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "제로베이스원, 컴백 콘셉트 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpU2ljN2dUQVh0Tml2Z2NjdWNtc3FzN1FCT2JYNUZkRTJERkVBVVJoQjhNaXlzRnJRaXpLYVZ4clFQS0lxem5sQ01oRXBqQXBwZU1hNm5QZlQ4cm5GcWJEZG9TTWw?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "제로베이스원, 이머시브 연극형 컴백 시어터 연다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZOWtjQUNIOXZNcjA3bFVIcS0yUU5RejkybHVoN0dPQllQNGc2eTZzaVZnM21UclVHb3k2S2xXNS1fNS1pM2RDelVKcC1WNWJ1Vmxmd21Cek1kSVFyYTZnNW9KQkpDVmc1VlpFRDJCXzdaUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "제로베이스원, 이머시브 연극 '디 인비테이션' 개최...이색 컴백 프로모션",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWUpmeHcxRDV5MnJSVzJBdFZyaU95NUNsbUFtZ0ZXY2RHOXJOTHZ5OW1SVDBrWWt1aXd4R1J0T2k1WHdQWEJpSm55NWIxdlBLVk55NU1CRFNxMnY1ZDZQbjJyTEVEZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "제로베이스원, 이머시브 연극으로 특별한 컴백…팬들과 교감",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLZ3NhWVEwNVJHaGt2LTZJQm9JRlN3ZUlfZWxzQlg5aGFBb1hkUENONEdob1FEbVVxb1VYOWRCNkMtX2U3Y0FQZWQ1MDFNRW8?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "제로베이스원, 이머시브 연극 결합 컴백으로 신선함 시도",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtTHF3Zk52eXlvQTROUUVldkpNOTdlSHdqRy0weTZ5M01CdjNhZV9iOS16X1VZTWozYUZJZlhvZGp2NjZxNmxsLUlGVlJVRGphakJteg?oc=5",
+       "source": "JTBC"
+      }
+     ]
+    },
+    {
+     "title": "아홉, 2월 일본 첫 단독 팬미팅 개최 및 현지 공식 팬클럽 모집",
+     "summary": "그룹 아홉이 오는 2월 일본에서 첫 단독 팬미팅을 개최한다. 아홉은 일본 첫 현지 단독 팬미팅 개최와 함께 현지 공식 팬클럽 모집도 진행한다. 이번 행사는 아홉이 일본 현지에서 여는 첫 단독 팬미팅이다. 아홉은 새해 첫 단독 팬미팅과 공식 팬클럽 오픈을 함께 맞이한다.",
+     "ai": true,
+     "article_count": 20,
+     "source_count": 20,
+     "links": [
+      {
+       "title": "아홉, 2월 日 첫 단독 팬미팅 연다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GNXBSUEJZSTdpMHA2TGtQVTlhbnRYTFhubXRVLVFXSUR2OEVKR19yeHl6UWFDUUVhMDRTcFZpbG45VDQ5NTJiWUNOWlBjZC1WUVRyZDB0SVA4dWZTdVltQVMtV2NZd1dYY205RmNtckhWUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "아홉, 2월 첫 日 단독 팬미팅 개최…현지 공식 팬클럽 모집",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VOUh0WW1lM0dCV1dSMnpFTlJMb3pFNExnUXVPTXJMVlg3dUxYRmtnal9CM1NocUl4VXVhVVFPUl9NSHZZVU51OFhSYW93U2RIMUJIZDhiS1Q5WE5W?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "아홉, 첫 일본 단독 팬미팅 개최…현지 공식 팬클럽 모집",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3dTVySWJxRC1mVy1acU1xT0FRaVNTRnllcTZZNXJpS0VqcjdET18zVHZqeTBIcUdVS1lyakE2U2ZXeEpvbnRlYWp1UVpYeGhVcnp5UDV6RXc1RjZQYW5VWkdtNVRBZw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "아홉, 2월 일본 첫 단독 팬미팅 개최",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LejJQRFd5M3MzSEQzX0tPcDBoeFFsNzgwTlNySEJVZklVd3BMU09wVmhiUVdCQVBqZ1FkQThrN2hzcHN4MzBzSGxUVFpTNTVJdGhBUGJmbUJDQmVNWVV0OU9vT3M?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "아홉, 내년 2월 첫 日 단독 팬미팅 개최…현지 공식 팬클럽 오픈까지 새해 ‘겹경사’",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTRlLTRfaVZmX0g0M1NwS2lCOUhjcTFRY01kR0t0LXRCMzVQVllwcFY3X1VEMk1iNElJOG91Q3NnWkpEU2tLQ3dXVDA4eHZtbThCM0FWMG8wSUo4Zmktam1DeHo0QklEVENNczhOaVk3OTZVcmVfcXNYTkNhR0NuMHZER2swUWI3d0E?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "영탁, 정규 3집 초동 37만 장 돌파로 한터차트 실버 인증패 수상",
+     "summary": "가수 영탁이 정규 3집 초동 판매량 37만 장을 돌파해 한터차트 실버 인증패를 수상했다. 영탁은 '고고'가 수록된 정규 3집으로 이번 초동 기록을 달성했다. 영탁은 37만 장 돌파를 기념하여 관련 인증패를 받았다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "트로트계 아이돌..영탁, 정규 3집 초동 37만 장 돌파 기념 인증패 수상",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oek1zUUtMY0hqUVEzRjhEbl8zcFBNSEdGbmxFVERjbFhDVVZmNFlEaHFBYzI0UDhCMzRLRXJKb1hRVV9vWXBkTHgzeXVzdWV2MnNFeE1OMVEzMGI1Q0JqdXAtMjloVk1FM1VxREZrcU9BVGfSAXhBVV95cUxPbTBRcGZIeFBWWlpCTmxUeEVBT1dfQnY1VGpoUFJPeWltSGdaTkpUQkg4N1FsVF9ZQ1VGazZQMjAtRDNRaHktM1hFN01BUVpFbWFfaWhMV05CYll3UVpMVmJSc21jaWFoTG11LXROYTgxMTJhOEhwcFg?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "트로트계 아이돌..영탁, 정규 3집 초동 37만 장 돌파 기념 인증패 수상",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04blJjUE91eWVITHYzSlhjblp0eVpyTDRjWExrcG9oRFFWRXI1aHcyeVBRaTJ6QXd0dmkxOE9Tc0VydDRYRzA3Nk9pTko1WlRLNkFaNkNBaFJ6Q25LdG1QeGVwdkd0UdIBakFVX3lxTE5vaTVMLWU3WkQyMlJINGcwUVNHZFRnSEFCbHUxSlRUbGJQalk1LWRZdjE3dzZZZTJJeG40Slh4eUljS2s3bWdYMEpYb0xDdGprbXhPOFJpbmliV1gwVnhmZktJenhyV2pYZ1E?oc=5",
+       "source": "아이즈(ize)"
+      },
+      {
+       "title": "영탁 '고고', 초동 37만 장…한터차트 실버 인증패",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9seHE2Q0ZHUHpCR3RoOVAwU2tRMnJkaWtzb3pCZFRGQy1fZ2J4OXhheXRGQjJKZ05nOE1OcWFTcTl6UVNib0Zkcmx5RHhqUQ?oc=5",
+       "source": "전자신문"
+      }
+     ]
+    },
+    {
+     "title": "제로베이스원 성한빈, 스튜디오 춤 첫 댄스 팟캐스트 '8COUNT' MC 발탁",
+     "summary": "그룹 제로베이스원의 성한빈이 스튜디오 춤(STUDIO CHOOM)의 댄스 팟캐스트 '8COUNT'의 진행을 맡는다. '8COUNT'는 스튜디오 춤이 처음으로 선보이는 댄스 팟캐스트 프로그램이다. 성한빈은 해당 프로그램의 MC로 발탁되어 프로그램을 이끌 예정이다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Sung Hanbin to host STUDIO CHOOM’s first dance podcast, 8COUNT",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NNQkl0dkc4YUpJeXVQLUFZay1FaTVFR045RnhBMngxZEwxSzYtLWp0cGpwb3FOX1NoRFdBdjdla2VqVkE1VXRhSXFKdHVaQlp5TFpZeXA2aTNQd2FTODFkYUtJaUlCaFpGVGdONmlJcVFEOUw5cWFZak5WcUlxVkZ0U0UwQzJw0gGcAUFVX3lxTE11SlZwQkhVZXQySEtzb09WRVMtYXhxSlhzcUd4V3BVRGwtNlg3UmdYNTFkTkZ5LUpUNTlsakRQbFNCNDU3bHl5Ung1ekJkazNnbHd3OUtNVDVocS1Cc3prVjUxYzl1STN0VUZYcWFuaGFHc0hpelhGUTZQcFllZ0NqTVZRRm5RSjNUQzRoWGhzNERiQWw1ZEhXci1sQQ?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "ZEROBASEONE's Seong Han-bin to Host Studio Choom's Dance Podcast '8COUNT'",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHAwQXZRdW1EQzVlbm9GUlgxd08zTndUZWdRZDNzVXBLc2R4dVFpUDdPSHVqQTZFTDcxUGJqeFRPUlVxNUtVc1dIQWlPNFNPdHBsd0xBdEVlaHNBY1FMeGVLb2ZPWDJBZU1EdzJPTkV5eE92OGEzcDhqLVJ5ZHgtSWRPcGVVd2Y0cjhNRmVR?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "ZEROBASEONE’s SUNG HAN BIN Tapped as Dance Podcast MC...STUDIO CHOOM Launches ‘8COUNT’",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IbTk2TFN1aUZsWUl6RzBnX3RTNThtOUxFZEVWSEZQSFJ0djVhdU5wNWozNkVKdXVWaHQ3bHNqd3pPZ25oTVlQWEkzRVhZYzMwR1FsTA?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "더윈드가 미니 5집 콘셉트 포토를 공개했다",
+     "summary": "그룹 더윈드가 미니 5집 콘셉트 포토를 공개했다. 공개된 콘셉트 포토는 세 가지 색상으로 구성되었다. 더윈드는 1월 5일 컴백을 앞두고 있으며, 일부 매체는 2027년 1월 5일 컴백으로 보도했다. 이번 콘텐츠 공개와 함께 더윈드의 새 앨범에 대한 컴백 기대감이 높아지고 있다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "더윈드, 3色 콘셉트 포토 공개..1월 5일 컴백 기대 UP",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tZU5HSmJFVzBXRmttb0NzWFE5c0JzUDNRallNZUs2RWdwcG5leDQzd2VjZnhsbTVacWZiOHBmWEJrZmM0VWV3Rk9TRjRaZzJwaXVMdl9lazRITkNzZE1KOEVtV3kyVXd5OC1yMGJtdWttQ0FT?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "더윈드, 미니 5집 콘셉트 포토 공개… 2027년 1월 5일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbm4teHdmTkx2ZlotdUZGMlZWbU5OcEFaMWRuc3JnYnF3QnJvcVI4dHM3T1Z1MVJOV3o1cllMNHBKQWhwYzBpdmg4SndPMkNkb2JCX2RaZ2ppcWd4MHVxTDFTMkszOUJIYkE?oc=5",
+       "source": "천지일보"
+      },
+      {
+       "title": "더윈드, 미니 5집 콘셉트 포토 공개 컴백 기대감 UP",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WWp4UUFGLTlpdWRuMWoyMy1kMU1vZi1sVVNobGFZbU1lME9ySTFrN2NpU09jNlNXZEU2TzhvQXBzQl9HNmFBU0dWR1B2U2plejRISl9zSjNJbzdFWUJPaHRvUnBhT2hq?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "더윈드, 1월 5일 컴백 앞두고 미니 5집 콘셉트 포토 공개",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByNmJYZ1FZb05UWVlYclpMT0NOQjk4emZUNVpuWDRqX3BJdUlLellnLW4wak1WNVVQMFY4ZXVHUjlfSjRQdHBLQS01U0Y1c2J0TUVxelBMWmVkdjJFSF9EMUV3N2hMMVA0cUlIStIBb0FVX3lxTFBUT2JTZm1Yd2RWTHVwZ3NFbTFybTRMOUpwRW9hU1FSVTRpWHJiekg5MGlheHdEZ01KRTJIVjRvUXVVVGV0bmR3dThiT3BBRTVKb2x2Yk55ZFBfVHFlZF9sQ2RVWGRKUGEtVnNEblRCWQ?oc=5",
+       "source": "한스경제"
+      }
+     ]
+    },
+    {
+     "title": "클라씨가 신곡 'White Lullaby'를 발매했다",
+     "summary": "그룹 클라씨가 24일 신곡 'White Lullaby'를 발매했다. 이번 신곡은 팬들에게 전하는 특별 선물로 공개되었다. 클라씨는 'White Lullaby' 발매를 시작으로 활발한 겨울 활동을 예고했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "클라씨, 오늘(24일) 신곡 'White Lullaby' 발매...팬들에게 특별 선물",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjMEFMQnhNdHlYa01VSVRnVERDU3ZBRm1Wd25uaS11RFZPQjlWaUEtUXoxcTVOaEZzekVYa0NoZ0p3MGxUTkpjRFRyZ29IT2sxTFdOang4cktSWkpIZ0p3WHUzRVBlN2RhM0lJMTVBMk52YmvSAXhBVV95cUxOUWpyR3pXZmYtQ1YxSEJ3YWRBSjFtdG1pR05qZlRWRi1maDBqOHMtdjdNdXFvQ2JnY0tKZU1tcnRGWXktaUpoc0VpZW9LTkRNdDdLX3VoQXBjUHRSU1ByT2dzZHdBYVMyUlFuQjd0WTNkSnV4UHRBalk?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "클라씨, 오늘(24일) 신곡 'White Lullaby' 발매...팬들에게 특별 선물",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DbzdOR3ZsYndJdWotYlBjSUJLdUdQX3hMdHRqT2c1c2JvX0duUlRjQWk0VVZFcGR2eFVPLVhhNmNiWXQ2UkpxeHRrNzA2QUR5YTh1SWJKX3htSXA3cFc5NG0yTi1pUdIBakFVX3lxTE5zcFQzQUJmM3BWb0l1WE91UlRrSXBneVhfX25MS2p4Qzk3NGdDSDk5SFJpT243YXhiZHduQkRxSzB3NnluMHc0V0VZWlRFckxkQjBPZVljTEVLV0JnZ0h6NUh3dlNzOG8xT2c?oc=5",
+       "source": "아이즈(ize)"
+      },
+      {
+       "title": "클라씨, 신곡 'White Lullaby' 발매…활발한 겨울 활동 예고",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14Y1A5MkhTZS1EbW9ZTDFXSGxQSnJiMWhtM3kwUXdER3JvdUhmMDBrcUd6bDl3N0dzS1NmZXJuTUxqSkVlaFhaallpMW1RY1ZhMEtXXzZUY1h2Xzh50gFXQVVfeXFMTkpuVFZvMkZHU2lLUmhXQ1hCeVQ4SG13dUU2WUhiRW15SndqTjhrbWoxWlplOVRFeFVYMHY4Z25sM1d5VG1xa0NYYkM2U0I0dnhVOXlfR2JR?oc=5",
+       "source": "더팩트"
+      }
+     ]
+    },
+    {
+     "title": "한강시스터즈가 데뷔 티저를 공개하고 출격을 예고했다",
+     "summary": "여성 레트로 밴드 한강시스터즈가 데뷔 티저를 공개했다. 한강시스터즈는 국내 유일의 여성 레트로 밴드이자 국내 최초로 현역 가수가 제작한 레트로 걸밴드로 소개되었다. 해당 팀은 내년 1월 21일 정식 출격하여 데뷔할 예정이다. 매체들은 한강시스터즈가 가요계에 신선한 바람을 예고하고 있다고 전했다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "‘국내 유일’ 여성 레트로 밴드 온다…한강 시스터즈 내년 1월 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZFhKOXZTQTFsaGNqei1GNXdpWWdCaUhjTE1HRWFLWmtjcTBVQUhJR3pWd2JCS0VSbzMxQ044eEYwU0NHbU43M081dS1vdEgzRVVhcG5WUVp3SXlya0VUOV9EVQ?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "가요계에 신선한 바람 예고…’국내 유일 여성 레트로 밴드’ 한강시스터즈, 1월 21일 출격",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tbWItXzFSc0RrMWRMNVBtWDkyRXRWcW81RTc3R3kzZmVXVjVvYmdtWHU3cXFteTIzclZPbmc1emZycWNSV1RGblRFTWo5T1FKSThXMHpwaG3SAV5BVV95cUxNQzJUSHlkV0JtamFaaGpQaUYwMmdld3lPMlBqOTdOdmhTeTFTckF2bnNQTi1IR3lFTWt6TzlScHlHanZPbzE3MHZzOS1VMXZObWxxUmttaG9US2Rfekp3?oc=5",
+       "source": "TV리포트"
+      },
+      {
+       "title": "'국내 최초 현역 가수 제작 레트로 걸밴드'…한강시스터즈, 데뷔 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3d5QWEzbm5HLXVTVU9fY2M2UG50cWw0d1FjdGwyV1Ezb0lkZHNSQllhbmNOMU9QRG9DZUt2MjkyT3NURnB2QzZhdXA2dk1WSWI0Z2RrM0RQeUw4NUJTc0U0bHdOV2VTTmpDWGk0ZnFtWEM2LURPeE9WX0p6MEVGeFRxY0lhYVFnaWNtUVVnYWxtZ2xf?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
