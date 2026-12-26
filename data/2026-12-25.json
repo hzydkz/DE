@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-26T00:16:54.479563+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c4~c7 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 584,
+   "issues": [
+    {
+     "title": "[NOTICE] 세븐틴 호시 'TTEOKBOKKI' 음원 발매 안내",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "[NOTICE] 세븐틴 호시 'TTEOKBOKKI' 음원 발매 안내",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BX3MyZmVqYlhyUExRZWkyTEo4NXQ5REFRcTctZUIyWW40ZFNlSlpHUk01dUNjSTR4LXFvYTFWRTdRYVdJV2JmQlhHOFhHZVE3blJidHd6WS1reEU?oc=5",
+       "source": "Weverse"
+      },
+      {
+       "title": "세븐틴 호시, 깜짝 신곡 선물…오늘(25일) `TTEOKBOKKI` 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRLVpmOUo3VThJSXMwazBCcDFkSTk1N01yZExWU0pJTkF0cTdiMW1oQTU0blh4MDJyMmxVTEthbGxnV1NORG9tbEx3dUxoQ0tDWndjWGI1eEU4YTlUbzFxbWxTRm5iZw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "세븐틴 호시, 신곡 'TTEOKBOKKI' 깜짝 발매…작사·작곡 참여",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45aUJKZXdGbFBRcUdZbWcwd242M09FOWVGNlZvNUFTY2VGRFdtTHhKeFR0bV9xaUtOd1N2TnRBMlpvNWIwOExXb2JTXzIwcUVVd2ZQRV9WTGxzQ0pkcllDYnp2UlU0QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "세븐틴 호시, 오늘 신곡 ‘TTEOKBOKKI’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BeVdnclNUa0prbXBlem1Pc1FyT19Ba3lrdlg0NEYyMFlncXdGb3dKaE82ZzBzMk53NUF3RmRKdmYyOE9tZlhlMDl5ckF0N3J6ak9FdXp0ZWdSRGxaQmVLdHNlWkFmVUw3MUpPdTQ2UWF4UQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "세븐틴 호시, 오늘(25일) 신곡 ‘TTEOKBOKKI’ 깜짝 발표",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwTk1CalRnWkJlU19WTjZaLUVLQWlpQ3ROWERhczBPSzcxdExRNm5sTEE1T1hpOHVXUlpDejBoQnhUd3JpZmVfdXVrMHlZWW5LYXVBUA?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    },
+    {
+     "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxWk5JckdDR3h2MEtwQmxCWjBrMmp2LVJGanVZR1ZjSEZMVVdQTmZUUndpMUprWEEwNmlSaEJESFY3eHh4RGoxbWg2RDUtOFdoUE9EM2tYcHF5UU3SAWBBVV95cUxQNTlmcnlkYkpuYWNVNkh1SEVpRUlFQnRDNlA4Nm1HVlZIcGt6VGd6N2ZqbGxkOTVIOFN3NEVyeDlNVjA1c2lBX2xJUTJ4RlNZemRrekROeHR3ZmF1aTdUc0k?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+       "url": "https://www.yna.co.kr/view/AKR20261224145700005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "음원 차트 캐럴 진입곡 40% 감소…10위권 진입 실패",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IUXU4STUzNWJDRGxkY1JFX1Rib292S3lZdVV3UV9EYkVuWDIzdHdOamhDU3ZkbnlaNVl1UHdIRUFqbnI0N0h6NzVBYw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fR0lkM3pQYS1XeTFobWhLVWYzbXhTV01nclhPalF3SVNaekxpbXNVUVU4R3o1dHJDekRqdklIVUJ3T2lBTWV3aUtzOVpHaExBYVZlV2tB?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "연말 캐럴·시즌송 약세…음원 차트 10위권 진입곡 없어",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPbE8wajdSdnczTklLVk5fdkpIbUZ0TWJQT3lERmFjX3ZWU1pucnhzcUFtdzZJWXltLUxJMFFlQm0yN21pdTJib21zYlBhWmdXN1VPNWVXakFaMlk?oc=5",
+       "source": "KBS 뉴스"
+      }
+     ]
+    },
+    {
+     "title": "Singer KeKe Wyatt Mourns Death of 4-Year-Old Son Ke’Zyah: ‘Incredibly Difficult Time’",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Singer KeKe Wyatt Mourns Death of 4-Year-Old Son Ke’Zyah: ‘Incredibly Difficult Time’",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHN2T0xqTmctaWVmWXpyNjRJdUFZWEktOGpBUG1UQ3k4U0lNSGFVbnE4cnJ0bVh0OFB6dUUydEVvbEZ6M1IzeGJmekw4ZU5qU1dtZ0FyajFnV1RBWWk2VWVIbTdqRlpfVG1CcVZlSWFROUFNNm96OVd0d0ZpLVp6NUhteERtVW9qSTVYdEl3YmIyTGYzSkZPci04UG5HUXpIN3Noa2x3?oc=5",
+       "source": "Us Weekly"
+      },
+      {
+       "title": "Singer Keke Wyatt Announces Death of 4-Year-Old Son",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjByOHRxeFZmWDRMYmcwd3paYjc3dkc2MEY3RXFidEttc2pMdDBaQlEwSWxud0JDeWlvQU1Ib3lRaGRSRmNEaFlKYWplQkJjQnlBbVJPLWMtSkJGY01kdk5WZ0daYnJ0NlVXSlJ5S1JBUGRwSnNWbmVlZnVUTjFKZnF0Q2tmWTZFX1Rz?oc=5",
+       "source": "TMZ"
+      },
+      {
+       "title": "Singer Keke Wyatt mourns death of 4-year-old son - 'My heart'",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vNnoweGdYY0lVekpSZkpJWWZwME5vbTFoVHI2Tm83dmMzaWVQT0hIWWxPLTJyTV9lUjBxcEgzV0VaY3VadHYyWHJaRG8xbDY3MDRvR0xYZ3B6bk1TVDBNX3pwZEg0bEtHVUhnaUdBTnZnLWlHZm1aTW5mMA?oc=5",
+       "source": "Yahoo News New Zealand"
+      },
+      {
+       "title": "Singer Keke Wyatt mourns death of 4-year-old son - 'My heart'",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSnNRQ2VUSksyOVgxNnpQRmp1UW1NdnYtTUlra1haM3dEN1gyTVJhbXhHU3FISnByOXRYNjE1RFVMc2hlRnhRUHpuZU83cF92RHJIYm1BSFpGUEFLOS10TU55Z01PLU5WUHJRT09rVVlISjdONmpoX05FSUN5NWl1M2JEMDBRMDMzcXhTaFN3cmU4SUVKelI1UWZLQTBmbjFUNGM0UmFEeVlGX1hhZmhQQWg3UHhBTmlraFE?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Singer Keke Wyatt says her four-year-old son has died following heartbreaking health battle",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQjQ3WmpSN2V6SG9jRXB5bkFHV28xT1N1dFFaYm02VzJyLTlqMUxpM0tweVRpVDQ5Z2ptY2NsaWRGQzA1OXh2Ry0yekgzdEx1RFl4UnZERnFWVU5sNG1helZNX1NtMEZmR3VKUWZ2NHJZV0hDRGtvWnd0NG1EOGVJTFBmZVBwRnpzSDI0VkNhN01yZGhWandrR0ZGNlB1QldCTlo0LTZxcl9EMWwwS29WekJtWGRNX3hNS05vNmU4M3dIZ0xqc2tvYWl4elpwWXNhb2l4LWhJc0pYcTExNmRCUlhzcw?oc=5",
+       "source": "NewsBreak: Local News & Alerts"
+      }
+     ]
+    },
+    {
+     "title": "Rapper Future accused of rape, domestic violence in lawsuit by ex-girlfriend",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Rapper Future accused of rape, domestic violence in lawsuit by ex-girlfriend",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkJENndCSDJNN181bk5FYmptUHl0YnlqWVN2Ti14bjhINnZNcjEzcE1ZVmliY0pEN3Y5eTFyUUdFSW5xVEQ0dzdwU0g0eW0tSEFKT1g4YXlGc2tJbVRaRGxfZ1NuY2k0a0sxSDdrZ0hpWDBwREhMY2ZRV2JBOE1JYVp3?oc=5",
+       "source": "Yahoo News New Zealand"
+      },
+      {
+       "title": "Rapper Future accused of rape, domestic violence in lawsuit by ex-girlfriend",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1NRMW5YWWp4RG9pZFFETEtpQklrS3Q1c25EdEVEN3Q0Slkxd2U2TmZWd20wUkxSVE4tVFR1TVZxN25GTmI0Q0dwbjFyRE1DdG4yaFh4TnpSQXJ0TEhoTXZhQlNHZDEzN0N4OWQ4V0JoME5PZndkNDFpU2hSd2dXcFNGWHpQeWxVMEhWbTIwZHdvR2Vtd01GdE5GZGtfWEtkSHFFSkdRQjNERTRZaXhyRV9FVlBPTG15bHpPLUpxZThTRDIz?oc=5",
+       "source": "USA Today"
+      },
+      {
+       "title": "Future’s ex accuses rapper of sexual assault and domestic violence in bombshell lawsuit",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWHBJNlJNQ3VhVmVtOWdQdURMUTEwN29nSkZYQXhTR3hzaldzcHplbzBrcDFYMUJQLUdVTmNjejE3clM5YUpRM0ZVamRCZGNvcjdwVmZaN0xJT25WUXRaaTJRTzIyMzI2eW9FX3BVdzIxNkZsTlpCSWpUbDRnRkxqNzR0dWxDajBTUGs2SFhPZW92U1QtT25MZXlSLXpQdEVMV0NoRUx6a21nRV9lWGRLMUZid1llaWJUVTdIZk1MSGFfTDlKR0RxNFh5MmhvUQ?oc=5",
+       "source": "Page Six"
+      },
+      {
+       "title": "Future’s ex accuses rapper of sexual assault and domestic violence in bombshell lawsuit",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVVOc1pzZUVJRFNqUFBmNjMxbHZDOU5vRXd1SUpEOTdpdlItY19TZDItRGlIakViY1JYU3NNMS01RmtHWjJDZlJHS0J4cm9RMzU2eFk1bEZLazh0N2d0ZFU1N3lGckNXZVNOUWlIczFjR1BSaXZ0cmRaRkRER3Z0aEJjUnBvNnBhekNiMk83XzhBa3JBc1dFYWNCNXZOdW9nN0pn?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Rapper Future lands in legal trouble as ex-girlfriend levels sexual battery, domestic violence, and assaul",
+       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOTnpEWnE3dDEyODZydEhLWmJ2YUhIVk5ub3ExbEIzTkVFRktrUGZmWEVnT2w2YkFKT1RZRTk4MU5JMjlaRzlIQXpobVFuS3QyZkF1bEQtaktCUUVhQ3E5cUM1V3hDaXo0eUtrNDBaM1dzTHZ0dGIzelV6ZEtwTW5kLWk1N0dNS18waDNPTjFJcHpLdk5XNWJQU2lhc01Md1R5LWdWUTFuOExTaDB4OVJJTmVWTWFGT3JieXktNjZTcWZ6NWJnd3Ywb3RtaXBvTFpjUzVMcW1fNVFWblVaSzgtNjhHcVF1UHFxSzBFWlhzc3F2VUU1eHViMGFBVUpHbE0wWk53WE9IVmFTTjVrTFBLNmV6ZHJ5a2FwMUd6V3l6TUlWMm15bmg1UmtIVEMwczdK0gG2AkFVX3lxTE16aVJTc3FGSHhSMThiVzBuS1lGVGV4clJNX1A1WElnb3dfMW1qc3VkbkwzYkdVLU9BM2hQTC1Od3pwUzNWeWV0N2xSWmR0OGVCLUo1QXU4LXV4VVE0LUxJem05R2VfcWZvRnBGcFZWRlVaM01CRDFqVW5Udk90eWI1NmZNbk04ZEg2a0UyalU0Qk9rTHVNckNzZTJkRUZOSWYtaWluaXc2Q2I1dTR6ZktreFVPTGRQb1FETnNxaUhNOXlmUzM1dDEwLV9pUFJlSlowQ2ZURFBCdngzckkyY25uTHh2UlY0eDMtanFZS2lBWFlBZGRvUTVEM01NbTZZY0ZDSHY4aXFsbGJhQTA5c3pFNUxLbWM5cHFFVlhoLUx3SzBSUGJhZkIzVnk2M1BuVEI5SmlCLXc?oc=5",
+       "source": "The Economic Times"
+      }
+     ]
+    },
+    {
+     "title": "Chance The Rapper celebrates Christmas Eve with four ‘Gloria’ remixes",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Chance The Rapper celebrates Christmas Eve with four ‘Gloria’ remixes",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3BKQXdEQ3Nzazk0RHNFSk5kQVctb0hTd3hkN1V5TEFkX3h6aXpmQzNXMDRocjFHR1pOaXRXcGdWZ2NRMzBpXzlpYUU3ZlpHTmJyd0twS3RiSzJja0tvbVBZckJQME5zd2RJa01YOWtuajQ0UURuMk4tcEUzaFd5X292eUhPYW4tZkZfSkMtZmxnS05vX2RsaTFDQnBFZw?oc=5",
+       "source": "The Music Universe"
+      },
+      {
+       "title": "Chance The Rapper shares four new remixes of holiday track, \"Gloria\"",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1lSU3VWWWhvZXc3azc5RkdjNDZxM293MVdFbWtGZjNZUExteUtfUER5UGJsekIzdFpxeEdVbTFGeG80ZHVQblVWeXVLTjNKdm03c3JBMlo5WjM5em5BcWEwV0szelFoNDRSVS1SVkVJalFIbzhtTnM5NldGTDJJMXlFMTlLN2tSRElrMDJNR203V3BOMkpBWEhHdGsxX0NJaVA0NFB3?oc=5",
+       "source": "The Line of Best Fit"
+      },
+      {
+       "title": "Stream: Chance the Rapper Drops ‘Gloria’ Holiday EP",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGVGWC1XbWpfdURQNElWeDlYaU1pLTZmQWlfa0JveTU3WXE5dldxZ2NMRTd2em1ZLXpVOElYa3hVZHJORXhvY3NITmNxa3dYTWhuRnA4OWMxbTNhdzRBcGFLemZrZGtQVFZoWHJWNDlJb1dxTzE5WG1sYW5TNGZ2RnFkT3BZSm1JNW92Rg?oc=5",
+       "source": "That Grape Juice"
+      },
+      {
+       "title": "Chance the Rapper Expands Gloria With Four New Holiday Remixes",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUtveUxpODhnVUZtbi04ZTlqSmNPVXlXZTF4WTdNNDk3S3JxVElFWm05R0QzQzU2R0pMSC1GVWNfYzRPV3FkQV9QeHhSMGxLRF92MzBOczlMTVRtakV4VTNjYkpsM1dTX1pZdk1tZFB1VDJ3REQtaGlxZHBUMFVZd1hZbmM4LU4zd05SRndla1R1OElPcnJ1OVctanZQM0hpZmQ3NFdDalhFQQ?oc=5",
+       "source": "The Hype Magazine"
+      },
+      {
+       "title": "Chance the Rapper Releases Four “Gloria” Remixes and Video",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0ZkaHM3MThEQnlQYkhIZjIwOVgxWGpZRk5JQ0h6azNlWDRiTTBEVVk2X1hiQ3JpUnJMM1l3Zlk5bzlBNDRQUHc5aV9pM0VVSG5VeDIyR1pKcVhhN2pYX0pPLWNPbmpwM0QyZ3ktbTZ6Y2VhTUZxQU84Zl8tTkRIQmpCWEZFekVTdGczQWNzejJMbFU1bTJj?oc=5",
+       "source": "The Early Registration"
+      }
+     ]
+    },
+    {
+     "title": "세븐틴 호시, 크리스마스 깜짝 신곡 ‘TTEOKBOKKI’..떡볶이 같은 설렘",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "세븐틴 호시, 크리스마스 깜짝 신곡 ‘TTEOKBOKKI’..떡볶이 같은 설렘",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBaVWxfQlNpRUJTUWVvaGNBY205Qy1jZnZTbU8tTUxZV2psZFhnaWVSeklCWWZ6ai1rZktYOFpPMjBndw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "세븐틴 호시, 신곡 떡볶이 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRR2pQOEJhZVE4RFFKckUwZE9fUlJaTXItektjX21ZaFJTNG0tdk5aQXVqSVRZSU01Vkh2bjRZS2VDNHhCRmlENjVTZEVwM0RmVDRfb3gzd0JaRU01UGQzT0s1dno?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "호시, 크리스마스 신곡…\"'떡볶이'처럼 빠져들어\"",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95RGVGWHh6NVgwZVUwX2NtUndtUzBSQ2MxcWMzTVFFODdvUURVbzZlUVQ4TkJoYUVhdFNkcVVVX01JWXFqY3hVRHpB?oc=5",
+       "source": "디스패치"
+      },
+      {
+       "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96bFd3UWJEZkFLZkJGRXRuVWVjRTBxNkRvOEEzS0w5UmlkckdZTkxZT2wwajFMa1l3U2cyYzNpRVRZUFJPZVA4VnItam1UaGU3TUMxUndDQ0haYXFuQ1BXLTNlanRmSUVjbG0yYWpn?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "세븐틴 호시, 크리스마스 깜짝 선물…신곡 '떡볶이' 발매",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TczZOOFFTTEhSVk9qYVhPRnRZeW9vbHh1VkloMDVyRno2bG0tcHF2YVJYUl9LS2EwYjdCVkVrMmMxTGVIbDJiN1N1SWVxUmxKckM2SS1rdVJEb1VzWHBXTzhxVEpJSXVXTjlXakZaS0g?oc=5",
+       "source": "SPOTV NEWS"
+      }
+     ]
+    },
+    {
+     "title": "라잇썸, 3월 日 미니 2집 ‘NEW DAYS’로 컴백",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "라잇썸, 3월 日 미니 2집 ‘NEW DAYS’로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QRE5iakNhUG01b0pBT3JXSkplMVVxSDFFZVRfQ2EybjVnZURSakZFcWxwYUlOZ1c0SFRjZUJkWVNmUDlIa1VWV3l2NXNkNC1NM1QtVE9IRHJPRTVaUWV5YkVDY19zY3FuR1pFZlRMZ21yZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "라잇썸, 日 미니 2집 'NEW DAYS' 발매 확정…신곡 4곡 수록",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94RlZJLUxWNmNjQ3l3R0NFTVZCYVgtcnlOblZURmdtR3ZWREozSTBaUzhYU3VTd0ZTTjU2SHJZLU1xZGJWOUJydUpaUWdhRTduVVBVc1dCeG10Q25fTUpsRGZKb1pPUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "라잇썸, 내년 3월 17일 日 컴백..미니 2집 ‘NEW DAYS’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IN1NZRDdrVjBtOGNrSHVWTHZRaWRxbnd2MXljMDJjaElIYzg0X1dpN2E5cXlES2x2NU14SXQxUlhTeEhZUGVaUA?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "라잇썸, 내년 3월 日 컴백…두 번째 미니앨범 ‘NEW DAYS’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9odGR6dXh5MWJqU3ZIc2lwd2hhNndLSUZya3BtYlZMQlp1WkRSamtnVHp2cVNHQ2Myemgtc1dHYUlkZHlxbnJ1eUNZd084c0hVYjhVVWQ2UmR1NV9IaHItU3ZDWDl6Z3J5V3E2LWtn?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "라잇썸, 내년 3월 17일 컴백 확정! 日 미니 2집 'NEW DAYS' 발매 (사진첨부)",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50XzUwU01YMlJqcmpNTDRYa1M4cW1JMm0ycUJ2d3I3MEVLaTkzak5kd0lPTnJrR0E1RXh1VXBveGVFZGlnREkxR0VCY2lxa1RzY1lzdjFTSG9JOEtBcXEydW92R3VEekZ0alQxalJn0gFsQVVfeXFMT1lCRjFMMndFLXlLOVpUaF9tMnlUTUZqR3dLazJVRGNpVi1ycFVURllwN0N4eVZ5UVh4ZzZCUHM5a1dIOEViM3dVenV6NmFGVjgwT0xlSDBsX0JhQ1N3bDViMHlpVEFLaEEtVHZS?oc=5",
+       "source": "SBS연예뉴스"
+      }
+     ]
+    },
+    {
+     "title": "[TD포토] A2O LITE 오아 \\'걸그룹 센터 비주얼\\'",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "[TD포토] A2O LITE 오아 \\'걸그룹 센터 비주얼\\'",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbFRYOVEzRG9pa1hwaW9GRUpfQlJYRXFJZS0zRjZrNXZIbks2TlIyMXYzeUFkSHRJcXppalIyU0pDQy03MEl5MTYzT01OdUdYal9WWGdTb3RUNEJhd3JhYzBSczZrOFFMRFVZ?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "조정현 치어리더, 걸그룹 센터 비주얼[O! SPORTS 숏폼]",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUVBHN0tlN2lVOGZKMzJTYS1Mcl9SUUs5Qkw2YmdBQkVXeVRhYjRaaDlaNXRvRXE2NHN1dlhVdmZxZEpuTDBNd2hPRkxjSV9pdEhjN3JlaHBXOHVuamdCa2otWExWWjdiX0HSAW9BVV95cUxOVm9pRkQ3MDkwZHhjRVhVUXlFd1Jfa2VwdXh2dmljVlJWZGNtUEFfMmJHc3c2RUZ5MThpeUY2ajI3OEkwZHhKWUczVGRyWU1rNGlTaHJWS2NFZlFEQkpUVWpKNU9PcFhrYjZfTDBibk0?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "조정현 치어리더, 걸그룹 센터 비주얼[O! SPORTS 숏폼]",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ieVU0ODk1bF9fdEx6UndMbU1mNWttRzNlbV9CNXFpNUMxeUN3dEw0dXVkZXJKUWt4dU1mU1NublN1cXVmZU01b3lvTXpvdkZ3Q19INw?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "조정현 치어리더, 걸그룹 센터 비주얼[O! SPORTS 숏폼]",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHlqQ1lDd29kTFZnaTJyTmlnYlBLYXNJRHZHMHN0WWFWVlRtT0NQdVFyTjlMd0h6a2ZpeFJtTnlrRWFOeTRZRXptemZYMHo0dG5zSHhMYTJ5aGMyVmw0RFhPVllmZ1FQU1dMUExrWUN0QklHbVAxTXkwRms0aHZNcnBKMEZGMndVdTBZ0gGfAUFVX3lxTE9LbjZVTDJnUUtxdlJ3M2RtdzJOdmppRnktbDVJeEx5V3l5RnhLa3BQYmROckVzWXcwTlZtOERxeVIwTFJKUnhSX0Q1NlBQeTNyX0E5eVJPMEZkS0hZcGJkRWswVjJPSG5SWHY0SjUybTVxM1Faa1ViYVZ2X3VoRThNcWNINk9UVWVRWW9VVVh5cXA2NDJOMkprdDJXdjFzYw?oc=5",
+       "source": "Chosunbiz"
+      }
+     ]
+    },
+    {
+     "title": "90년대 인기 밴드, 콘서트 도중 해체 시사",
+     "summary": "1990년대 인기를 끈 한 밴드가 콘서트 진행 중 해체한 것으로 보인다는 소식이 전해졌다. 여러 외신에 따르면 해당 밴드는 공연 도중 '마지막 쇼'라는 취지의 발언을 남겼다. 이로 인해 이들이 무대 위에서 팀 해체를 공식화하거나 시사한 것 아니냐는 관측이 나오고 있다. 구체적인 해체 배경이나 밴드 멤버의 추가 공식 입장은 해당 보도에 포함되지 않았다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Popular ’90s band appears to break up during concert: ‘Last show ever’",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFNIbWU3Mm03bFBvSFlkcE8walpVYzZfeWIyV0pDM09BQXRSNFhKeWlFTFI0dUViTkxGRE1SaXVQXzFFOVdJTENCY1IyS25JSVBCUEVXcWRONWlQWDBHQzhfRWNSMjhWOG1oNFZhX1NveTkxZXpyR2ZWOFFQVXNtSnB4bkd1ZlNHZnVCQXJ1SEFOb2V3N3MxSkJneDlWZFZHVmtaRU9uSFduNGxZSUF6aXZNTkJickNKN1HSAc4BQVVfeXFMT3Y1SFhIcUhEaThET1N1NzFncUFraHExQXc1a1RTdlV3Y3p2TjQ3UHl6WWRpZldkZHlKcnpnMEtyczUzSmtQQTg5RzJ2a1YwWW1BR2FPaktmc0dRX0RFSnlyS2lNUHBCcXExTWJZdU85Y09hVDFaOU1FeWNMQ0pDWXlMVkx0NFJPc3E0ZXh6bjVxTFRjbjZmVXA1NnFRRE0tdDRrSGg2R09nS3hYNXR1RURESnVkMjBVNHdGMTBDbjBhUTR5S3luNVdyY1VnMnc?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Popular ’90s band appears to break up during concert: ‘Last show ever’",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDVncEZmaTNHWDlJS0RaLXNKZXNDZGV5N2hxMER1Vkwyd1RmYmpUaFVpcjI1NmFMUlpHeEZzM3BqYkdCbUJHRVVKbnNCMllUa1RVUGYtY2lCWUhxSzg4andZYlFtR2JhaThuTkF0WFItRjFxWUh5LUc0YWpqR1BEYnNDc0VjdU1RUDRuaFc4RjJJcDhKWWhfTjU0OXA4V3RmaE1KTHJEVWpiQXpld0tBdkRn?oc=5",
+       "source": "NJ.com"
+      },
+      {
+       "title": "Popular ’90s band appears to break up during concert: ‘Last show ever’",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVlV4YldkTEFDTndxMnNpLVhneG9NNGF1RTNueEU1cnROeXNGZUpJckt3bEw1T0Eyc0VPZjZGcDZ0aS1zTjFzSGljTTExSmRvdm00SkI0Q1NtZlI3TUZWZ0J6aEpPOWtMdkppS2tPRlhEMjJ1TFRNUVFZQjVFdzJROWZnbVlUZjhJZHZBU2EyMDFmc29ITk42RUN1cHUyVWZmT3RCOWJBT1E0bGlnWV9seldPbThMUjg?oc=5",
+       "source": "SILive.com"
+      },
+      {
+       "title": "Popular ’90s band appears to break up during concert: ‘Last show ever’",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1BhWUFCdGZ6eHBpUTVjMGxWZWZsSXlCX0pfOThEMGtpb3ZSaEVGQ0FRTDBtc0hpRHBvVWhzSVMtQldNWXdnSXFjenRUTTRMZl9YUk9XcTVFRmdEWW5mOXh6c3RRZlNSdEVRejFoUjBUQVdYdXZFRkVLMFVycExvNFlvdDBDYVRRZk9MUVhURjMxTUlsMXZWbUYxblEyY1U2b2JraVJWeV8?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "CORTIS 'REDRED' 뮤비 1억 뷰 돌파",
+     "summary": "그룹 CORTIS의 'REDRED' 뮤직비디오가 유튜브 조회수 1억 회를 돌파했다. 이번 기록은 CORTIS가 발표한 뮤직비디오 중 자체 최단 시간에 1억 뷰를 달성한 신기록이다. 아울러 CORTIS의 데뷔 앨범은 누적 스트리밍 9억 회를 넘어섰다. CORTIS는 음원 스트리밍과 뮤직비디오 조회수 모두에서 유의미한 성과를 거두고 있다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "CORTIS’s “REDRED” Becomes Their Fastest MV To Hit 100 Million Views",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblVYbEJKVkUxN0JFNzkyU3RiQmp1TXkwNlhlLWVwSHRwVW8zV2FUZjYwZ2NXU0pmRGVsdTJBeVZXOTBMSVJYcEw5SjVuUjdKdWpDcGhHQ2xsUGRzbEdobjV6bEg4d0EyMUI4V3B4LW4tTlJvQ1JIRlJ1M0RWYUZLLVpNci1oMXVCR0p5U1NMUERsbzFwd3A2UnJrcHYxYXE1MHlSSFhuX2loQQ?oc=5",
+       "source": "Soompi"
+      },
+      {
+       "title": "CORTIS Hits 100 Million Views Again... Sets Its Own Fastest Record With “REDRED”",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DbkljTS1aV2RPQXpBd0djeVZpaGRIbDc5ZGdVaExWM1pOWkNXR2FyZlpVcjNlZnRMcGJLR2hJdVpXRXI0Zm0yQWR3RUJqX1prcnhKampB?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "CORTIS Hits 100 Million Views on 'REDRED' Music Video",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGlCZmhraklKOXlXRm8xS05uOTkzNXJ2NDlscWdmZ29KY2E1Zmg5cUdJUnRZcFJlYWRGOHhNZGxEOW05REIzdlVsLWwzY1JUU010alc5SkJfWldYclJaRWQ5ZEJqbGh6Um1FYTFIaHcwTGtSWkJ4bGNYX2xCd3VTVnJyd3BOQkRKaDl4Ukh3?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "Cortis' Debut Album Surpasses 900 Million Streams... 'Redred' MV Hits 100 Million Views",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PZUw4cjc1MllpNHhsMTlsTmVxVXJ6cDZYc1EtWXRzWXV1ZUpIM0dXbUNYamRTNUg5QV93bW9PRm9OU0tGSnRiX3EzTC1SOGlMdk5mMTBLajQzNGlIVk5hZ3FlTEVQZw?oc=5",
+       "source": "news.sbs.co.kr"
+      }
+     ]
+    },
+    {
+     "title": "트리플에스, 팬 투표 1위 무대곡 'Lit Pop' 발매",
+     "summary": "걸그룹 트리플에스가 신곡 'Lit Pop(릿팝)'의 음원을 발매했다. 이번 신곡은 팬 투표에서 1위를 차지해 무대로 먼저 선보였던 곡으로 성탄 선물처럼 정식 공개됐다. 트리플에스는 신곡 발매와 함께 홍대에서 즉석 공연을 펼치며 인지도를 확인했다. 팬들의 성원에 힘입어 무대 곡이 정식 음원으로 이어졌다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "트리플에스 신곡 릿팝 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ydDdaVEpHRkxLbG1Yd0hUUVJoMnc4RXlrZU11NXFsUXZRbU9sZDlZRk1Dd2RPWmFjdi1vamhYOWNsWFlicFo3Mmc1R0xRbjNmMGJ0R2l5NUMxTXc5X1NtZTEtLVU?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "트리플에스, 팬 투표 1위 무대곡 ‘Lit Pop’ 음원 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSVZKV3FFWS1DVC1FNHduSkJVVFRRamJNZGptR05aSzRPZjRWalFfdExxaGt0SF9iVXd6bkNEUVZLbnF1WDNfQVJOREtCSzFOMnR3WkhIYi1ad0RUN3NKWkN3MTMwQm96cUQwQUNwVk5xdw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "트리플에스, 홍대 즉석 공연으로 인지도 확인…신곡 'Lit Pop' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWjVwa2kzMWdvUkx0ZEVXMWpYU0VCbGptdmdUc1pxZGhXYkdYMmphR1ZWZlpZbkt2cjhyWVp1NzhfQVdSX3k4cFdiZDJoM2JFTXhHQjRfQWZYaXFpaV9mQk5JVU1PQnNf?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "트리플에스의 성탄 선물…'릿 팝' 무대 넘어 음원으로",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82aWFuY0dQWlBtdHI0V1ZGUy1wYnhBSHNXM3dZMm9jZ0FCTlU0eFVod0c1T0FuaDdwNUlFNW5qTHNMWTZzZXYzRE9uZS11UQ?oc=5",
+       "source": "전자신문"
+      }
+     ]
+    },
+    {
+     "title": "블루 나일 공동 창립자 로버트 벨 별세",
+     "summary": "스코틀랜드 아트 팝 밴드 더 블루 나일(The Blue Nile)의 공동 창립자이자 베이시스트인 로버트 벨이 74세의 나이로 세상을 떠났다. 그는 글래스고 대학교(University of Glasgow)에서 폴 뷰캐넌, 폴 조셉 'PJ' 무어를 만나 밴드를 결성한 다악기 연주자였다. 더 블루 나일은 40년 동안 단 4장의 앨범만을 발표했으나 마니아층의 두터운 지지를 얻었다. 이들의 팬으로는 애니 레녹스, 피터 가브리엘, 테일러 스위프트 등이 꼽힌다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Robert Bell, The Blue Nile bassist and co-founder, dead at 74",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU19La0lVTXlmZlNMVHM0aTd0d3ZMcmpPVFpoMXRRWWRhcWtEVUdNWWFvVG1BdDNGMXpyX3c5WWVMZ2JLU2dvTUJ2dTBSM09FQVA1dGlwT1B5QkJxQ05aTnRCNWFybkhSRmFYN3d2WlBYSVZ1Qmx4Y0xiZklUdEJBQlNlaU9qWGZuZnNRMjhUWWNkX01QclJjM2RhOG5lVGlsLUM2c1Y2SkMyZw?oc=5",
+       "source": "Detroit Free Press"
+      },
+      {
+       "title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+       "url": "https://www.rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "The Blue Nile Co-Founder Robert Bell Has Died",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2k3dGxTYTFLWUdpX3ViOHNJa1VDWTBfYWN2eWRZTl92WFM3MjNxT3pGRDlqd082UWw0bVJ3OUx1ZEs1SXZTalN1MG1mc3RkcTBidk1SYUZ2eGJRV05QNzZJNnB0dFBlYkl2UUZOZmRXWkM0Ukl4MHQ0WjY2ZUlCMHd5WEk?oc=5",
+       "source": "Exclaim!"
+      },
+      {
+       "title": "The Blue Nile’s Robert Bell Dies at 74",
+       "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "Country singer and songwriter recovering from stroke. Here’s what we know",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Country singer and songwriter recovering from stroke. Here’s what we know",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVVvQWdobnRXN3pCYWt2QmwxdE1DekRRQnNXbnZrOEdPZnZyWS16NkRyWjlRSm8xSEJ2alhvYTEzOU5UMUVWdmJubkFCaDYydExka0V0a3JGM0RZYjhidEVzR3RqazM1WjFsMXlveUFzUEM4YnRTa2EwSEVKbHVzWkpseHNRRDNTdklDMkl3WnhMQTU0SHJuR3RKNmNLOGMwT1JqeUJsVF9KQk9NTFpFV1lSd005TGJiaWtVcEp4U1jSAdQBQVVfeXFMT01ubHBHZFVJS2NONF9zUWg0eHR3S2pkT2pYbkhuNHcwOW1GTWRYUGpoc29qUjZucHJ0UkxLYV9TVTFYZlZCVk8zaDI5TFEwVEJzaFRBVmxrVHhGNVV1d2xST21KNElrSzFSV0pjVW5YU09vM1pQY3VlVTVUYjdCSHFlamQycDJfX3R6SGdwbEVBQkNiLVJPdDlIaEVzMWFabExtRGJGUGtyQURvbGJmU0M4dkZfQ1hsWFBJa0haZUxiUjVNLWV2VWpGaXUwYXJOSVFkWng?oc=5",
+       "source": "Syracuse.com"
+      },
+      {
+       "title": "Country singer and songwriter recovering from stroke. Here’s what we know",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWwyUW9HSXZQZ0FsMmVyd1pQSkx0RFBWV2pmUjZpLTZNbVV6WWpDM1BneEdLb1Bma0h5OGlYakhRSVFPRVZjUWlxSE5yRk5UTnA0eFhpMjR1cEk2RENZUTJLWmgycVlCNDNlb2NReFgtX2c4YjhrZ0lLZ0JHZ2xlSGR0WmJMbmFpNnpTNzE4U2FIdFk0a1NBd3NUTW02RlBjaG1YMW0zcjQ3eHpkQlhlMlNMU21wWlc2S3ZoUmJuUzDSAdQBQVVfeXFMT2VrZUNoSUJkdFA3MTFXeUJJcTVsQzVrdkxNaHFiX2dldGowZmg5VzBKczJ0R1FoSEZTbDlKMjBOdzh3aDk4ZjRvWWdLX0JRd3g1eWZibmVWdGpKX25LQlk5d1E1bG1mcUpLLW9pNFd5RXdaWTNjTzhfWHEteTY5amxNUjd1VE9nZTNvdTdDaGJBTW1vdWtzX21rQXRQTDVlSk5kZW9rWXRmcnBqdlpXUVVnQUt0NktXSmlmSWdTWnFkVVFMYXduUW5YX0NvTmhqUjNreGE?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Country singer and songwriter recovering from stroke. Here’s what we know",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOWd6MUhqa29kNmJlMVlRV1lxZF9yZUVXVDJCdzNRa0ZNeU1HcExBc2FHNGtCbVlPSTA5SlZmenM1cE4zbDlJTkJubkh6OWNRZS1QNm5TTVh0WkQyUG1Wa09TcTdmdG5YTWd1eklqUGlhR2Z3bkxxenFac0QtY2x5dVNBMGxlQ0luNy1ZLWdiRVpwRTVZSFRaa1FvUFdMaTdtdlQtdHppcUZOdWs4dmc?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Popular rock and pop musician dies at 70. Here’s what we know",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnZjaTBCUTJfaUpWSlJ1MkNkN3hYWVduQ2pfMmxWQlFwYWw1Vlpsazl3V1R1bEdOT0lTeF9TbEM0eUJzdDhEaWo3X1Y3MEJRem9KckhScWJMWVpoOHkyamFWWVA4b09XOXp3SVF4TmJjV3BSVFo0ZEx0XzB6TThGNy1RZm9RdHVNWmVVXzFhNXVHbHRmSHdscXdYYTdSdVF3TjZ4bWt1QjBjVTZNUEZXcNIBxAFBVV95cUxNU1gtUkV5SDJVZllBaE1vMHNKc05jdVVzUU92alk5ZjRnMzRIQjdrTWNHVC1SX0R0aFJHNTJiX0QwdmtuMGdpMkdLMXNlZmVleFVCbWh6MzRLblU3cGNDTHZsa0FBTHpJd09EdDNTTEdtMzBIMlJ3SUtxRFlGWUgwQ2tKbGh2Z2tPR1pFcjlmTWxyQWw0VzVLdDFVNVVCTFhQb25pSjFCb0xXc1VkaHBINEdaT0taVTJ1aldPQ2VyemRmVGhC?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Popular rock and pop musician dies at 70. Here’s what we know",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXcwU1dDcjFUYTUtU2dBTTBxU3FES3h3MVQ2MXFINnZSWmMtdHl4R0YtbWlQR1VhYjVoelRFUVlvYlVNY3hVeE1ZUEdyZUVtYlVEcTFSOFJHVE8za25RX3NUY0hCZ1RGdmNCdHdIbFJ4bTlLNlFZNTJrQzFDMUp3dExJLXdveGtOaVlMOWpSTURvOUlYSGw3MGV6dnZkd3d6a3M0X2hVQjFCc1pMWFdoZG1VRjlmQWtjMEE?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "K-Pop Group TUID Attends SBS Gayo Daejeon Anniversary Red Carpet [Star Photo]",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "K-Pop Group TUID Attends SBS Gayo Daejeon Anniversary Red Carpet [Star Photo]",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblIwM21YcHJqZjdQblFMNlgwREZBeVVCWEZLNWVudnFUakROX0RWclcwV3Zici1fMVNKbkJjMm1OR056YnNsLURnSzlSWGRyc21OcUQ3VXNwNnVnaF9ST0xPSGE2X3drQWVkY3pZTkgyWS1Wc0hvUDA0ejBzWGdOQw?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "K-pop stars walk red carpet at SBS Gayo Daejeon",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "Stars Celebrate Christmas On The Red Carpet At 2026 SBS Gayo Daejeon – Day 2",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTVyTG1rZFp0X3RBUE5QRjVJUFZ5eGg3TW9RazZ1THNISGxLTTVmcWg2QUJJRVljYVl6N2IzYUF2Rzh3bF9hSmxZMmsxY0txNTVDV09zRmtycXJqczhvSjNHLUR0WVBHSWZMcmZPQjBoSkRwZ3VpRkxybHlmd2d3WjBnSm8xUXRxRFB6ZjExaGpwaGRqd1ZXWlpQeW44UUdnemduWFpxb1Y3LW8taC1aRzh3NVVvT3M?oc=5",
+       "source": "Soompi"
+      },
+      {
+       "title": "K-Pop Group CORTIS Attends SBS Gayo Daejeon 30th Anniversary Event [Star Photo]",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZmlwVmxKZUZIc01XOURtLWQ2U2lnZFpTOVRFMFB1bk5jZGF6M3RqOTljOVBPRzhFQWh5TnViYmNnbjNzMklMblo3R1g3ZEk0ZDViN18zU213WGwtYnJqNURTTXpsQXcxOHJGQVAzSTlCdWhiM1lqd05lazlGbTFLQQ?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "10년 전엔 피처링·이번엔 입맞춤…이하이·도끼, 크리스마스 신곡 MV",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "10년 전엔 피처링·이번엔 입맞춤…이하이·도끼, 크리스마스 신곡 MV",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKdGJmSjNwMFFDUU55NnF3cXR3bEIyYnNUS1BESUNWVFFNODhua1hIMGFmeUZVRmhENUhyNmwzQ3lWRmN0MVd0d2lJUDJoZG52MmVwamt0bE8?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "이하이·도끼, 크리스마스 신곡 MV 공개…입맞춤 장면도 담았다",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4dUZqQnVvRlV0YlEwU2RaZ25vVXRZZVdYM3JzVFdITFZxTkF1aHJKWWFJVVRnNmJLTmpxWVNJYXlFeEhQZ1kwcDZvMmpJRF9GSG1WU19MTU9KazIyZ2tJc1BNbllPNmJXT2d3YXRmYkotUlU?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "도끼♥이하이, 크리스마스 신곡 깜짝 공개… 뮤비 속 손잡고 달달 입맞춤",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdkpYSW1lSEl0eURNamNvcWxIcTVPdW56bkMtd2lCd3JJb2Z2QW94MURxMk1UbHE3R2dHYzJvUjBKYlkxbUxZVDQ0R0pKSEUxV2trR2FNRFM1dUpiemRxdjNxMA?oc=5",
+       "source": "MHN스포츠"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
