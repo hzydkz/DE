@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T23:52:54.945915+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 9,
+ "llm_errors": [
+  "선별 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "선별 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c8~c11 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 557,
+   "issues": [
+    {
+     "title": "트레저, 'SBS 가요대전' 뒤흔든 힙합 무대",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "트레저, 'SBS 가요대전' 뒤흔든 힙합 무대",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91QWJiZ3JJc0VqNjNFU1l3NFpXa0phNnRuYkk0V1BwVHVHVDY0UkttQU9CdFp3QzVMb2hqOHNGN1luNGlNcWZqN2J1a19nTy1hREtTSjE3WmlJYllXR1hIYjNVU21BbFAydXpYWm9sNnpXUQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "트레저, '가요대전'서 'ZOOM ZOOM'→'SHOCK' 힙합 무대",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44VWtORXZSdmFoYTVIQ3NxQ24tbmhHeVZuU1c3bncwek5Eak9TUjlCZXJNazdZS1ctcG5ZdmZHaXk0dkt3RGNybndfYkgwX1o3cHIxMnZ1SF9nZWxXVVpjUmRaQ2lpUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "트레저, '가요대전' 강타한 힙합 에너지",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nd1EzdndJZmFVWDFvMl9sYWRMWmFNM0JrTjdrMlJMaC1iMzExdm9KeVp2eEZSZTh0UlFRMVNTVGo2ZWZ0NHZvQ0NqRWpNeWw2R3h1cVVyeTE5UHJkTlNhOWctSmI?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "트레저, ‘가요대전’ 찢은 YG표 정통 힙합…‘ZOOM ZOOM’→‘SHOCK’ 완벽 라이브",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZ25aRnRCYjJMWWs2S2x1TXo1WDgtNFBhckNPYUE4X0U5SHJxT1pfa29zeE9XSlhac1ZaRG1tV25Pb0RwX0hDeFNSLW16WVA5d0dZag?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "트레저, ‘가요대전’ 찢은 YG표 정통 힙합…‘ZOOM ZOOM’→‘SHOCK’ 완벽 라이브",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONk1TM3FVOXVnQ3pqTEtyeVlVbG14cXUzYWdKQ28wTFBoaXR5MnZ5VmN6QWZIX1gyVVpfQmtDYmdad0gydzlrUWpNaDc2YldULUN6SFlwZWRmYnlSVUdlX1VpMk1jUHp0MlZmWTZXaENYU3ByNFVKZk56dGVDbXM4MW0xLTJ4bG1sTEE?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "[브랜드평판] 가수 브랜드 2026년 12월 빅데이터 분석결과...1위 방탄소년단, 2위 임영웅, 3위 에이티즈",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "[브랜드평판] 가수 브랜드 2026년 12월 빅데이터 분석결과...1위 방탄소년단, 2위 임영웅, 3위 에이티즈",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ODFxRzhNa05iMWFrVS1fMkNpcmU2Q3BhSXlSdThrc2UzMnM2SVFOb01Jbm45LWZ1NXlyOE5rVUZ1cGNQT1JQZVBKVGowQ2Q0a3RQTThhb3ZycFBaeno1LUhIRmthZjQ4ZkMxeA?oc=5",
+       "source": "한국기업평판연구소 브랜드평판지수"
+      },
+      {
+       "title": "방탄소년단, 임영웅·에이티즈 제치고 12월 가수파워 1위",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VMHJHV3Qyci12eWplS1ZadkV2OHBjNXJzU01ncG96YlFhUGItOUV3WmhNZ0Q4aDJnbXNaeGpGX1AtRTc0Tjlnd0F6SzNTZ25wUEx4WWI4ZFpiWklRbHNlYXpjcmd3Zw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "방탄소년단, 12월 가수 브랜드평판 1위…임영웅·에이티즈 이어 상위권 석권",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vNFlkdW5DV0wtam5iWGlEM2pMZlNoMHRPeHpsV2FVa0s2bGNnaWlRUmlEVUVvUGhxcWc5dTF0bHVKaDVkMXVjU2J6Zjdqc3hoSXFDWTdDSU1JTkNzOXVka0FxVWhLTGlYc2fSAW5BVV95cUxNTkxWR3RyN0xoaExQN04wY0x0QkMtcTZyazV1Y3Y5a3RoRWVRU0N6anFkdlZYSWRCLWRBZGU0U2NzMXZuZ2xJYkRmMXRnenRpTWJVc1VjWGlXY3hEVnM4RHpIbWpZQlE0OTNKRkhHdw?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "방탄소년단(BTS) 1위, 12월 가수 브랜드평판 정상..2위 임영웅·3위 에이티즈",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VN3VQVU53UUZSOHV4WjRUanBIQTJjT0RqbkhYTHZPSXlGbk1CdHhDeGFhcFhHQlFhV29BWGpjQnZSdw?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "방탄소년단, 12월 가수 브랜드평판 1위 등극",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTTVrOWJfYk0wR3pidFp1WmtSeW54Q0lBT3JaNE5UZmxTa0RzZWNqd3N3eHU0NDJqWjRseE9GU2c2bG5HYzNOTjl6WE9Wam1wdmFzc3gybHNJYzVnblNSUm42d2VRckNzbnRUVDJiTVpxdw?oc=5",
+       "source": "톱스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "Beloved Singer Announces Death of 4-Year-Old Son on Christmas Eve",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Beloved Singer Announces Death of 4-Year-Old Son on Christmas Eve",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1hwVTJMZndHbnV1WmlBTEhPM2hZdUU5QjVNNmx6c3FlUTg4U2gxbEhxbTRvVGI3eWlHTWJVSDlsRVVNcnQ5aHRYSEotejZEa2dCZzZzY2hHcGxYU1RwcUl3eC1WQmZQZkRpZExZZ2o4UlhxOFMySE1UZXhXMlo1aHNrcHpSbDB0RnV6YkJpWFVNa3E1MEcwcHF3WTRuMVk?oc=5",
+       "source": "Wide Open Country"
+      },
+      {
+       "title": "Singer Keke Wyatt mourns death of 4-year-old son - 'My heart'",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1lJdWZUUWlEaG0wWmczQlN1bUpCT2EzbzdxcW5BU3lneHduM0UxOTZuNkdDNkJFd3lEUUtPX2I4Y0NnZ3lPdmdLY2VGQ19EZzMxYjB2VmY1OXZ4TTd4cld0WFdmVkswcFBJai1UbWRJdkVvbDZobUJuX3R1UkhacS1oTHRYY09PTTVMdmlSZWxWcm5xRkoway0zRGE?oc=5",
+       "source": "USA Today"
+      },
+      {
+       "title": "Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke'Zyah Jean Darring",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0d1VVJPQVV0QVdLZWxXbDJZaFlNdnN3emVxTDVfaFZmampLaHdtOXROSXhxQ3A4TTNvU24zTkxiUTRSd1o5SzQ5Tm1yQkpqSVhPM1RBOUVMbmRWeEJDT3diV3U1STdnTU1FYXhPbWNOblZrNGplT1R6SVJabW5TSnlsenp3Zy0tLUE?oc=5",
+       "source": "E! News"
+      },
+      {
+       "title": "Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke'Zyah Jean Darring",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTNMaWJZT0xzT1dKZjRqVi1keWxmdVNhLVNFMEljUl9BcUd5MWs0ZkFyZ0NkTFJrSDI4MmlBRzN4NVpIaEhPcjBOQjNPdm9rV3NOT3VCcDJPb19qUjlySWV6MEx0ckN6TmdSWk9mYzlwanU3WE53WHFMb2ZyR0szUkxlT3RWUFc1U2g5dFp0SDlLQQ?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "American singer Keke Wyatt lost her 4-year-old son on the eve of Christmas",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSThUTGhVdVY1TUNwOUhYeDdIdTNfNXZEQjZnWVd2VVBPemV2MkhwSUR4ajJxXzZlZkpRaVpyelh6RVktaXpaYzJOV0pmNlJIX3RiSmxjdjVKa2NNTkRJRmRnRXBVQ0U1eVJSU2FPZHI2VmI4WFFRWkVyT056bXd0bXRUVk1kSmd2bUxwTk9jYy1vRkstWVFhVTA1NnVuQdIBnAFBVV95cUxNZldRTTZ5cHpRVWZ3c2FWT2ZCdXBRdXBSMDhXOVdOaHprSEI0WnBnREQ0bndkX2hVMndLRjVpTWFSR3M5NEo5Mm40T1d3SUNTSnZUb2lLenhlTFcwQ01va3BwWjJFTndnN01lTmtlMndGQ2NISEpFZ0U4c0FtYnRRdXdvM0tVb2lFdU9lY1VaS2JYTjdkZEhyRzNCRnA?oc=5",
+       "source": "Українські Національні Новини (УНН)"
+      }
+     ]
+    },
+    {
+     "title": "What time does The Masked Singer Christmas special air tonight?",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "What time does The Masked Singer Christmas special air tonight?",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ET1VnVDlCYkZpRUF4R3pLSVJRcXNEVDFKa21sY2hqOTR4NkNXMWJJWFMtOGxpUDBMSUFlT2Exc1Fmclo3SVRPUzYyU0ZQeFlEai1scnB5T1dFajBUbWRrNW00cUZQOXgxN3huVUhUUWpTZlI2bjBLa1RmQ0RNQQ?oc=5",
+       "source": "Daily Star"
+      },
+      {
+       "title": "The Masked Singer Christmas special 2026 start time ahead of new series",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWk3bVpMb19zaExwbmdMMWY1cFA4LUxzOXR2TkhpVk5VOWNRWmx1NFVlOWhiWFgxeElVLWY2dlpZOHpvODEtSWN3TWtNZlpaTTlSME9qWWtFNGROT1A4ZWVlZnkzU2VWZlBsdFkxbFlXUS1lN2Vwc2tnbkFRQ0JXNDUwc1lRTFNV0gGOAUFVX3lxTE4zYm93TzVNWC1UQV9Wd2JENGZ2RWhtajVVdDVOSnhmMWpWMnlQREJfYUpNQnBLME5JUTQxay1pMzRsT1NTemczX1BqN2pvZUg2cFk0N2YtTkpYZjBBUVpPLU9meklNT0lnWjI3cTRyMUdPMjZxZElyaDJoUTVVZUU1eUcyNHg3WWZTS2FvMGc?oc=5",
+       "source": "The Mirror"
+      },
+      {
+       "title": "The Masked Singer Christmas special 2026 line-up: Who are the characters?",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZW9mYXNGbkNDUkY0YjVjWklnQUpMaWtUVW9NVXpYRGo3VFBlNXB2WnpxeER6dENSd0NOc2hoU3NCaUhFR1Q3V2ZDWVRkNHdGZE80STdORmFiZ0p6MWFQV0thRGQ0ZVN4QzBlamV2RzI1M1NRYkZiOGxaaWRIcEFZZTAtcGV1WVk0RUNkcFpxODBWWk1r?oc=5",
+       "source": "Radio Times"
+      },
+      {
+       "title": "Masked Singer Christmas special 2026: start time, characters and panel for all four unmaskings",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXNqLWNuRXd1ZDUzNHVOem1ZTDdlR041NlNSSGVhQ0VfYnNXZGF1SDF4ZUxRWkRWTVJjdkZwaUFKNlhVNm9JRzVXMVRfb2ZmU1ZhdnVMUlNGTW9kNThDTkdGZXBuT2FMMmlsSmw3QzBnQ3o5WEFuOXNrazQ4ckhab1UtcHJ0bi1kXy1zZklQMjlPcVloMmJKYVM5dUlyNm9LRlp0Wmw0enF1WWQ0bnVvM1NvQVB1cGR0a0R6RENFMnZWc3libVkwOU13QXI?oc=5",
+       "source": "PinkNews"
+      }
+     ]
+    },
+    {
+     "title": "고우림, 걸그룹 춤추고 ♥김연아한테 혼날 걱정 “아내에겐 비밀로”",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "고우림, 걸그룹 춤추고 ♥김연아한테 혼날 걱정 “아내에겐 비밀로”",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42MFRPMDdaclVYNWR6NS0yRzlzR1ZxZkRaNVBMbUYwc0tnVDRINnJ0Z2hfcFNOZlZsblRob3Jxak01aHJaRWNGa2kyaXZqWlZRd1QtQzRsWXl4bk9rVi1xRm1yQ3VOTFZlZVHSAW5BVV95cUxQLXlNMTVtTEZ5SVdrR0gtSmRERW1Wai0tYW82WW56bGUyQ2Q4bUtjSTcwS1RQaGxWTEJERmFlUVNyVWVXXzU3SDdaQzhpZFhnZDZacVI4dWh1RjNFN0xGUklKZVNldXBCb3NSZUpIdw?oc=5",
+       "source": "앳스타일"
+      },
+      {
+       "title": "'김연아 남편' 고우림, 걸그룹 댄스 커버에 \"아내에게 비밀\" (불후)",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIZ2NBVTczV2V2djJrZEF4NHgwMU1SSkFROEpqLUZWUURWZEwzLU5pYktGMTFFQVBZY1BsaHh1WlFRLTVRV1d2OTJWQnlrVVNXa1pwendHR192cE9IaGZ0VmU5MUt1eGx4Xy1wTmJPVVpycFUzSnNnLVV3?oc=5",
+       "source": "픽콘"
+      },
+      {
+       "title": "'김연아 남편' 고우림, 걸그룹 댄스 커버에 \"아내에게 비밀\" (불후)",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3BXTFZTcW1rZTFDeFFCbC0xS1M2eHZCaHpVMXh1Sm54VWVBQzRWV05USDlmcndtWEkzZFE5bU1FekJiWEY5MkF1MHM4RmExbUV2WC1OS3MwMlJKSHdRb3pQSVdCR1dPRTk4M1NoQm1TYkFwRldqdnhYMjBBaVlUd1BvSHHSAZgBQVVfeXFMTXJDYVp5NElsQkJMYmhQS1hMZTk5VFhXQ3BRcVFWSVV0QmVpajRNZ2poNUtEUGNTeFl1emEyVDJxVlpPdGdBSHZNY2VjWkhpMkFjbVVXZXRXbGdicmY1SHd2M3huRVpyYkdjVTBwSTlsb3JfS0U2TXlNNHRuYjdHdFlWaTQ1a05vQ2o5ZWJPWUl4OElGZ2pHM0s?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "고우림, ♥김연아에 숨길 일 생겼다…걸그룹 댄스 후 \"아내에겐 비밀로\" ('불후')",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRGdQQnp4QjZJWjBfS3NiTHBqSlF3NExsRzBNTVlyOXpmSGZaY3RBdk15ejRSWGxmQUxDZDNrZ3NaamdhWDA1Z2JEbURYaldmYm9CVGxVbjg5aUk?oc=5",
+       "source": "텐아시아"
+      }
+     ]
+    },
+    {
+     "title": "CL·미야오·올데이 프로젝트, 가요대전서 뭉쳤다",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "CL·미야오·올데이 프로젝트, 가요대전서 뭉쳤다",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yc25VdFRPYi1xaldFcF9PSVVtZEEtS0R5YmRYNjM1T1NCQ3VOYmhHQVB6aHNQZGJnbFpBdWxuaUgwM3NDeGt3VmlyOGlVNlIyNjdPVW5yaXZyM19QTkNQV3VER3Y?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "CL·미야오·올데이, SBS 가요대전 힙합 장악",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56dGh0UWNfVUNqOEU0TkxhbVBGYnR4WXh5NkcxWEZSaXdjVGlPYmJiMDFRYTZVOXlrLXlpSVZUNHF1Y1BCLWk1OE1OQmxaYzlJVG5GZzY4Wnk5TDBuUTFZenhmV0t4VVBoejl0YU1xZDdmQQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "CL·미야오·올데이 프로젝트, '2026 SBS 가요대전'서 세대 아우른 힙합 무대",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12cGRkbVZreENIck1NdXNjc2JuXzZfZnlBNVVnTDdwSUstbnYtSzJyTWVrcGRDNzQ2NEtuM3JlWHVuemppTUZBN2VCZzlGbml4R3NuQUdmdlRFRDFIQk1qU0dWQjRlc1BK?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "CL-미야오-올데이 프로젝트, '2026 SBS 가요대전' 힙합 스테이지 장악",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pX0tLT09ydXJ0NGI0SnMtamVXQUtINTN5V25HVWZLbnEtVWI4NHRWNzRWY29RSl9WV255OEtIM1NsOFQ1VXhZWE1WXzMwUzdCdUI3SVJmekZwY0FETV9GbXZWbFoxRnlWME1vR01RZHlKTFMt?oc=5",
+       "source": "스타데일리뉴스"
+      }
+     ]
+    },
+    {
+     "title": "BLACKPINK's Lisa Marks First K-Pop Las Vegas Residency on \"Biseojin\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "BLACKPINK's Lisa Marks First K-Pop Las Vegas Residency on \"Biseojin\"",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlZwS1Y0TjFaZ2xRbjRsaWtObVkwR3VtNjRsOE50YlJ1VGFqd0ZNSS1YTjZCQzZMU25wajBucVlVOUF1YlFZaV8yQXIwb3ctU2k3SEZYRGNKWm12RHFxbFZWeWpFR05fZGVteEQ0VEhyMXlQajQzMUJjajFsbXoxaE1Hckg?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "LISA Becomes First K-Pop Artist to Land Las Vegas Residency on 'My Genie Secretary'",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmSENvWlZ1WnBweFlPOXNHOHU0S1lqTjR4dW1kOGhxZDR1WjY2SGJwdjEyWm5IUnpsRjVTLUVjRkhOamFYYVhpVEFCZGxKbnlkU1lZZVJCUmZkb1dCdUtZMTA5SW5IZw?oc=5",
+       "source": "news.sbs.co.kr"
+      },
+      {
+       "title": "New 'My Genie Secretary' clip features LISA backstage at her Las Vegas residency. The episode aired on December 25.",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvTm5zaHVfVjZkQnZueUFqVmVOdzhMRDBMUXN2SGlCdy1WMjdWb2YzSkdEZ0JGaV9hbHo5d2tnTkJURTJxWV9XYjRQNUxYMjFiWnR6anhDNjlCY0dHd21vaXlOOXpRZHg1?oc=5",
+       "source": "Complex"
+      },
+      {
+       "title": "BLACKPINK's Lisa Reflects on First K-Pop Vegas Residency on \"Biseojin\" [Star Night TV]",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUtIbzZ2Tll3SXZubWdrNlRIZTBiMlh6bUJmWFY1aFg0U0JwT0ZIRnBORWFZTzZzVkZ4UFhEbzczcGViUmFhdGp5MDU1WlIxdzljUmJjc2I0LUZRVzZ2SW1nZ0ZGRFhtYkdTbFZUaWJJU3E5c1NyNjNIZUk3alp0ejRYeG8?oc=5",
+       "source": "스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "Shoals musician, music producer Norbert Putnam dies",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Shoals musician, music producer Norbert Putnam dies",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHNRNl9pYnlYRGVqLWpIRnU5SVpieGxQaks4Yml1YXRURTZJRHFLclhaU1Vnc0tXakQ4a1NoWV83SjRUSVFpVkEycVhlNjFYQlUyT21RMXdFRGdPb1dSYWRkUVhwV2ZtYVRBSFlNMl93czkwdU56UDBpZEdtTERRZ0huVjFvV03SAYwBQVVfeXFMUENTaEFxU1A3UU82VS0wWXZSNm5YMXp5OWVyZDcyQnVnQTZmdlF5OVAyQ0RuVkc2SU5URmRPZDV6dXpPUnpsbjU0S09BanRXQ29RVlFvYjhyS1Y0WXJ2aVNIUEZubUQ3VDMxNzFXeS1zeHhyZHdHdzA5WTU0TFFBVkgzQzZ5NFFPaDFSZmE?oc=5",
+       "source": "WHNT.com"
+      },
+      {
+       "title": "Shoals Musician, Music Producer Norbert Putnam Dies | Dec. 25, 2026 | News 19 at 10 p.m.",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMDRXNE00TXZFN19nWlAzTUxqZGp0NVBRaks2TUdSNm5tN1ZNRWtCN1p4UjQ2amJPRklDU2YzYXE0RVVEc1A0NTJ5WDlabkJDUVhPc3ZLZVdEUEVJbzlER2xxcHRwSTh0MEo1SmlGengtamw4dFVTdHBuNWtTTnRRTndoVThuSDFvMEZreTQxWTU?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Shoals musician, music producer Norbert Putnam dies",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcm41LU1PRnpGb1hPZi1VNmZhVzBOU2xTQUU1dmxZR1JBMHBIRTYwSTc4UklHb0w2Rmk3VGxaWElnbkVQUHJzcC16UXVjeVp5UFFOeWx5dktadVdhelZhUHRzSFhWdDFvMTZnT1F0dmVzS1NtNHlpYkR1Qmo2aUhKZXBuMDVEeW8weFE?oc=5",
+       "source": "AOL.com"
+      },
+      {
+       "title": "Shoals Musician, Music Producer Norbert Putnam Dies | Dec. 25, 2026 | News 19 at 10 p.m.",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUxCaC1OVW9PWEdZdGZ1cGQ0cjkxMXh0Z3o0SkdtdVdJRDZsNGNsZEJ0UTdicXUwckRoSGxPdzkwYWNPb3FQekQ0LVZmR3Vra0xpZEFHYnc2X2xqYklhUFJza1JJbHJncEhPUVhmRVdWblZsTk5STjhTcjdQSXZORGg1bFBDVzhxUVZ1WXR3OTA3LVY1enpBVjN6ZDV6SlZVbFZSTlVRMUIxeEVBYy1ZNFhBdw?oc=5",
+       "source": "WHNT.com"
+      }
+     ]
+    },
+    {
+     "title": "알리바바, 가수 음색과 억양 복제하는 AI 모델 공개",
+     "summary": "알리바바가 새로운 AI 음악 모델인 '해피쉬림프 2.0(HappyShrimp 2.0)'을 공개했다. 알리바바에 따르면 이 모델은 가수의 목소리와 억양을 그대로 복제할 수 있다. 세부 보도에서도 해당 모델이 가수의 음색은 물론 모든 억양까지 복사할 수 있다는 점이 확인되었다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEZsLXVZX2w0ZUFJMlRNWjBKV1c0aXNtb2JUU0pTTmZZZF9NWV90ZDR3NXlHSVJSRUs5Y3NIaXpQTklDWVpRUXFGcW1YdTZjRlhDOVJXZkp5Tm1TbnE3T2trY3NtY1JMMno2YXp5NWhERjJpTXB4MVRhNERkV3NDNmVvWTAzZmNNNVo4bkJHdDJ0cnMteU1KaWlYbkl6blkyWXB0aDJPSXEyLTNGM0NOby1VV1VEM00?oc=5",
+       "source": "The Decoder"
+      },
+      {
+       "title": "Alibaba says HappyShrimp 2.0 AI music model can copy a singer’s voice and accent",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nZzNPUHNLaEJnbmNsNVFmd1ZZdmFTS0RGQzEzNHZ0MWV6YlR4TG1HSEp2dkZBMW5wUGo5eDFjVW0ybFhfSUhiWlR6MGJHS3Vqb3JLQjAtbzhvZ0dKT004MGRkUUs5RzJMTW1ObGUxZnNBQQ?oc=5",
+       "source": "Crypto Briefing"
+      },
+      {
+       "title": "Alibaba’s HappyShrimp 2.0 Can Copy a Singer’s Voice, Accent and All",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3VTQkxqcVcwbWk5ejItRUtEYTlpbllFV1BXUklUTnRHTnU0UlAwYThzMm9rVmtKZ2EtQU5ITlM4cXBzdVVuTzdVV05aRjlIRFNHaVhfQW1yMnJJMFA0U08zR0pnaTVzTGk4ZzBBVUhmekQwbjhINzlNT2t3b19EejJ3Z1RyRnpJSk54MlZkSmhUV3hsaE1OVE5XWlVhX3I1NWtvNGphREM?oc=5",
+       "source": "Arageek"
+      }
+     ]
+    },
+    {
+     "title": "펑크 록 밴드, 15년 만에 원년 보컬과 재결합",
+     "summary": "한 펑크 록 밴드가 15년 만에 원년 보컬과 다시 뭉쳤다. 외신 보도에 따르면 해당 밴드는 15년 만에 처음으로 원년 보컬과 재결합을 결정했다. 구체적인 밴드 이름이나 향후 일정 등 세부 정보는 추가로 전해지지 않았다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Punk rock band reunites with original singer for first time in 15 years",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUElxeVlnVWxYWk8wN2E0d0tDS0puU2RGZHdMcnlVc3ZPUFoyeHVocHlqc3VSUlB2M0pDaEVGcVp2MDV2RDYyQnJxTDR3TVJXRE91UGw4a1hiZUxiYmczRjl3X005aTVYOWZOeGZHc1FBSEs4Mng4WVpwb2c0OE1pNVBIQnNIYmxUZ1dwRjFSSVdfV3NFbXZzc0cxSG94MVM2QXVxd0ZPTm5YTzVJNERsb2RZNmdCbkhuRFl6RElYVnHSAdQBQVVfeXFMT01mQTNxemxiSmZfWVU0QU5ZVkZiUWJYYTJ3VHlpbHhPeHB0SHRtU3pmclRPYVRqSE1XMEN2VFpNajJaaXk4S3FxQlBHZDQ2LWhfZ2FPUTJON1VHbU1ETHpJU1QwRk5SSTBDWFRzQ05kdlBra0dVQUZWRFdELTZFUzc3Q0E4T3hBRi1mckJSVmtYMVd0N01IS01oT0VsWWd5UEdVc0wtR3I0VFQ2ZTNzZ3VNcnN4d1o4UEUxOFdVQlY0Yzltcy1xV1NSVEhEYXBBWlpvRC0?oc=5",
+       "source": "Syracuse.com"
+      },
+      {
+       "title": "Punk rock band reunites with original singer for first time in 15 years",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1llZURnbnhCd2pNa3RTcDROeGtzWlhOdkFsS2doMHBPMUdod3dqNVEtVXdoQXRnZUVrSHNleGZuSW5kSlhJTFlJaWZYVU04eU0yQkZYMlpWa2IwejBxaFRmWXJhQXdRZjFLbFhyMzN6T3hBNGRJV24wTWpkLVJxb3h1UEJUSXM1aFhudHJacG5xal82MnphSC1mLXp5RU91QWU4MnBiVlZjM1BBd2RQcHRvMnpJUTlF?oc=5",
+       "source": "NJ.com"
+      },
+      {
+       "title": "Punk rock band reunites with original singer for first time in 15 years",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFdxV01tMWVCRDlqZ2s5bHNZZFBXUV9iUGRZaGI1REdaZ1QwQks0OUZtWlZNWERhZmZrb1EtNXE4cUdTNE15VEc2WnBjT1lTOS1SSzZPOG9vbzVNcXVtM2JfOXBfckFkRkhua2c4MURFZ3REV1VjcFhqSTYybVpWOTU1Rmd3bHJ1c2pIQU5idUhSTzVlUFBDa0tRLUFValE?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "우주소녀 설아, 신곡 '블라인드 스팟' 발매",
+     "summary": "우주소녀 설아가 신곡 'Blind Spot(블라인드 스팟)'을 발매했다. 이번 새 싱글은 한 해의 끝이자 설아의 생일에 발표되어 따뜻한 위로를 전한다. 곡을 통해 '충분히 잘해왔다'는 메시지를 담아 리스너들에게 위안을 건넨다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "우주소녀 설아, 신곡 'Blind Spot' 발매 ... 한 해의 끝에서 건네는 따뜻한 위로",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmdTV3TjR6OWRhMlVJRWV1R0xxekFPMDJINjJqVTdRNUZxWXFHY2xSUkl3MnRPQldCUThmbEtTSjZQYmJWcjVpdjFWR1BOZENDZzU0YVV3VFFfa3dKMDNydUhzcWVFa1hDX3Z3dEJB?oc=5",
+       "source": "아트코리아방송"
+      },
+      {
+       "title": "우주소녀 설아, 생일에 건네는 따뜻한 위로…새 싱글 ‘블라인드 스팟’",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VR28teFdzdkN5eVhKTF9rc0JwT3ltWnpPQThLbmlya2xORzJFTWJ1VzFQajJzakI3b0l0UVF6bV9UYzRpSW5mMXhWMm5JZ3RkZkNjNHFjbXkyYk9Jc1FJTUpRejcwRERCZEE?oc=5",
+       "source": "한국연예스포츠신문"
+      },
+      {
+       "title": "“충분히 잘해왔다고” 우주소녀 설아, 신곡 ‘Blind Spot’으로 따뜻한 위로",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfMWk1cUVPOXR3TW80T1F3aFhYdkxMWGl2b0dHcE5iaGQyNTNDa3ktWXdhUGE3MGlOMUYtbTVvNG1oV09zQVY1dzNNU01IVVpMeUJ0dA?oc=5",
+       "source": "iMBC 연예"
+      }
+     ]
+    },
+    {
+     "title": "래빈, 26일 신곡 '홀리데이' 발매",
+     "summary": "래빈이 26일 신곡 '홀리데이'를 발매했다. 래빈은 이번 신곡의 작곡과 작사, 편곡에 모두 직접 참여했다. 곡에는 다가오는 새해를 맞이하는 설렘이 표현되어 있다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "래빈, 신곡 홀리데이 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RVmxpWE1JMzE3czU3NHBNWW5VZ3Y2U0VrUXUwbzZMc1BqaGZWYXlpNndacXFqSTNxMWxWbG1zbDZEd09Bc1E0TXVWUkdqR1FKNU8ydnVJaC03TXZZeGRjYzNBYm4?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "래빈, 신곡 '홀리데이' 발매…작곡·작사·편곡 참여",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLThuTGVQR0VobHltUVZsSHkzRjlSLTR5dkFaOUs5alBXcDBOVk5RR2w3YUFFYjFBdl9QV3RnV0RudDhzNGljQjRySV9pbVVaWll2NHM4Q2R2Z2JjYkVZaTZLZWtmRjQzcEJFemZpZTQwX1R6V3BybDZId3JQUjZGUw?oc=5",
+       "source": "이데일리"
+      },
+      {
+       "title": "래빈, 26일 신곡 '홀리데이' 발매…새해 맞는 설렘 표현",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBR0xFSVZnMHduV2hSalhIQnF3UWZzV01hMmxBWDZ3N2pmT1pTTXpuV0NRTUNNNWdBNEN4bDcyMnU2Z09RUlBQV1BBWHVBVFA1U2lEMTB0bw?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "우주소녀 설아, 솔로 디지털 싱글 '블라인드 스폿' 발매",
+     "summary": "걸그룹 우주소녀의 설아가 26일 새 솔로 디지털 싱글 '블라인드 스폿(블라인드 스팟)'을 발표했다. 신곡 음원은 26일 오후 6시에 공개됐다. 설아는 이번 신곡을 통해 연말 위로와 함께 '지금껏 충분히 잘해왔다'는 메시지를 전한다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "[가요소식] 우주소녀 설아, 오늘 새 디지털 싱글 '블라인드 스폿'",
+       "url": "https://www.yna.co.kr/view/AKR20261226021100005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "우주소녀 설아, 신곡 ‘블라인드 스팟’ 발매…“지금껏 충분히 잘해왔다고”",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4taUR0TThWM3YweDZubi11T1hQLU45RUg4ZU9VTjBkRUhyS2VscWZtTWhMWElMaXBLU2NtV3M0VFNKNzQyN2pQYTF3YVhxRXY5QnV3MEppLVY3dkg4aS00LTlZcw?oc=5",
+       "source": "뉴스인스타"
+      },
+      {
+       "title": "우주소녀 설아, 오늘(26일) 신곡 \\'블라인드 스팟\\' 공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoQW5WQjViT1RDTFlDMFpEd3Fkb2xhVEdnTVlGb1VsdmJXTHRrVVgzZVhoYlpjRTBET2N6bkhHVTJlbmh1aG9nTVpVVjRlakNfS2VYRkxIcmlaZ05IdGtETHhyRW4xdzZYVWtR?oc=5",
+       "source": "티브이데일리"
+      }
+     ]
+    },
+    {
+     "title": "싱어송라이터 다인, 1월 6일 첫 미니앨범 발매 앞두고 콘셉트 포토 공개",
+     "summary": "싱어송라이터 다인이 오는 1월 6일 첫 번째 미니앨범을 발매한다. 다인은 앨범 발매를 앞두고 콘셉트 포토를 공개했다. 공개된 콘셉트 포토를 통해 시크함부터 청초함까지 흑백의 반전 매력을 선보였다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yRF83emdaLVVHMzlzMXFtUVJSYWlHdjhVWUNmYjJDSE9oQlBBYVVjdURjeFVQX1A4Z2ttekNpVUlzSF92RkR2ckFNTHc2RHRUUFZPWWxNa3lqTG1EQjdYNm1TVi1OYlNIRjg2bGJBdXc4bXgw?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "싱어송라이터다인, 1월 6일 첫 미니앨범 발매…콘셉트 포토 공개",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Cb01WY3RxOW10c1ZmQUtfUUlhMklDX0t5SW9Kb2FucnFybm1DYmhLOE92ejVIRHM0WkNpbS1hcW5tZXQwTFBkRXZfVWRRdmp2X0lrMmp1anV2YnIxd2VKNXkyamlodW9yVWJsZ9IBb0FVX3lxTE92bmxoVjVGWlNQN05HaWMtWG5QUEFpN2xaVkppMlhRVVRrenVyc2hSZVB6RE9USDEwM2lRekNzeS1BRWhuWTRkdFdxTUJqVjNFRS1XMU52cXgtUnJXOG0tSFNOZTFOdmhSVE9qS2I4SQ?oc=5",
+       "source": "한스경제"
+      },
+      {
+       "title": "싱어송라이터 다인, 첫 미니앨범 콘셉트 포토 공개…‘흑백의 반전 매력’",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NY2NmQU1yY29JVnpidVdXTG1NTk8zeTlldGE2MkZwUUFiaTJrWEtVX3FKTTFEaG9yN3JiQ240NE91RU5yblNHZzl4SFJEaFJBZDllTURhNVZMMFc0UXROLWtxRWk5U0FpUlBwLXVn0gFyQVVfeXFMUEhQZlUwTFQ2NC1OMXN0aXlNYUdZb1IxTFlDUWlDVWltQU1NSUFucUg4UXByWUhUdVNSVGowY080MElmVWhaYlNNam9HVzlXb1NPOTZYenpVbmRYU0UyMXRJWG01ZWRNak9ReFVfYl9TSmVn?oc=5",
+       "source": "뉴스아이이에스"
+      }
+     ]
+    },
+    {
+     "title": "가수 권은비, 대한적십자사 혈액관리본부 신임 헌혈홍보대사 위촉",
+     "summary": "가수 권은비가 신임 헌혈홍보대사로 위촉됐다. 대한적십자사 혈액관리본부는 권은비를 신임 헌혈홍보대사로 위촉했다고 밝혔다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "대한적십자사 혈액관리본부, 가수 권은비 신임 헌혈홍보대사 위촉",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mM3llei1malFGVGFMOUNwVDNENmdlcUpFOW42TU5lS2s3Si1kTFNCYUtmT2dVREZxeXVhOC1kRl9ZQnBNajNXLVBWYW5yWmpLVTlhSERJakFoSUxZUU82Q3dCQ01oc1FLVE1TMDJ3Yw?oc=5",
+       "source": "톱뉴스"
+      },
+      {
+       "title": "가수 권은비, 신임 헌혈홍보대사 위촉",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRQnhudThyVGlVRFFZLXUwdWVYaEVUcm9oNDltYzVkTGxTQWNzTmY5bjZyMV8tc0FLZzF1RkZXZFgySG84bGN4LWF5bmJkQmI5bVpFQ3VUTm5nT015QWJhUmhCMHd6WUpUTGwxRA?oc=5",
+       "source": "데일리경제"
+      },
+      {
+       "title": "대한적십자사 혈액관리본부, 가수 권은비 신임 헌혈홍보대사 위촉",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT2JrY0w4bU5nYzgtY0d3TzdUT2JCU2dqQ0puMkI2RHBBMndCdmJQMTJLc0xCYjUtdnNGeDFyQjltRDBmMTdiUWtvU0RvUm4xdVBuV0pSZ0VKMmNqaDBHSNIBWEFVX3lxTE9XZ25GLW4wS2dTQkQ0Yjc3TktOOVlYcE1Gc2NuNjR5RHpNSWozS0ZwZzM2NFlyR1g5WTFub3RncEV0RTZIaWxnUWNZazdnOTB5WnpzZFhNekM?oc=5",
+       "source": "로컬세계"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
