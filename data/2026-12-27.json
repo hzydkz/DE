@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-28T00:06:42.628786+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 657,
+   "issues": [
+    {
+     "title": "At least nine killed in crowd crush before French rappers concert in Cameroon",
+     "summary": null,
+     "ai": false,
+     "article_count": 18,
+     "source_count": 17,
+     "links": [
+      {
+       "title": "At least nine killed in crowd crush before French rappers concert in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcG5zRi1GNFJDMHlsMXlfSVJfcjN2M09zMTM3OUdOWVlxWXZpcS1RNm05V0JwVHQtVmZObUFZTjR2aWlyX1hKa19scHVDbmJNR2QzLWEtU0FFMDRxdzdfNHVQem5DSl9HSHNkUmF4S1JQdHc3NW5LOWJPc2hDR3djSGJ0UkJMeUlTd3R0WFEtQ0NpV29VRkI5cUNhTUNwYUhDd0VIM1RaN2tiM3IyU1pubVU3MUs2WUw3U1htMHJsSdIBwwFBVV95cUxOX1F1dmEybVBsMVQxX0RqcTBEeVlLQUI4QW0zeVB6Tk9JTWVlWmJEOXVyMTlCaHZnU2RWcTN5ZmJXNlU1UFlqYXJxMDd6LWZJZkw3eGl1cHppYjdIYk12UWVCX0xtSEx0akp2NWFQVzNvZkliUVV6Q1IyUzJ1Zko4QzJGd3lKX09FQ0Fnd1ZXNnAySUJRd09SYkhmSEFiN1BZb29hN1d1OG9iTUliQlJFVXFzVVM3WTEwb3JYRUxhUldObHM?oc=5",
+       "source": "Kuwait Times"
+      },
+      {
+       "title": "Nine women killed in crowd crush before French rapper's show in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemJlX0QxMkw1RkRMV1ZSSmtnMURPQnJCQWdMbC1CODhfQWtuSEZBZFpTdU9qNmJBcFYwbVhfTldEU3dCM29CS0tTTFNwU1ltelZlak5KemJ4UkdRREhienJoX1p5OFJHUm5HU09jV2hpYVUwRnl4N2lRd21sRFJuWkJmSlM2MlR2MjZfZFh4YlRNaUFHRjhyWlVLcGNaUzNXTkctS1hTWFBVWmxLZVFlRkRlc1VqdXp4TEd2Smg1WQ?oc=5",
+       "source": "RFI"
+      },
+      {
+       "title": "At least 9 killed in crowd crush before French rapper's show in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORHJBZmNPZ0RtUG9vS3BTQVFDRG8wMkJjSzJmdmI0XzhLRFljdXlVaUs5UFBIaEtxRmU5LWNEbXRuYy1id1NFWkJZWG8wTTV5bUVRMU96RkNpd0xEaHE1MldzUW93RVRvcGZsVXBvZk1mVjI1ZVQxZUFmOENWM1N1b1ZaUFhOc0Jx0gGQAUFVX3lxTE5KLTJrVjJFVmk1b1lWSFdmcmVWWEluMEtZNnowR3FoazJqQnFxcjNOZWEzMWwteVRvNTFjUk1IQmp6SmtRd3EzenpoYkxhVGprem52UVNJQ2JCNE1MOF9zU2Eyc2pKTWJVQTI3ajJ4dGVuaXZfS1RFanVzOUVpUGdrRjNmYTdLYUtaSlRSY1FIOA?oc=5",
+       "source": "Khaleej Times"
+      },
+      {
+       "title": "Nine women killed in crowd crush before French rapper's show in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmEyNmhlMVdDcVFpNGtwd2ZzNDIwYWRHXzZKMTdxSnEtYXJRekpXSk5IdjJTZHJKcWhuSHN2dHplY0pDQ3VpVGkwekk4Mkx4eU4wREd5cElTcGxVT1FHY2x5Ym1qaDhwSTBmVmpRcmVQY3QtcWJjbWpLZThxT3JYLW5UN2VYcnRUM0xmRm5tbw?oc=5",
+       "source": "ECR"
+      },
+      {
+       "title": "Nine people killed in a crush before a French rapper's concert in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON1BpTENvZlB3ZmZIMmVrbjAtNDFNQ2FrQ3JoSzZNZDNKOV9ROTNGYkV0M3hRSlc5NEdsU3NMcVhMcXg0djZfbnNHU3BKM0pkTWRDY0RFTlA1NDRRNXMtSlU1dmdxM3ItSG1jM3h0bjNzOXoxTnpSY0taSzdCTmNPdm5xeE80OGxCMUdPYVZsQ25VbFh3VUE2RUJLUF8yZ1dmM294R2NBQzNHUjlHRG1OcDEtVU9NTTZI?oc=5",
+       "source": "1News.az"
+      }
+     ]
+    },
+    {
+     "title": "가수 황미라, 화성특례시 만세구에 찹쌀 77포 기탁",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "가수 황미라, 화성특례시 만세구에 찹쌀 77포 기탁",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16QjlHVG1rNmlkUzhDNTZaRVg0NWl3U0RGU293T1NSZHRXcW1OdWdwWDJZTkM3cHNtdzI2X2NEU2RCTEFIejd6TUxmNnZ5aGxqd2tnMmxHREVqckpsWksyejg0MnpiSUJa0gFrQVVfeXFMT1JEWmgwSWZlWEFjbVJxUmdmbEVFS3ZoRG1vQmZTNUpoa2hlZ3V6bFB1dHdpQlMtRDBzalJKR0t2RDFDVGdjX19EZEQ3T281WEc3SHJZX1ZxalpXRmg4Q0otOUc4el9tRDdlVW8?oc=5",
+       "source": "뉴스잡"
+      },
+      {
+       "title": "화성특례시 만세구에 쌓인 찹쌀 77포…가수 황미라, 팬들과 연말 나눔",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSNWhnYzlBM0FOUVNOaHhVZUJKUkRwcmI0bWpsQWV6amRvX1A0Q1kySEduaU5kMWc0R05mbHFLZVFlRHEyeE9acDliMXh0ZmI3UG9YaUdmbmZmcXJocTJXemJRN05KRjdfaGdYUw?oc=5",
+       "source": "경기타임스 e"
+      },
+      {
+       "title": "가수 황미라, 만세구 취약계층에 찹쌀 77포 전달…따뜻한 나눔 실천",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zRDJDVDV5c19XeTNxQXc2cXRiZlJMYW1wUV84LTlLWnNFemlsUFBfSUkxb2VRYWpGVlc2N2prdGlFSlZ1TXVhdHE1bzhoMXRHdEc4XzRsWXp2bEJUUkp2SjdraV8wNnFRYklXRHlrTFPSAXRBVV95cUxNUzA2TzJlYmJoczAxWEdHOGN6MGJ1TFlTYklUOG45cklfbVdpdFlMT1pZeVBacGdfaWNsM1hoUWdmTFJ5dkVYZUZSM19IQVVwYk1abmdTUzRTTFJncjUxQUJBanQxQmJsQkhiRnZVd0pLM0E1VA?oc=5",
+       "source": "이뉴스투데이"
+      },
+      {
+       "title": "매년 이어지는 따뜻한 나눔... 가수 황미라, 만세구에 찹쌀 77포 기탁:중수청일보",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14X0N1dzBZTDdrUkMySHdCRDVKWmtVLWpyNDFpMV9kT2tzN2N1dFAyVHVuNzJyTm9wUmVDYm8zZUFYNGtkU082c9IBZEFVX3lxTFBXc3FEWC1Ybml0amgzNHpsUG90TklHejRHZkZoRzhuLTJ6QTJIMTBWVHZLaTdMbmRaQ1VEZ296aW9UTGNHaWNic2N0MXhfZGNwZE1wZHA4VVZRT2sxZVdSdzFVbUo?oc=5",
+       "source": "중수청일보"
+      },
+      {
+       "title": "매년 이어지는 따뜻한 나눔... 가수 황미라, 만세구에 찹쌀 77포 기탁",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CYjdDcmlKWlR3WUZBYzl6WXRiWUdTUE5WUWpHMXljcTEtSVdOQVRwNHZYaGZCVGJIZ0dJY2duRUtpbl9ZNmRYbmNR?oc=5",
+       "source": "경기평화신문"
+      }
+     ]
+    },
+    {
+     "title": "드라마 속 가수가 현실 음원차트에…김설현 ‘민희앓이’, 멜론 HOT100 전곡 진입",
+     "summary": null,
+     "ai": false,
+     "article_count": 10,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "드라마 속 가수가 현실 음원차트에…김설현 ‘민희앓이’, 멜론 HOT100 전곡 진입",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96Q2JFbnRFOGRfQ2hzT093VmpuWHhLbXhXMDFGZVl1RnVlSUdEN00ycE9jTUtaclJPck9NM21UUGwyQjZlNFQ1OUsyMElHN2xmcElrdzBLRjFQeWZvZVhDd0s1eHZucmRYU0hmNm1n?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "김설현, ‘천천히 강렬하게’ 민희앓이, 음원차트 벽 넘었다…멜론 HOT100 전곡 진입",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRZ2dqOC1ibUdqTHMzRHZXT2QxQW1zaXBSRXlPZ1JOVkJ6VDZsODNRM3RVdkVVVlFnMGs5c0s4a2drcEpGU2xPYmNMQTlJVURydTlDSGlhM2I?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "설현, '천천히 강렬하게' 앨범 멜론 차트인..현실서도 '민희 열풍'",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZWhTa3lXZEZLbUVOV2pXTnFWelQwVGF4ajRKUnhjV3U3cXprRWE4cm9KbU92Wkwwb0Njc1FFaHVHRnFhSUxQWWZVUm54WW1IajNlOUZHeVpLR0dJRVR2ei0wQl9RaElwbmN1Z2QxWTRoMTg?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "설현, '천천히 강렬하게' 여운 음원차트까지…'신인가수 민희'로 전곡 진입",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wemR4WHozV2ZDSE0zTDBULXpyZDFWeWhJcEFodEdCZlBwX1h2TDhRdmV5V0VPMHN0M21xNVg3dTZjekxLanBFNFVEZlgxeU05b0lGX0c5VmNtLUNabWpWMkoxMzc?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "김설현, ‘천천히 강렬하게’ OST 음원차트 접수…민희 열풍ing",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRkVmVXp3dGJQYjA4cWNLLTdPOFZJX2hVLVFSdXZPMGI2bUFjUkhwZl9GdmthRVZvZVQ5R2RmLUlJVWhvdVZlTkV4QzJnR2ZBazBUQVRublA4NlhTR2ZGRnNR?oc=5",
+       "source": "스포츠월드"
+      }
+     ]
+    },
+    {
+     "title": "카메룬 공연장서 압사 참사…프랑스 래퍼 보려다 여성 최소 9명 사망",
+     "summary": null,
+     "ai": false,
+     "article_count": 11,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "카메룬 공연장서 압사 참사…프랑스 래퍼 보려다 여성 최소 9명 사망",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eEdSanJ5RjBwdm1GMHRKenNONXNGMDVUM21vNjI1eGNTMzc0QjVpeGlIOTNYQWZvdjM3cmNtVmlHWUNvTGhUUmtlTUpNWWZUNW1jeVB4S0FZbEZlWXIzcnV3?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "佛래퍼 카메룬 공연 전 압사 사고, 여성 9명 사망",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tWk1XOVFadDhRRk5mbWptRmFIRERxV0dfcFdZZkE2SU5OcEVITWZ4d1NFTmtid1lvVGVsQ0cyOHI5dDJDbmtJY1dOcWxsOGVIUmtXcHJwcHU4d2lSVFZmM1J3WXlyNDBsVGloMGdR?oc=5",
+       "source": "국제뉴스"
+      },
+      {
+       "title": "카메룬, 프랑스 래퍼 콘서트에서 압사 사고 10명 사망",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GZWZTVWtMSk1TQ25lUDZxbEtmLXJ2X2FnSkJLV3p0ZjAtb3Jkbzc2Nmd2cW5kTjBPTHFtNlZBU2V4R3ZBdEEtb0VqYjhzSnB0bWdxWjJzaVhaTWJfaUFaSNIBeEFVX3lxTFBXUXFQckFMbnRQdTFwb1FpbDdweW5aSHk1QmgyYTlkTFVPX0VLT20yY2Z3blJMR2J4NVJtd0pvMGhiOG5rd0hUcGU3VTFfa1ZCZHBEWTlENDlqTnN4UlRPczk2X1RDVE8zdV9zTDNENzYyLTZ2Zk02Zg?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…\"10명 사망\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42bnktMUsyWWZNckMxY3Zfb1NqQmt3bWFnUzhmWmJQb0pHcERkTnB0Ykc3R1lyVEJ3bVpISEp4UXVKZEwyelRxOVdGZUp4Tmg2algtN1NHb3ZoTFXSAWBBVV95cUxNeUxJTjBBUHdnMVI4eW9LWnppQnF1QnlCaXVsUTBhcHZ2eHFSbGNqZkRLODVfWTdpZ3FBV3BjQ19ieVdvR3ZPdUpQRERrQzRzbHVKUnJiODQ3YXFuVS1NakQ?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…\"10명 사망\"",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tRHZMSE95WUhnVHdwQ3ZTTDdiNkFFQV8wX1ZyaHExanBRWXVqX2lrX2ZGR2haTHNnNFUtVEt3LU1Rc05Ua1hnTkd5UG1lbEpYN3QwaEwwMmJNdw?oc=5",
+       "source": "파이낸셜뉴스"
+      }
+     ]
+    },
+    {
+     "title": "Beloved pop singer dies at 46. Here’s the latest",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Beloved pop singer dies at 46. Here’s the latest",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVB2Zmk1MVpuUWVteUQwbE9YQ29uT2lySHFoQzRKdGNKZkVqRnRQOGkzeDBvaDJ4dENKTGcyMDVQanlKY0NuNE9XV2dsekcxbmRtV3lxTk42azhQam5hZGEzVV9fenc1MGRyVFllTmFQei1ncDJzSGVEaW1vREtsTUtLTGxTdllNV2hndWk3LTVkQ1g4WURIZDJ2dncxRER2bHg4VDNpLTN6UQ?oc=5",
+       "source": "LehighValleyLive.com"
+      },
+      {
+       "title": "Beloved pop singer dies at 46. Here’s the latest",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa256QXBKMXNqX0hvLTlsYnhLUXBDb2lJdHl6XzM1LThwM3ctZVV0eW9LdzRKeEt1SFVQYTRHckdOVHl2ZGlBUEc2WVhSd19tMzFoOFYyanpsQzBfaERfNFhZSnk3a0gxcWszcXBHRnJDdzBNT0JVelJOWFdmSEhZRUhhdU9KVWZuLUNQcUdycG4xTk4yc3JKc0F4dkI?oc=5",
+       "source": "SILive.com"
+      },
+      {
+       "title": "Beloved pop singer dies at 46. Here’s the latest",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVVZ5UWdpcGNCaldNeWowc29WRnVDc1QxSnptTnk2Q3UzRWwxLXc3YVVncTFETF9tVXNaa3c3TXphZEFjLVVSc3RYQW04S20wUWJ1WHYzMlZOYkM2X3NyejdFa19BbUI0Z2Z1dmNKNEwwM3g2ZUhsdHN6S2R6NHRnc2VCcWpPLTNQRXVyMmcteFM0YjZFTW5SNTVWblN2TjTSAbMBQVVfeXFMUFBBX1B3cE5WWFJuTl9pcHF2ZFJBNkF6ZmFJRDdkd3FYcVhVcnQwSmFaYUNISDFNWENSU0JPcFdDbGo3cGVFLWdCLUhiVlgxbHlhY3l5ME0wbktQcDJZS3l3aU1GNDh0b21LQklIMTVYazhyV1A0NjZ2YzZUcXJmb2NhS20zYlB0bU9UNWF0MndJal91ams5UWZoOFJscmJFVEFUMjlTZmloUERlX3JqV05jUmM?oc=5",
+       "source": "PennLive.com"
+      },
+      {
+       "title": "Beloved pop singer dies at 46. Here’s the latest",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWtlVDBFZnlnb2lhWXozU1RBdllBcDliSWpMc0o4Q0VGRC1zZlh3dVJyQk8xUm95S21RUmVfUURJbDhNQ1Z0UFR3NkIxT2ZLbnJxcTZqMGZxZmdRUWdmQXBjTzM4UXpNS3pKV3JnX2R0MUFkZHZtMzR6bG9kMXd5d0RMRGE5N0pPd2haX0NQdU9ld01lVVpOYk4tSlR3TTB3N3dOQ3Y1Y0ExUlcwVVM1Vjk1cGc?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Beloved singer and songwriter dies at 50 after cancer battle. Here’s the latest",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUJtSk9BUUJ4RmUtaEhmZGtha2hUcExIQUdkbzNUYTdHZWloLTR5RTNpTlpEUlo1eF9IM2JfOFFadjBFODBvbW9mOHN2SkNvZUR2bzJYa0lHbWZWczE3WE96UmZMeUtWb01kcWlpdi1mVWd4cFVlOHM5bkNFRWNqMEFxbFVmTkxMVzc5djJOQWllaTUzMVlBb25DUDhJNjQ5ajd6elZTdUhmVmJmQW82X1NjSjkxMHVwVnFudHdhN2Y?oc=5",
+       "source": "NJ.com"
+      }
+     ]
+    },
+    {
+     "title": "오브더블루, 신곡 'Don't Forget Sweet' MV 선공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "오브더블루, 신곡 'Don't Forget Sweet' MV 선공개",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJZGJBWWpaV1F6RTFTOEJ3LW42U0hLMXV1OW1KWGVXZ1Y0WVZ2SE82b0NoQnJieVp0U3VZRml6TG9DV180bTBYTEdyUm9ZdC1aTzdxX0RrRmVxaVdDeGxEckh4VUhkQVNRTUNxVmhGTElqZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "오브더블루, 신곡 'Don’t Forget Sweet' 뮤비 선공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TdDZlSzgzSWxWSW1GLXI3SHR1Z3RnZ0NhOFhSLUNvckJIM3RZd1VJTnkySzNwTHVYNTloVmJIWjVDak95eGNfM25PUHNpSkdFcGVvdVJHUW5hSWwzdGQxaVFSRGFpQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "‘JYP 신인’ 오브더블루, 데뷔 전 또 신곡 공개…‘Don\"t Forget Sweet’ 뮤비 오픈",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NRVdQWlcxcGpMZzZLYzlnMmJoaGNYUlBaWFN3eWdFdWFWenB6QTQ0Q3VmVVh6UUlENDBXZ0RzLWZhY1RXMzhFWVhsQVVWNU9scjdOUDM1SDlvaUw0Z0l5TVZ3?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "\"새로운 다짐은 내일로\"..'JYP 신인' 오브더블루, 신곡 MV 선공개",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKM1liRldBVjZNeDVzLXdReGgzSG5uNUxGOHdFQmlOaThCZHFUcTdhbkRxVmx1eTFlN2VhTVVYT1JSV1k0azNEeEd1QlpYTGVBRjlPRTBOdUc0cVBHdUVoUC13RW1NNTJQX0FRQUxNYkVVNFnSAXhBVV95cUxOckE0V1hqbVR5SkhnN2hqUFdFTHhKQUEyckxUY0hDRVliWWZTaFczRE9xd2pSY2JqWWZRQWF6dlFzN0MwOTNIbkg4VndVa3huQjRNUWZCMXlqbW5xdFE1ak41VmxvMm12UE82MXJEejJFVVNFTnFicW8?oc=5",
+       "source": "머니투데이"
+      },
+      {
+       "title": "\"새로운 다짐은 내일로\"..'JYP 신인' 오브더블루, 신곡 MV 선공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XdU1NWXZyWWlsM1Z6Mms2OTJKLVFvc3prTWJCc2RFOEVhdlU0X09UR2hZcTVsVW9DUElmelRqdWlQQTF2MWlSdnhUU19LVWN5Qy1XbWV3Rzk0R2xZRWxaSGNCQUk0QQ?oc=5",
+       "source": "아이즈(ize)"
+      }
+     ]
+    },
+    {
+     "title": "한빈, 베트남 최대 음악 축제 빛냈다…\"공연할 수 있어 영광\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "한빈, 베트남 최대 음악 축제 빛냈다…\"공연할 수 있어 영광\"",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yM2dCZ0Z6dV9vejA2ZnFVQ0tCV2dwR0FZdGVMaG0ySmstNkFUUXdLN2ZGV3RuOW90R3R4RHJDVjRCQTN1TF9PSlBFVFpCY1B6a29hdzZpNA?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "한빈, 베트남 최대 음악 축제 빛냈다…\"공연할 수 있어 영광\"",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWZxYjIzQVFLdmJySDBibUNKa2pyZ2s4clN2bFRtWk5pcTJuOWJxVXhldkJkSEZVQ1ZPb1didi1nYlJtbkhqbEExNFpSSjhLS0tnX3R0NGJpcmJrLTRXTEdDTGZpTXdTVVotR2RKdnh1R25UWjNHV016QjZScGw0eTd3?oc=5",
+       "source": "스포탈코리아"
+      },
+      {
+       "title": "‘베트남 1호 K팝 아이돌’ 한빈, 베트남 최대 음악 축제 ‘HOZO’ 달궜다",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jaE5sak41THpIT3N0U0x3UHU0NXZoV3c3bU5vQXJ1WU45UzJENmZLNDVVR3RDYm1BdlgtbnpwRzZXYlZ2UGFMRTRVMFdaZEVla25ocw?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "한빈, 베트남 최대 음악 축제서 솔로 무대…“공연할 수 있어 영광”",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84eE9uTThpVEZ5OTQybHlsRGZLazBMc3F5ZWJQSDNpUUc3c3g5bFNrcW05ejJTdVJMVUhlcTI4RUlFNm8xNk9LTnI1NUdFeGFuZDRpUmZWTVVSOUlncmhLazhmbS1EV2lfdllWUjByNUt4NjQ?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "한빈, 베트남 최대 음악 축제 'HOZO 2026' 성료! 솔로 아티스트 존재감 각인",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wYjNCTkNvOEItNmVTRDdhRkJXZmVsZm1QUG1aUE1VdmJKQk82ODBFWjZ0c0VMT1ZvZ1BmVU1KemQ3bTZSb2x6NEVBcTdzeG90dk1IOEdZX1V5RmdrYjVpMWRDMA?oc=5",
+       "source": "RNX뉴스"
+      }
+     ]
+    },
+    {
+     "title": "BTS, 12월 가수 브랜드평판 1위!",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "BTS, 12월 가수 브랜드평판 1위!",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOSlZrTkVCcnBIWjd2Z1poSGZmMFh1c0xOdmlqSU1yQnpOWU4zamxQVkM3NDBjTGRwNXVfLTFFaDN1bHNuYXJXa0dFTm9tZFZkSmZyRnFLcllNOVFqMlVnMlVQbEJEV2xENENocXloVXlRcHoz?oc=5",
+       "source": "아시아뉴스통신"
+      },
+      {
+       "title": "방탄소년단, 12월 가수 브랜드평판 1위…임영웅·에이티즈 뒤이어",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JQzctLVU4cFNqclNYX2RBS0lvUFVEeEQwR3JFTjgzNEtNeUh2Z0FjUkNLN1BGOHItWi1nTXdaTk9VVFpwTDN1Ym5tTWdNQ1hBMlNGZEkyMUxJWHlXbzd6clBOTHpqaEpxOXczZnNXU1PSAXRBVV95cUxPLUFkaHI4TzI2UDZ5bU43TGNHQWxkN2pOVHdZSm42eHhubWc2V3JObThxeFY2SWtCR0ZiM284ZG5hTFZGNmxURE5qN1U2cHgtXzBHb3lqTGx3VnNOdmxiR1pCMWptZjE5WEJQNWN6SGZYWXFSaw?oc=5",
+       "source": "포인트데일리"
+      },
+      {
+       "title": "아일릿 12월 걸그룹 브랜드평판 4위…신인 부문은 2위",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3QlQ1aHhlQVNjMGVXSllFc3p5eXhtUC16ZHdhVm10NVB0T0J6WjQ3YXhvVlVlRGdKQjV1VGNrTjI2dmlXa2ljaENCZw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "임영웅, 12월 가수 브랜드평판 2위…성리 14위·김용빈 16위",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UWmN6SzBlaUJJSFV1WEY0OERGZEVmbDNUSVcyaFQtTVA2VTgwSGFQT3NyWFFJaHZpOHJfd1gxOFRLZE5pdFRsakVuVm9xeDlMX0Qw?oc=5",
+       "source": "유스연합"
+      },
+      {
+       "title": "임영웅, 가수 브랜드평판 2위 등극…솔로 중 최고 기록",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xNUVqamFVb0ZPS0xQSFV2ckRkSEFrU05lcWtIQ2ZIV0JLYkRPV3FqZmZMejRmVjBtS2R4YUk0R2dhUFQzRzZQTFNTbTBXS1F4Mnl2ZmpBejJrUVpfMW9PcXQxR2lDTFZP?oc=5",
+       "source": "뉴스엔"
+      }
+     ]
+    },
+    {
+     "title": "[브랜드평판] 트로트 가수 브랜드 2026년 12월 빅데이터 분석결과...1위 임영웅, 2위 장한별, 3위 박지현",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "[브랜드평판] 트로트 가수 브랜드 2026년 12월 빅데이터 분석결과...1위 임영웅, 2위 장한별, 3위 박지현",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WcHZSdl9VWHBJVmh4ZmJfYW0xajkzQTF5NzZ1SEFjdWoyaXlOSlpGQUtUVGwwd0NmRzRDemFpM1lBcEVNR1N1bG5HbUhLNExISFBoaTZYWDBLR1M1NUFWNkJ4cWNoeWdmTnJ3SQ?oc=5",
+       "source": "한국기업평판연구소 브랜드평판지수"
+      },
+      {
+       "title": "장한별, 임영웅·박지현과 12월 트로트 가수 브랜드평판 '톱3'",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQNGNjUUw2a2NYb19yQzJNVFJEeE5fbEFHdkhFQkYyZWxjaGxFWk8yRmxuM3lhWkxZQWhsVHhZUjNFTndmb2dkSEQ3TVRXVl9qSDVWbk5uZWVfWGw1WTlRT1dvQVlndw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "장한별, 임영웅 턱 밑 추격…팬덤 은하수 활동에 12월 트로트 가수 브랜드평판 2위 올라",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwT3NHcWRobXNaMkpUVGo5Z3M5QnJEVEZ1blZqZVNIWjk4TFQ0VzROWngwUDB4RVN0S1lEMl8yazZwNU43dWFqUmpldU1OaTdiMlljSTM0d29DZk12RGJMM1JCcUdRWll5Zm0zUA?oc=5",
+       "source": "뉴스버즈"
+      },
+      {
+       "title": "임영웅, 12월 트로트 가수 브랜드평판 1위…장한별·박지현 뒤이어",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ycmdLYXZkY0tXRGRjaUloLWVRUmN1Tk1TMGhNMG9FTnNaZllFcElxQVFYbTl5bDFxelJCWmRfbGYtdGw2TG04cENmTldXMnYxWDZKdXRQM2xYOGR3Z3RfMHlTTVozZWM4bXfSAW5BVV95cUxPUWRTUUV0am05RjZMRE1RcXFlcDN5cTZGMmRTN002OGdZVFhXb2s5eTRpUWQ5R2VkbzF3a005YU55Z3VLS01mdm1TU1pacFZkbU1JVnhnOWhyYldXaG5OX1JGSXF2RkNzLTVLRlVSUQ?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "트로트 가수 브랜드평판 1위 임영웅…장한별·박지현 톱3",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xUFpTZktMTjA3Slh0bzh3c2UyWTFPY0Q2bVduSHVkN0hoNUJpZ3pSMkd6d18tUnBuQ19rNUtfaF93NlVsZi1aSXY5V2M5bFRPOTVKODlWSUJFNjBERlBWVDFvQ3NObkIwR1FkOVVjUknSAXRBVV95cUxOallUWGNBamRKeUVaek1wa1FVOS12MlZWR0t6VkhVbFBXelJzdWd4U2FoTmVSSW1tUVBMQTdIRmZjT1llZEtUSm0tOFNGeXNTeVJlck9DYTl3R3owTjRiekI2b1JtWXlQYXNTZnRrNW9VbjdFYw?oc=5",
+       "source": "포인트데일리"
+      }
+     ]
+    },
+    {
+     "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+       "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+       "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+       "url": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+       "source": "NME"
+      },
+      {
+       "title": "Doja Cat Releases Surprise Mixtape Girljunk",
+       "url": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+       "source": "Pitchfork"
+      }
+     ]
+    },
+    {
+     "title": "‘천천히 강렬하게’ 김설현, 연기도 노래도 통했다…차트 강타",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "‘천천히 강렬하게’ 김설현, 연기도 노래도 통했다…차트 강타",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMTBQZ0d4OGtFRlRhSGRFYndQOUdoZHNvLUt0NTdTR1RWVzBDY2hUeFV0S1RxUnd0d0dvZno1YlJXWWh6aVRlbzhrbU1lS0x4T08xS2xVQWhRN0d4ZXfSAWNBVV95cUxQbkVyS2ZWb2FpUHRpUzJuWU1iZDNGOXVTdllNdndteWJkS0ZCOGZoMExqNFoxMGc3UzJiUE1ZcFoyZGFsVjJMNVprcU9HSExIQThtczBSX3R0c0ZiYmxOeS03Nm8?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "김설현 '천강' 차트 진입, ‘천천히 강렬하게’로 가수 가치 증명",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1a2VScU9oMmhJNEZzTVdpbE1YblRBR0ktS0FTTWJ5RlFpaFpNSU1VYklFLVlaU18yWllmaGpWQ3lRbWoyTWQyV0lMNVdZN0NncVFlajhzWlZjamxSWERsdVVrR2s3LXBjMGJ5TFZ3?oc=5",
+       "source": "미디어파인"
+      },
+      {
+       "title": "‘천천히 강렬하게’ 김설현, 직접 부른 3곡 멜론 핫100 진입",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CQktmeDJCNG4zUjdDR3hoZUl2c1FtMFUwQmFNcU95M0h1WGt0cUJNNHNHLWc1ZkZOd1hGd0ZjdjI2UmRxUk50U0E4V0lGTnJ6QnUwVDlGWnVRcE1KaGxfZ0xCNmpYV1ZPbmQxdk5n?oc=5",
+       "source": "아시아투데이"
+      },
+      {
+       "title": "김설현 '천천히 강렬하게' 음원 3곡 멜론 핫100 진입",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1OWlxQ0RSS2h1N0xzRC0ydVlXNDBBVjNSaWt0SnFkZkpHTHFES184X08zOUdZQllzVXdUSGd0ZDN5UG1UTnRxZGxIZw?oc=5",
+       "source": "재경일보"
+      }
+     ]
+    },
+    {
+     "title": "배진영, 1년 2개월 만에 컴백…스물여섯의 순간 담았다",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "배진영, 1년 2개월 만에 컴백…스물여섯의 순간 담았다",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hbEllWjhHZWZKeHZJa2VZRVZxT2pNUk5yc1UtdGhaRjgtaG9qbWthNXlFWEdzUXdLS24weS1VSFhVOV9sTkFUT000UDlHakRzc0dXZjlCQVZIOVprekJOTnZfblRESWFXWktUaUxB?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "배진영, 29일 첫 싱글 ‘26’ 발매…1년 2개월 만에 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkWWxZTWJhcG1VYTl1am9LeHBmZFVNYk8zTUxqSkRBbE0zU253SVRKT2c4RWxjdTJzZ2Zzb3NIa2RCZ0c1NlE3UEVkQlFLWW41RkdqU0J0dU1ETnlBUXliMzVRZw?oc=5",
+       "source": "뉴스인스타"
+      },
+      {
+       "title": "배진영, 스물여섯의 청춘을 노래하다…첫 싱글 ‘26’으로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jX2dIRTJkaVVhVWh2c2FFX21WdnRHOFBSNTAtUGM2Tk1NdnRNVFF0RkM5bWpKTzNQTFRmcVhIWGRfc0FUSXBkYTJYdDUzdTB5MHZBSW5VTE9fUGltVE5aVjNEWXgzczlscXc?oc=5",
+       "source": "한국연예스포츠신문"
+      },
+      {
+       "title": "배진영, 1년 2개월 만에 컴백…'26' 콘셉트 포토 속 소년미→성숙미",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmMlNRUlZEVC1zcmEzVURvX0ZNallOd3BIN2lveUt2TFV3blZoR3hpeVRldVdlSzdSTEh0X3RGWURoZzlrVnRnQmRqaEV3NWFVTmtabHFubHREcXdEc2JVTA?oc=5",
+       "source": "iMBC 연예"
+      }
+     ]
+    },
+    {
+     "title": "Greg Roberts, Big Audio Dynamite drummer, dies aged 70",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Greg Roberts, Big Audio Dynamite drummer, dies aged 70",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXdPUTR4dnV5QnMzUVBOeVVtNlZuQmpGeTExaEh5RUpkaTZRYm9IdUQzY01SU0RUVTNuYUpMd0N3N3Mxd0lCcUhfTU1KOThub2x5QVFiZEp3cGVjWGlEdVRMSGFGRVd1MDFucXEwYjZYQ0dPRWNaZkh4Y0pGNlpZbmdJMXJsaEx1TW5wbzdZRzg0WmlMSnc?oc=5",
+       "source": "89 A Rádio Rock"
+      },
+      {
+       "title": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEs1Y2llTWFzTnZWZkFza0MtMlhjWTJaWVhiS19oV2tydTFHZEVpdjVGQS1JNlRuc1d4UGZwZ0FYd1o2a0RzMGhCdkZ6ZUZZOThoNGFYOTRkdFJPMXRPQTVwZ0ZmXzNnQkFKY3FYWW95R1NxMUFYSnRwWlFPd0Vua1NabUFzOVRCcUE3YnVMREk0YnE5dlRxa0VJd1F0clZuZVE?oc=5",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Who was Greg Roberts? The Big Audio Dynamite drummer and Dreadzone founder has died at 70",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1RpNmUtOFM1MnlTWEg5Y2ZYbEY0b0IzaXlWaUJmMndMVnBlU0xaSlJlZEZ3SWhyNVFFM0piTmU2bHFES0xlYllQa09xV29vbjE0d3VISDBsNGc0ZFVhSElrMDZLS3NjRWVtR1NST2ZuVmJwSzRhSlZDeVJqeUtVdGhfOGNJdWUtS2M5Vkxsdy1UNDU2eXRUUEowSV92M0g2bS1uZGZ3?oc=5",
+       "source": "Nacionale"
+      },
+      {
+       "title": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
+       "url": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "전국노래자랑 연말결선, 이찬원→박서진",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "전국노래자랑 연말결선, 이찬원→박서진",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1la3IxdmtkVXM0dDVPTWtUemMxUUNYTmlyZkstMUJVRFBmcFd6VG1FRVI5b296T0U1OG9RYm9wUFJCY2huWVgzR2N0WDZKSFZtTVdBX0FpVUVOYU1acEtSb05vcUw?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "이찬원, 역시 '전국노래자랑'의 아들",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUE5kMWVTa2xHRklTVUJMa0JFOHlaYUt3Z1BaMEZVRUtvQWotMGRHcUZvWkV2blNXTUNxOHFpYXBwYWRKMWR2RnlTa1RDQ2VQZnV4b1BmYTBuZ013MTN5TnNzYTg4UdIBakFVX3lxTE9nNGVFSVV6Wlg5dTBic3BuS3JyejJiNEEwOEFYTW5iel8tZExJbDlwaHI1XzhJWHdvSmtZMEtjTkR1Y1ZLODIxTjNCT3EycnVwYk5xVWxoX3d3djhTUGVfVnlfZkZVVjZPcFE?oc=5",
+       "source": "아이즈(ize)"
+      },
+      {
+       "title": "초대가수 이찬원 씨의 첫사랑 [전국 노래자랑/Korea Sings] | KBS 261227 방송",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5kQUhaYmhLblFmbWRKMmdqekZ3TTlKQWtXR3hMLUxBb0dReGFQZTZFU29IMnhEek9MUUdr?oc=5",
+       "source": "Howl.link"
+      },
+      {
+       "title": "초등학생 참가자에서 축하 가수로…이찬원, ‘전국노래자랑’ 금의환향",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zUWtrNzBHbC1HS0NhbHU3dFRrbF9hZ0hYTlFEZkswTnhydUJVa2Y1MmlnSGpHT0sxRFE3WTh0MFdyMFlsc2RmV0Vyem9zT1hFSTV0MDNwYVdlNlVpNnZfZE1mNA?oc=5",
+       "source": "MHN스포츠"
+      }
+     ]
+    },
+    {
+     "title": "Winner of Christmas Masked Singer revealed as Dermot O'Leary guesses identity",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Winner of Christmas Masked Singer revealed as Dermot O'Leary guesses identity",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWhCUlhtVDN3U2p2UmJWRWoyQTJSRk45U0Y5c2pRTHJSZDJIdzFOcDR0SS1YOWk3bDBJMkxLSV9Ydk0xTUw0SDBTcVRKbUlWYlNUYjRlQ0pmc29lQkNQb3o3dkFWanVXSnRmN2F6OVpQdTYxb2RKSk5qaGFTZEZVeF9ueUNPSHBIMG9PNNIBkgFBVV95cUxPQmNBdDY3bncyN3lTX3BTNkhXUFd4X0haRXdNTjhXa3d1aWdna1J4VnBkOU9ubXNrQUhsOWdESVVJcmRwSVN1cG04dUdqNTA2UUFCT1RvNEsxb0F1NDBLX0lxUzlpczFsbjFpQWl4emFIUS1ROVktaVZjVGpWUnV4X2Zaemp2dkpaZlZHckpvYWFvQQ?oc=5",
+       "source": "The Mirror"
+      },
+      {
+       "title": "The Masked Singer Christmas special 2026 winner revealed as star breaks silence",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnlpbnJ5M0J6bDByNF95SmpuV25neTI3UXR5ZThaUjRTV1hSVl8wMFc0ZDFYbnAwaXctUnpLMjFnd29MX3MxWFFfVXd5VDYyeF9lXzVKQ0szekU0dEQ0dTV5SWEySkdLMFkzOFJLTXRDdklxd1ZxeXoyQUYxa2dsbzBR?oc=5",
+       "source": "Daily Star"
+      },
+      {
+       "title": "The Masked Singer Christmas special fans say the same thing as winner crowned",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGtqeTkzLTg4ZzYzUGFaM0tIWjNRNW5vYkVnMlE1aV9TMUJ2bUV4a213RDhldHdlN0FINzBSZV9NM096a19IMjZrdmxpWnVaTC0yX1g2SEtORFE2dlBFTkRDc3hMY3lQa0ZnNjdlT0J6YWxUQ3hMU01JZWMxUkdYY0hEMWttY2trMG9JbXc1UDFpQdIBlwFBVV95cUxQS1kwcUNoTnpGNzk2TTkweHNab2wzRmlZVGgyWkJwWGM4TmxmT3NSLU5YYzhDZ19lQk1LRWpCcXp6LS1fU1JHeEpJalZoNDZXLVdOa0JJZWtYZUpQZjNfd2cydDZ4cUlfNUlLYV81YlFwLVp4RTBwdS04aWJBWTc1YlRITEVLYzEtSEVaQmxZOEYxMTQ3Y0dZ?oc=5",
+       "source": "Wales Online"
+      },
+      {
+       "title": "Masked Singer Christmas winner revealed as Dermot O’Leary clocks them straight away",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0RnalNxS2JjUEx2Ujl5TjN5U2pFVzRvbEpENjJHT1NFZGk2RjNxLWhfT2dYakNVWkNUU0Nhb1N3MGlYaWZPNkFlMVBSeHZ5RENBeWZWNnRGdlh6dDllX1pYTGJ0dUpaRktPZWlOQkVTMUEtVWxWZWZ2ZGNrS0xEQ0VkTWU5bHIwNDNj?oc=5",
+       "source": "PinkNews"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
