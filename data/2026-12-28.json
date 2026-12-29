@@ -1,0 +1,546 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-29T03:09:58.515239+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 9,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c12~c14 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 830,
+   "issues": [
+    {
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "summary": null,
+     "ai": false,
+     "article_count": 42,
+     "source_count": 37,
+     "links": [
+      {
+       "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON1FUSXdhcEpkZjZudjVYMEI0Z0tlT2dEQklyNU15VWVVT0ZkeFFGS1U1M3pCS3RLaUJTVmZxcVRaWWQwcThmYURMZ0M2T2ttWG45NjB4aXlyd3ZaUXJ3d254SjRMbGxPalI4VkJEeGNJV01BT0pzMnFnYS1hZnRuUlpORmVmOHo5dmRhWGJZaVpxeG0xRDVwUUd2anBzQ0pDbE5qS0tKUUZqYjNBem51QlBNeThyYk92MGhNZnBJdmp6TDBJTHZwbzBKcllMY0JjbktXWWtoMlM4ZVNIMUdEWHUwcGV0aHpDVE9BRmxCOVVmWk5MRWljcHB1Vi0zUkZfbk84?oc=5",
+       "source": "News-Press NOW"
+      },
+      {
+       "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR3FQQzF0czEyd3ZTd2I4STlOYnYwMXQ5MEJQNngwNVEweUNuaFNvRzhSUmpKQU1UbzlmWC1RYThTSmlHVEVVT256bkh5TnFvV1U4azI5QkJESWVNTUJ3eGYyYmFRSE05Q0pETW5UZHYwUHRiai1YTWFERTRLUU1yTWEzNEdvS211Z0FaOWl6OUI5VXZ6aFhTNm02Z0FidnBUMkRSWEdMb2l2bmpQZnBHaE01QnhOUElVQjBhZ19xLTVGbEZjd2JybVZJbnhRWUdDWTZ0Z0E3NTJCdW9YcUNLOHlGM3htSEVuY3REVVpBdw?oc=5",
+       "source": "The Killeen Daily Herald"
+      },
+      {
+       "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS3lWR0FCWUhUbFFtelo4NS1mMlp4RHRCZVdEbV94UDlVbWhXR2ZqMHplbW5oQTFMTmx1S1FLdGVOZ055VFFMTWRRdHk4MURnVUVUUGdtSDg2NzBrdi10eXE3bm9hTmpnU2lUQVlGM2dPVTFpRUNuN2E3RTlTNGMtcHVwSVlJTmlWcUVmZDNMT0ZHOUcwM1JwcGJuSDg1aTFhR3U1ZXRaSWFWYTFYc0JQNG9sM20zVkw3QlJKcDFpMTV1SGlCNHBlM2UwQmlwMjJHaGdxclhaaU4ySW4wNHpkdnl4V2NNRDJxbElDLXpBMjNIak5WZkNXVXhMR0U5RFZXNW12QjJtSjQ?oc=5",
+       "source": "Herald Bulletin"
+      },
+      {
+       "title": "Several killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjdMLThTQm5sb1o4cDlzVlM3bkstUDVrbWl0WFhxR3E0cHgwVlg0YmlnUzhUTS02T1JyMld3LXMtbXROMk1UQXZ5QUpsdUR6Z0JLd0k3RTYzczZqZnc3am1PVzBTbGJ0WkNfY2hhaDBpWFh3c0ZFZk9SRWpFVXcwOThpSG5BUDBHc3RWcHplWFJhZ1BqSm00c2RoVTY2LVpLa3BZcXlqNU5ObmN6d21ZTmJUUGIxTmRiaWxPX3hIUmw4UWtodlBWVTJHWUI5Ylh0MlZBVUNR?oc=5",
+       "source": "KARK"
+      },
+      {
+       "title": "Several dead in stampede at rapper Tiakola's concert",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHl1T2hYa0V5YzNGYm5aTjd1SVpMNHVTeEdSVVFuSmhkR1VPWTlMcVNYZjY4NHBRdW5iMTZZa1ZaYUtrZkJmS2QzMTJ3dUV3VkxZNWh6U2R6NUw1LUpRcUs1NHd2bmFrTnI3SVhsR0U2WU5mcVpkbkE1ZF9ZajhQb2NtR21oX3g0?oc=5",
+       "source": "AOL.com"
+      }
+     ]
+    },
+    {
+     "title": "경찰, 래퍼 등 유흥가 통해 마약 구매·유통 71명 검거",
+     "summary": null,
+     "ai": false,
+     "article_count": 38,
+     "source_count": 32,
+     "links": [
+      {
+       "title": "경찰, 래퍼 등 유흥가 통해 마약 구매·유통 71명 검거",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IZWh6MEJmRVdudC1OZk5HcUk3SW9zZTVQajg3Q1FnaVhBbXU2OFA1TVBEbTA0aTZfaUhUbEQyMDhkeGN3eXRLV1RNVzA5R1lrQ1plNExndTgtMEpKUFJRaDdhbHA4UQ?oc=5",
+       "source": "KBS 뉴스"
+      },
+      {
+       "title": "래퍼·BJ 등 유흥가 마약사범 71명 무더기 검거‥3명 구속",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TRjhJSjR2QzhhZWpDdm4tejJzeklNcFVfb3laRjdZRUZZVkhSX29pMWp5bWMtQXFxVzR2VDhEQTZOSDJmR29RZ1I2VVRZbEVERDZUeHFaOVhudnFHLVNsZmhNYWFPMVJrY2lHaVdEaHdWNFIyQi1DbdIBeEFVX3lxTE5ldUxwa0JHcTkyNy1uenZhc0xSampZc2FBWENwRUFjRVNZbVZGaUZNTG80X1RDZ2FqTUl0cFF6czRzY1ZnenVnbFdKRzBjWGgxbTE4VENXZ3VJc0gyYVdSOE1GRHhEck94Smp2eVMybVp2b0FReVZzSA?oc=5",
+       "source": "MBC 뉴스"
+      },
+      {
+       "title": "강남·이태원 클럽서 마약…경찰, 래퍼·BJ 등 71명 검거",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mcFVZVEh3QmtGUkxjWEIxazBDUFVBTTk5cmR4NUliUGNMQWl1QU0tcUFjNU9XUzAzWG1BRVp3RVVBNDBEb2YxbVFObWxuZkIwMi04UE1KMHRkYWfSAWBBVV95cUxNTWE5X2VBQWFOZFVjdHV1SHljeDFzSm5OV1U0U2RCTDJjc0NxYkpJZkNFbmpNeTcwdzZKdmMydzBuZE5VdVJXeHBmM2ZYbWlVejdpbTgwOEhqTTN5ZjBCUTY?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "강남·이태원 파고든 마약…'투약·유통' 래퍼·BJ 등 71명 입건",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ya3pBam9DNml2a2ljMk5QdDV0dldwSzZnaHRfeE9rZnhHX3ZTYVZWeGpZckJqYXlXdENLaFJPRGNtT3ZkaTJpeXlEeG9tSUhZNldTTlA3bHVhUzI0UTNWVQ?oc=5",
+       "source": "아시아경제"
+      },
+      {
+       "title": "강남·이태원 클럽서 마약 유통에 투약까지…래퍼·BJ 등 71명 검거 · 사건 전말은?",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJT1NZaDBtNUY5YU02NFAtMWVKbERzZjRSdTBIRS1uLTEtZlRWTDBYNmVIb054OFFPaFNBS3hZdlVSamNtdVUwVWFiNkhuUGxOQlBvS2xxMGJnYzVr?oc=5",
+       "source": "서플 뉴스"
+      }
+     ]
+    },
+    {
+     "title": "K팝 판도 뒤흔든다! SM 9인조 新보이그룹 익스틴스(XTNS) 1월 11일 데뷔",
+     "summary": null,
+     "ai": false,
+     "article_count": 25,
+     "source_count": 24,
+     "links": [
+      {
+       "title": "K팝 판도 뒤흔든다! SM 9인조 新보이그룹 익스틴스(XTNS) 1월 11일 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzaXdCdUE2cFd5NkVJTFZnU0h6R0ozUWM0aGNSazY2a1ZFUzlQczB3aUtlc2ZONnBodXFKdXNYcnJ2ZU9jM3BKRmJkbUgwYlJWMDM2eHA4bWU0Y0lFTU9QVHBuWWhlU0U4aDlFX28xM1dUUklw?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "SM, 3년 만에 새 보이그룹 내놓는다…9인조 익스틴스 1월 11일 데뷔 [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tSWYyakNEczdleTkxLXE5aVNFWWs0S0VCYnRWQUZiWmVoYVFhYnEtWW94THpBSFJMS0d6SkVYSnc0amtBYmtkN2U1Y1h2ZEdQVWo3VGJKQQ?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "[공식] SM 신인 보이그룹 익스틴스, 2027년 1월 11일 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kaHNvZmpjQ1ljZFE1UG5kMGZuMDRGM3V2bDJFYmRUX08tazZwcDVVQW5URmxlZHVHWFBBY3VQMktvY1pYTzNiekszdVBrUk16UDNqZFZLLW5HcTJ3N0c2bm1rY2FtanhVWDdUZE13?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "익스틴스, SM 9인조 보이그룹으로 데뷔…틱톡 영상 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1USDVPUFZnak5zc0plS2s5a1dYS1NhVzI4WnVTMXhUeVBrOThXQjdPenMyeUtFRkhiV0l2Vm5LckwxUUFPRXR1c0xKZVdad0pIYURWc0lkQXctcnBZUGdERnlfaDlaUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "SM 새 보이그룹 '익스틴스', 내년 1월11일 데뷔…9인조",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZR2FfR09vaV9YdVdpUENoZDA4NWcwWFRGa3o0SG5UcTFGOHA0cEN2TEJ2SlBOb3pxX0liUTA1V3NWTjIwWTEyNjhWQ0ZNQzdsT29ia0M4cVkxTDBqZHEtbNIBeEFVX3lxTE5BdDV5enhSWE5GdmprYUpiREtEaG1icXNCLTZZWUp2R1NIQ1VuNW0xQWZQXy1QejRUaDZNd3VYVk94X3E2a0xqTmxSUGRNcUJBZTdWdkprNW5aLUVZZmV6bzlfUFAtelpDV1ZSRG1yVXpBb2FuaFZVWQ?oc=5",
+       "source": "뉴시스"
+      }
+     ]
+    },
+    {
+     "title": "'Making the Band' Star Denosh Bennett Dead at 50",
+     "summary": null,
+     "ai": false,
+     "article_count": 23,
+     "source_count": 20,
+     "links": [
+      {
+       "title": "'Making the Band' Star Denosh Bennett Dead at 50",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByd0Z2QmRoR1ZpWS1qVC1nRTdKUkdkLUphbmxSTnhoRGNSZG5nZ2pxUGgzanBQLWczZVRQMU4ya3VabUxsWmpXcEZEV3Q4S2FUQU1UdGwxRGx2ZHpEY1FzNw?oc=5",
+       "source": "TMZ"
+      },
+      {
+       "title": "'Making the Band' Star Denosh Bennett Dead at 50",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNFdjam9JQTRkVjBTd1RqcGM3S3praTBxX0V5bmFXTDBZNzZMbXlqTTdXSjFjc0xTRnIzd1g0SjdNTTVSOXY0cE51T3VzVEF2X01tQzA4ZFdlZ1ozeU9BVXlCNnNRSW81Vk1ZWEpJbjRaTDdfS29sWnhfcm0wU2ZaNDZyd1lmdXhTYVBDc3JvWVR1VHlHOFdnaTdEdlpuZjVDSjVHbjFwSnZ5YUVRbGM1c19VVmZNR1ViLVV3?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Denosh Bennett, 'Making the Band' singer who shared stages with music's biggest stars, dies at 50",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fLWs0UE9EQnc0MDd6SkpFRFFwdkxsWGE2Qk9OTVRrMFdWYzRJeURJWlZlY0dnZHNJaUpGVGdhc3pPbFJwd1dHenhwdjQ4NzkxZ2tkOVhPenRROGhkelVOSElpemxlOHhxelQ1TFdUM1g2T3FXZWlCTWJHOUM2QQ?oc=5",
+       "source": "TheGrio"
+      },
+      {
+       "title": "‘Making the Band’ Alum & Robbie Williams Backup Singer Denosh Bennett Passes Away at 50",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ3NfSXRyMTRNbjFadVdOaUdHOTJyNFpKUnJESkN6X00zZ1ozMHV4T19UNDRpWFVTSmpTY0tvUTZvYVJleXlOcVdhV3ROOHgyRkZfMHlENl9OZXNpUGp2UmFhNWlXUzZ0MEtRemVFV0tBa29tUTg3enlQOG9sQzJodm0yaWxhbXhiLTBxUEt1bTF2RnhoUEhjOWtNSEJqVFFRdXZSZlZ6cklkNnRuSG9xYVU2cnJJRGgzcDc2Z0RRcEs4UjFXQ193VUh0ZFdLQWpOc0o1VmFqZ25sN3Nk?oc=5",
+       "source": "NewsBreak: Local News & Alerts"
+      },
+      {
+       "title": "‘Making the Band’ Alum & Robbie Williams Backup Singer Denosh Bennett Passes Away at 50",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qcEdySjZRdTluRGxEQ3ViTXBQeG45Y3QybUpwbXlBMks0bTFVOHpqSVduMUlmSWEzLVhPaWFTaFhLMDFHamZEemxCVncxc1Awc3Y2M2RrMlhTZUhNb1RGeg?oc=5",
+       "source": "IMDb"
+      }
+     ]
+    },
+    {
+     "title": "카메룬서 래퍼 콘서트 압사 사고…21명 사망·31명 부상(종합)",
+     "summary": null,
+     "ai": false,
+     "article_count": 21,
+     "source_count": 19,
+     "links": [
+      {
+       "title": "카메룬서 래퍼 콘서트 압사 사고…21명 사망·31명 부상(종합)",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DX0xoV2l4WnVmMkMwQUtCcmM4R3B3QUIxa1ZuejNRaEhhRWJsYWdkS2dVd0pBaUQzQ3F6TUo1MGZQMWU5X0R4aFFZWUVFbl91OEx2a1B4eE1UM204Mk1PYnN3?oc=5",
+       "source": "뉴스1"
+      },
+      {
+       "title": "카메룬서 프랑스 래퍼 공연 시작 전 압사 참사…“최소 21명 사망”",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTZpWEtmSkFFNFU3eGc2UVZMZnE3Y0RUWjFBalJjTVYzYWJfbl9GLVdsWWxibWFZR0xPVWZSdllqdm8yMGR5WDB1QjQzdWNtSlVMSkVfZGkwSWNCQ3VLZEttWlg3RTQyV0ZrQXcxanM0dy05d3MzMFFjbG9tVjE1Mll3?oc=5",
+       "source": "한겨레"
+      },
+      {
+       "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…21명 사망(종합)",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3Q21NaHF6X2szVld5eTJlSDZ3Vi15dzVmR1M4Y1I1dUYydDlHdWJ5ZkFOZnc2ajNnZlc3NXpWOE90aHVPbWNfYXRFVGhBUXpsWXhJQkxxRDZndkHSAWBBVV95cUxNcTBrbWRqYUhOWU1JUG1NRzI0Sm92ZENrZkVwMmdNUXNnSzFfMUxFVWdlYVI1aHNpMUdJRjRFSE4tRGZ3cFVJaTB1RzJQRUxnNm85bUlHZXk5X1pDUkhlcG0?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "카메룬 래퍼 콘서트 직전 압사 참사…최소 21명 사망·31명 부상",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnRHJXaHhpYnhnTklKS005czN2MmhNcDFWdmRibzkySFRINHozTmhMUXVsU3plODBSUHc1NlEzcUlvcE50NkhTRDE1UmVtd1NpdERGaGp1bmVENWpCN0NScE5WNDNWNnM?oc=5",
+       "source": "제민일보"
+      },
+      {
+       "title": "프랑스 래퍼 공연 앞두고 카메룬서 압사 사고…21명 사망",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nRHJ6Z285RmlMTzhMVnB3LTlxZGUwTEJLejRTcEtuMnBLenRXT1JEYl9hZktyY3ZZdHZZUDMxMXlzb2plSFpET3V2MjZZSWhiZVgxdmJqVjN1RmtDVGRGOWxqTWxPXzR1b3NuSnl3TVcycFXSAWZBVV95cUxQakl2ckJWNTAySnpuOUkzcFVhZWowa3gzcm9OTXp2SzVYN2swRFU4SW9KWDZXWG5PbjNqUE1SQXJsOE96d3M5SGFSajlkU1lXTlNROGdYcWdrYWNsYm9scnBxVjJJUGc?oc=5",
+       "source": "동아일보"
+      }
+     ]
+    },
+    {
+     "title": "걸그룹·미스트롯·현역가왕 출신 뭉쳤다… 여성 레트로 밴드 '한강시스터즈', 내년 1월 21일 데뷔",
+     "summary": null,
+     "ai": false,
+     "article_count": 14,
+     "source_count": 14,
+     "links": [
+      {
+       "title": "걸그룹·미스트롯·현역가왕 출신 뭉쳤다… 여성 레트로 밴드 '한강시스터즈', 내년 1월 21일 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nS0VLYWVtcElneF81aWw4bHVXcUtfaHlldlM3dk1zVWdkdXRMekRFNlIzZnd6OUMxTkdOblI2VDNhMEVHOWR4SHNDZ1hEU0V0MWtwTHc2d0xqdjdwNmZpNWNDak15ZW0zMHhkRQ?oc=5",
+       "source": "뉴스버즈"
+      },
+      {
+       "title": "걸그룹→트로트→밴드…‘한강시스터즈’로 다시 데뷔한다",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hTTdjekxBWVZqOXVhUkRTdHRRRDFjT2dUZGtqX09DeGFTNTZHeFpUaUZDdHZtOF9zYzVyMnNKRGdwR0VlbExaUjQ0Q0RyQ29XdHRmSk9zRG5TVUJHUFlnN1NOYUlnalAzYUFqbERB?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "레트로 디스코 내세운 여성 밴드 한강시스터즈 1월 21일 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WeklYamtUaDc1VzR0THQwdlpXWGVhTENaTHZROTZ2QzZRWVo5VTZRZzdGYVRMbTFnMUVPZ2tYOGJ5VGJ5cFdGQ3ZHcHVnSnF4c3piMVdZOVFITkVvUmoyaUpSaDdMVC1DRWhrUkVGd25QQUU?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "미스트롯·현역가왕 모였다…4인조 레트로 밴드 ‘한강시스터즈’ 1월21일 정식 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VYmVOQ1N3LW5rdmoxNTdwV1VfS0VIU1FmRmNOZTFCdzdJeWo4Q0hhQUJoNHlyQ0FDUWlSdkRCVFRzVEdxb2NPeEZyeDdNSEc5?oc=5",
+       "source": "문화일보"
+      },
+      {
+       "title": "‘미스트롯’ 두리·걸스데이 출신 혜리 뭉쳤다…레트로 밴드 한강시스터즈, 내년 1월 21일 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Xa0t3MEM5VldOOW16bDF5VXlwNDI2X2s3dGRtQzdOS1E0N1hWSGtCbC1kU1hwMjVkU0RPRDY2NnJwMkxEdkFvb2pwcHNwV01tZEFxX2lQNEtpcEE?oc=5",
+       "source": "일간스포츠"
+      }
+     ]
+    },
+    {
+     "title": "MTV’s ‘Making The Band’ Star Dies on Christmas Day at 50 After Six-Year Cancer Battle",
+     "summary": null,
+     "ai": false,
+     "article_count": 11,
+     "source_count": 10,
+     "links": [
+      {
+       "title": "MTV’s ‘Making The Band’ Star Dies on Christmas Day at 50 After Six-Year Cancer Battle",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHQ0VzJ0d3dzaGxGZE4zLXhCMGtWOUN0aWs4SlhDWkhhLURNWHpESTQzLVo3bXIzTURMX2JIWUxCZmwwdUtvdmstNFVVbnZodTBMcC1sLWg5bG0zYjBROXZKTE91bUhyNVZVMDMtVGNMR0U1YWRXVVV4YWJYTVI4ZGxPLV9FOGktU1FCZlFnZURqclg4TWxERkFXUXNUdXVYa2VaVE5lYWc1RDRCbm5Fb2dlWENXdw?oc=5",
+       "source": "VICE"
+      },
+      {
+       "title": "‘Making the Band’ Star Dies at 50 on Christmas Day",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTQ1a0Y0TzR4a2JhSzNXbXFjcDVNcmQ3UDA2b3ZLZUR2VXc0eVN0RnEwX0pZWkxhaldKZDJkeEQwVTMwSXFQS0djdTlnNXpUSTg2RFd0NnNwSkpyYWFvQU5haW9pWGVGWDh6MkFwS1RtQmZ4Z1Z4dlVhakFIWFYwOWdyUW9WM3M2aWEtOXBOTDZLbWZMQ2I1OTdXZW90NHZEUTRFd0I5ckE?oc=5",
+       "source": "NewsBreak: Local News & Alerts"
+      },
+      {
+       "title": "Making the Band’s Denosh Bennett dies aged 50 after six-year cancer battle",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUHAtY2VHY3JhZ2ptZ3puck5kOFI1b1JsZEdCc0JVT21qTi1HR1JyTFczV0ozOEhOSHBVNzZvQWxMOFFXQi00dE42XzZSZWRtcGJXdnJIUHZ3MDBaZHlubG5IdjR4S3BGLTZxN3JpekdqckRpWGxKU1Y2ZTJvS3ExWQ?oc=5",
+       "source": "PinkNews"
+      },
+      {
+       "title": "Denosh Bennett, 'Making the Band' star, dies on Christmas at 50",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcnRWVEo2SHFDMkVCYnBlamZkX2lDRnNVZHcyS3d6QWNTZHNuZVVnNTBQMW1aVFo0WlZYMnBaNmp5dFAtb0tKU0lWSmFkRkRwR3k4d1BwOEhtY0FEd3hSbUdjYk9BOHFsYXMzYlg4Z3djOTNaNFRIZl9YSWdldjF5Sy1rQ3JOYVJJZzM0UXVOTC1RTDFkZW5YWkszUTFBWDNFSUl3UGtaV2g4VTRjSVZPajkwT3ZGQQ?oc=5",
+       "source": "Detroit Free Press"
+      },
+      {
+       "title": "Denosh Bennett, 'Making the Band' star, dies on Christmas at 50",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUlLb3Y2SHk5cU0wOUprNThLOGFWdlp3WlNiLTRqMkRZS3JWbmVpa1AxcEVFYWdjazFRUDV5WEpUNW1IbkJiWTBrMGhfcGdiVmFzU0VXLVpOcDFsOEdsU3NpMkxsb193Y01xTFc3dHNGT3ZEWkJrSGdPeVFhTTMzSQ?oc=5",
+       "source": "AOL.com"
+      }
+     ]
+    },
+    {
+     "title": "김준수, 29일 ‘낙필성서’ 중국 현지 정식 음원 발매… JX 투어서 선보인 중국어 커버곡 中 저우좡 관광 홍보 주제곡으로",
+     "summary": null,
+     "ai": false,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "김준수, 29일 ‘낙필성서’ 중국 현지 정식 음원 발매… JX 투어서 선보인 중국어 커버곡 中 저우좡 관광 홍보 주제곡으로",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBck1fNmpwdl9USkEtT3I5QXFTZTFFeG90c0I1d05lcldzLW9LNzZjS0RCWmdqMGhkeDM1R3k0N3pPcjdGSER3d2pqelloVXYtOFZkck9IWkR3cE5hY2FBdjlWVDNnNV9PVVE?oc=5",
+       "source": "전북제일신문"
+      },
+      {
+       "title": "김준수, 29일 ‘낙필성서’ 중국 현지 정식 음원 발매… JX 투어서 선보인 중국어 커버곡 中 저우좡 관광 홍보 주제곡으로",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByQWNQNFgxYWd3blA1ZzdCMGxHeVV2NWVzMlRKTXJjbGlfeDc1UU0tZVhOMkdQVUItS3ZSb3BUcmQ3SWxPWmUydDh0SEtEY0xZMmpxdXllVU9wby0xbE1nX1dUdlZlcmRz?oc=5",
+       "source": "IPC종합뉴스"
+      },
+      {
+       "title": "김준수, 29일 ‘낙필성서’ 중국 현지 정식 음원 발매… JX 투어서 선보인 중국어 커버곡 中 저우좡 관광 홍보 주제곡으로",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DaTJ4TUZTUFdhVXJwTE5HWHhVcUxhWF9QdnM0a2hLTzNIMjZtdVkwT0hvRkJwaWNGY0lUa2psTE1rSm82NlZZTy00OC1zOFlQcXFmMjZPRUFRS3h0T3daZHBMSVhlYmRjNGxLaUNHZw?oc=5",
+       "source": "서프라이즈뉴스"
+      },
+      {
+       "title": "김준수, 29일(화) ‘낙필성서’ 중국 현지 정식 음원 발매!",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tNEZjZUFOMkRmcXhHZnVqYkE5UGpNdlpEV29YWjNteEYxRllSalR4UVQtVldsYXAydnVrZmdFTF92WUlHbVNuaVVCRjhKVWV0SmY0VUc4U3M1N09QMlJIQVlEQlBlV0ZsaHZR?oc=5",
+       "source": "뉴스인"
+      },
+      {
+       "title": "김준수, 29일 ‘낙필성서’ 中 정식 음원 발매....커버곡 →관광 홍보 주제곡 됐다",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zOWQ2U3oyMS1WRmRtV2NEbkFzS0hnLXc5Q0pybE9tVE9CaVRzUHRvQmVHRmRxbHNfVVNJTW5Va3YyR0Q1NkUxNFZ1b3Rjb1RzeVA0?oc=5",
+       "source": "entersia.net"
+      }
+     ]
+    },
+    {
+     "title": "핑클, 22년 만에 KBS 설 특집 '나우핑클'로 컴백",
+     "summary": "그룹 핑클이 22년 만에 완전체 컴백 무대를 선보인다. KBS는 설 특집 컴백쇼로 '나우핑클' 편성을 확정했다. 이번 활동은 내년 1월 '핑클컴퍼니'를 시작으로 설 특집쇼 '나우핑클'로 이어질 예정이다. 핑클 멤버들은 오랜 공백을 깨고 다시 모여 완전체 무대를 펼친다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "'원조 요정' 핑클, 22년만에 컴백...KBS2 설 특집쇼 '나우핑클'",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XSXZRVkx2bk5FS0kzQVNKYXducTBIUHh5bnhZUkl3bWlWQzllQlBNd3ZRODh4QU45LXN5MGdzNmFsUUViaFRQeHJfcUtvdkpac19TLW5acmJIa2xIalZKY09Sa0E4QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "'원조 요정' 핑클, 22년 만에 완전체 컴백 무대…설 특집 '나우핑클' 개최",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAweW1fcUNWRk9DemJxeF9mOUhYa3NMQ2RJVWxnMlpFdUttVzdDTDlqbndUaFpWTFhPRVAzZDNFS293eVJ3czAxOVNncGhfeFFyaWMySEo4SnZzOXZtR1BPMA?oc=5",
+       "source": "iMBC 연예"
+      },
+      {
+       "title": "핑클, 22년 만에 완전체 컴백…KBS 설 특집 '나우핑클' 출격",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qR0tUMDBKdllzZVo3REQzLUdRTmNBQmJoSzk5ckRMaXk0emg5X19FcFpFYzlfWnh2YUxQckNkUW5tX01paUNDdlNXWlZJaWZmaGhFd1B5MjdCX09meFFkWNIBeEFVX3lxTE15bllnY1VTWFFabzNBMjhQTkJrdXJ5N1U0SkNEcHEtb3QxcmVUT3BQSzBPR2cyNWczdG5xY1JIVE8yMDVnRXFMdnBnUWExWS1IdXF3R1VUN290UWFLSzRkNWlnQWJmb3BWUFJRN1RIY2NvZFU1cTBnUg?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "핑클, 22년 만에 완전체 컴백…KBS 설 특집 ‘나우핑클’ 출격",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zWURZUjl6YTBaYzhsWmZ0TXR1YzNpYmxHNzlNOGNaQWQ0dU5Ga2JsNnRYSzdWWF9iOTJVb0lpcktURnlrcnhobUlFQkdSYVA5bHRXLW1BeXFaXzZLNTRXUk92MHNhcXNkRVhxX2twYk84eEFEV3fSAWZBVV95cUxPNE1jOWJsT2stT3RnczFhY1RRRmkzdFpoSjUzYkZ5bEJoZjVOOVhYcVIxUWhGcDZFeDZJVkFreDBtZm5VZkNOWnUxOTY1Z2dGbmFnY2l2QUtSVEVfcGllZ1JEbkJtQkE?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "KBS, 핑클 '설 컴백쇼' 편성…22년 만에 완전체 무대",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uSEE2MG1hVVZLRFRRYTdiaWNxNlNydURaX0pqWjRFRGttUHo4OS1mY2FtWV9oZzVWWE5XYjhhalZseUJwMHIwZHBtMXNaZ1lBQmJjUDFaY3Q3VzdXX0dvTTJR?oc=5",
+       "source": "청년일보"
+      }
+     ]
+    },
+    {
+     "title": "'쇼미더머니' 출연 래퍼·유명 BJ 등 마약사범 71명 검거",
+     "summary": "'쇼미더머니' 출연 래퍼와 유명 인터넷 방송인 등이 마약 투약 혐의로 경찰에 대거 적발됐다. 검거된 인원은 총 71명으로, 20대 남성 래퍼와 유명 여성 BJ, 유튜버 등이 포함됐다. 이번 사건은 클럽 등 유흥가를 중심으로 적발됐으며, 래퍼의 경우 LSD 등을 투약한 혐의를 받는다. 적발된 마약사범 가운데 10대에서 30대 비중이 87%에 달하는 것으로 파악됐다.",
+     "ai": true,
+     "article_count": 9,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "'쇼미더머니' 출연 래퍼, LSD 투약…유명 女BJ 등 71명 무더기 검거",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53ci00TE5RS2NXc1BqYU4wYlU1SHNjamhucGJxTnhNV0dCa3lJc1F2Qm9zclVoZExOYlNGdXBMbUNMeU5JOUFyak42THhGaTN3a3Y5LWhDTGtvSDJwaXZOZnpXZDZZeVpIZHdUSHc5MldMcFhyNHBqWtIBeEFVX3lxTE53ci00TE5RS2NXc1BqYU4wYlU1SHNjamhucGJxTnhNV0dCa3lJc1F2Qm9zclVoZExOYlNGdXBMbUNMeU5JOUFyak42THhGaTN3a3Y5LWhDTGtvSDJwaXZOZnpXZDZZeVpIZHdUSHc5MldMcFhyNHBqWg?oc=5",
+       "source": "뉴시스"
+      },
+      {
+       "title": "‘쇼미더머니’ 래퍼·유명 BJ까지 연루…마약사범 71명 무더기 검거",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jb1IyWTd3dlk0MzZWLTFMVW1maGpmNGpGc25iU3QwQ0JSSENobXBuNXdVR2l2V2gxZF9sRENSMDhXbHJiM0s3MWFKMERWQTlDSXZuSDAtTFUyME9xaVHSAWNBVV95cUxONV95Q2RINDBfSkFFTzlfMnhGdzZwNkVZaTdrLUdDZjFJYVA1cG9OYktVYm5meHdycnA5S0RXMDVDNlRja0stcVhkXzJ4SzdleHBYRmltV0NrbzVad1d2b1p2NDg?oc=5",
+       "source": "채널A"
+      },
+      {
+       "title": "'쇼미' 래퍼에 BJ까지 줄줄이…클럽 털자 무더기 검거 [지금이뉴스]",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1palFFb1FJaXJBMDAxSVBkaW9wQXh4S0ZzWFVuY2hSUmlTY0lEZ0ozby15TlVBWUQxQzVKOTlKVUdkMHNYa0lkSE8yQkktM3NWSVlMdU1McmhCV0E1UWxzbmJtc3hHbUd2a3VCTjE2cjlHYjFhVEE?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "또 마약 파문..\"'쇼미더머니' 20대 男래퍼·女BJ 포함 71명, 무더기 검거\"",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwUDlnV0hHVnZuLU5vMngtN1gzamJJNm1CaXpyVExteEwtSEo2UE5zVTBLbk9Mc1RuODk1N0NpcDhvM2lzTEdRejhHX0F4WEZkR2x2TExTemswZ09LWTFGOVljT2ktS3NXS1BSYVlZV1cyM0E?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "'쇼미더머니' 출신 20대 래퍼, 마약 투약 혐의 송치…유명 BJ·유튜버도 적발",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdGpWQnU4eGVRNVBEYjVUclJENmQ2a1R4NldWNGFISG1IUUdSbVYzaTNEZVJqWmxEcDNvdzdoZ09hUGZHcGtFVXk1emw5dFNJUzZ0NlpQSVEwYXNFVmltWTdGU29EN3pLUFZNRjVBV19rQVVaOVlFUC11dERXWWxuM1dJTUk?oc=5",
+       "source": "스포츠조선"
+      }
+     ]
+    },
+    {
+     "title": "KBS, 설 특집 핑클 컴백쇼 '나우핑클' 개최 발표",
+     "summary": "KBS가 설 특집 공연으로 걸그룹 핑클의 컴백쇼 '나우핑클'을 개최한다고 28일 발표했다. 매체에 따라 행사 개최 일정은 장충체육관에서 열리는 1월 21일, 1월 27일, 내년 2월 7일 등으로 다양하게 보도됐다. 핑클은 이번 공연을 통해 22년 만에 다시 뭉쳐 무대를 선보인다. KBS는 명절을 맞아 핑클의 완전체 컴백 공연을 시청자들에게 공개할 예정이다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "핑클, KBS 설 특집 컴백쇼 ‘나우핑클’ 내년 2월 7일 공개 [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HdmE2RGwzZDUwLVpFUDdEZDhjOEx1SUJWQUZIVGlicjd5bmdPQjNWcEk4QVNNREI5dmxFQS1tY1N6OEt6V0w0WFZCWWhlUnBYdS1xZEhtSk1DTTNQUnQwOV9PU2UyZw?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "핑클, 설 특집 컴백쇼 '나우핑클' 개최",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zNFdUczltcHpIMXBOUDZRRDZIcnFKTExYc0ZTTE5vbnoybndqc0lqY3RaRXVwX1p1S0VSUkVLeFgyYkFwYlVBVWVqTm9SZzR6dmlfa1BSOG9xbHpDVTdNWjlNUk8?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "KBS, 2007 설 특집 핑클 컴백쇼 ‘나우핑클’ 개최",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05R3k3bFBXaWEwQW44OFRicmxoVVkxWmJST1ZJT2pDV2QxM0tocElOcGl4SjVZSmpobUhJajJTaUpEUXVNck1qTmF2clJScV9RY2VPY2NLSU5lZnZuLVHSAWNBVV95cUxOQ2YwaTFUNmpNR0kyMkRfdTVUeUlZSUtWM2tKUGxmT0l3aVV0bTVuaVIzandPSzloSGcydE9mQ2JDMGNYWUpjZDF2X2VaajV5ajFWVzE1YWZVUmw1V3FxVHB6dGs?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
+       "url": "https://www.yna.co.kr/view/AKR20261228107000005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zblFXUk1mUG5oTWNpendpZklXRWhodHNOODJPSEZQM1RFdDJEel80R04zVXo2YVllS0NVRVlMdmxiY0gxaC1rMFdBZFBtRllSS2tKLTEwZTIyNkHSAWBBVV95cUxNWDRmclRXWUhLUmFWVXJuMnRlZGFaaWtnRXVJUEgzNFJrQ1dVM2Q5Wk5GVWdfaVVIVU94MmlDM0RPWUE1RDExTzdiRGVGcDdoaHBESi0yZ1Q1ZlhlRTVGU2M?oc=5",
+       "source": "연합뉴스"
+      }
+     ]
+    },
+    {
+     "title": "뉴진스 해린, 혜인과의 2인조 컴백 앞두고 심경 밝혀",
+     "summary": "뉴진스 해린이 혜인과의 2인조 컴백을 앞두고 인터뷰와 화보를 통해 심경을 전했다. 해린은 자신에 대한 믿음이 변함없으며 나 자신을 사랑하는 마음을 잃고 싶지 않다고 언급했다. 아울러 스스로를 믿으며 꾸준히 앞으로 나아가고 싶다는 뜻을 함께 나타냈다. 해린과 혜인은 2인조 형태의 뉴진스 활동을 준비하고 있다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "해린, 혜인과 뉴진스 2인조 컴백 앞두고 “나에 대한 믿음 변함없다”",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xbkZaQWRDSkNrdjZWNExSSDhPMlRPN0k3M0Z1THJrbWJ4Rjc1aFlqNFozdGYwR0R3Skp6eHpLdXVpeW83MDBEeV9OREZtNzg2QmhEOHI3Zy0zSXhfdmJ3RkdkaFBGaXRfSmNXeXNidnpTckMwZXNMUGgyOA?oc=5",
+       "source": "뉴스엔"
+      },
+      {
+       "title": "뉴진스 해린, 혜인과 2인조 컴백 앞두고 밝힌 속내 \"나 자신을 믿는다\"",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEFycHVucEdsR3gxNEpNUlhOblFheTJZSk5MbURMbU1oLW1pVDNJSU9jZHU0VmlfSk1zbGtBLWRkWTFKVl9wcFR0NjdYaERnZXVqN201WHZTU0l3OEx0TzdBNkhuekVxaGI3ZXBHOEJBdm9GdUZOMDEwMGdnQy02ak1IYTQ?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "해린, 2인 뉴진스 컴백 앞두고⋯\"나 자신 사랑하는 마음 잃고 싶지 않아\"",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05cERkVVRyN1hINjJCMkxVbDZoblRTLXBhRVRpWXlnLUJRcTU4ejVjRVA1dkNkWjlYZUdlSjhVdkpDcDNjd1FKN0l4S1h6NGc?oc=5",
+       "source": "조이뉴스24"
+      },
+      {
+       "title": "해린, 뉴진스 2인조 컴백 앞두고…“나 자신을 믿겠다” [화보]",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10all2T2FpZ2QyV0VzS2FVbE44SEZVWk04Yk13LUdlLXM4TUtWWUhpV2hianVPdVBOMlpnRGxxUmF3TTkwZ0tYMmdsUXpnOExYZFNr?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "뉴진스 해린, 2인조 컴백 앞두고 밝힌 속내 \"나 자신을 믿겠다\"",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02Y09HWjFsbC14N0dyMmI0bmNMMkczM0lveC1jTFpienBLSUxlMElTU2N4Zmk4eTVlMTAyU1hnYWdiNUxSd0FYUlZ0aWpXRUUyZmh0d3E0bml0bzc3VW5zNlUwRGZKdWhnTWtBbdIBbEFVX3lxTE02Y09HWjFsbC14N0dyMmI0bmNMMkczM0lveC1jTFpienBLSUxlMElTU2N4Zmk4eTVlMTAyU1hnYWdiNUxSd0FYUlZ0aWpXRUUyZmh0d3E0bml0bzc3VW5zNlUwRGZKdWhnTWtBbQ?oc=5",
+       "source": "SBS연예뉴스"
+      }
+     ]
+    },
+    {
+     "title": "보이프렌드 정민, 첫 솔로 정규앨범 발매",
+     "summary": "그룹 보이프렌드의 정민이 데뷔 15년 만에 첫 솔로 정규앨범 '사일런트 블루'를 발매한다. 이번 앨범은 정민이 14곡 전곡의 프로듀싱에 참여했다. 발매 시기는 보도에 따라 1월 2일, 내년, 또는 2027년으로 전해졌다. 정민이 솔로 정규앨범을 발매하는 것은 데뷔 후 처음이다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "보이프렌드 정민, 데뷔 15년 만에 첫 솔로 정규앨범…14곡 전곡 프로듀싱 참여",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvUTVhakpqNTROVlRaTUpHa1dJUm1VNHJzNllaT1dLMW5DS1dZNGZSYWdTOEU3QnM4WWxYZ2lTaG8xTS1JckhBSnM0LWYwSjZUeHZOMlc1TlNnZVFrWFRDaQ?oc=5",
+       "source": "데일리안"
+      },
+      {
+       "title": "보이프렌드 정민, 1월 2일 첫 솔로 정규앨범 발매…전곡 프로듀싱 참여",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95Ulh3NHVlcHRIaWNIVjZBMHNpSU1lVjRLa1VucDJqZnBOVDVVTmRsUnhGa2pPNzFLb3AtNlNTNHNFRWw0TllMOThXOFBvNGRyLVJaRHBDaTZFTTRfQjU3RWdMUVcxSkJUZmllUFlxTWZrRnVCU0E?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "보이프렌드 정민, 내년 첫 솔로 정규앨범 발매…14곡 전곡 프로듀싱",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xTlQ2QzVvME9mMThHTjI3Y3lQUkNUYzhGdVB2S1NxYTF4WmQtVzVxRFd2S0dfSDg1eVo1cENkWWFYazB0TjNtZktGQk1VYW9UMVZBWXBfN2hQWk0?oc=5",
+       "source": "텐아시아"
+      },
+      {
+       "title": "보이프렌드 정민, 데뷔 첫 솔로 정규앨범 '사일런트 블루' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hUGd6VlJoNGRZQWE4eWtQMmU2Z2duVVBORHJ2MWcwRVBuVnA3NE9lN0hENzJyTTdndFJXNVZibHJWUFFqTGxwMjlXRlhoZ2JNOVZQcDdKdXhtamJhTU9VLTk4OVI?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "보이프렌드 정민, 2027년 솔로 정규앨범 발매…데뷔 후 처음",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tamxpX1lkMmlfaDNMQUZXaE5DWmsxVW04TDRUMFFtUS11cUtSN2didmVmUWtRb1I2dGhxNDZ4RW1uZ3FydlQ4YU9LQzNjYl9EVXgweUtCWV8yTzUt0gFXQVVfeXFMTTg3RmMwU2ptc19NUEcwWmZyR2hpZ1VCTU53MldfRzF5LW1LUHc3dFdZcGhELUdUSnBDV2x5eVJCMWJENjBfc0NzYUpPMXF2NWF2ZWQzM19F?oc=5",
+       "source": "더팩트"
+      }
+     ]
+    },
+    {
+     "title": "SM 신인 보이그룹 XTNS 1월 11일 데뷔",
+     "summary": "SM엔터테인먼트가 신인 보이그룹을 선보이며 데뷔 일정을 알렸다. 신인 보이그룹의 이름은 XTNS(보도에 따라 Exstinc, Xtns로 표기)이며, 9인조로 구성되었다. 이들은 1월 11일(일부 보도 2027년 1월 11일)에 데뷔할 예정이다. SM엔터테인먼트는 1월 데뷔를 앞두고 해당 그룹을 공개했다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "SM Launches New Boy Group... 'Exstinc' to Debut on January 11",
+       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SZTR1cDJVcEZxWlNEQ01Hak9mRGNxWFUtZ2ZqN2ZnNXZZX1pjOHRuZWZ3VndIbFZTNS1xbHA5WDExb1gy?oc=5",
+       "source": "DIPE.CO.KR"
+      },
+      {
+       "title": "SM′s new boy group XTNS to debut on Jan. 11",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BUkVNYUVXODhpTHd3RnNZOG5WcldIVHhHWVZheUFxNVY0bi0wOFVab3JvLTVnU1JBVFJpZFBudWljbU5veEVxRlZKclRBZk1qRVYzVlhVb29OMWp20gFXQVVfeXFMTlNDczRoZ1ZSWjV4VkRQUk5qaEI0dS1XWm5lMnVJM0JjbUNrclo2Wmk3elZ1b2Y2Wk5TY2FQMXY1WVpLUGx0NkRNc3lKUHd5RVg1UnBuQ0pn?oc=5",
+       "source": "K-VIBE"
+      },
+      {
+       "title": "SM's new boy group Xtns to debut next month",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mbDJDZVZLbVl2LVNEb2djdkx0S2FnQkVlSlVRM3Z6djhRZ2k0eEhqUWs5ejh1U1lYU0hSWDZ1TXQ2Y1o4bDVUb21vME5SajFpMTBIVXBCdFM5Zw?oc=5",
+       "source": "Yonhap News Agency"
+      },
+      {
+       "title": "SM unveils 9-member boy group XTNS ahead of January debut",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0hWcWZpZGN4bUtFS1ZDbU9GNGFzbjgtREFTOEdiMG1CNDVCY0htaTZfQWZjYjJISi1FRVl5SGx0dzROay1ZT1Bralo5TF92Z1RuQXMtUERKTGVZbUV4elpVay1yd2VPRWhkZjFGYURqbmxhZk15R2hSbHhaLUtXSEstQUQ4MXQyb0ZYQ2ptSXM4SzVOT0huVUZUNXJRb2owM29TSGExaDBJVFhYblZ0RmhPMk81d9IBuwFBVV95cUxQZEFaR1dnLTRjR0JnNnZnam9mZmlZemtfd2pYOUFSM0ZRa3dvMk4zNHlYNDc2OE96MWtieV9Cb0ozRDdfUWxLajRZeTVhQ2kxRjFpREJlNF82NUk4azJydnphVjE3UTNnQjVIR2lHS2hLNTZGOXpwYjNPVHRyNlZFelVMQ3NrSEZVNjg3UTNGVUE4LUE4VnNtOGJpemtGOERiVVBxdDlaNThncUxjR0hveWtpZy1VNmZ4R2VN?oc=5",
+       "source": "The Korea Times"
+      },
+      {
+       "title": "SM Entertainment Debuts Nine-Member Boy Group XTNS on January 11, 2027",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDR0bVRyVkx4X2hZcFhWd194TWpMVF9IZW9venZrVS0xWmk0TWF5TzdSS09yYWxOdGV0SXNic0FRQjU1VGNhdDd5V1RKRW41YWNzU2ZDU1NiYTI0eWE1SXducUZDMGpYblF0azEydXkxRnotYlVWWi0yTWlPVUdlcnF3U3pqc1Y0UE56UjRR?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "마약 투약 혐의로 래퍼·BJ 등 71명 검거",
+     "summary": "마약을 투약하고 거래한 혐의 등으로 '쇼미더머니' 출신 유명 래퍼를 비롯한 71명이 무더기로 경찰에 검거됐다. 검거된 인원에는 래퍼뿐만 아니라 인터넷 방송 BJ, 유튜버, 유흥접객원 등이 포함되어 있다. 이들은 마약을 하고 놀아주면 팁 100만 원을 준다는 제안을 주고받은 것으로 전해졌다. 주요 매체들은 이들이 마약 혐의로 덜미를 잡혔다고 보도했다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "“마약하고 놀면 팁 100만원”…‘쇼미’ 유명 래퍼도 딱걸렸다, 무슨 일",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmNnM2JXTks3NVhoUjFyNUNHNmZxZFR0bU9hcE1NNmNwcUg3THo4VUxLQW5hN1ExNXRQUHRGY0E2YVFuN01fWDRJZjZZajc2QlplRXp3?oc=5",
+       "source": "중앙일보"
+      },
+      {
+       "title": "“마약하고 놀면 팁 100만원”…래퍼·BJ·유튜버 등 71명 검거",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RVjVnczYyZHhRVThOWWtyejAtakVLVDZKVEVSUTNWcE16aXRGaWZDWXV6TFFqRm55aC0xMVFIUzhJcUFvaldyMjJrRHRhcnZyNVlVOEx5bFlmVnB0T0VaeUF4eG1sOWxXSlNCdlFERFN5Wk12UEHSAWZBVV95cUxPY1A5aUJTZlg1a1g1M3ZRQmdMbzlkQ3FoSU9TZzYxeEpDWW9ySldndkdtaFhqdHhmb195eEhvbzVCSk9KVjJQbVpDVmxnYUtxclZRbV9Kdk5hcnlTajZsQzJwUmZYd1E?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "\"마약 하면 팁 100만원\"…`쇼미` 출신 래퍼 등 71명 무더기 검거 [MD이슈]",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TMm5YY2F0em1fdmV5ZzlaZlNLMUtXaGRmTndfRnEtdWVOSUgxRDJpeXVzdUV3QkUxSmVpM0xVZGMxZ0J4dHJVYjVwYjlUOFhWcHB4OWc2X0dsNkJfMzJnaXY2NjIzUQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "\"마약하고 놀아주면 팁 100만원\"…유명 래퍼·BJ·유흥접객원 등 71명 검거",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVENUQTNvMjVoOFR1NTlscC1OYjhzTHZtc1RSZUpkSnNfRWNHbE5oS29QdmlqLUVlY25jYmx6dTBpX2tfRXluQU1yWWtvUjdtR3lEQkdNSmdZXzRha2pGY3VpV2RMSUw1ME0wY1AzMDhWb1lEekdN?oc=5",
+       "source": "부산일보"
+      },
+      {
+       "title": "[속보] \"같이하면 팁 100만원\"⋯래퍼·BJ 등 71명 마약 덜미",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ud3NSVV9ZS18yT2g5anA5VXU5cnRMQkJrNUpOYlZVajJtbUFudW9Ldl9nUFgtM0swbngzdlZ1UFo0U0tDaHVxeUxZOA?oc=5",
+       "source": "아이뉴스24"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
