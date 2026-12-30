@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-30T01:28:24.398976+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 9,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 822,
+   "issues": [
+    {
+     "title": "래퍼 퓨처, 전 연인에 성폭행 및 가정폭력 혐의로 피소",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+       "url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Future’s ex-girlfriend sues rapper for rape, domestic violence",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlItN0JPVXRYbk03dXRUMnAyamwybFdULThnakV6YU9BTnVrWDlIOWd6NDRGUkFUWlBqMHdvY3hWTWJ2QTA3OFh0d3hRRU9keFZFRVVIamloNGZ0UFRERTN3OFF1NkdIOHJoVnQ0T2NNQ3hDLXFuMG1oY1VrWGlTV0ZfS2xxRERBam02UE5YX093am5RVUl2dWx2UE1oYWM?oc=5",
+       "source": "Paste Magazine"
+      },
+      {
+       "title": "Future’s Ex-Girlfriend Accuses Him of Rape and Domestic Violence in Lawsuit",
+       "url": "https://www.rollingstone.com/music/music-news/future-ex-girlfriend-rape-domestic-violence-lawsuit-1235684149/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Rapper Future Sued by Ex for Sexual Assault, Domestic Violence",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZRWhFLTItMmZTbW5mdC1SLW5pZGFvV0x0eDZaN3RBY05qYThVUEJEemZfRkZJWFpFa08tQWE4YXNENEVwMjJwVHZOUzdrckp4ZnJuSTVmR0JXaWI1SVczNmIxLWJOcEhzRlhEMVFCYjBIZXBQVkoxZw?oc=5",
+       "source": "Yahoo News Singapore"
+      },
+      {
+       "title": "Rapper Future Sued by Ex for Sexual Assault, Domestic Violence",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFh0eDUzTnB5YzJrR0hFcjZSWFNBenZGcVVyRjR2VEs3dFFxcF9rYy11UFlRWi1sN3pKZDF0UldHOG9DeFlRNWEwXzRtcjhGaE9pY0s0WF9Yb3JlZTFJNlYtb05odE1JSE1rdTgwLW1HV3VhLTl3NnJ2dmNRcWJiLUNGZ3hPZ21jTjYxdU1DOUN4YW43TnA1VXIyeVZxc3c?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "아웅산 수치 아들, 가수 비에 미얀마 공연 취소 공식 요구",
+     "summary": null,
+     "ai": false,
+     "article_count": 20,
+     "source_count": 19,
+     "links": [
+      {
+       "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yWmxoM3BObWZhQ2I4ajVaeFBzeGFSY05GdDZPU2VVOHl0VmpxVWRBb1JiN2VOMmRCWDRYcVRzTllvRHhDV3pVNkptZkZ3V1UtUUFLeElja2JVbUnSAWBBVV95cUxPWkJCUkQ3czJXT0Q5cDU5akVYUXhtSlB5VnpBM1d2a05DTVloRmZ0TDhQWk1jRTJpNkJqX1dneUZ3X3FiNUVRQkFEc0sxTEJfdjNsWTk5enV6cTNJaXczT0s?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+       "url": "https://www.yna.co.kr/view/AKR20261229177200084",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "아웅산 수치 아들, 가수 비 미얀마 공연 취소 요구",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zb2xsNV9fdHdEQk0tajh3WV9lS05iLW1xcDJCbGdUV1ZSNFl6SHlpd1MzOUgtQ0Ntelo0RW5kaUs3YjhCbnBrMjJWbmpYNUJ5aFVyU0JXeTZLUF9ucXNHQk1aWER3UkE?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "미얀마 아웅 산 수치 고문 아들, 가수 비에 공연 취소 요청",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMR0JRdnFEUWJtdzhzUW5HeC1PbDk0RWZzZ3VPZW5lZzdSb2o5clluTVhvblE1eEZkM2JKdElQV2cwU19ONEZNTTNla2lLRFVRN1A2LVZKVU15SU0?oc=5",
+       "source": "KBS 뉴스"
+      },
+      {
+       "title": "아웅산 수치 아들, 가수 비에 미얀마 공연 취소 촉구…\"군부 범죄 미화 우려\"",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JeVhNNzNRMGd3U1ppenpGcmxWY2ZHVkNuWTc1VGVQYkVhUEhvQklPaHE1X3VjeGVGYVd3U2FLZkdIRHJaeVRjTEQ5Zi1mb3VDLTNqMVYtcUJVdw?oc=5",
+       "source": "아주경제"
+      }
+     ]
+    },
+    {
+     "title": "‘포 시즌스’ 프랭키 발리 동생, 고인과의 마지막 순간 회고",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Frankie Valli’s brother shares their final conversation before singer’s death",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHZXdnNrZmhDNHlPX0M4OEJPY0NuUVVQQnh3OGNxQktXckN0ZnRsUjNaY3RINU91dFg0SDQzNlJKQUl3UmRvZ3MzQ0pRTEgzak1DcHR1aGlfQlhKUl8xU2U3aUhJLTBzWGM1eWp4TWY5Z3VzVXpwZHdpd2VucVlxbmsyNTBEN3lSb1VCU0p4ekNvb0oyOGwzcFZJanRPWVg1Vng2SmE2Yw?oc=5",
+       "source": "Entertainment Weekly"
+      },
+      {
+       "title": "Frankie Valli’s Brother Bobby Shares Final Request for the Late Singer as They Said Their Goodbyes",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1FYTWhGM0tsaHUzc1dCR1Y5RlB6VGxPOXM3MGlLVVhtT3pycDlqMFB4eDZDeWpoZllDQjZtZW5mOWJZdVNlclNmMEZpVWw1Tmh2VzF5b2dqOTQtNnlvcjZYbHZxb1ZvNzljQVZ1SzVZeE13OVcxRloyZUlpN3VHQ1kydWhWOEpMaVpBNUQzMGl1MzQwZFRPVHZwUzQwWU0?oc=5",
+       "source": "People.com"
+      },
+      {
+       "title": "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
+       "url": "https://www.rollingstone.com/music/music-news/frankie-valli-brother-bobby-final-conversation-1235684284/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Frankie Valli’s Brother Reveals What He Asked the Singer to Do Before His Death at 92",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMThvMTk0MThCV2x4OGJ6dmNielJiTGhINDVJdWFBT3drNVlPQXBRdTBnRVI5VUg0U2c5dUx4Z0FuQ25wT2dNaWE4TUhZOUNPX2FaOG0zRVp6OEduOEgwV0NWV3JtWVFWWlprdTFBeFFKX2M3b2M1UUdqYXlaRUNjaElB?oc=5",
+       "source": "Yahoo News Canada"
+      },
+      {
+       "title": "Frankie Valli’s Brother Bobby Recalls Final Moments With Four Seasons Singer: ‘He Was Really Suffering’",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeHhUME9nbENPOXFiYjU5SlAyWjk1d0ZKRVNkcmVHcDFDN0h6eWJfRGJ5RTJ6eFBnRER2ZFhnT29TZmFKUktCa1o3bTZ6NzFBbS1LX1lBY09VbnZuSkhfQnZrYW9xekxEU18xc204VHNoWHdxUnBMVklGbndFdWJaX3dCaFlOQ0NnRWtrbkk0OWQyMHk3YW5URElqa2VpOTUzXzhaWF9jcDFTdw?oc=5",
+       "source": "Billboard"
+      }
+     ]
+    },
+    {
+     "title": "밴드 매지 스타 창립 멤버 수키 유어스, 66세로 별세",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Who was Suki Ewers? The Mazzy Star founding member who played on every album has died",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUNFdU5tV0JVc2cteHJEa2xRaXNmQlFHQUoxcWQwYjVXRFNHTGo0YmZ5WlRxTWZYUkdBZ0RtSURMZmh4TVc3YkhpWF9odjJ6WmI5eDFwdVBSUE5jY0xxR0tkY3hZdDFxcHJzeERobGM5UHVjUVpLWkpDQldLaUNmVzItTGJQUkx5WkpuOWJXcE1Edw?oc=5",
+       "source": "Nacionale"
+      },
+      {
+       "title": "Suki Ewers – Mazzy Star Co-Founder – Has Died",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uenZTT1BTNXMtV1FDeFY5TWRza0tabWxJVWN6WjZ5R2p5bV9XYXdyUkxZM3FCYS1YYkVXYUtobS1fYlZrekpVSXRUVVlKNDNUS0xOWm1IQnBnazY4Ni0wWExJOTZTVUdrR0QyTG9kay1LYVZPUHg5bExiVnY0M00?oc=5",
+       "source": "Clash Magazine"
+      },
+      {
+       "title": "\"﻿We have lost a true artist\": Mazzy Star co-founder Suki Ewers dies at 66",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHpJZ0RTRTJwY1RMS3pta0hXbTduS2UyeU1HSmMzaHlEcUFpaWtLMmVmakJxdlM4THV6cFJFU244cTlJYmtZci02Q2l0VTREY3N5cGR1ZWdEcG5nZ0lnd2M4SFZoVDl1OFdKSjUtWlBMMG5WOWFuSGRBMkItaFQ1cFAyX0xwbDJs?oc=5",
+       "source": "The Line of Best Fit"
+      },
+      {
+       "title": "Suki Ewers, founding member of 'Fade Into You' band Mazzy Star, dies at 66",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmJ2ZXZ0SlRGSko2Q2VvdEZZNUlSQk5Fbml1dlF1U05haFlraG5yRm1LNi1Tc2lmcVFBRWc4cy1zWm1jQjBNSkRrN0VRNVJfQUdpMzZZTEtWcUJmVE9TM3pwTjFfVm4zcFR1bkRnVDdMbm8zdHlBenhkcm1KczJydTVYNnNkWXlRWmFKT3gwbzhPTlQ4OHhKTjlEMkZjemZZdlU1c0hHYm1tYjdINHgzbGlpbWN5Ri1CcnZYVG5CUFJEU1E?oc=5",
+       "source": "Detroit Free Press"
+      }
+     ]
+    },
+    {
+     "title": "가수 겸 댄서 디노시 베넷 50세로 사망",
+     "summary": "MTV '메이킹 더 밴드(Making the Band)'와 '헤어스프레이 라이브!(Hairspray Live!)'에 출연했던 가수 겸 댄서 디노시 베넷(Denosh Bennett)이 50세의 나이로 사망했다. 그는 50세가 된 지 몇 주 만에 세상을 떠났다. 베넷은 생전 머라이어 캐리(Mariah Carey), 리한나(Rihanna), 제이지(Jay-Z) 등과 함께 노래한 이력이 있다. 그의 사망 소식에 오랜 백업 싱어로 함께했던 로비 윌리엄스(Robbie Williams)는 그를 애도하며 \"그녀는 암사자였다(She Was a Lioness)\"고 추모했다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "‘Making the Band’ Star Denosh Bennett Dies Weeks After Turning 50",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUxnQ1ctSldvYnlQR1FVZU5sanVuQXFLV2doSTZkdDNBUEFHRFBVWUVJR0ZVVjJLYy1aeklyUmI3NkpPdm5iRURUem9RT2FVUUQ5NVhZYkc0Z1JQaTlYblVvQ19HRWkzb3VESXNfakNyalQ2b3VxQnY0VDF5c3JJeVBrNHNwVThfdXBTOHRENmRSZjhBOENTdFhFbm5VdUJKZkgySndHRUxYV3FwaUotYnFUSnlDN1lHQThN?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "\"Making The Band\" Singer Denosh Bennett Dies At 50",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW1wZ3llRmcxcTN5MEc3MzI1VUVLeEY3V0tVM3lQeE51SVZ1WVlpY0NpUGhVRXhaTlVEazFoU3hpQjlNdHRvckFXeE43clhVOEpLalVaM2FRNl9ycGgwT0tzQmlPM3dNZmVmM2pPOVdTaXItRmtGMC1maUFFQmtFLU9PYTdydmRj?oc=5",
+       "source": "Hip-Hop Wired"
+      },
+      {
+       "title": "Singer-dancer who appeared on MTV's 'Making the Band' and 'Hairspray Live!' dies at 50",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGxoMEV2VG54SjdLN1VTNUFqSmc2UEdtUFBxSm5BbHB4ZVI0MUdpSEhsb2NZZVBRZ0k4OTIzckhybWI2NC1sa3dnWUowdHhPQksyNHNnTzJQSkZZbWpmSGRXejVidmp4RE96NGcyR2E5U3BmUzFiX0xKOG9sNUlzaHNpUzB6ZER2TVJoRmttTjY1Zw?oc=5",
+       "source": "WCVB"
+      },
+      {
+       "title": "Singer-dancer who appeared on MTV's 'Making the Band' and 'Hairspray Live!' dies at 50",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3R2d1b1pLckFFVFlXYUJsSmlyZ0p1TzRRT0Zoa19uaVpOVUQ2akFFUndwTEFLbzROUVdhXzF2N3Y4WDJBa1lDUUZmN3A0eEZ0WXFPTUxFdUM3aXFhQXo1cVUxdl8ySkQ4LWQ1YkFhR0pfZWxzNXN3dmEyWHBvbXEwaDRYZENUaFVWN01fRHZ0N1lU?oc=5",
+       "source": "WBAL-TV"
+      },
+      {
+       "title": "'Making The Band' Alum Denosh Bennett, Who Went On To Sing With Mariah Carey, Rihanna & Jay-Z, Dead At 50",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazBLMk9fQTBSN1JYbXUxejM5MXdTLTY5dmJneU1GSTh3QXI0U1NHeHlhZzR0RGRKeUdVX0ZsVkVzV2RJaEN3dGIzb3J2S3VhWTJ0UlBzdmNidTJNTThrMk10REh4ajdQMW5vTUlPY0YtcHRrMWJ6bHBiNlh5RWl0SWcwcVFCV3FzN1pZQ09hczFZazlheERIVUNMNA?oc=5",
+       "source": "MadameNoire"
+      }
+     ]
+    },
+    {
+     "title": "크리스천 록·블루스 음악가 대럴 맨스필드 별세",
+     "summary": "크리스천 록과 블루스 음악의 선구자인 대럴 맨스필드(Darrell Mansfield)가 76세의 나이로 사망했다. 그는 크리스마스 당일에 숨을 거뒀다. 고인은 생전 크리스천 록 음악계의 개척자로서 활동을 펼쳐왔다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Pioneering Christian rock musician Darrell Mansfield dies on Christmas Day",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWNqYUJBWkc1dlB5eEUtTk8tY3l3Zk5hcGlEY0oxTGttcm5yS1VfWXNISzA0TzV0STJJeFBQV3JlbE90U3dCQ1BRcVc2ejJMLUJ6WmFXSm1PN21xdU9oMktDTXNzRkVMeHhMVGZNemg2c1JZRWIyMmJQVlBsamlibkFCR0RLRC1mSHo0ZEhLMlJ0M2pZdTlaQ00tcTVhUTJsdG15eUxR?oc=5",
+       "source": "Christian Post"
+      },
+      {
+       "title": "Pioneer Christian rocker and blues musician Darrell Mansfield dies at 76",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2ZLM2xnZmwzRHF5OGhxMkRFOUVBVndnQVFQWmN2eURITmRSWGdLeFhmeDRsbE9hdGhiempWWU4tcFl3amlZWmRpLUNHTk1xeXdheTloSGZYM1Myc3Itel84dVBHRUdETXctblR0SUEyV3ZHSmFnNk95d3JvZEZRREV0SENPSDRzREI4czVFSmRRVFZWS1QxRE5nVVRHb0w1SWlJMktMWGRlOVdfVDZQaVV3Z0VESUpfaFg4MjM1MjY3bW15M1VV?oc=5",
+       "source": "Detroit Free Press"
+      },
+      {
+       "title": "Pioneer Christian rocker and blues musician Darrell Mansfield dies at 76",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaVdlb0pRbnRtNHN0VWhraFhKQS1ldzVRRWpvTG5FbmxhT3NibkV5M1VwQlVmSTIzRWdycFRRNUt0YTAxY0J2WGRSVWxtSUR4S092ZUpMWGtldHRDZ1BTZklhZWtIdjNUbE5MNlJveGJqdmFSV09tbEFHMnhXeE9uQXktSXVkaGEzZUdMNjlCLWtTUmVCWWw2OHdPX2d4TWNRc1ZJTjdoaGkybXZGejBDUWNPVzZsWmpUMmVRRnhpa0VCbVlvNDVHV2l3VQ?oc=5",
+       "source": "azcentral.com and The Arizona Republic"
+      },
+      {
+       "title": "Pioneer Christian rocker and blues musician Darrell Mansfield dies at 76",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTRiVFB0MjBVcVVUUHMtcEU0NzVKMEJFemF5MjJLSkNyVzk4MG4ta01XcFMtTEZCNG9tQl94bDRNQkpsNFdpWFZ5Qkp4NWNuZnJsRE5HODBNU0hTQmdOVGo1ZU9jLU50QU9zaGtJYkR3S2FFajFmYUh0eGhEVXE5NlJtSkdITlZwWEozV0NLcw?oc=5",
+       "source": "Yahoo"
+      }
+     ]
+    },
+    {
+     "title": "잭 브라운과 켄드라 스콧 결혼 7개월 만에 결별",
+     "summary": "가수 잭 브라운(Zac Brown)과 켄드라 스콧(Kendra Scott)이 결혼 7개월 만에 결별했다. 두 사람은 그리스에서 결혼식을 올린 지 수개월 만에 파경을 맞은 것으로 전해졌다. 이들의 결별 소식이 알려진 후 잭 브라운의 전처인 켈리 야즈디(Kelly Yazdi)는 반응을 나타냈다. 켈리 야즈디는 \"인과응보는 돌아온다(Karma comes back around)\"는 입장을 보였다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Zac Brown and Kendra Scott split after 7 months of marriage",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zSUdVa20tejMxTUNrY1BMZ3BPSzM2VXNxRHRzMHFxdWljZWRTSkNiMHRndDVtWGRSUXJkMEd0NkQ0dHA4RGwwLWxVdWpwR3Jod3I4WHhZNUQtRGpZVjA5VTBwWjBhNjAwUUFJZXRwVEdJVUhjSFR2aE1B?oc=5",
+       "source": "Entertainment Weekly"
+      },
+      {
+       "title": "Zac Brown + Kendra Scott Split Months After Tying the Knot",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aTVZjdThCZnNOeDAzMUhHWlh0cG91ekx5ak9sT0s2b0hyckNNOXlZVGVnNWZiczB6MXRuejZxV0o1N21jSkpvTFgxLUZ1WlZnejB2dU9mQnBRVVpyZjMzaFFDdWNDQjJSNWc?oc=5",
+       "source": "Taste of Country"
+      },
+      {
+       "title": "Zac Brown And Kendra Scott Reportedly Split Months After Greece Wedding",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaVZQZ2RLRG1hVDhrZk54SVhCbU9mTDdheTVJRWhTclJ3T2ZyQWcwRndvbDB1bmlsSXp6eUQtWkFBcHU4QXJYU3hScGJhMWo2a3h0emRYa1B0S1pFdTZISGQ5aEk5djFDaEtHSGVMQUJnTHdiWHFpVkR1M3VFNWtSdkJYQkN0Zk40dTFpU1FJd0taZ0VSNUYyT3Iyb0F3dzBwcjdWTEVwQ0NJdw?oc=5",
+       "source": "Countrytown"
+      },
+      {
+       "title": "Zac Brown's ex Kelly Yazdi reacts to singer's split from Kendra Scott",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWF0YmdsWVJrMHhpNFFmWGo4eW9sVUpXMGVTUHEzYW5Od0FjbUJzdU1Fb0RIZldaUFdkUU44dTZHN25OS0VuaFRKVG5BM28tZ3hMQ0x3X0NUdnNrOGlKNTlZV2pnSDFoa3JMNGljLTZCclBmQ3I0WXM5OVZNZjEtSGwyajhXeWlkbUV5WEhZZ2lNaDd1R0lITW5hQi0zMlBNS0MtdG9lLTV5TldzN3fSAaoBQVVfeXFMTWJnNlFqQkdSU0tNMVBGZm9yME9iNUZFUjZyWVZOYzN0ZjBxMU9MdmdJZF9MVDR1WXVlZGtBaEY0d0RBMDlzN3E0djRVU3ItRzkzcXU3UEJYTkMzb01MdklzUE00RGs5eDhCSE5fbmJmTG1Rd281ek5CdDk1Y3U4M2lCNnpadElYZ1dSMm80dm9ubEZ2eDBubHVGWG42OTY4Q2xCUUllTElNdVE?oc=5",
+       "source": "The News International"
+      },
+      {
+       "title": "Zac Brown and Kendra Scott split 7 months after wedding",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUTdvdDJaM0o4bXBieHlyODd5QjBfaU1tY3NTVThVNWF4SkhpNWI1cTJIdEdONkEyQnlBN0d2YUpqTV81YW1abHdOdTJDYjM1LWtKOWZoMmN2dWdENXhyWV9DR3JzUTZyc0NEQ2N6U0dQX1BpVDZxdjZ2UllzOG5MVmtLV01uSUJ2MW8zTjQxSTA3aEs5OTg4OGdNc0FjbnRlX3lOOEpqX1gwd0F6SzByQUJPZGZoOEtRN0k2ZHBUMA?oc=5",
+       "source": "USA Today"
+      }
+     ]
+    },
+    {
+     "title": "에설 케인, 라나 델 레이의 디스곡에 반응",
+     "summary": "얼터너티브 팝 가수 에설 케인(Ethel Cain)이 온라인에 유출된 라나 델 레이(Lana Del Rey)의 디스곡 의혹 음원에 대해 입장을 밝혔다. 해당 음원은 라나 델 레이의 곡으로 주장되며 인터넷을 통해 유포되었다. 이에 대해 에설 케인은 \"그녀를 위해서라도 이 곡이 AI이기를 기도한다(I pray for her sake this song is AI)\"고 반응했다. 또한 그는 \"이제 당신의 디스코그래피에 영원히 살게 될 것(I Will Now Live Forever in Your Discography)\"이라고 덧붙였다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "Ethel Cain Responds To Lana Del Rey’s Alleged Full Diss Track",
+       "url": "https://stereogum.com/2655744/ethel-cain-responds-to-lana-del-reys-alleged-full-diss-track/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’",
+       "url": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Ethel Cain hits back after alleged Lana Del Rey diss track leaks online",
+       "url": "https://www.nme.com/news/music/ethel-cain-hits-back-after-alleged-lana-del-rey-diss-track-leaks-online-3979987",
+       "source": "NME"
+      }
+     ]
+    },
+    {
+     "title": "화사, 행사 출연료 4억 원 루머에 직접 반박 해명",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "Hwasa draws global attention as reports cite unconfirmed 400 million won fee",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVp4SWpTYzFTNGdxVkxtejJaajgycDRpMGpvWUZNb0VzZ0hVaFRURmgtel82bS04aU1qU0JJd3VRR1hkcnJ0Yk9yX1U0b0J2Z1Fia0FheUJ2empKNENGWk5HNmx0Tlpzdk1QcnFLSjIza3NWSlRuRTlqZmZ6QzdaVlJFN0JuQXVG0gGcAUFVX3lxTE9LQkJGcWJSV2wwaWVoSHNVaUNBOTREWDB4ZHhFZkpfbEZ4em5nM2NPQ2tiS3BxenhudDNYa0RJaDMzQzZEdmtZOW1jMDlOVFcyWWxDQllTdTVSTlZib3ZyN0p4NEtEZFRlc3pPOHJNcW9sY0tJdVhtekFDdkdzZ0NNWWY1a0I2MUl0elRhTkRkTHBycEdiVjJvMTk2Vw?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "Hwasa's Gigabyte Performance Sparks 400 Million Won Fee Speculation",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1ZzR0c3UjhPTjkzZ2x4MEctRFBOU2wtNFZpS1ZSbWNKS1U0V01ETWVYSzZXajk0Y3ZiUngzQ2ZxTkk5eUlaTjVORFlNaHJ4bWltd040RjhHZ29VVWMyNDNxS3Z6Q0VGUC1lUXIyQVBVUmFYMTFYRGI5QV92QzJXQThtaDd6NDZNLXVFelN3?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "\"Not 400 Million, but 100 Million Won\": Hwasa Makes Bold Move, First K-pop Idol to Reveal Her Performance Fee",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjJ1VmxTUkVZY0xCMG1JNjQ0V0tsZEZIaU1GV3J5NkoyaWhwVl9WRlBUZkxQdjVyRWk4WXVMVUNteWE2eHloSmF3RUhUSnRZRXhieDVHZVlIY2pva2ttR3lqS2hSbjhnOTVic2JMTGlpbW4xTHdjVWZNVmE2SF9WS3RYOA?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "Hwasa's agency reveals her actual performance fee after 400 million won rumors spread | KStarTrend",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4T3pBYVp4Xy16dk1WZzA2N1F4TTFyNlA1b2VjWHkwVkhGOGs5a3l3eHMzLXdMWnFocWg0?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "title": "Hwasa Reveals 100 Million Won Performance Fee",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbExEcEx4eWd2Z0tJa1hXbTFZeWZGYlFRdVlOSlU4LXNUM1BIV3dNQjJhaEltczJYNXJrbHNhYkVOdXRyN0NHUFpQbjc5eXJ5clZ2ajZWQlJ2N1k4cG9JbExTMzRUWk5jcGVTZlh4cnlndGc4dlpsOEl3WUJIVEh4Y0gtNHV3MUhMR3RQNU53?oc=5",
+       "source": "조선일보"
+      }
+     ]
+    },
+    {
+     "title": "가수 이소라, 17년 만에 라디오 DJ 복귀",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "이소라, 7년 만에 신곡 내더니 17년 만에 MBC 라디오 DJ 복귀",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14SDFhQU9GOVd3aVRVOFR4SGJXLXZSdndvNGpfLVRHRlZiNHJrNkpBVTVtd2xvQkY4bUlWdV9YdmpPYXJKaWJyUjIwMUdnLWdmNjFkWVZqVk5oUHpuek5IYUtuTTEtNEpJdjhYSWJR?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+       "url": "https://www.yna.co.kr/view/AKR20261229031800005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "가수 이소라, 17년 만에 MBC 라디오 DJ 복귀…‘정오의 희망곡’ 맡는다",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zc2RUcW5RWmpuUEtLTzNUMXFxZXdqalE5bzFLNGtXby1pel85ejBlZXNEcmRNRWp2V01XeGllaEVETUUycWNpTzFWaVNCcmYyOERSaGVUejZrWXM?oc=5",
+       "source": "경기일보"
+      },
+      {
+       "title": "가수 이소라, 17년 만에 라디오 DJ로 돌아온다…‘정오의 희망곡’ 진행",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cXltWlFwLW5iZXR4cVY2SE01U1EyR3F1c1Y4aXJsenBoWEFPRGNSVUVuUW5Da3JSZnQyRXFpX0p6Q1hja2FFSF9CQ3VzNldTck13Zi1aeDJVdlFxYU1B0gFfQVVfeXFMTjZxeW1aUXAtbmJldHhxVjZITTVTUTJHcXVzVjhpcmx6cGhYQU9EY1JVRW5RbkNrclJmdDJFcWlfSnpDWGNrYUVIX0JDdXM2V1NyTXdmLVp4MlV2UXFhTUE?oc=5",
+       "source": "경향신문"
+      },
+      {
+       "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ3pTOTR4TGtoVzRYYTBmaW50Y0V2NVdzUlVZbzVSU1lyNDhkcjRSeFRxeldxQ3cwcnUyd2s3WEw2RkVXT0FBNGlTWVhza0RKdEE4OFZrR2ZSU1BXdy1uUFBJdlNDdS1YSVp1UTliSXpyQQ?oc=5",
+       "source": "한겨레"
+      }
+     ]
+    },
+    {
+     "title": "블랙핑크 리사, CNBC 선정 '아시아 최고의 해 보낸 인물'",
+     "summary": null,
+     "ai": false,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "BLACKPINK's Lisa Named Person Who Had Asia's Best Year by CNBC [Star Issue]",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FZnFaUDAwVUtHMjVLb2ZKTFFlRTVscUFHNHlXcHNjYU9wNl9rUEgtTUp5VDZ5eEV0S2E4TFBLWkxLSzU2dmpFSEN6LUZXaEtnb0ZVakdfQXZqZ3ByRm1IcXROU2NKRjBFMjhSSV8ySUVIZ2RDWE1n?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "BLACKPINK's Lisa Had Asia's Best Year in 2026, CNBC Review Says, After World Cup, VMA and Vegas Firsts",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT05oaUZEU3RGcFhUajZpTUVOVG8yaUJDSnZSd25uZnhMLTU5RHJNdXR0Uy1zcEh1dHJ1QlFfMG1MUHY2NGNhNTZGekMyUTRSVjZ0WkFUWUxKcDZ2enNpaTRXQS1yc2pLS3lUTF82ckhubUtzV3hPMjJIZkdscUFxenlYZ2hNZ1k?oc=5",
+       "source": "International Business Times Australia"
+      },
+      {
+       "title": "BLACKPINK's Lisa named the person who had Asia's best year in 2026 by CNBC | KStarTrend",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KdEY0ZTFrLXFHM29mbTNCM3N5bkZTbHZUanVyeDlOWUFGemRNQWNob09EMjFaa092eGFZ?oc=5",
+       "source": "Howl.Link"
+      }
+     ]
+    },
+    {
+     "title": "이무진, 첫 정규 앨범 '물음표' 트랙리스트 공개",
+     "summary": null,
+     "ai": false,
+     "article_count": 10,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "이무진, 첫 정규 앨범 ‘물음표′ 트랙리스트 공개…타이틀곡은 ‘실존주의’",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zUUJMRnpTbFgxS3doSGhKSS12b05XMlNKSkFzTzI5Rk5Ea1pQOGR6U3dRSXA5cnRKWmxBNDk4eGNfeUFCVllNUnkxZGM5Mk1zNDJBSzZvMHFqRUliMkE0bGFvdVJrM25UckFN0gFrQVVfeXFMT3NRQkxGelNsWDFLd2hIaEpJLXZvTlcyU0pKQXNPMjlGTkRrWlA4ZHpTd1FJcDlydEpabEE0OTh4Y195QUJWWU1SeTFkYzkyTXM0MkFLNm8wcWpFSWIyQTRsYW91UmszblRyQU0?oc=5",
+       "source": "SWTV"
+      },
+      {
+       "title": "이무진의 음악적 답은? 첫 정규앨범 '물음표' 트랙리스트 공개",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FaGozRTJBd3pXM05SRzJyYXVGRE1KRjJvMWJyMmZFbXFJVHJZcktkQTVQSVJ0SEVVZzJhOTJfajdQQkstTVFRa0F6YWpiX1NYSEZPYWUxZkVmYldTUS1wNEd3WW1xT3hIWHfSAW5BVV95cUxObnVfM0wwMGdlc3lxQzR3WlI3OU5yS2ZfTWtnckQyOUhfcURzRThOTDhiMmpXbGppWXNoVjBvOTJQUHlIT0JNaDZ4dnF6a0V2Qmk4VUZSZHV0Q0JIbTRSMjYzcnBnMXdxYXU0d1JLUQ?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "'첫 정규 컴백' 이무진, 새 타이틀곡명은 '실존주의'",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZUgtRFl5SEtXaFpRRThYOUcwRXpVaDRVOEkxS3NsQk9SYWk3N2J5NnFjekZIaTRVNFQ2YlYzbE5VbUdwNXBzclZYbWVlaUJ0R29RR0puV2dvS2toamxxa1ZGZXZlc1JLdjZWcE9HaDh6SWJ5?oc=5",
+       "source": "스타뉴스"
+      },
+      {
+       "title": "이무진, ‘실존주의’·‘허무주의’로 새해 컴백…첫 정규앨범 11곡 담았다",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hcFpOdXdYemxVOGppbjFSLVp6NDgzb3piNzVoQUU2ckRBd0lJVEhWdnpBam1yTG9uQjRGeVZEeVNRVVoxc2VSVUR3ZGlIT0pycXpEdUVZTEdKNmcxVHNCRXEtQWRTRERadzJydQ?oc=5",
+       "source": "메디컬투데이"
+      },
+      {
+       "title": "이무진, 첫 정규 앨범 '?' 트랙리스트 공개…타이틀곡은 '실존주의'",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UTWpCaVNoRkNpSENKMjY3SHdWWUJZTkI2SmhvVy1nN1N0WmZPOS0tay1mM0JYTHYtbW9ZZ29jTGhWUGRWVzlwVXdkZzBxRzJsVnlUUUt6dEhjZjdUakJDYldKcnEwdw?oc=5",
+       "source": "뉴스컬처"
+      }
+     ]
+    },
+    {
+     "title": "윤산하, 비 곡 '안녕이란 말 대신' 리메이크해 내년 1월 컴백",
+     "summary": "가수 윤산하가 비의 곡을 리메이크해 솔로로 컴백한다. 윤산하는 비의 '안녕이란 말 대신'을 다시 불러 내년 1월에 선보일 예정이다. 이번 컴백은 8개월 만에 이루어진다. 윤산하는 해당 리메이크 곡과 함께 1월 솔로 활동에 나선다.",
+     "ai": true,
+     "article_count": 3,
+     "source_count": 3,
+     "links": [
+      {
+       "title": "윤산하, 비의 '안녕이란 말 대신' 다시 부른다…1월 솔로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qaVdsWWl5d2gtQ2xhRDB3bmZxUUZNbE1FYWxwUXlPaXBBMC1nVFNGdXVRQldWSHNBd3ZMVEpDVHNoanJtRndZdmUzblF0NWh3Rl85dTkwcndpYllHb3pDMEg4T1lQeUpXZXfSAW5BVV95cUxPV21pNVJGekNMVDdzWlB2RGlPVDRJYUtrOG1VeFVRY0lmRWFtYTZYWnFFMHpUVlhRaXdFQlBiWXdERGNKZVk0WDBlc3YteHlqYUQ2M0tidGxxUm53d04wSjc0TnBlLTVHM0l0eVlwdw?oc=5",
+       "source": "지피코리아"
+      },
+      {
+       "title": "윤산하, 비 '안녕이란 말 대신' 리메이크…내년 1월 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CZ0VHOVl0NktCRjZjbXdTOWtMTk1qd0FfZzB0Zl9fUl9LVS1WNnFybmNyR29DMVBRb3lXWk05WmxEb3ZvUGVLNnV3LS1ROXlmbHV1N9IBWEFVX3lxTE00V2FfT1N1MHMxZlRfQ0pVSkMydWFQeVJmdmZvcGxVd2xuZUlTeV9PTmViMHRmOElaNU10R2sxYnFhZS05U082TWZNWGtTSmQ1NnZMcl9ZUV8?oc=5",
+       "source": "미디어펜"
+      },
+      {
+       "title": "윤산하, 비의 ‘안녕이란 말 대신’ 리메이크…8개월 만에 컴백",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oYUN4NEZ2Z3FpN3o0aFVabklRNkZWdHo0RUJ3Y09uRDdlQndVT0pJbmdBZkZhNWF6YTNISEVvTnRkdHZJYmxSV1A4YjBXQUgydW9nUkxxTjZtSV96RzdxV3cteEp6M2d4MEkxR0dR?oc=5",
+       "source": "스포츠동아"
+      }
+     ]
+    },
+    {
+     "title": "케플러, 日 '아이돌마스터' 브이아라이브와 신곡 협업",
+     "summary": "그룹 케플러가 일본 '아이돌마스터' 파생 그룹 브이아라이브와 스페셜 컬래버레이션을 진행한다. 양측은 댄스 챌린지 이후 신곡과 뮤직비디오를 함께 제작하는 협업을 펼친다. 케플러와 일본 게임 '아이돌마스터'의 브이아라이브는 신곡 합작을 통해 협력한다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "케플러, '아이돌마스터' 파생 그룹 브이아라이브와 스페셜 컬래버레이션",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yMVZ2VFZManA1QmkxQ19fUFkyWlZYMDEyT0NYaWE2XzRwN0FGU0xPY290aTRXaDdLc0VxRGF2d3RpSXIyaVc1aDh1RkNyTWhHcDd3M0Jrck5lUV9pcTB1Y1Y1MmRicFdP?oc=5",
+       "source": "CBC뉴스"
+      },
+      {
+       "title": "케플러, 日 게임 ‘아이돌마스터’ 브이아라이브와 협업..신곡·뮤비 제작",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44OGdxdnQyLTktandBQ0ZseW1jNUJ1VXhWMDh5UkNVRmxOSlE4emZCdng3MVVPWUVnZlRVMEpXdFBjTG5kREVz?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "케플러, 日 '아이돌마스터' 브이아라이브와 '신곡 합작'",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OdDJuMFd1elZsbTlqeUMwVkw5RlB3YmRTX2ppakJPd3phVk1uNG5wV1I1Sk9Od19vNi1IejRYcFdJUWZOQXdDNFEzWUlOUQ?oc=5",
+       "source": "전자신문"
+      },
+      {
+       "title": "케플러와 日 브이아라이브, 댄스 챌린지 뒤 신곡 협업",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMaVB0aTg3MUd6LWV0QVFneVAybVE1ZGtHYk5RRi15UDVhY3NZWE03b2lheDBGVm04aU9NYVhIemlobWpZck1fT3RpNWNkSlUxZlRiQUdmOGkzVVhCMk5uZWE1MG5aQVRT0gFsQVVfeXFMTVl3Ti1lLW13UzJBUWN4OE1FM29wNnVXY2JEU3NiVEtEZm9Sd2tjTVVnTXA1M3pLQlB0eGhkZHlUV2ZWOElaUF91bGUzOFRnZGZpTFVzTHJ5S3NFYVVIbXBEZWJtTURaRTZ6di1p?oc=5",
+       "source": "AP신문"
+      }
+     ]
+    },
+    {
+     "title": "앳하트, 내년 1월 18일 미니 2집 'Dear. Eve'로 컴백",
+     "summary": "그룹 앳하트가 내년 1월 18일 미니 2집 'Dear. Eve'를 발표하며 컴백한다. 앳하트는 컴백을 앞두고 미니 2집 스케줄러를 공개했다. 이번 신보는 핑크빛 편지에 소녀들의 성장 서사를 담아낸 것이 특징이다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "앳하트, 1월 18일 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WdDRuN055R2NXc1V3VnZBSmJGMkFuR3FXZUd3TW1xRG11T1ZlTUx3Z2huRHFPUlQ3OXBvd09UX01QbEN1Z1VJRE5jWHpIcFhKa0pIcHZtaTlBOHRXNlNUeDVyV3U?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "앳하트, 미니 2집 ‘Dear. Eve’로 1월 컴백",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qc05WOXdscFduMmFHNnVjd3Rkb1hlODFjWUFNODU2eTJRZWxOcHlPaGJYRVl2Q3NyXzJ4NEV5a2JBcFQtSklMRks3ODRFcl81V2pyOU9iUzhnRlpvdnNQYVUyS0tZSU5vaFFLNnlzbVdodw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "앳하트, 내년 1월 18일 컴백…편지에 담아낸 소녀들의 성장 서사",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12S3BxeGFxamJ2ZWpBMHpfSW9oZFJOdmkxUE9DS3l3UXFPOHAwU0N5WDVJc29YREo2UTloODJDSFhTRHJhbVNVM1FjS21nZW9NdWFJRGpvemg?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "‘1월 18일 컴백’ 앳하트, 미니 2집 스케줄러 공개..핑크빛 편지로 예고",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wV3F6WFF1cE5VQl95MkNBM2g5a0FxR3hsUjFKX3UzMEpMOVRucDhZU3BvbnlnWWR5Rm90WWM0TmtPZmNISktVMg?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
