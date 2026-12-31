@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-31T01:11:06.010531+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 897,
+   "issues": [
+    {
+     "title": "[공식] YG, 2027년 신인 보이·걸그룹 동시 출격…\"창사 이래 최초\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 30,
+     "source_count": 30,
+     "links": [
+      {
+       "title": "[공식] YG, 2027년 신인 보이·걸그룹 동시 출격…\"창사 이래 최초\"",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZMHdyVkZkZmF0a1VXc2EwR1QwQWw3Y1NhUFBlS0NBT0pja0pIVm5kWjNCRGthSFVZZURmMUFwUWRBalBpX1RtdmkxU2Zra0ZRSHFqSUd4aGdwZ3pLX3hfeWNGRE9RZw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "YG, 창사 이래 처음으로 신인 보이·걸그룹 동시 출격…2027년 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40UUZqWlhtekxweEVBcVV4Y3NILW5iVFg1NVFzcnAwMTVNYVh6R09EUDNXa1pJcWZJMTdFQ2c1cklESUJJZ2VPS091RDZPREd1ZGhRSjBfVGF0U04yLV9nSjJvbnJmdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "YG 양현석, 2027년 신인 보이·걸그룹 동시 데뷔 추진",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBITXA0VVhkQUJTN284LTVIYkpHZThULXQ5U29SR1M1R2M1aHVJRnIxUW5ndEZUTm5qM1BCcUxCX3JrNzR1aHhXSHpSalRfclFQSGJDTFpJbnNsWXQ5ZTl1QjNpMWE5N3NncEY0RTl3?oc=5",
+       "source": "뉴스인사이드"
+      },
+      {
+       "title": "양현석 지휘한 YG 신인 보이·걸그룹, 2027년 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RVnBnLWl6cVhDSWIzRzB6VTdrOGdUMVV1dzd3VzN0YWtIZDdBTzlQZURaNk9RZUVzdWhqMDhaZVA3NGpBNks1RXpza0JRbFdVUnVMenpLWUM2c29pdVkxZDdCY19DaE9LVFdv?oc=5",
+       "source": "맥스무비"
+      },
+      {
+       "title": "YG, 2027년 신인 보이·걸그룹 동시 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50THpwUU15eVM1VTJ5Q3h5SHpmQ0JUbmpuRTk5eVFIWUpDWDhPMzNPUEYwWW9iSllYRzZrS1Rab2Iyc3dCdkVfd2tNUi14V3lLdDRUbzBPLVRNQy1wQWNKRGRZdGpoRVdJZDBFVlMxVC1nQQ?oc=5",
+       "source": "톱스타뉴스"
+      }
+     ]
+    },
+    {
+     "title": "베스티 측 “‘연애의 조건’ 등 음원 해외 무단 유통 확인…민·형사 법적 대응” [공식]",
+     "summary": null,
+     "ai": false,
+     "article_count": 26,
+     "source_count": 25,
+     "links": [
+      {
+       "title": "베스티 측 “‘연애의 조건’ 등 음원 해외 무단 유통 확인…민·형사 법적 대응” [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wZ2V2N3FCNjZhZEhCQ1ZNdjBrcmllQXFralRmMnlYTDI1akNkZ2l0NVdGX09MUnU1QU5JNVl3dVFqRnRsSXVTX0NKcXZXanhhM1F4b0JyM29Qb1U?oc=5",
+       "source": "일간스포츠"
+      },
+      {
+       "title": "베스티 측 “‘연애의 조건’ 음원 해외 무단 유통…법적 대응 검토” [공식]",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xU0VKYXZHSDJwYmpVc2pFM1puQ2ZmX1pVeW52RXRBNHBrcVpRbl9BVkplQkVqZFdRdmhZOHNfT3lWZjYwcG90d3R3dHlsLXViNkR4OWZ1eFA?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "[공식] 베스티 측 “음원 해외 무단 발매·수익 편취 의혹, 법적 대응” (전문)",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQcVZyY0FCZi1RZ09ObEk0MDRXamUxYkVIV2RYM3A2T1BYajB2RWlNUjl0WmNDVkc3T3Z5MUtNQUJCZ0gtLW9BTVBmQkVLZUhHbUJsQXcwSUJGUmNkSFHSAWNBVV95cUxPelgzTERETy13YWI0aUZsb1JfX2FxWTlSb1F2Nm5xamF0dmdkYzFlUEpVeGhJeXdPY1gyQmNnRVlxWHJqMGFEdXBpRnFKU1poU2toREotYVVhWk50RGRyOUdVa00?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "베스티 측 \"'연애의 조건' 음원 해외 무단 유통…법적 대응 검토\" [공식]",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91MTIwVUkzbVM5NUNsVEdYM09SemRjWm9OS1pYemNaMEh0enoxd3l5VjhYcVUzdGJ3d3dUZjJCZ01yaDJhWGpfMU5xeU9ILVp5VEYxMVd6TGRyalB3VDkzUWlqSHM4V0hhdUJR?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "베스티, 음원 무단 유통에 법적 대응 예고",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByX0ZmZkFPZ2ZoVExLc3ZEcmx2NXF3MFZjbU1xTnlQc2s0R0lBWnBaYnpFaWxTa25jejZ1VXI3NUNMZ1hYZ0xvR0psN0hUQ2U1UGdyUVJaS2hnalJMZ0tnRDJrczI?oc=5",
+       "source": "bnt뉴스"
+      }
+     ]
+    },
+    {
+     "title": "[속보] \"욕설·비속어 등 저속한 가사\" 아이유 단독 작사 신곡, KBS 심의 부적격 판정",
+     "summary": null,
+     "ai": false,
+     "article_count": 19,
+     "source_count": 19,
+     "links": [
+      {
+       "title": "[속보] \"욕설·비속어 등 저속한 가사\" 아이유 단독 작사 신곡, KBS 심의 부적격 판정",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xakhnVENSbUdxQUlsVkJSVFRMWEwzNzFpV2tvdkwwekN2eFVsZk1sMDdyYTctS2JQNjc0YzN4Q3d1dHkxS0ZJWlNtMURUUFNyV2p5RC1Qd1BSaFdQTWNzSUwzMEY1QQ?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "아이유, 신곡 방송 부적격…KBS \"욕설·비속어 가사 포함\"",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fY1BrOTlVNlV2ZHJJTU5QVC13LXc0UTlITjFERXlzSUF4TFBFem9sWlpwMF9Cam91dEFOU25EZHI4RXIxaGE1cjl3?oc=5",
+       "source": "디스패치"
+      },
+      {
+       "title": "아이유, 컴백 전 ‘날벼락’... 타이틀곡 “욕설·저속한 표현” 방송 심의 ‘부적격’",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHE5TWNrNmlfd1NNX0x4aFo2R1lKUGp3WHJaTlA4dEd6RnYweG5fZTgyT0U0OFBNX3kzczd5LUFNMW9XNnROaWNjeER0NmtnczFnYzRhbm5PN3NJR045b0dfMHg4UGg5Z0lMQ2FjVFEycmRMV0s2cGNNemlJbGFPU3dvR3gtZXdTOGc?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격 판정…“욕설·비속어 가사 포함”",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZDRFVk9xRUxQQjF5NmZzSlQ1S0xwVjh1T1duTldIbFk4ZWlqb0U2WUktWURPQndSa1BrZElFZE5YMTlMckJqaGdmRjJwcEthYVHSAVNBVV95cUxQdkxIcTJnN1Z6bktJRUx0cnlSQ05Vc0lqaEwxX2wycHBZNHJzNHV1eXVJNTFWY3owQWpTdUdUSTVvRV9RZWFja3o3X1NjcUJrLU9Jbw?oc=5",
+       "source": "서울경제"
+      },
+      {
+       "title": "아이유, 신곡 가사 어떻길래...KBS \"욕설·비속어 방송 부적격\" 판정",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94LUJsQXd2cUxfRUE0Vmg0TzdfZEdqV3RvTGJBajkzejJ6SzB2WWk5UkY5TFBhSnhWZTBWM0RUZUlzc1RrSEhsLUJfLVM4WkU1TDhNbDlOUlRxMTBNOWlmUTZaWDdHVG5uekV1NlpUOHVBTk3SAXhBVV95cUxPM2tvQUdsS1RLY3R3dlhSTTlzS0xSaEpDX25iNFk5NVZCTFJBaGU3QzZkSzFlX04tR2FrRXlYb1Z5UkFsY0d6V3paZkJ0bTBSUmFoNGI3aTNxY21MUFE1T08xaExwOGpoZ1kxdGMwWUd6VERHcXFEMF8?oc=5",
+       "source": "머니투데이"
+      }
+     ]
+    },
+    {
+     "title": "[NOTICE] 세븐틴 조슈아 '24hours' 음원 발매 안내",
+     "summary": null,
+     "ai": false,
+     "article_count": 16,
+     "source_count": 16,
+     "links": [
+      {
+       "title": "[NOTICE] 세븐틴 조슈아 '24hours' 음원 발매 안내",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EaDE4ZVNyclZnbG9WQ0pqVEsxcGpyaXJhV3VRQUJybHlHWkQ3d28xcTlJaU5LUERieW9RaW9PcUd4VnVKNFE0SHdCRmNacnFVSlZJWlhhaUZXTU0?oc=5",
+       "source": "Weverse"
+      },
+      {
+       "title": "세븐틴 조슈아, 생일 맞아 신곡 ‘24hours’ 발매…中 음악 플랫폼 협업",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9odWFDTHFwOEVLU0t0YUFobTVGVktGbGVzVnhCa1ZrRGNiLW9KXy1HVFBGVURUaVdBMHFCeDNvWnZqOElJWHJxeURKS3MxMERtQ2ZGcThVdGJpZmg4ek5SS1VXWVE1QQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "세븐틴 조슈아, 생일 맞아 신곡 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBudHdRT1pUdjZvZlF6VG9EWll5VmJFdS1mcWFzZWJZWC1QZ2t1UGt4YzZVYjlEaXBHdC03cndhcnRncUI1RVVGX3R1N1B0bTE4YWxXbTZYZExFYURnREJOS0trN20?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "세븐틴 조슈아, 생일에 신곡 ‘24hours’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vSlp0eDM3U1dxaU9rWGVicnVtX2FYb2tlbnlYUnpwZk83ZHRIbGMzNHlWbmttc0ZlLV9xa1NXNV9PRVZrTlhUUzBfako4UzNlV01BdGFndlZydTFfTkFxc2Z6Z0VuTHBReHpYVnhzMTlrZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "세븐틴 조슈아, 생일에 신곡 ‘24hours’ 발매..이별 뒤 하루 담은 발라드",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5idzA3V2phWFdiRHZrdDU1TmE1a2JuOVd3eGFNbkVhVFVNcEtMcXdMZ0tPLWl5NUljWHpqMHJLZlo2Zw?oc=5",
+       "source": "브레이크뉴스"
+      }
+     ]
+    },
+    {
+     "title": "K-pop star faces backlash",
+     "summary": null,
+     "ai": false,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "K-pop star faces backlash",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONm9hWUcySEhRM1ZjanBJS04xeG9QM1pTSzhpQXdyVUtUall5Z2YyY3dtZjRRNGtVTGM4MWVhS0dBTVVoaTFueG8zYnRLOUF1dGZRQ3ZZUjNXS3c0OWJobzNvakRqMUNpUGR2aDhQTkNzNHJKSm11U3FfcGk2ckhKS0dHMXBSZ2RDMTJtRnZfR3h1dw?oc=5",
+       "source": "The Star"
+      },
+      {
+       "title": "K-pop star Rain faces backlash over Myanmar show",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHp1NGwwUkw1eW5NaFNLZ0lXaFpfbVhERnNTYlhXNDZsRGRsMU9CNGdJeWF5UWxMUExOcVpSd2IwRjJhV3gySUVyT2pFTmJsWko1N1U4b1l3RzV5UUhKVV9yc2FwYUZ6R2lySnRQYU5kNjU4Y3VGMVNOYklaRDhrT3d5azVQNV90ZlNoN0o1ejZLa1F5V2pWb0RhNEEwNTQtR0tQZg?oc=5",
+       "source": "CNA"
+      },
+      {
+       "title": "K-Pop Star Rain Faces Backlash Over Myanmar Show",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWIxbzhxVF9qd0theE5CeUp6US1vQWExQklIRVhTdFUwcWhrUnhySkY0RWpZallUaGZrTDRoVDdSRHlKWkExRENCQVdDblluYjhkWDB5MEQzMGVjRzR6Z2xsdGU2TDhGVjYzaTYzU1F4dnpKVXJ0Zk5DaHM0NWZ3eDV3M3p0NlQ2Um1OUXFQVHNNanBR?oc=5",
+       "source": "The Irrawaddy"
+      },
+      {
+       "title": "K-pop star Rain faces backlash over Myanmar show",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0xLdDIxal94Z1QwREFUWjNVc3Y0LVl1YVUzR3FjYWRzRWthaXg0U2VTMkdlc2xaZEJmWHo5UVZBdjFWUG5PSGVuYjVBbkw0XzEySDg2T2d3WHRwZHJDVEJxSHg3enZUS0FsOE5WR2R5cjQ2cldUaFZDZzgxUkp3cWlqdnoteE5F?oc=5",
+       "source": "Myanmar Now"
+      },
+      {
+       "title": "K-pop star Rain faces backlash over Myanmar show",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbms0M0VtZmdPUjQtSUNaTmhWZVI1LURCUVlnQTExZUpjMW1XVWt6Zm44NmpBLVIzbWM5ejlZYjBUYXo1Z25GcHIyU3liTW1XWlpYcUFzSUhORWdGVHZJY01FYmcwelA4S0FXbWl6aVNoQWh4azJjWEpjczh3VmJhS0g1aWlTZWl4UGlXcWRuX0VEVEFIdTJj?oc=5",
+       "source": "Gulf Today"
+      }
+     ]
+    },
+    {
+     "title": "Founding Member of 90s Rock Band Behind ‘Fade Into You’ Dies at 66",
+     "summary": null,
+     "ai": false,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "Founding Member of 90s Rock Band Behind ‘Fade Into You’ Dies at 66",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2ZDOV9MLXBwVms2bGdReG9ab0NIbkxDWWczcmlMSkFpN3hubjFFNWZvZzhpb3ZZOXE2SFc4SnN4bVBlcjVXbmVTX0NUY2ZtUjBJQnFGQ01qVXNkem5VbGJtVUp5V2xQV0I2SXFFeUdmd19MUlVUTDhhUkpGd2xhMWZ5bmZNQnRoVEZ1alR4VGFwSU5IX3FQSVdJV1BLZw?oc=5",
+       "source": "VICE"
+      },
+      {
+       "title": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEh0bUZzZ09MMVpmM0RxbFJHNG1KNlpmUUpKQm1vaVNYbzZDZjQySXhOTzktVVRiSi1DYXZqT1hnSGY5TDZrczJUMHRNVnJDUWt1azJZbV9UMjFJM2RoOTJaYmVTcjZNUTkzTXhwX2hSMDlsT0FMdVJ5SUs1LUwzYzBFQ19xeU5tcGs1WXRydHhvWnJCSWVocGpXdWtwaTRLbkxGZU1QVU8?oc=5",
+       "source": "Billboard"
+      },
+      {
+       "title": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Passes Away at 66",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDVVLW02RnZHNTQ4UU9nS0hMNjNmcVJ3V29LQTJnMVpWcVlXZVZTY3VJZElnQ2ZrWk4yNWNLaW9FOEVlRU5sMWZkbUtyVUpTOG9XQ0xXbmJLWGNwZUJQem1fMGJzRmg5RWNQWXphOWF2TG1sY2tOSkNaTWxSY1NGem5ncUNHX0FCeUtzcUtyX0FrNURxZ2FtYjgtSTlEOEl6MDRvZTZZdEJ0WWwxa3BQREt4d0FGWDh6bmFV?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Suki Ewers, founding member of 'Fade Into You' band Mazzy Star, dies at 66",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1U2Rm9Dd3QzTmF1Z0JSZGYyTXZMZy1WLWVJeVlad0oxai1LYTZqX2tOMmhsdktNUjVidDVvVUtxejMzdXdCS3owNmZlcUlSMnBxSXI3M0FXQXRkRFFvcWktdXl1czhkVUlnR003OFdNWUNuZXFNRF9ua2dHbU1FdWNiVHJNbHk4eldYSzItX0ZtdmI2X1lmR3dtMFJZbnNnemoxektLS01yS0xHWllLN3B3OVVUYmc1Si1BYmt1WjMya0xkc2Zn?oc=5",
+       "source": "USA Today"
+      },
+      {
+       "title": "Suki Ewers, founding Mazzy Star member, dies at 66",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVXhnMjd5X3FLLVBIRndlYS1iRFpBdHFCZEdxWVkzY0FLNUc2UTUzNUF2dlBIdWlGVk1BaVNKUW5JTjMtbGh0eEhWdkVUcThuekZLMURnWlBnd2JtaUVYT1Q0SmxzVVFuUFczSGcxOENoU0phZ3Y3OXFTTmFaall5RFhNdC1mcklyRHFVZmxlU1BOajNQSDdqSmJDdzU2TXlHdDhhckZqSzRtcWliTkJnOXJLUEo?oc=5",
+       "source": "Los Angeles Times"
+      }
+     ]
+    },
+    {
+     "title": "Texas singer shares the stage with Riley Green after holding up sign",
+     "summary": null,
+     "ai": false,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "Texas singer shares the stage with Riley Green after holding up sign",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMS1MbVFiLWFsdUQ3ckNQVWd1dWNNMFVyNDBpM05OaEo3M1NkWjVfY0FsdjlKLXVjSFN5WFBEcFZtbmFTVV8weHB2WlBfUGl6aTJFbTA1Q3VKWHJ4WWgtV3lvdDQyejlzcGU2YmZLakozTzJBWnBoeHZ5ZklKa0pYTXVocHFzcXlaQWM1N0tlRzVkMDdCVGtHcFVmaHlqOHh5TWcxSg?oc=5",
+       "source": "KGNS"
+      },
+      {
+       "title": "Texas singer shares the stage with Riley Green after holding up sign",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWhySmVZZEU4RXNodDNtVG5SaU81S04yY0xMa1BTcXZwdnJrelRKQUZHQVVOUTh5SWxFc0M3Z2dWaGhjV1M0Rk0xRHFIdlF2b0dSbG1oX0RoSVA2dG9QVUVQT1lYREFpQ0tYVGNDdHdyZHhnVHcxSGhvQVc1UlRSSXg4T0YtNDd5aFA2SUhjdnQyMkFnam5lSlZrXzVpQTdsTl9wa20wSzd1R1U?oc=5",
+       "source": "WMBF"
+      },
+      {
+       "title": "Texas singer shares the stage with Riley Green after holding up sign",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV1pzWDBuOUR6ZGlWUUcteHdlYWl0dGdaQU1FZHNEMXlDZGRobnRlZnNPV3NSNHRhZ3hrRFlwVU5yTTU5aW5KSWtWTFpQc08wZFZ3ZUZva0RBdC0tVmtfZGNOZ2FyVnZRR2hvQnEtR3hVTUQ5eGxraE5vWWdXV1EwdjU4NlJrQkt6cDZycG82RDB5eS1sY3FscHdJMDFmQjdISkpqT29maw?oc=5",
+       "source": "WTVG"
+      },
+      {
+       "title": "Texas singer shares the stage with Riley Green after holding up sign",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFdkQ3Z1OWxmem8tMGhjSURaWmJlR250RXpwc1VkQWhqWlZSRXAyd3EwbjBJcENXdjhtTUxGanRMczNLQkJ3THQ5dkFHTmJ3QkFkNDU5ZXZTaEFuMVEtR2JUMVpiWWpfWFFGdVYzWjBlMXNWdWtvT3lXbzJsZGV4eTJrTWkzTjVHNk83NHo3VjBQeHUzWk9Vc2I0WExDWFo3QVZLLU1TR0NsaENIeFBZ?oc=5",
+       "source": "Action News 5"
+      },
+      {
+       "title": "Texas singer shares the stage with Riley Green after holding up sign",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1lPTjlDMDllQzM2X25KVjJKcTNWc3I1bkdoUXRCeVhfLTFUQjRiUVFfOWluV2djUkxRT3cyMnFCWHFnSktKQXlZOHNoaTFoSTJWdFpXVWZYdThHSlNZaUZJRFpadGZMbHhfS0JnWHVpSHFlYzdWWTR0a05VSUNlMEo4QzZZVXNGRnhYeWlYWGViX0syTFZOWFB3ZnlnUGVDU0VyN1JR?oc=5",
+       "source": "KALB | News Channel 5"
+      }
+     ]
+    },
+    {
+     "title": "Chen, Baekhyun and Xiumin to leave K-pop boy band EXO",
+     "summary": null,
+     "ai": false,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "Chen, Baekhyun and Xiumin to leave K-pop boy band EXO",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRk04eXlLaXRyUjRwUGxGMmRVMkl4YVpmSkgtbUkzbzdoR00tbEVfRUc3c0dJNXZmNFQwYURlU0s3dkZrZ200bU8yM25sLU9EMWVURjhETkpZZw?oc=5",
+       "source": "Yonhap News Agency"
+      },
+      {
+       "title": "Baekhyun, Chen and Xiumin to be removed from Exo lineup in January",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DbGhMT2hnSUNtNkVYNkhPSlQzY01ManA2ZGxsaktubE0ydWhqaGd6clhUQjNXNlA0NFN2TzRkYVM4Y09mSFhhXy1JLWExOTZBdnZsaDRJQQ?oc=5",
+       "source": "The Korea Herald"
+      },
+      {
+       "title": "K-pop stars Chen, Baekhyun, and Xiumin are leaving boy band EXO beginning January 8, 2027, SM Entertainment announced. Link to the full story in the comments section.",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM3lvUm9KUUdjVkJtTFcwRkFXR3dUc1hGMkdDU19jdm9OVGtHS0wzYjVGU0g4b1o0ZXlvS1BSRTc3WndGaW0xV1lhdFJJc0FmMU9Wck1BeDJ4QlBrSm85blBKYmRYSWxjUDN4cnZ5SkpNVWFMRDQwVWVDZ21DTTlPZVZKc290RmRXX1Rmc1dSaUhYTjNEb1QyRWR4VkduZWVRT0RwclBCNXZSREE2WGZ3RmlJd3o0R01PNDdIRUJQYW9Ld1BJb0NVRWlvQmJzbnE4NUFPNzF3?oc=5",
+       "source": "Facebook"
+      },
+      {
+       "title": "Chen, Baekhyun, and Xiumin to Exit K-pop Group EXO in January",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWG1YYkRvekpMXzQ2SUVTcTRnZWJMenhIbjV2anZacWJvdUtpOFNRcW90SWUyd3BQNmVSZ3V5YV81cUZtRXZjZnNNLVE1cDlPRWpxSTg1d3BzS011dGVxbXlJWlpBLUs1VXllZGU1dVVuM3pkNGRBYWx4MVpvUGJUOWlFQUlIcl9BeXVRd3dNUjFoMEk1cWc?oc=5",
+       "source": "hellokpop"
+      },
+      {
+       "title": "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zRGNQNEg3ckN6bEhRUG1KTUktZ0twWVNXTERobHlOWDRJUjZScDNkYkhrTFlpUGJRaDZiSklYZTdkMnB0RVoweFdaclNOM1c3dmI3VXU3clN6UFBPaFRBbmZNdE5EWVJEeG1yOXNLdVNzbWdyMVVobGswa2s?oc=5",
+       "source": "Billboard"
+      }
+     ]
+    },
+    {
+     "title": "미얀마 수치 아들, 가수 비에 \"공연 취소하라\"...이유는? [앵커리포트]",
+     "summary": null,
+     "ai": false,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "미얀마 수치 아들, 가수 비에 \"공연 취소하라\"...이유는? [앵커리포트]",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pclpYQi1PNFNRRE80aXV6UXdUcExoRFQ4a24xcWhwZXV5c1NLYUg3T0FlWXhSeWY2SVBLVjhfaWYtOVpyUzE2YkpDR1hwRnEyMEpzQVoxdFRlQWhrZUdJSnh1UU1VWDRtNzc1SDhLUQ?oc=5",
+       "source": "YTN"
+      },
+      {
+       "title": "아웅산 수치 아들, 가수 비에게 \"공연 취소하라\"…대체 왜? [소셜픽]",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKLXJCX01qS0hZSUUwUFc0YVBlclFjQi1kVnpBdVd2d3l0cS1nVTIzV1NyeXVWU3lCT2p3?oc=5",
+       "source": "Howl.Link"
+      },
+      {
+       "title": "아웅산 수치 아들, 가수 비에 미얀마 공연 취소 요청 [자막뉴스]",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tSW1UNURzaEhhTzJMdFJLdFRjbVlfMy0xOElSd3VVTTZNb0Y3aWZNSEllRllJVzhVOThXQ1RQUVdMOHNDR0V4WFdMNkUyS21WN2V2U3hFV2YtUFlWQWfSAWNBVV95cUxQS19WS3E5cmY5X1ZwN3locmdMYVJPbUtIblV0c0o0S2FLa2xRRU8wVHdxTElxVFhkbFp0ckhtektRMVJ0V1pQM3hySUFrakdFVHFuN2FhcGpsWUsxQV9icDF5X0k?oc=5",
+       "source": "채널A"
+      },
+      {
+       "title": "아웅산 수치 아들, 가수 비에게 \"공연 취소하라\"…대체 왜? [소셜픽]",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VUG1MNVlGNlRIb0FYQWk3ZGxfdGpSLVBfVXFIdTY5RzdDOHBtbVJOTlRPVTFodTRjSkhwQXpibUMwc0U5MjlpdHVvVWZaNWY2SlE?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "“가수 비, 범죄 은폐 행사에 이름 빌려줄 건가”…아웅산 수치 아들, 미얀마 공연 취소 요청",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXUzQ0VmdVOFhuZWRTLUE1d0tsanphNUZ1QkNuV0tVTmJEZF8xQXJ4NWZkQU5pY2hZclk4QTN4SjlTYTJMbndzRzZCa3Fsak1GVVJpcFJ3?oc=5",
+       "source": "헤럴드경제"
+      }
+     ]
+    },
+    {
+     "title": "K팝 넘어 ‘로봇팝’…갤럭시코퍼레이션, 로봇 걸그룹 CES서 데뷔",
+     "summary": null,
+     "ai": false,
+     "article_count": 11,
+     "source_count": 11,
+     "links": [
+      {
+       "title": "K팝 넘어 ‘로봇팝’…갤럭시코퍼레이션, 로봇 걸그룹 CES서 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BQ3hSQVRfUENQTnFVZFd0SGlMMklKMks5TWlsb3ZRT0J1NGRSZWNxT0JERTlSSFVCRGVPYTNDNkEwcDk5TEdfY1o2SUVLS2RxNlpsQVQ3MGpBeVdJa0h2eklESGM?oc=5",
+       "source": "서울경제TV"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 로봇 걸그룹 '오로라 소울' 공개…CES 2027 데뷔",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oOWpzUGR5eUFkZ0tPUlZaZEhSMHNDVFZYandzODhveEY0TGtka3NHb1FRSkF6XzFuTnNlS3pFMlVKdTV3M3ZTWDBGOExaYVBaVWpJSGN6YzQxRGFpNWFQelpVa0lTQQ?oc=5",
+       "source": "뉴스컬처"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 로봇 걸그룹 오로라 소울 발표",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON3VQX0VtS0N1aUM1Y0QzLWN3RmpodXdTcnVhR25ZY3pfcUJaOUJ3d3hKeTZYX1c3ZnAyQzIxNG15aVJDWTcxalhiT0IwcjVpbmU5dV9ZOWtnM0gtVTFXaTJaQjVjdVYtcVp6TjRMcGdqa3dBcVBBU3hRVlIzMnZySDFWRmRXVC1hSlBrbA?oc=5",
+       "source": "아이즈매거진 | eyesmag"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 세계 최초 로봇 걸그룹 '오로라 소울' 공개",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aRmRSV043cWxKV1pucnkyRi14OW9lRFFLa3BNMWQ2blkwdHo4T2lYcHJnZHZJZmszT0tpQXdlUHVOV01FdDRJeUVoRmFlZkFLaFhNa3p4UjY4NThl?oc=5",
+       "source": "아시아뉴스통신"
+      },
+      {
+       "title": "갤럭시코퍼레이션, 로봇 걸그룹 띄운다…CES서 첫 무대",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0a1FBcWU5MFE2UEk1QnZUenk4WGxpSUNzQUpTd2NsamFWVFZBdzRBcTVhVW9IRWN0Y245SHJON2pZQzVHaGhuVlFlaVRQaHZaOGVjMg?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "엘리멘타 ‘스타투유’, 신규 아이돌 그룹 ‘PH:X’ 공개…1월 12일 국내 첫 CBT",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "엘리멘타 ‘스타투유’, 신규 아이돌 그룹 ‘PH:X’ 공개…1월 12일 국내 첫 CBT",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xeDBiVXAtMlpaN2NPUzlLU25xZGpydFRET1VOUUFWUTVmb3pjd1prNzg2bWhIU2Uzbmh1b0ZQUzZOaGZKaHdqR3hlbVJnSERiN1E2UE9IRUVaQzNTNng2MmxRNkhzNEpUeWFFcw?oc=5",
+       "source": "플레이포럼"
+      },
+      {
+       "title": "3D 아이돌 게임 ‘스타투유’ 1월12일 CBT 진행…신규 아이돌 ‘PH:X’ 공개",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hVWNQUHJZNExVR0hNWVk1TDRMMUpsRXlmYlZkb180NEVrVUxuc25OWklCZTJlVV9CS2NQTElPbndZNTdTMmFsaHNfQTdTUjQ?oc=5",
+       "source": "매경 게임진"
+      },
+      {
+       "title": "아이돌 육성 게임 '스타투유', 내달 12일 국내 첫 비공개 테스트",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwaklicHNuVnpRUjZRcnFDbTFidl82QkYtWHNyeDZNMmFNUTQ4blV6cjl4eUJrRmQ1VnFrcC1oSFNKQ3R5LWs4U29JWG9yYlVqSmxxVXhfYWxKaW_SAWBBVV95cUxNdVpIRGwzRXZ2blJRNHRBQUZralJzVDVrMkN0dTluWWdWNVpYNlNqTU53MWxjS0VQMkdrZ2NQRTIzcTZxWmlHMHNYckd1LXlnRmE4SUljMTZ3aDFiR0lJV1Q?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "아이돌 육성 게임 '스타투유', 내달 12일 국내 첫 비공개 테스트",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90SWtZWEdxWG4yUF9BSWhjWVJDWG1NVlUzWHBkN2tJVzdMUE4ydVh0ZEF4Rnd3RDdHVXRnamlGNDZEX202Ry0xMEY0YWE1TUYzUGc?oc=5",
+       "source": "매일경제 마켓"
+      },
+      {
+       "title": "엘리멘타, 아이돌 육성 게임 '스타투유' 내년 1월 국내 첫 CBT",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10Yk0ta21zWW9hRUdlaFd5U0NwVGpUdzZlOHFFOWI4eGU1dkltd1NhamNZWEpCR2VuR0tuUl9TQ0lEX0JndE1vUV9ydDh5VGc1VXY0RUN1STVFRVd2Tk83UC11MEZKWDdlLXlkRFpCbWl4d0hO?oc=5",
+       "source": "파이낸셜포스트"
+      }
+     ]
+    },
+    {
+     "title": "\"돈 쉽게 버네\" 플라이투더스카이 `날먹` 논란, 14만 원 콘서트에서 CD 틀어",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "\"돈 쉽게 버네\" 플라이투더스카이 `날먹` 논란, 14만 원 콘서트에서 CD 틀어",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0UktCVGE4alVFTVU0T2lZb2tQMlpRcGtVaFNDc3h1YzJjLTk4cHpWaW55WEJobms1Z0txazFOZGJtUTJmTy0weTFEdzdGdnRwWlRjQmJXWDlPZWJJWUM3VlFXTnhTZw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "플라이투더스카이, 14만원 콘서트 첫날부터 불만 폭발…“미싱유도 안 불러”[SC이슈]",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1Q5OU84cFFxYW1UaFg4T1ZCeUpaVXlObVpMSlpzUFJHOWs4bVROQUlqSC1VYnJPWktQTnJ4NmFidDYxdTRpclVRNlhJbG5tVFdaUWY0cS1qTlFra2pBYm4wX2V2a2NkMTdTc0c2dTZwUFhFRVRaWW1ramk1c2hXTkhNcFE?oc=5",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "플라이투더스카이, 14만원 콘서트 첫날 일부 팬들 잡음 \"미싱유도 안 불러\"[SC이슈]",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbV80N2duTENYZ3lEcUNCQUtkd3FQRzBNdVg0eTVvbnlnanVtS3RCNVlZaDkyUkpBV01TVHRFd2NDeVpVZ3l3X0RTN2JjT3Y5QlFPbGJrQVZjajlDNHFDWXJFdG8zUGxwZFdUTzdFVXE2N0FlVWZPc1cxMHpRMnRkcF9FM0JONmZ3cnZGVVRMam81ay1M?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "‘최고 14만3000원’ 플라이투더스카이 콘서트…“팬 미팅을 이 가격에 하면 안 갔을 것”",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lWmdlZ3pHbXIyOHE5NUhhZDdfcnZpcVh0MDJYTC00VGx5Z0cwNFNRMTdrMEVzLWZKb1ludDJkakNFdXZHbjFDNEVWeDJoYTRCbjRTbl9yU2s?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "\"CD 틀었네\" 플라이투더스카이 창원 콘서트, 청음 코너 불만에 발언 논란까지 [이슈&톡]",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KSklNX3Zoelg1b2RuVmNWMlh0c3c5cnExNUY0Zi1kdXNSb1lKV1ZQWW9iUkJuYnlBUFp4ZEpXOG0zTFItOXBDcUxKazBYb3luTjViX0IzbXZ4SnBOM2hsNHA2Z2pLWXNiWGZF?oc=5",
+       "source": "티브이데일리"
+      }
+     ]
+    },
+    {
+     "title": "밴드 다섯, 데뷔 10주년에 첫 정규 앨범…30일 THEWAY 발매",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "밴드 다섯, 데뷔 10주년에 첫 정규 앨범…30일 THEWAY 발매",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rUVV2MVcwcVFkMkEzRzFzWnNJVk5IY3dfU19sWGcxVXR0SlZMWkFjZ2ZQTjFRSGJRVXNOT1I5TjY0Z1F4Z1pPMkd2eHk2RFdHczlqX0Y2cWI0SHFmMW5jcTdB?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "밴드 다섯(DASUTT), 데뷔 10주년 첫 정규앨범 ‘THEWAY’ 발매...10년 음악 여정 담았다",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QelBHdkwyX3cwdGozaTdLcXM3V010N21PTE4zQ2dFOEtsTTM4dmFBak1STklDbHp1RjAzWGtGS3dLYVdaMXBYd1dxa3J3RW4tRjVjTGw3VUxzOFNYWHpYenlILXVVZw?oc=5",
+       "source": "뉴스컬처"
+      },
+      {
+       "title": "밴드 다섯, 데뷔 10주년 정규앨범 ‘THEWAY’ 선봬",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DLXFvTktzT19tdHIxdHo3N1VUNnpVZ3lScWVWcFhfYkZaUmQyaFM1c0FtUFg3dDdQejZlakFkbWlVZkVRNXVjNHVVbzJsN0k2YkxHMFNDU2xGSVM3OVFjanFCeGVLdw?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "밴드 다섯, 데뷔 10년 만에 첫 정규 앨범 `더웨이` 공개",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbnQ1OXZsckI2eTQtenpVVGJKX3I3eHJMUlJ1dUEydUJEa3YtcVJJelJjSDUzb2c4ODlLWWhMWm5VX3JmOG1VZFo0bjQxanBpcF9Xd3J4WFFaNGdwSGstVw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "밴드 다섯, 지나온 10년과 앞으로의 시간을 담았다…첫 정규 ‘THEWAY’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QVTQtSWlsU0tjUVhFQ0N3M3ZCbUxjemRqNThtQ21aQ0F6RUtxZDlPck9pbHdjTm1YNFJ6OHZnX0Jic2NxS2drZEItbEZuemI3LUVuclBQNA?oc=5",
+       "source": "매일경제"
+      }
+     ]
+    },
+    {
+     "title": "아이유 컴백 앞두고…신곡 ‘굿 걸 레시피’ KBS 가요심의 부적격",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "아이유 컴백 앞두고…신곡 ‘굿 걸 레시피’ KBS 가요심의 부적격",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uQXdlQUhibzFQMDlhcG5mZGxvbFdWTXllN3RxbXZfTlZrRTJlU2FRNFBlVDJpQzVfZ2pNNG9zeEZjeUREY2c?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "아이유, 6년 만의 정규 컴백 앞두고 '굿 걸 레시피' KBS 부적격 판정",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PVGhJVURIWF9VRFRtZHd3NWZlWEswbEVzNlJDLWhsTWxGM083blpzYk5nZm1JcEQ0TXJIdkFpb2pWZWhEdEw1aXA5MXVXTGFkdDVN?oc=5",
+       "source": "entersia.net"
+      },
+      {
+       "title": "\"저속한 가사\" 아이유, 컴백 코앞인데…신곡 '굿 걸 레시피' KBS 심의 부적격",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TX0RlaXoyY0ZncnQ1UmpucHdmWG01ZVM1RjYxVFdVWGVkR0xLWlAzSkt1RjhyY3VwNDVJVy1UXzhHeHhQMkppbzU2RzluR1lRTENtT2Y1UDFhcTl6RW9zVV9oVXZaX2M3RUxpLWpIQjE?oc=5",
+       "source": "SPOTV NEWS"
+      },
+      {
+       "title": "아이유, 직접 쓴 가사 어땠길래…컴백 5일 앞두고 KBS 부적격 판정",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83S2FydXBJTmYwNUxNU0paeU82ZXlVd3dfV29BYTg5djZwR01tc1Y5VDlOalg0NWtZUXV2TnFKWGRnYXJLTDhWOWNHdUgxcXNSNS1FV1lzcmZNRkxydHVUZVBzWUpMNW5RRmNUWTd3?oc=5",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "아이유 신곡 '굿 걸 레시피', KBS서 못 듣나…가요 심의 부적격 판정",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5SmxfbDZzZDZycmNCODVndXdYRjB0eW9abHJvTzBFR1JXU1QyVVR6N3FDNkpVZ2FabTc1elJFQmkzY243SWtHVFRuRFRGVjNETzYtcXdGcjlSX2stUC1GbTNaQTk1bFB4V2JKYQ?oc=5",
+       "source": "굿모닝경제"
+      }
+     ]
+    },
+    {
+     "title": "슈퍼주니어-D&E, 정규 2집 하이라이트 메들리 공개…폭넓은 음악 스펙트럼 예고",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "슈퍼주니어-D&E, 정규 2집 하이라이트 메들리 공개…폭넓은 음악 스펙트럼 예고",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5COVlFVFQ4TXZpcFZ6YW1weERNQVNPMnNpbnRpaUUxbVJpVDlHNWNzenBGcWpSUkstbDlzQVU2Y2JUT2pTSjlpNVFEZHdDa2UtR01Zc1o3OExNOTV3aVN5d3U2dzl3UnJVTzhScXNQTQ?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "슈퍼주니어 동해·은혁, 정규 2집 음원 공개",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YTXpzYTNDcFlOaGFpNUJFR3drNks1cnZTYlA5Z0ZwV0RLWGp3djF2NzlRR05nZ3dRVnozY1VhVVlvWXJrb2M0S3lPSDNoVFJUU3NtMC0zemo1alhkUEhGZWRoLTc?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 정규 2집 하이라이트 메들리 공개…폭넓은 음악 스펙트럼 예고",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ec05FV1Z2c09HMHl2VXU5LXl6N3NNcWN5NEFsNk1pY2xoR0tWYkQwZjVBemlkR1hidTFIS19LT3lOMmN4aFF1TnFCTG5acW1tSm5ONlZ2WTZMc1dUVWl5LW5tV09rTVJBZEdFaFVvNNIBc0FVX3lxTE9DMUVvQjRaZDdPdm80T0pGUWk2Y1pxZGd5V3FDMUduckFqNEt5YXNWcmprcEw5dHNkdU5oTXRrSFpiWTI1R3NLLUY3N2lSV2hBUl9UWlNxZC1ESjZDZ0t6LU9NU2ZTcV9RS1RpQzJWRTUwWGs?oc=5",
+       "source": "현장뉴스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 정규 2집 하이라이트 메들리 공개…폭넓은 음악 스펙트럼 예고",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NSlFTQVhpZjM2bzZfN0tTUWZFRVR2MExQMWtHVDF0Vy1fX3lmbDJGRktlR05ndDRKZlkxUlVJT0hJMzdSclpVUi1lNnNSdG9nWXdkNVk3MXhGU0VaNmFXdHZhWlFzaWtPWXg4?oc=5",
+       "source": "뉴스인"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 정규 2집 음원 일부 공개..폭넓은 음악 스펙트럼",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KYXowLWd3QTBidTlNanhMR1owdVFnZFI0emRXRU5raThLQnFHTmxxZlhIakYzNmcwWFZZbTV3TnJRUzg4aWEyODBjNV8zWklfZURKcg?oc=5",
+       "source": "OSEN"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
