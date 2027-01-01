@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2027-01-01T01:30:25.921242+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 10,
+ "llm_errors": [
+  "선별 실패(1회차): ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c0~c3 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c4~c7 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c8~c11 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "요약 c12~c14 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 734,
+   "issues": [
+    {
+     "title": "마크리, NBA 올스타 뮤직 페스티벌 출격…릴 웨인·로린 힐과 한 무대",
+     "summary": null,
+     "ai": false,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "마크리, NBA 올스타 뮤직 페스티벌 출격…릴 웨인·로린 힐과 한 무대",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MY29hMVJvSFlLYy1jVmdEUURJX1JHRFQzYWlXRE9lQ2hKNVNNXzNQemd2cnItdEpLWnc0WlI5eDI5azZVOHdXbVRCN012OElVbERqNHJEYzdiYkNvVEY1U1JaaDZIUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "마크리, 2027 NBA 올스타 뮤직 페스티벌 무대 오른다",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rUjFkR2xaTlJIcjdrYXBtQXFqT0pBZmJaUWZnNUVhclh4ZU5iam5LbjV0Y0UxUTBoMnBkR09SWGVRVG94cFlscFlvV0txdjlBMjN4M2xhV3pIamNxeEswR0pTUjJlTjRuYTBjc2x0UHRJQQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "마크리(Mark Lee), 내년 2월 美 피닉스 달군다...‘2027 NBA 올스타 뮤직 페스티벌’ 출연 확정! 북미 주류 무대 진출",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wcWRJUFFFbTZnS2ZBNl9FUEpiUmVLQnJnWnhlMEwxemVWZmdISXNJSU5SUFAzWEZLbTFVT1E4ZmtDVlNncm04RXdCb21wbVZlS09MSGw2X0dYMFd2bkpwUG5B?oc=5",
+       "source": "www.rnx.kr"
+      },
+      {
+       "title": "마크리, 내년 2월 NBA 올스타 뮤직 페스티벌 오른다",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oUUtkcFJpenRKSUlqcHVLNVRhY3I5Z1JYeFR3SzgzcVhJV3cwa3pQNnM0Z3d1aGdkQ21QTUxoTHhXbmY0VDltNEYwSURUdEZ3NXNqMy1GMGhCU0oyQ1HSAWNBVV95cUxNWW14b2haYjRreWV5eUFBVmF4bGhJNU5IaXYyakZsRzNQRExDdnJzcFhKQ3VOQUFpMUZBVmFQY3VWMEtnOUlkeWg0Q1JETjIxbEhTS0d0Ry10QjVNNDhkVXJNWFU?oc=5",
+       "source": "스포츠경향"
+      },
+      {
+       "title": "마크리, ‘2027 NBA 올스타 뮤직 페스티벌’ 출격",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1udDJ2RURTcGV0Q0xpR1VWNFNjQTBMcU1KZklzR1dHTEx5US05V0dIUzNMSERuMlhId3NNNm00YzZtQzV4eHVKNkJjZUtaQWo2UjhLeHJn?oc=5",
+       "source": "비즈엔터"
+      }
+     ]
+    },
+    {
+     "title": "'피프티 출신' 어블룸, 내년 상반기 컴백…소속사 “진심으로 사과”",
+     "summary": null,
+     "ai": false,
+     "article_count": 13,
+     "source_count": 13,
+     "links": [
+      {
+       "title": "'피프티 출신' 어블룸, 내년 상반기 컴백…소속사 “진심으로 사과”",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scy1RZkJ1RXdhTWgzR1A1Q3J2NldqRGZITy1TRkZfSk5Yc2hrU2x4bzhRSExuWGp3QThjRmE3NE9IUnNmQmNNYlVXTWRjbkRsOHJGT0dNeXZSTDljY3JaSENsVEdRQQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "`삼프티` 어블룸, 안성일 떠나 내년 컴백…소속사 \"14개월 공백 진심으로 사과\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcGxpLTZzUUJZeVMxOV9ubE9ubTdIajJybXdMZkNkem9vTGd1dVJvc09aamZwaEJFRDR1S0ZUaXpXaFZ5cVhJVkxqNjBrUzJ2S1h3MnlYZEk1alkzOEIwNw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "‘피프티 출신’ 어블룸, 14개월 침묵 깼다…내년 상반기 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBXMDZFc3hDcmE3OHRCaXV5cjVRbm85SUhFNXNVbzBlN1dKa1dpMDJaeTNLY1I4amlGUV9aNlR2Sy13Qkx0Z1E?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "'삼프티' 어블룸, 2027년 상반기 컴백 예고…\"14개월 공백 사과\"",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNOGxlQWJhb2dYenV6b3hNXzVSNTRkbWNqU1ZRSjVFbGpnTzhfWFdHajBkUWV2VjlZWl91UEhPQjZ5aDBqQmtmcGdVazBMRnBGSDJ3bTFZeWJpa2NHZDRyRDVBQkZ3R3NUZmlF?oc=5",
+       "source": "티브이데일리"
+      },
+      {
+       "title": "어블룸, 연말 신곡 두 곡 공개…2027년 상반기 컴백 예고",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92SnJXMmtVQ0EzSjBuRFRPVzdBSEhLbzdFM3U0d25rUmlKeExBMFdfOWNVMWRBSzI3YlFxUVAzbjhWaHE2cm95d2hkQQ?oc=5",
+       "source": "재경일보"
+      }
+     ]
+    },
+    {
+     "title": "Atlanta rapper Lil Tony arrested on murder charge 18 months after deadly shooting in southwest Atlanta",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "Atlanta rapper Lil Tony arrested on murder charge 18 months after deadly shooting in southwest Atlanta",
+       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWld3UWRoTUF0VGM3aUtuNWtWd0Zrd2todDJJZWRIaFVDRnMzQ2x6aFlNaUJsakNQc1pzc210OFVKNTRiaUE1Y3p0R0hQZktPQ2Rva181cVVJaWhZaE1QUDY4dm9xS21DXzlYc2V4VnJtdEduMmdPWFBDQ3pqbHFXUWZHU1M3WTZBcG00UUhMUGpYWWd6NDZFQ1Nocy1GU0RaT1ZQUDdlenlQWDMtcnRvclB3RzJCUGpjWl8xUzY2SE5HcWkwNno2cDlPLV82VVpPTEdDZ0lPWWNZN212V0pPaHRzYzhyZzJWTXptZGlFNGFGNU5yV29nYm1zX3d3NkN2OU42VENacUpkcG9weFozR2RB?oc=5",
+       "source": "11Alive.com"
+      },
+      {
+       "title": "Atlanta rapper Lil Tony arrested in deadly 2025 shooting",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTBvZUJvQndRTmJUajZUQzRMbmo3SDdoMjhvaGNLNG5ZVUJOeEtycU5PMDVmRUNLcnpPSGV0TGMzcGxtSUV2Mm54QjdBUDd2WUZaY3hkdkpiVGxCV0JEVGpDVUNfLVhRTXM0OWlSRmpGdjNCZEJLVDJOeUo3cTVva3BQVUZJNjJmbXZCNEMwN3Roa0XSAacBQVVfeXFMUC1hWGkwMndZZjRrVkJRYlBZWENrcURSVmFwYmJ6RVgtNERURUg2bU5pdk44VUNjUFdEUlNfWF9FLTY1cTc1YXU2dlZYUGFBYkJ1Y2tzZWhLRXE1UkVnLU0xSTY0WnhQTzF2V2FDZWhtQ25TdUhETF9DeUVSQlI5MGFKdjBJN2FFakgxYnhtNm5vODBpcjE5RU14V05BNnFoWmd4dnNpMlk?oc=5",
+       "source": "Atlanta News First"
+      },
+      {
+       "title": "Rapper Lil Tony arrested, charged with murder in connection with 2025 Atlanta shooting, police say",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFSeGt1VFEyVmJ6U3hIR3BWSHlRUkdmTjNYZEo4VmVWSHBHU1F4RV92azNLY2ZpLVlxN0RfT2dzR3g4dllBTFVnSFJsel9sY2dIX2RwQ01rS3BqYlJNNHFwY2Ruel9nMXdPXzJmSGFvX0V5Smc1elNyVDRsMGtJSTdyb0tyX3hQRjZmZTZ6eVpKZkVUa1g0UVhSa2RRZFRncW9oNFQtcEZJd3FiOFp5bS1JR2c2Tmo5Sm9hVkk2a0lQVlMxa1kySWdqY3hJR0E?oc=5",
+       "source": "CBS News"
+      },
+      {
+       "title": "Why was Lil Tony arrested? Atlanta rapper charged with murder in 2025 shooting",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3NWbWxYa21iNHNWclI0cTZzN2o3N0w2Nm1lLXlNcThXWW9UcFRUVnNmT1JVRFBZZG0tU1dxZVBxRzM2RkFyak5rODlkT0lIdkJSVjhzRGo0MU5pMEZfSXUtbkh0VE0yNU5qQllJUHVGQTNmMUlkcGxfU3ZKOFo5VHh4amZpRVR0Ny1ST1ZLWlFJanhmSTh5VGV0SmRsb2Z1?oc=5",
+       "source": "Nacionale"
+      },
+      {
+       "title": "Atlanta rapper Lil Tony charged with murder in 2025 shooting",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXJ2cThfRzZhZ0NqTldFOXhETjVRbDd5N2NlRkRGc3g0VXlpU19Pa0d2Z0RraDExNVJ0TEVLVXQwT3VqYTdzaXBBQTNHT2lrUVlmaGhmbXQxMVRpMUlxRS1FTkQ4N3czOFUtRGZJdXVFNko1QXNJak1vMmhxUGdVWWdLeEdYeW1tYmdBdzNjSlVXTHpoRXpBUjJ1OXdoaFJ3ZkZaOA?oc=5",
+       "source": "Washington Times"
+      }
+     ]
+    },
+    {
+     "title": "가수 비, 논란 속 미얀마 도착…새해맞이 공연 예정",
+     "summary": null,
+     "ai": false,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "가수 비, 논란 속 미얀마 도착…새해맞이 공연 예정",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uczI0a3NYa1Jxd2J4UDBnMDRxaEZPeTlldlpYUG5HZ0Z0MkJEVnltUXNLUzQwME12RXhySl9lZUt2NVVhbWVHTHpsQjdmMnJlNVNZeWloem9SNGvSAWBBVV95cUxNcGRaZWdVT2ozbEtHQldzVmJxYXVJSGR6WUdVa1NMbExJN1ppaGJDQ0ZyQjNNUUd2ZDhhQ1VyVkJ4alRoRXhEQmUxeXpLR0xHSFZfdHljNjh6blBndXR3LXk?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "가수 비, ’출연 취소’ 촉구 속 미얀마 도착…새해맞이 공연 예정",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zeS1McDV3Y2FkWEFfLVA3c2ZPRWRkWnVIRVYwZU1QVmxRdDc2THBXUXdYaDdGMm9ZdmJhQzBLZ29FQUoyV3d6OHZaT21BYU5KeUV0NG50d0ZJdk1UbHJNdTk0LS0ya1E?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "“군부 이미지 세탁” 논란속…가수 비, 공연위해 미얀마 도착",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxQTFrdHI4b2xMY0diSUpwNkFLSlAxMXItdE1qYXZOSWJxUXNXTjIyWERha0Q5Vk5LbFg3LXlrTGhmdDJiN3ZnMlhZNjRlUmttdjgyQkRoZG5vQ1E1ZUNtYllsVUhHVWViS2NMYmJBeHZWNDjSAWZBVV95cUxON1JZQWtLRWt3eWpPbmFQYzViamtKMWxYbTNKdFRQZmJnbTZmd3IySW4wZXlHbDlMSGlBa1lIelVQdjhhQ3oxbFpmbUlnR2RWdGF2NThWZUJ0bU1BWDVJWllrcGdOakE?oc=5",
+       "source": "동아일보"
+      },
+      {
+       "title": "가수 비, 논란의 '미얀마 공연' 예정대로 할 듯…현지 도착",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fZ1EwcVU3RGw5OXJFSktsTW93bUxOa0JjdEdsdHVzbHNadC1aUFFobDlYZUtfSTl5dzRaSUFTNllmU3VUdW1jeUhSVno?oc=5",
+       "source": "아이뉴스24"
+      },
+      {
+       "title": "논란 속 미얀마 도착한 가수 비…새해맞이 공연 예정",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ROTVXbVRfa1ZwQllyVktfOC1UUEdFTnlqREVDTmllRzQzVGV2eUJleGg4Um5YaUlCbUVfbjdueVR0b3hkZ191eXRndmhnSG9xeXFPdzdJSVlwRGtsdDE5SQ?oc=5",
+       "source": "KBC광주방송"
+      }
+     ]
+    },
+    {
+     "title": "유성은, 31일 신곡 '그대는 내 사람' 발매…겨울 발라드로 연말 장식",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "유성은, 31일 신곡 '그대는 내 사람' 발매…겨울 발라드로 연말 장식",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJSnNXenR2aDEzNXhXYjFsbTJDV093dHZwMzRpS0hLVEx1d2dwa0daZklodE4yeGppVC1YcE1nYlhZZG1EMHRtM2tuVl83djl3SklZWEM3bmpSOVZr?oc=5",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "유성은, 연말 감성 발라드로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04SDF1NzgtQUNxSDBQY3paRkltbWRqVS1Sb1VxOXpBakI2LUNRU2RzWHhPM2NTNDBsQWxvQm1ZdnNZbXdLZE5iYWJLZ2NucEQ3Z2VtdjZDTnpmck5fR1dyem9yTEs?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "유성은, 31일 신곡 ‘그대는 내 사람’ 발매… 똘아이박과 첫 호흡",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vaHNJdmp5SEtib0lyVnJfYjVjajNhTVRtdTA5aE5oZDZkenN2OXZ2YjNZUzhDR2hTQW9RRU1Kd2IyYjJWOVRxeFpDQWRBNU8zWnVRNVBpRGVueTNaZmxUd01jeWRrU1VmUnc?oc=5",
+       "source": "천지일보"
+      },
+      {
+       "title": "유성은, 오늘 신곡 ‘그대는 내 사람’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rbVJWbms1M0hKajhUQTlQX014dnAxcncwUlgzc1dvTzNoUHg2b1EwSkV0Wk4wVGRndENvLU52d19DbTlkcHJZOHpXWm9xLTBQYWV4WU90Q2tESDU5dUFsRl93YUc0RGVQVkRhblRvNWY2QQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "유성은, 31일 신곡 '그대는 내 사람' 발매…연말 감성으로 장식",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13SHg4bVUxcms5MGZDdmRTYkFKdTdLOHF4Q051SnY4a0ZMZk9tZmMwMWFEcFN5c0w2bVRad3NPY2xvcVZldWV6YUdfS25kTU9ncW5wTkwwQQ?oc=5",
+       "source": "뉴스1"
+      }
+     ]
+    },
+    {
+     "title": "소수빈, 신곡 ‘저 너머의 우리는’으로 2026년 마무리",
+     "summary": null,
+     "ai": false,
+     "article_count": 7,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "소수빈, 신곡 ‘저 너머의 우리는’으로 2026년 마무리",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0czI5bFoxOTNGRTVkTWtCS2dqcUladVNnbzhpUWZEdTlCYmQzN2NRNWJlRkNnRmFqUS1KaHlyb0s3Z2hlclNUVUNqNFJjNGEyaWVEWk1vWjgxc3pKWlBWaTNOSHVzUGZlZ0xxMEtlR1M0UQ?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "소수빈, 신곡 '저 너머의 우리는' 발매",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuOEstQWl3WUZDUjZ2NW5UejV0akVraHN2dUFVd2FneEZkcWFLMmxPRlpOM18zT3VVR3QzSXlyOWlUY29yNHJLODVCN1NBVGFFS3pDYTZsSzh3STRTWEh2TmhsLTM?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "소수빈, 4개월 만의 신곡 ‘저 너머의 우리는’ 발매…직접 작사·작곡",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xeVJhU0o4OFpERXlNU3ZlY2NQTGZjM0VSUjBpalBmTEd4Qm1yYVYzd3lIZ29tazNaUVl3SUk1aGRjWW1ILUl6VGFIbUpPUWlHb0hN?oc=5",
+       "source": "매일경제"
+      },
+      {
+       "title": "소수빈, 신곡 '저 너머의 우리는' 발매…부산서 첫 무대",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWjJGLWlERGp5ZjBkdlhVTXNFNXBxLVptd1JDOXptTWl0bTFFQVRBVGQ1VEt6a1Z5bWdEZW9aUUJ0ZTV3YmFobFd1cldXbHh2MDA2RnBB?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "소수빈, 연말 자작곡 선물…'저 너머의 우리는' 발표",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6bGt6RTM4eFhhN094dFg0MXdxYy1KT3pyV0poS0dIbWVEYkFTMlVGS01LZVF1bmhGa2x6YmhtaXpqeDhlT2VUSVpXeDdwZFk?oc=5",
+       "source": "조이뉴스24"
+      }
+     ]
+    },
+    {
+     "title": "'SBS연예대상' 이서진-김광규, '프로듀서상' 공동 수상···\"하는 거 없이 자꾸 상 받아서 예능인들께 죄송\"",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "'SBS연예대상' 이서진-김광규, '프로듀서상' 공동 수상···\"하는 거 없이 자꾸 상 받아서 예능인들께 죄송\"",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkWm83VzMya0oyNy12eHBCTDAwLWFpSmFKYnJJdTdsSHBrSkxvTWdOWVRXUFRNcG5vQm1maWJZVDFSOGxjRnBDeWtTYnpRT1dtb240ZjdnYTJ5MEpxTzJRTjFaWndWOWg5V3RsQdIBbEFVX3lxTFBkWm83VzMya0oyNy12eHBCTDAwLWFpSmFKYnJJdTdsSHBrSkxvTWdOWVRXUFRNcG5vQm1maWJZVDFSOGxjRnBDeWtTYnpRT1dtb240ZjdnYTJ5MEpxTzJRTjFaWndWOWg5V3RsQQ?oc=5",
+       "source": "SBS연예뉴스"
+      },
+      {
+       "title": "‘비서진’ 이서진×김광규, 프로듀서상 수상!",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMU9xU1VXaXRKdTVha19JME1EYl9ESFJDUXVEdmE4Z0dIY3hzTDAwaFpMUGUzcEw0VGw3RDZPcXFHbjhRcmlIUXVmaVFSTmxfVHQzY3JvaC1QMGlXSGluUXZRWWM3a0xQLU9YTGROUWxuLXFtd2NwU0pOZDE1Y0hHSWxhcWg5QWNOQ2JLVjh5OA?oc=5",
+       "source": "programs.sbs.co.kr"
+      },
+      {
+       "title": "유재석, 9번째 SBS 연예대상…이서진·김광규 프로듀서상",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BNHFzR0pzZTR6eXZ5NlR6b1N2VENRUDdoT3dsLXVjRG5rS1U4X3o4MGVwYlN1Tm1BRU10S1NJc2UyblRrbDNmSGVScVNZZHIwWW80WFVsbVBfeU1nVGVHQXNwVnRsUQ?oc=5",
+       "source": "싱글리스트"
+      },
+      {
+       "title": "이서진·김광규, SBS 연예대상 프로듀서상…‘비서진’으로 2년 연속 공동 수상",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kMTc3MWVRdFg5SDhqR0d6Y1dlR3hKT3ZoYWRveXFIZnFSMWQ2VHN4VkZaRXotZHJXcURDYjh4UDRDZTFWOE93ckxseXpZVkNHeTlTckRR?oc=5",
+       "source": "TV리포트"
+      },
+      {
+       "title": "이서진·김광규, '비서진' 프로듀서상…SBS 연예대상 2년 연속 공동 수상·이서진 2관왕",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZmNHbExkS1RPcThBdk5KeUJBZFFwSW9QUjE1VU5ENGplV1dacmJvdElzSVpnZXhUT2J4RjQxV3lHZ1NrSmxaeXhlbmVXLXNMSkc5M1pJNlRlV0NwWjEtZXltN0kxcDg?oc=5",
+       "source": "제민일보"
+      }
+     ]
+    },
+    {
+     "title": "BTS world tour draws 4.83 mln fans across 77 sold-out shows this year",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "BTS world tour draws 4.83 mln fans across 77 sold-out shows this year",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kekpxZHMzcDN0ejYzV3VZMTN6V3lPWFJjbm9VNVJweWJOQXZuNDk4cHRmYnJxUFBtY3J5cHhBZ2ZVNmplMGJFc3FHek9ZdnNTUDlTTEZPRzVGUQ?oc=5",
+       "source": "Yonhap News Agency"
+      },
+      {
+       "title": "BTS draws nearly 5 million fans to 77 shows during 2026 leg of 'Arirang' world tour",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0ZudlNiOU1ORVRISk9IWmpwVzVqWWR3Yk1HZDdsUU43b2NxTXg3UGRRR1JqWTdfVUlCLTFFRnZIbHFDaUZyeHlYTFlnOVp3aktzYzdUclloV0djazhieGdKdnl0SmdJcVE5cElCeWdTX3lZRDd5azZEcW9EOUxtSDJJYjAwQm5HRGRKTFQ2bi1ZMnNQSkZlUloxNE4xODVwclp3bDZCckRiNlNpTC1yc0Zibk42U0JnY1BacnFtQlBhZzIxNnVJbHlyRXhlY2prLUVnSTlB?oc=5",
+       "source": "Korea JoongAng Daily"
+      },
+      {
+       "title": "\"Arirang\" World Tour Sees BTS Perform to 4.83 Million Fans Across 30 Cities",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDRrakpUbWNVblNPRVF2VXIxbUJGQm9vUktQMXo2a01GaldFMHZNZzhvYUs4cEw2dzYxNGwtNmtub2RueEkxNjBDMGpJX2ZPWHNYNTdOSWlmMS1obXBZY3dZUjgxVm1ERlRwZFlKR192MjVmMEhLNm9mbXpvUWRyWmQ4YWpMUFlDUWZucWZTQTRwUWJFd3FHNjJYNFA5aEx4enBXa3M1LVA?oc=5",
+       "source": "hellokpop"
+      },
+      {
+       "title": "BTS wraps up 2026 with 77 sold-out shows worldwide",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDk3M0liOVJJQlliekp2MDZGVktPTDhXYlA0VldQYlZjVU9XbFA5NVQ1UjZ0dWk3SFhFMjladnExRGU1SjVfeEdxcV9mSFJuU29PTU9WOWZUeDg4WnlMQkZ6RU4zNGRvcEp6ZVRyM05OemNDSWRYRy1yOVVvWEk4UkxiNkxId3ROV0tINtIBjAFBVV95cUxQeWRIa2U1WjJCb2ZWeXlLLVgycXlnOVlESlhoc05xRGVFQlBmd1ZXb19tMHVSekN4YUVwdkVaa1dHdW1UdTZ4ODlET0NxbmoxajRwVXJRa3haUFY4RVFESDVVTWZYY3o2bFE3dlJEQmZOXzh0VUFoNXVlbldvcmZRMi1Va1ZOUTkteVFMXw?oc=5",
+       "source": "Qazinform"
+      },
+      {
+       "title": "BTS draws 4.83 million fans across 77 sold-out concerts in 2026 | KStarTrend",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBrc1dXMFFVZWpQMXpiWHplTEZBZWs2cTJLRG92bHcxVGFZaTZrWXA2N2ZYa0dlTWd6RFNF?oc=5",
+       "source": "Howl.Link"
+      }
+     ]
+    },
+    {
+     "title": "아묻따밴드, 'SBS 연예대상' 연말 축제 연 오프닝 밴드 라이브",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "아묻따밴드, 'SBS 연예대상' 연말 축제 연 오프닝 밴드 라이브",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oaUZxem1yTTBTUkN6RU82a01yUk9tNEtSWFhXRTdWMmw1Nkh4TkxsX3Z3SHFqUGVRX3BZR182U2xCOWVtUUtDc1hOOGZHNEwxd0FlTW1zdGtpSVNXWEljb2NQaFUtcFl4Ml90OHNWbTFrZw?oc=5",
+       "source": "톱스타뉴스"
+      },
+      {
+       "title": "아묻따밴드, SBS 연예대상 오프닝",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95d0RnNUE5YkR6SE5mMkNITWo2ejJ1LVNIR0Z2T3pMOVZfWnctdFhKbnRGVEprZTRuT2ZPMklvZi1FRjNnZGxoWVBxRzBUSXU5UF9uSXd1MXZ0SzlLdE4wa0Nsc0E?oc=5",
+       "source": "bnt뉴스"
+      },
+      {
+       "title": "아묻따밴드, 'SBS 연예대상' 축하 무대…전현무·주우재와 합동 공연",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5reEduV3Bpa3lYX2ZuYm9kRE9OVUY0bGlnWWh3M2ZScGVlRWJUVEFjS1lfSFJleUF0d2ppOXlEdFlqMDVFc0tQOEQ0dkRhWG85MTVRY190Zm9YWUZwWGFYQWN5U1ZEaGwyTUVHLS15X2V4Vkc5?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "아묻따밴드, '2026 SBS 연예대상' 축하무대 성료",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtQm9tZzRDMXcxanEzUDg1T2YtZXdNVXNVV0tfSEkwX2RYb2owRk5WcERpSlg2QTQ0OG1tb0lpVkNYVTRESHdJNU5rSllKcmR0NzdHMGZpSW1yTnRLMDZldWdtMEpDNjhaUU14Q1Z2ZEU?oc=5",
+       "source": "비즈엔터"
+      },
+      {
+       "title": "아묻따밴드, 'SBS 연예대상' 화려한 오프닝…전현무·주우재와 깜짝 합동 무대까지",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLQXczUlBjQnVzVE1GU2gxWGtFRWY4VnRaRkxQdTdlNDVHdmtRWmJENTZ5OFR1cHVOMFZ1WVpVVUNvTF9EZmJOdzJtMzJXX0ZWMGI0QUs2SFhNMzBPU3hwaGpLbEtsenM2WHV0Rk5Wbmc?oc=5",
+       "source": "SPOTV NEWS"
+      }
+     ]
+    },
+    {
+     "title": "[가요소식] NCT 재현, 내년 3월 KSPO돔서 솔로 콘서트",
+     "summary": null,
+     "ai": false,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "[가요소식] NCT 재현, 내년 3월 KSPO돔서 솔로 콘서트",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JUkdVRTAtQk5LanRmSU9EV1Bvc2ZSZDZQX3hKUHJhbXgwVDJCLUsyT2x5YkRCb19SYkp0b2dkNHhib3Z0dmlqQk80U2F1R3I5YUZXaTd3?oc=5",
+       "source": "미주한국일보"
+      },
+      {
+       "title": "NCT 재현, 1월 솔로 컴백→3월 KSPO DOME 단독 콘서트 입성",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbzJ0NDhmSkM2cmdVVFZ5OEVWZXNOTFFBZmpTZ0dqNEhKc2ZTMnhvMFhCQ1c4VzJ0SGNWOUpaaVhfS1Y0LXlFcWI5OU5hQUo2YVk4TDFWYTlvckFibWFkN01rTXlhdw?oc=5",
+       "source": "마이데일리"
+      },
+      {
+       "title": "NCT 재현, 첫 단독 콘서트부터 KSPO돔 입성…1월 솔로 컴백",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XbkhyWWZIVzJyY0Z6SElpa3pqRVZPcm9QdW5LTE1sdlNUd3RTOXVWaTZJRnhHTW81MGZXNXRzODU2NTNXQVpGdWJHZWI1dlZIYzc2V1V2bHNnOXM?oc=5",
+       "source": "텐아시아"
+      },
+      {
+       "title": "[가요소식] NCT 재현, 내년 3월 KSPO돔서 솔로 콘서트",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBVjZ4RWNwOUViMlYxcUNYOHpJcFY2dkFmUUtvWmN5aHRnZTVyeHBsV1ZMT1pLNm5mNFpxU19VdHRIRW9fSUZBLTFNV2ZieGJ6VkF6eFNSU0w1cTTSAWBBVV95cUxQOFJUVlJMWm9SSnAzNloyTTVac2FocGxEazVoTGowdUV1V1JEVmNjS3d3VXQ1R2NldFdXNVZBb1EwUXpkdHBvbkhfRzlpMXRUZjVXb3lwMXNDRGgwMDZkdzA?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[가요소식] NCT 재현, 내년 3월 KSPO돔서 솔로 콘서트",
+       "url": "https://www.yna.co.kr/view/AKR20261231124300005",
+       "source": "연합뉴스 연예"
+      }
+     ]
+    },
+    {
+     "title": "Chicago’s ‘Band-Aid’ Budget Dares Rating Firms to Cut Credit",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Chicago’s ‘Band-Aid’ Budget Dares Rating Firms to Cut Credit",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFBhNUhIbjM3MVVJM3pWV3FFMGk0WkE5T0wwYjJpX2tYZDVWYjlCUmx6c3Q3LXFPSnp2a3N5NEM2LU8tQ2o2eUFsMmw2OXNEQ1htUExGd3BaMHdlVFViVFh0NmZNaTluT080dXZhaHVuNEMyMGJnRnNSRlpvUTN4a1lPZGdFNWxWNkRpOGZyakt6eC1pVjZobmVETm5raEY1Mlh2TjhKYw?oc=5",
+       "source": "news.bloombergtax.com"
+      },
+      {
+       "title": "Chicago’s ‘Band-Aid’ Budget Dares Rating Firms to Cut Credit",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlhfeTNKb1Zjc1d2eDNjb1Jyc29yZTdWdUlyXzk1eWtzbGd0V19iRFFGa3lMV0VxRU5ua0pncGVkdjRGOUI0Qlk0T1FQWjY3NzhGY21rSjROLUttaFMxWXc3eV8yRUZuRVdGR3JCMlNfRHQzOW8wWlFFdnRGVXc3SDBDclBlMmRmb29YcVBUT3J6R2FJYXJTaG1LeWpHWldxUDdFRnNVUS1oQzNmYkE?oc=5",
+       "source": "Bloomberg"
+      },
+      {
+       "title": "Chicago's ‘Band-Aid’ Budget Puts Credit Ratings to the Test",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUUZ6TWxMWlM4QVZGSE9DVlIzWjQ2d0xSOVlDRVdMclhrZHRtU2xubUNFcC03UFN6clBodGZrdENEQUFzQzhMa1Nhd3RZU3dMTUx3a2R4bmlQQ184ekl5MkJXMDQwYWxCWDBUVUdHbFVMTjJheUdmdlNwSWd6NS0tNzY4Rnk5eG95alNHU0tpTnlGbkJqU185NkNzaGpEaW0zUHp0TUdubUlnXzhaMjZWQ0pwMmpHVzlQUFFWQQ?oc=5",
+       "source": "TradingView"
+      },
+      {
+       "title": "Chicago’s ‘Band-Aid’ Budget Dares Rating Firms to Cut Credit (1)",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1BoVXdzaGhnZUdsNllkVE1pUHFfRzQtaHVZSVkzZDhoU3UyQWRRNHVaUlVaTXEyU2MwOFo2NnF3UEFOd1hZYktNZnM1MFpqakVhMEZxa0FyWmFMVC05M1BubVk4clh6MUI1WFp1VlBLX3ZPVkhXYTJiUmRSRWZDY0UwbUxpVThXS185MWpLZHhlUjZLX2lOVTdGQ2lmc1hMdmdmT29IbGpRSFVsdHNB?oc=5",
+       "source": "Bloomberg Law News"
+      },
+      {
+       "title": "Chicago’s ‘Band-Aid’ budget dares rating firms to cut credit",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjVPdXRGT0RkNTdMN2dkdUdoUlRwTzJlSjlWWlRKNEtjYS1Ud250dkdfQ2twdEdIWkp5VlFrZ1hubExXbjhtSVBYSlpmWXF2SWxlNWY1WjYtY2h0TDEyR0NkM19Zc3RFMkpydG42amluWThYQTNDOWhOOUdHRl9hNnNxOENnV0dMZXhHQm5IOS1OZXdE?oc=5",
+       "source": "Crain's Chicago Business"
+      }
+     ]
+    },
+    {
+     "title": "[연예계 PICK] 6년 만에 음악방송 돌아오는 아이유…신곡 ‘굿 걸 레시피’ KBS 부적격 판정, 왜?",
+     "summary": null,
+     "ai": false,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "[연예계 PICK] 6년 만에 음악방송 돌아오는 아이유…신곡 ‘굿 걸 레시피’ KBS 부적격 판정, 왜?",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vdjIyQlh0VGI2aTJVTXhYbVEtN0dyZHptbDZlZ2pGbmFhZ2N2dFNnS091NVVsZm9WZy1xSXEzOS1XeFNqTlk2TS16c3A4cWxaeE5JempRMlhXZG5YeG5tN01kVTVoWno5YlRCNkFB?oc=5",
+       "source": "데일리25"
+      },
+      {
+       "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 부적격 판정…컴백 앞뒀는데 왜?",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sNFcwbDFoUDFqNUpJdUllMnZnSGNFcEFKY0xnckp5QzJTN3pIUWt1Tk45Q2RYQ2JpMWt4LW1RNjZxRms3cDBZWjNVR1phTFNwTzZ2R1VR?oc=5",
+       "source": "헤럴드경제"
+      },
+      {
+       "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 방송 부적격 판정…가사 수정 뒤 재심의 예정",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMXJuc0Mzc1lOcFpoZEdra3lTdUdMX0VNZGVYVGc0RkxsaGcxUUNmQkpxNk1FOC0tS1h3TGlFMWlWWldlcS1vb2M2c25zWDlPYnRNM1BCS3JqVlhSVFVpTm1ibV9mZGRhZjJyRnJFclhLdHc?oc=5",
+       "source": "스페셜타임스"
+      },
+      {
+       "title": "아이유 신곡, 발매도 전에 ‘방송 부적격’…어떤 가사길래 수정까지?",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Femx2bGo0ZVhUVDU3NExFckt4UUZGb1M5Mjdad0dGREIwX205WDIwejk2UWlhZEFzQVBOU3cwQ0E5OEI2c3pEX3MzYUVHdDlNNVE?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "아이유 신곡 가요심의 부적격 판정에 가사 수정",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQYkVZeGJSZzNISTV1VnFaOHZYejNQUERxR0NULUZoZ0RVZFdoM2hCQmplZlNGdW1sQ2hPdlBKRERfZ01RYjBxanRlbw?oc=5",
+       "source": "재경일보"
+      }
+     ]
+    },
+    {
+     "title": "EXO’s Baekhyun, Chen and Xiumin to leave group in January 2027",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "EXO’s Baekhyun, Chen and Xiumin to leave group in January 2027",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0VxRWNwZVlBX0RIaDg0NDVGeWxkejNKRmZqYVkxczZZaVJDWjctWVd0NTBod0pHaEs5TFBXUTViOXN0SUh3NzZCMkhNMTFiU1hOZmIxMFpocHh6UVZaOE9hUUNWTVZ4RGdBM3FuQ3RhS1hLZFljWDBFSjBuXzh3R2JHOA?oc=5",
+       "source": "www.dukagjini.com"
+      },
+      {
+       "title": "EXO’s Baekhyun, Chen and Xiumin to officially leave group",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdJSGZ4ODV1YXFid0VZQWtUM0o1T2VUbXVJMU5ieUdsa1VSUFU2S3ZkTkc5Smg1TkJzRGRVWHY4bGxKZ1VjUDFxcHFjem5qcGx4ODVhd3puRW9iazZ6T0M5SnNSbTdvSm9rQ2tRck1YeDFubVBJdWg4MjhiN3FiLWNJejV6LU1JeE1nN29TNkZ3czgybzBCN1Fn?oc=5",
+       "source": "NME"
+      },
+      {
+       "title": "Baekhyun, Chen, and Xiumin to Leave EXO and Part Ways With SM Entertainment",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb18tQ2NkUllFNktxTjJ5bURHaDZ5OEgweVVRRFB0TXR4T1QyamlIbUljUXZlaTMwbFBhVWsza3ZZb3gxaXlHOGFQT1htcHBTMVlJTTN5QnpNd3pFTGh3Tm1WLXE0U2RqMUZhaG5NSFE3MXNQc1RYWmsxcXU3QVJfNlFvYkRybG1ySmNnTDNVeElTcVVIaGpnVm02NE1UVDg?oc=5",
+       "source": "Complex"
+      },
+      {
+       "title": "Exo’s Baekhyun, Xiumin and Chen leave the group on Jan. 8",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uUHp0WnUtTGxZV05TcEtRSDA3ZGhiUFp3ZHRiN2o0eUV6cHlGcFRqRFhkLXZWTS1DSVl3Z19yM3VSYm5saFFPeFAwTEJtbzl2aGJoZTV0TmxCOEJtdkY3cw?oc=5",
+       "source": "IMDb"
+      }
+     ]
+    },
+    {
+     "title": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54dHRJVnVZODE1N3RkaUZSYkxjbW44cTUtRmhaeU50ckRSTHZLYU42QzNacktCOVB3VTZudF8xeTBkVi11OXZlNVM0ZklkLTJqX2RoZA?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1RiMkJKTXU5UXNkclFfN0J2OEFNNXpjWllaRkZzRUtGd0liVzBsVkk5M3NPc1Q3ZkQ5MERVZ3lmbTRXdFMzSW5kcGZuaHEzNHZvUmJlcjJmTHltc202WmhrUENfbmpjTmlvMWl3Ql81X3RwWFQ5dFptcEJKNHR0alpBS2FTRTN1WDZXWHhHcE5CLTTSAacBQVVfeXFMT2c1bjdjRjdKa1lncDE3TDZJenhXTlZSa3MxUXN6LXlPVkNBTFFLQUQyOHRpR2xOUDc2WVhadTg4VzI3eS0xVzZRM0tvSXJnTDRHQjVUV2ZzLXNPN2FIMExLVmlBVkJ0RTdpODhvTkw4eDFQZ2tOXzhpOUFFSjlpQkZvYW5NTlFxMW1ldWxkNzlvamNFUkhVQnV2QzBzV2pTSzBCZ0RqVWM?oc=5",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "성유리→이효리, \"체력 힘들다\"더니..연말에도 '핑클 완전체 컴백' 연습 매진",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXNFYVJVbkg4eWNtQk54UnFlT3NHYVByeXZPSDJmaUNDTktqcmxmRVd1MF9vLVBtM3A0MENrdDN4b3pBSjFEazVELU5VNU5Fdm8zYnJVMUlEaXA5enV1S19TNS03VHl2UmluaThHdTVJSHZXS0duUXZQNjl3TlFuNmVMVEQyaWllR3dWV3ZSbw?oc=5",
+       "source": "조선일보"
+      },
+      {
+       "title": "이효리·성유리·옥주현·이진, 연말에도 연습실로…핑클 22년 만의 완전체 컴백",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRFBVN2xUd1ZUWWNpSDZsalUzUVpiQl80TzU2MnRKY2JudzRRUmhLTWZLN29sRFg5enNtYUxxWEFtcTBDcWduenZETG4wSXZPRUFlV19tekNxV1ZvdzBvQzViQ2pLM3piTmtKMDloOC0?oc=5",
+       "source": "더 데일리가드"
+      }
+     ]
+    },
+    {
+     "title": "리타, 당찬 자기주장 담은 신곡 ‘NOPE’ 1월 2일 발매…14세 태국 소녀의 음악적 도전",
+     "summary": null,
+     "ai": false,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "리타, 당찬 자기주장 담은 신곡 ‘NOPE’ 1월 2일 발매…14세 태국 소녀의 음악적 도전",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZdHdiNWlXTTMzd0R1cVZYdkpKamhucFJSTGNWZ214b3MxVEFobmU4OFFGdDhLVWZHWi1lMVpxdGRkZ1VaMWFBZmpBaUF6OEJ2elJUaGlmSFlSZThtb1BIS2VBTGJxdHB6bDFqZk52RVM1MENF?oc=5",
+       "source": "스타데일리뉴스"
+      },
+      {
+       "title": "리타, 1월 2일 신곡 ‘NOPE’ 발매..14세 태국 소녀의 당찬 자기주장",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBORFFmaVFhUUFfNVFSS2EyeVkzSER4T0QzbUFndUpibW5wZjAxYVVpYm9sZ2EzcWJNWk9XYnd1SWU1S1F3bXlr?oc=5",
+       "source": "브레이크뉴스"
+      },
+      {
+       "title": "’14세 태국 소녀’ 리타, 당찬 음악적 에너지…1월 2일 신곡 ‘NOPE’ 발매",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kbVZKMjREN1lyU0JGMWl3YTJqcDVIbXhmZlB2OUdhbEpINVAxRThUdHpzVkt1Y21ZYjJiNk9pOEEzTlRqcjhnV29YQjNKdWgzV0tuYllLUmZBbUxlWnhJX1MxZw?oc=5",
+       "source": "MHN스포츠"
+      },
+      {
+       "title": "`14세 태국소녀` 리타, 1월 2일 신곡 `NOPE` 발매…글로벌 도약 시동",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yY2pNdUNNZDNSY25GaXUzbEQtaW9wMnFGY1Y5dlZPdFMzV3BTY2Uta2ZfWmFIblVwOEtFSU93Q0hadS0zeVdCVTNpTTgydjhxQmxNZFBfT21CVVR5blJCeW5iN3FUZw?oc=5",
+       "source": "마이데일리"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
