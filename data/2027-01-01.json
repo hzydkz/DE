@@ -1,0 +1,531 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-02T01:17:13.364489+00:00",
+ "model": "gemini:gemini-flash-latest",
+ "llm_calls": 6,
+ "llm_errors": [
+  "선별 실패(1회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "선별 실패(2회차): HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+ ],
+ "failed_sources": [
+  {
+   "id": "reddit-hiphopheads",
+   "name": "Reddit r/hiphopheads",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/hiphopheads/top/.rss?t=day"
+  },
+  {
+   "id": "reddit-kpop",
+   "name": "Reddit r/kpop",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/kpop/top/.rss?t=day"
+  }
+ ],
+ "categories": [
+  {
+   "key": "music",
+   "name": "음악",
+   "collected": 639,
+   "issues": [
+    {
+     "title": "래퍼 퓨처가 전 여자친구에게 강간 및 폭행 혐의로 피소됐다",
+     "summary": "래퍼 퓨처(Future)의 전 여자친구가 그를 상대로 법적 소송을 제기했다. 고소인은 소장을 통해 퓨처로부터 강간과 폭행을 당했다고 주장했다. 이번 소송 사실은 산타크루즈 센티널과 선 센티널 등 다수의 현지 언론을 통해 전해졌다. 고소장에 적시된 구체적인 사건 발생 일시나 퓨처 측의 공식 대응은 보도에 언급되지 않았다.",
+     "ai": true,
+     "article_count": 18,
+     "source_count": 18,
+     "links": [
+      {
+       "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmVTYVVHazVaNUxvanNySGt1Tm44TTRwY3RyWUhQd1NkTTZ3dzVncktYczJ0LVVxSWUtLUdPS2g1dTZXYkVDN0xxdTM1a05LUFVBZzVNMkwxTmFsM3BvZHpKWWkwaDVmU0c5dUxLQ2xFRlJ4QlExY1c3aUptS25OUWlNUDdBTV9mMUp2eUN4VU4zc1doYWFUei13eTNUT1J0RktHZVJoTk55QTYzUnlucUhIYWp2THhqeGN4aS1wbWg?oc=5",
+       "source": "Santa Cruz Sentinel"
+      },
+      {
+       "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGYzYkg1dVVKaEtBOGpxdERZcXZjejlVUVI0WlQ4ajBzcmhtVEZ1MGFPa241UGdJa0Ric1Q2eHlyQ3VPeGZzU2szMDhuUmpHWUFlV3kza3JZbkRyd3RzcnR5bk5qcW04S0tuWlZ6UE85WGQ5emE4TDlqWEs5X0Z5UzNHY1dFdHpsUDV0ZWpPaWtMMFhjYnRqYUZJTFdvTHdGTE5WZE43enppUXB1YkxaSg?oc=5",
+       "source": "The Morning Call"
+      },
+      {
+       "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelFXS0JqZXNHZ2FoVG44MzZ3Tnh5QUxfVE54MUh2Rk1vbXdKX3V1X3JXbzFvc2wwM2ItZG5PY0pGeHQxRDk5bjFBbjNQa1pYQmhVeUp6THl3RDI5c1BDYm1jcGN1ZUtvMk5seVMwRjVmYUdhRkJMbzdWNkYwdU1oX01JYVBUVUJiSzlQdGFyVjJvZEp2S0J2M2V3X0o5aHdzZk1JOE50RllYRGlmRFdJX29tUXI0T1NSemc?oc=5",
+       "source": "Sun Sentinel"
+      },
+      {
+       "title": "Future's ex-girlfriend accuses rapper of rape, assault in lawsuit",
+       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQbDhqSVpvcEFMRTdmV1czNGZXNV9VZWthNExzSndwLVJyYnNaaGJnSHhQREVjbVJMR0FZOWpWUXMzUmJ5Q0JSUzlNWS1QRkxiRzRHWVVuVnZOc2JPWko2OWFNN3lmek9IM1lCWEVJUlRwYWtTVnE1VWwwaENpY2FUc1JBRmpQcThEUWdvWFhiTGlVY0xBeW83LUpWUmZaRERyaUdsTjY3ZmFnNXdURXRfZEhDY295SHU3eGhYdFBJZHlKV1B5X2NOM3lJYTRUTlc2TWxNRW9yWkxDbVdpU3RLSGluOG5fLWJUdDlXOWVCTmNQcEdQMmFMUGJNMEwxTGpsWTZKYWk0THNhMjc1c01MYTFjU0VJRWhaSmdreV8yaHdRY2NhRk1BWEI2em9GYnNoQlFtU2NDWTVHbUlWY1Y0?oc=5",
+       "source": "KDBC"
+      },
+      {
+       "title": "Future's ex-girlfriend accuses rapper of rape, assault in lawsuit",
+       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQTF80ZEVOT1lPNG9MQ0JNT3Rubl8xY2FMTmdUczdrMnBCZnF5bmFIRHgyVWpHd2J3ZGk1VnNyNE9sWUJrSWFRMXFnY0VUTGJ0Y1ZJTmg1MVp5YW02bllZRnQ3cWdCRWw1Ukh1bGV0Z1V6Yy1YeHlWUmhCSG0zQkRLbU1NWGFvZmVsYUh4NFMxWUZCakg3QVQ0elZjdWNzaUNHQk5yWVFfVWJhRFpBNUhkSzVTNW01X0JCYWVUelJJTFN5NGxwa2J3aEpUaC1pN2ozRm9BaHF4TXE3WDNTdWQzaTA2QnlrcVdoOXZqV1Z5cGktX2RhWGQ0UFNfZHFSRWpTNXg0TGZuLW90VXB0TTNkajVJeG9sWS1oVXpRUVJlNlZQalgwckFCbUdmaEdSWHp1V056OVpLQ2J1SE5UVjU4Wkln?oc=5",
+       "source": "WLUK"
+      }
+     ]
+    },
+    {
+     "title": "가수 비가 미얀마 공연 논란에 정치적 목적 없는 행사라고 해명했다",
+     "summary": "가수 비(본명 정지훈)가 내전 중인 미얀마에서 공연에 출연해 논란이 일자 입장을 밝혔다. 비는 이번 공연이 정치적 목적이 없는 순수 민간 문화 행사였다고 해명했다. 앞서 비가 미얀마 새해맞이 행사에 출연하자 군부 연계 및 군부 미화 논란이 제기됐다. 비 측은 관객들에게 추억을 전하려 했던 문화 행사였다는 점을 강조했다.",
+     "ai": true,
+     "article_count": 15,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NlpaVEowZko4WF9JaXYta2ZXZHBXVXR1T21EMGloU1F0alpSTGdrRFp1RkdQamtsNVVRZVF4RFlXTGNEZ29jV0g3QTN5X0FyQ1hGaWNBRUJJT0XSAWBBVV95cUxQQk9YZE1LZWNkMDBYT3A4T3BRdjRoZDJ3U0tiRUs4UjBkQi1nWEk3eGg5LWxEQlFraXVxTGRlVnE4ZllDTS1iSWEzWGhfX210b1Q0b3RJYVEyN2Nza3hmQzM?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+       "url": "https://www.yna.co.kr/view/AKR20270101028500005",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "가수 비, 미안야 공연 논란에 해명…\"정치적 목적 없는 민간 행사\"",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wcWNERHcyR3JpY2Itcm9JdFNKY0RDNll6bS1vNEhac2NEWUhnLVlQZVhQNW5UeEMtQUFfdXcyQkNLcTRnaDE3OGhpNmw0b0JzeXp2azFvYXVXUzNTWnA4NTFDUmhXT0k?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "가수 비, 내전 중인 미얀마 공연 논란에 “정치적 목적 없는 행사”",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSWENlZ280WEpfYlM3RFNqQk1zc3hNOTFOX0tLcGtZRm41cnZoUm5IRmRHWWZoUTE1LTJid2hRSDA0VjVJVzVybmpYcE5RMGNONGxyaTVDWVhVZ9IBX0FVX3lxTE1FTG5JcXFGelBxMmszalIxRzYzM0xwQ052RWZEc2czLWpSSEFGY2xlUlg2VjJkSldPS1c0eWJ4TkNlZ0Y2V05FWEhhTHhOUjRZcVRGLUdTM0lFWC04WGNJ?oc=5",
+       "source": "경향신문"
+      },
+      {
+       "title": "가수 비, 미얀마 군부 연계 공연 논란에 “정치적 목적 없는 민간 문화 행사”",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xZDA3QVNPX25Ed0E5OXZWRDAzZVBHYTNHY2gxOUtTMnBqQVI4UHVfMUUtTDYzYng0RG5tVWM1YkNZekZDeHQyZE9KVVVoNVhwTWlhS21oWnJWdVJfTmJqcnRNbW9idklNc3hfQjk0Z9IBc0FVX3lxTFBNMkxwbkJjT19ESW1Rd3FpNnN5TmpqclpCSXNXbG1ENmJRMkd0b0hIMkpRaU8wVERCYWdXQ2NOWWVRc2g3aWduYnBSWWtyM1pHTkY3ZlB2aUtuVzR3Z0oyQUFPZnhLUzN3OU1ZMWk4SEdjeXc?oc=5",
+       "source": "여성신문"
+      }
+     ]
+    },
+    {
+     "title": "록 밴드 로스 로보스 창립자 루이 페레즈가 73세로 별세했다",
+     "summary": "라틴 록 밴드 로스 로보스(Los Lobos)의 공동 창립자 루이 페레즈(Louie Pérez)가 73세의 나이로 세상을 떠났다. 밴드 측은 섣달그믐(New Year's Eve) 성명을 내고 상실의 깊이를 표현할 말이 없다며 비보를 알렸다. 고인은 밴드의 공동 창립자이자 작사가, 멀티 악기 연주자로 활동하며 이스트 LA 루츠 록을 널리 알렸다. 대표곡 '라 밤바(La Bamba)'로 차트 정상을 차지했던 밴드 멤버들은 음악과 우정으로 채워진 그의 삶에 경의를 표했다.",
+     "ai": true,
+     "article_count": 12,
+     "source_count": 12,
+     "links": [
+      {
+       "title": "Los Lobos Cofounder Louis Pérez Dies at 73",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUE5kLWM5UHFJSkU5VlJRU19UT3dvUG1JSUx3VEY5YzJjczB1cjVOVDlPSE9FR2NXdTRmZndrNzFka2JzRGVTQ05xZkdRY3B1NF83bjlNS2N0SWdfeGFLMl90UjBzU2tycmkweXFKbTN5LVJwbUhCN085R1ctbjQ?oc=5",
+       "source": "Variety"
+      },
+      {
+       "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+       "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+       "source": "Billboard"
+      },
+      {
+       "title": "Louie Pérez, Los Lobos co-founder who helped bring East L.A. roots rock to the world, dies at 73",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkRDWTVNTGQzOE1qdmN0ZjRPYndidTJRSzFqSVNVTXNnUzJvOVZCMmZockpDNVNmTm40Ry1sdzNYa3EwcFF0SWxMalR6ZTdqOEhGblVsNkhjNTdUUlROODZ2eE5LTzM5WUF1RkEwblRuTFNUQ3JiVWVkSENIVmFlRzJ0TGFsRFVPTGFReHNFTlA1R0JkaEpQa3JpNlVjdjBtWU1wZVVlT01UUUR0T2c?oc=5",
+       "source": "Los Angeles Times"
+      },
+      {
+       "title": "Did Louie Pérez of Los Lobos die? Yes: the band's co-founder and lyricist died on New Year's Eve at 73",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHhfOURNeDRPT0NCMXRLa0RvWU02VldFSW5hWkg3TkNTNE1OcVRka2xiam9PbEJBX01YcWxYRllJd3lsVGR1TVJzVWNxVWZaYkZpRmh6Z1ViZmd6aVhxQjAzTVRkXzVnUDRnSXg0NmhIZDItMHlxaHhpZGRyMThpYW1BOXd4NDhTSGZ0dXYxczY1Tzd2U1Q3MDhuWQ?oc=5",
+       "source": "Nacionale"
+      },
+      {
+       "title": "Louie Pérez, Los Lobos co-founder, dies at age 73",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEp3STllc3JkZmF0a2dTZGFUcUhRTWpDUWQ5MzY1ajFlZDZJaXAwMHhVbUc3SzRrbV9sQ3VSMTNqXzhSLW01c0FxOGxRanhSbXRLdVlYNzI3VWZJNjd1QTBjTDVVcEozcElMUVU1WFBwaXpXQlZ4bTJyYlRJOWFLTU15QmsxeUtSYlFkbWQxb2NxWWk4SmRJ?oc=5",
+       "source": "NBC News"
+      }
+     ]
+    },
+    {
+     "title": "각지 마칭 밴드들이 연기된 로즈 퍼레이드 참가 행진을 준비한다",
+     "summary": "미국 각지의 고등학교 및 대학교 마칭 밴드들이 일정이 변경된 로즈 퍼레이드(Rose Parade) 출연을 준비하고 있다. 당초 예정에서 미뤄진 이번 퍼레이드는 일정이 재조정되어 토요일에 열린다. 로즈마운트 고등학교(Rosemount High)와 카멜 고등학교(Carmel High School), 블루스프링스(Blue Springs) 밴드가 퍼레이드 참가를 알렸다. 아울러 잭슨빌 주립대(Jacksonville State)와 볼링그린 주립대(BGSU), 메트로 애틀랜타 마칭 밴드 등도 대기를 마치고 행진을 펼칠 예정이다.",
+     "ai": true,
+     "article_count": 10,
+     "source_count": 9,
+     "links": [
+      {
+       "title": "Rosemount High marching band ready to perform in rescheduled Rose Parade",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOazV5alV0b3plQXYyQWgxOWVzZ3dZNFFzUlcyOTZici1yWWVJS1pXMzJHdjZCcHJ1bm5FcDlxYVRWQkZZS2paUDZOUXNTT2p1VWkzeUZOYk5CRWZxTmZkaFdLd1FsNUd1ZTQ1eEdsUGtxVUtGZDRqNERqY294d2VtQmtBTHl6WTJaNVpLcnkxc3pNNzdfamlGaXR5WlR3ZXhsZVVHVzctZ19mT3c?oc=5",
+       "source": "MPR News"
+      },
+      {
+       "title": "UPDATE - Ready to take flight: RHS marching band will march in Rose Parade",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcTdHY1VNZVViR2xyNDg4bkVyYjl3OVYwcjgtR3dhV2k2elpMLUt5T21Jc1pHb2JCc3ZKTWNudHlBX0VSbmdBLV9uMWp6ekZFYTVNem1CQ2dpTG1DcFZGUTRVZXFqZFprdlA5NW5na1RQSVlQZHFWNk5rcS1neVlVd0xBZUdpOW50VVdMR2NRZ1I0M0VqSVNEeHR0WmVuSEFHTDQwUVBMOUtYWGJQUW5kTUN3N2VJQ25oR3RuMmpkZloyNkF2di04VHlKUGhiSFVRUVFRME5VSm9FOFlpd3VBeTYyX0hZZkdUbEE2MGFyZ0RvVFdZZ3M0aFE4QjZ1Q2RI?oc=5",
+       "source": "hometownsource.com"
+      },
+      {
+       "title": "Carmel High School band plans to perform in delayed Rose Parade",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbzR0eHNLQnBVUUhfQ3FaSzVPSGRqZzB5UTNPVHFsQllEZ2ZEb2hNTU5fWEZEemFwVWFJOWE2OGpqRWZ4UnJFOWZPc1JfQ3dIdDdyVGFUTU85Zjk3b2gyU2RQUzVjN0lXRWJ6Z09OdHgxMjQxdDF5dTJhRmhMZk01SENIei1UMFNmbklZVFRIeGY4Um1WUmc1SkhKa1BVeGxoRHlXOUJ0ZlhLUQ?oc=5",
+       "source": "WRTV"
+      },
+      {
+       "title": "Jacksonville State Marching Southerners: In-state college band set to march in rescheduled Rose Parade",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0VRME83NFRsNkxEeXB0MFZPQnpoMUlFdTMwM1hHT3pXSVNlS3ZaS3Y5aDhiM2wzZERJSHZrWUl2TzBuX2ZaSlkyV1NCSFpkUG5iREFkM2hpeW9reTJObWtmUVdNd0kycjRzclpjLWlCTlRMZEo2VFY2YVV3ODBVQThfSHAwUFhucWxhQWtQc2gxY0NHV1F1MEZua2J4U1B3bFE?oc=5",
+       "source": "AL.com"
+      },
+      {
+       "title": "BGSU band to march Saturday in rescheduled Rose Parade",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWHhfME00VzJsVVJOUTlhNDhtck03MEhXeGFDdDZhMUNlZGowV01fbWc3V0RpSFlJNUduTUxVY2ctcDZpZEJHVW9PUUszUmE4REtXV0lCQWU3UW40TXR2di1oRlQ2YkxRQzN5YkhhUUlGbEsxVjVsdmUtV3JBUHd6Y1N4RjJtbzF6ZTJVQkpzU3ZVaVVvUW9SSFR5LXc0TTdrWnhLQ2FLalV1QTZ0aWV3akJHVU5BSlNnLWp6djVNb2dHb1RJdENVdzB1N2pxZVd3X1pMeVEzSWtkZw?oc=5",
+       "source": "Toledo Blade"
+      }
+     ]
+    },
+    {
+     "title": "애틀랜타 래퍼 릴 토니, 중범죄 살인 혐의로 체포",
+     "summary": "애틀랜타 출신 래퍼 릴 토니(Lil Tony)가 살인 혐의로 경찰에 체포됐다. 본명이 테카이 키(Tekai Key)인 22세의 그는 2025년 6월 자신의 고향인 애틀랜타에서 발생한 치명적인 총격 사건과 관련해 중범죄 살인, 가중 폭행, 중범죄 집행 중 총기 소지 혐의를 받고 있다. WSB-TV에 따르면 그는 랩계를 떠나려던 남성을 살해한 혐의를 받고 있다. 그는 과거 'Thou Shalt Not Murder'(또는 'Thou Shall Not Murder')라는 곡을 발표한 바 있다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 8,
+     "links": [
+      {
+       "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+       "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Who is Lil Tony? Atlanta rapper arrested on felony murder following fatal shooting",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSFRJTml1bHliNE53dHJFUGdZRFZQVWFwaHhmMHg0UTdXSVNkZ01icnlHQ3ZzWC1JdFZwcjBYVTNaY19OZEcwN3VwZTk1YURrZEJjd21zU1B0Rk5nclYwX1JiNFF4b2hTbTEtUjQ0NGhyakw5bGlHRF9HaTBXaVNYUWJhZzM3cWRXTGVqcG0tY0ZJbUtNb0g4eFhKaVR1NHhBbjBycjhqN3dFZ1dOWVRkanlkc0U0bEg3SXJ4emMwZXdfY29Mb2Vxb0FZaldwZHg0Wm1waGR0dlZDM0hN0gHiAUFVX3lxTE56LWRUNk93VFRHXzdxeDVncEVUNkZVdXh1M3ZmQllVRmhqMXJtSm5EQ3c3WXlGQzE1RlJsTEFJUjA3UzBnMHBld1hTMkl6MWFScmlrdDdndXE2YUxBeGJ1cEZyclJONDNEME5FVmw3MGY5RjNDQkdIVXc2WEREZlFNbGlHdzJUQTVwckFQVWdpc2J5TnNPdWFwMnd2a2lTcUdTblpjY2dtMzBLNlk2a3JGOUxrMlRGdW91M1BaaXRjNGlCd0d6LThGV1REa1JoUFFtWVpkUkVic3pDbVRGT08teGc?oc=5",
+       "source": "The Economic Times"
+      },
+      {
+       "title": "Lil Tony, Atlanta rapper with song ‘Thou Shalt Not Murder,’ charged with murder",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTY1RkdSTFFfMVpsal9BV1VTNnZXTVladE9rX2o2cW1ibEl4SE0wSUFmM2JZekpvRTNkMmFQMDFaSDBFWmVBNFRwejBxTzAySkpBa1BlekFuMkhxam8yZUNGMFZUS0RtdjRVc1o5WHdrNHBJWlpMV2RjSTloUFFCZENyQnJaNHFNOVRmZV9BZkJwUDBseVpWSnJFcUpDMWJocWFMeUptRlo2QnVLOVl3Q3RZMA?oc=5",
+       "source": "NBC News"
+      },
+      {
+       "title": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
+       "url": "https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Atlanta Rapper Who Dropped a Song Called ‘Thou Shall Not Murder’ Is Now Facing a Murder Charge",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOREtYUTUwVzZaMnYzLVhra1VXZmt1NkRfRnkyanN5NnM5OFo4VjhUWkV6NG9pWDl0NmctNUJva2VDQmZxVDAzbWNDeFFUSS0xaXhPNFVBbTVZc1RTOVRINzE3ZEVSTzc3eGlTT1oxU1h2Z0s0NGdSLWtLTy02X2xCclgwSUdneGhnNEtGNFZQZjRvM0JRUmdsNm5RN0NhUTNqcnN3NnhKdjlPUHU4Zk1PUUJiODF0TDFyR0F2ejNqTThHeEU?oc=5",
+       "source": "VICE"
+      }
+     ]
+    },
+    {
+     "title": "가수 김장훈, 제주 기름 유출 방제 참여하며 점심 200인분 지원 약속",
+     "summary": "가수 김장훈이 기름 유출 사고가 발생한 제주 해안을 찾아 방제 작업에 힘을 보탠다. 이번 작업은 전남 진도 해상 선박 충돌 사고로 유출된 기름이 제주 해안으로 밀려든 데 따른 것이다. 김장훈은 함께 기름을 닦으러 오라며 사람들의 방제 참여를 독려했다. 그는 현장을 찾는 이들을 위해 점심 200인분을 대접하겠다고 밝혔다.",
+     "ai": true,
+     "article_count": 8,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "가수 김장훈, 기름 덮친 제주로…\"함께 기름 닦으러 오세요\"",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XR1cwUWxBMExvTUcyWnlIRXpLUXpqdGNGdVphdFo3bW1abDBzUDZUQ3NJc0l0dklwSnVQRmJvSVZIcGdEZmx6NExSN1RoQkV3WEFjRXRDOVNFb2fSAWBBVV95cUxOZEQ5VHJOaWpJYW5pT0Y3T1dSYk5FQTJmZXR5M2RVYzVPaGhRZXBuRWFuZlFiODNmbTI0VVlabkRidTh3VzM1aEFZWTZqbm02RHQ0Ui1wd1RZTWJpQzYwZE4?oc=5",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "가수 김장훈, 기름 덮친 제주로…\"함께 기름 닦으러 오세요\"",
+       "url": "https://www.yna.co.kr/view/AKR20270101053300056",
+       "source": "연합뉴스 연예"
+      },
+      {
+       "title": "가수 김장훈, 기름 덮친 제주로…\"점심 200인분 쏠게요\"",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZaEttamNZVEo0TWZfR3k1bnhnRjJCbllWOGtXcWpuV2tPbUlNOVpBc0NmaThPb0k2Vkx0cFl2R1BLOUVoU3JWRHpreG9GMEdQbXN2UjdrWFk1TkdYMjRnUkdwZTdvZU0?oc=5",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "가수 김장훈 \"기름 닦으러 제주 갑니다\"…방제 봉사 독려하며 \"점심 200인분 쏠게요\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZUkRKQlZsOUR6S3pqNHprYmg4amg4NEpheFQyRTk5RHJEaHdRdlRzbE9uSzJpR1ZTTzJCZkw1QXdVUHFPd1hjNUE5ZVZTLWFTUExDLXBnY1hBU19idnVxbw?oc=5",
+       "source": "KBC광주방송"
+      },
+      {
+       "title": "가수 김장훈 \"기름 닦으러 제주도 출발…점심 200인분 쏠게요\"",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0YXFqQWtLN3JQR0Mwb1psUEYzWE8tSzNhNDF2dzVSWl9zemVBUGFLTEZQLUZWc1ItSUVRQlNWc1MtWmNzeFpVcDFZN093Zlh3Tm04ZC1meDZPMm93dkpzME1B?oc=5",
+       "source": "뉴시스"
+      }
+     ]
+    },
+    {
+     "title": "트와이스 쯔위, JYP엔터테인먼트 떠나기로 결정",
+     "summary": "그룹 트와이스(TWICE)의 멤버 쯔위가 소속사 JYP엔터테인먼트를 떠난다고 공식 발표했다. 쯔위는 소속사를 떠나지만 트와이스의 멤버로는 계속 남을 예정이다. 이로써 쯔위는 JYP엔터테인먼트를 떠나는 트와이스의 네 번째 멤버가 됐다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 7,
+     "links": [
+      {
+       "title": "Twice’s Tzuyu to leave JYP Entertainment",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yazRzX3dmZEtyOW9NUnc1SWd1czVBQmhka3RkbUFlUy1jdVg4aERBZ3V0YnhfSDViQnFlU1h6SzQtRDBsZHRJbDFZT3pmTEZjeWtSZldkVndNWFVCU25WOGo4X0xwZXhieHVYcHc2NmtobE5QaE9MYg?oc=5",
+       "source": "The Music Universe"
+      },
+      {
+       "title": "TWICE’s Tzuyu Announces Departure From JYP Entertainment",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaGdCWE51ekVyZzdNSnJtdHZTTm56ZFdPclc0OWk5aDdOX1JWRDhjeV83WWNVamlaS3BpNlVib3JTdUo3dDl3NG1UcUdDYnpiMGw1NUthVTVvblg3ZGFpSjJoUW5td2w4M2Y0SWRaZzRCY0paRXJGY1RSd1VrejR2SGdHVVU?oc=5",
+       "source": "Forbes"
+      },
+      {
+       "title": "TWICE’s Tzuyu Announces Departure From JYP Entertainment",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0ZXaERQSXh5bUJmOVBwbGI4WFdhX1B2M1ZNSXdjOUZPRk1tbTI3eENqYkVJWXgycFVmWGU4V2FCTkVON0Zrcks0MDBfci1mVV9BbkJSSGV2a3ltZjlDeGF3Ml9Yd0FxdDlSUHpmeURYdkFXNmxCRDY3LVhPTUZEYjZldlVvUmxBMjZrSXpKUS1jWnc0VDVpbVN0dF9lenlEVnZfOHAyZUY?oc=5",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Tzuyu Announces Departure From JYP Entertainment, Will Remain Member of TWICE",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0J6YXJnV2xJYjBKN2h1SS12Z1d5V0oxWU1TQlVwTzVMX0NXbmZ6ZWhFbEVXZ1R4RGZPU1FPNWQ2ZjNTaHlmV3oxdTloNDNQalh5Wkswc2hkS2c4Z0ZfaGFIV2FvRVJNSl83STktQmNEMHJzWW9Tc2dOMDFkZVRrbzJEb1h4NWkweXc?oc=5",
+       "source": "Complex"
+      },
+      {
+       "title": "Twice’s Tzuyu officially leaves JYP Entertainment",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTVMb0FIQUdzal9SV3NDZGpVRlY3TVlMRjhZYk1TR3RKWDZacWRsVlJ6VWxqWmp1b1JGVTVuVXNqLS1CSFFXa1ZIWXhOelItd3diV0lzZU9saWtPQVEwbTV6bllJNHV4Mk1qOG9oS2d6TzZZRGQ3bFhvZ2JDSWVmZHVLT3pjQ01VUDVIaDhHSG15empCNWc?oc=5",
+       "source": "CNA"
+      }
+     ]
+    },
+    {
+     "title": "라나 델 레이, 새 앨범 2장 동시 발매 발표",
+     "summary": "싱어송라이터 라나 델 레이(Lana Del Rey)가 새 앨범 'Stove'와 'You’ve Got a Friend'를 발표한다고 밝혔다. 두 앨범은 자매 앨범이자 더블 앨범 형태로, 모두 4월 16일에 함께 발매될 예정이다. 이에 앞서 'Stove'의 동반 앨범 타이틀곡인 'You’ve Got a Friend' 싱글은 1월 14일에 먼저 공개된다. 라나 델 레이는 이번 신보가 4년 만에 선보이는 앨범이며, 마침내 결승선에 도달해 매우 기쁘다고 소감을 전했다.",
+     "ai": true,
+     "article_count": 7,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+       "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+       "source": "Pitchfork"
+      },
+      {
+       "title": "Lana Del Rey Details New Albums Stove & You’ve Got A Friend",
+       "url": "https://stereogum.com/2682598/lana-del-rey-details-new-albums-stove-youve-got-a-friend/news/",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’",
+       "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-youve-got-friend-album-track-list-1235685876/",
+       "source": "Rolling Stone"
+      },
+      {
+       "title": "Lana Del Rey Announces New Albums ‘Stove’ & ‘You’ve Got a Friend’: See the Tracklists",
+       "url": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/",
+       "source": "Billboard"
+      },
+      {
+       "title": "Lana Del Rey announces two new albums in 2027: Stove and You’ve Got a Friend",
+       "url": "https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend",
+       "source": "The Guardian"
+      }
+     ]
+    },
+    {
+     "title": "슈퍼주니어-D&E 신곡 뮤직비디오 티저 공개",
+     "summary": "슈퍼주니어-D&E가 신곡 'SALT & PEPPER(솔트 앤 페퍼)'의 뮤직비디오 티저와 스틸컷을 공개했다. 이번 신곡은 컴백 3일을 앞두고 선보인 더블 타이틀곡이다. 해당 티저에는 15년 동안 호흡을 맞춰온 관계를 담아냈으며 경쾌한 에너지를 예고했다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "‘컴백 D-3’ 슈퍼주니어-D&E, 더블 타이틀 ‘SALT & PEPPER’ MV 티저 공개…경쾌한 에너지 예고",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySE9ZM1BTSHNJVm5yVnlwbklEOFRwaW5nNXlTcU53dXRkc2JYakpkc2RYRW05Vi1mUnJQaHFuS21XQkx5MXk1allFUjFLMnRiZVloeXcwOUJHeDJPVHRZVnhTTXVJWGRPdi1yWkZtdw?oc=5",
+       "source": "뉴스파이어"
+      },
+      {
+       "title": "‘컴백 D-3’ 슈퍼주니어-D&E, 더블 타이틀 ‘SALT & PEPPER’ MV 티저 공개…경쾌한 에너지 예고",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CSzFjQ3JHUUpjM0dVRFk5aUFrM2dsSFBRQTJNdVRYbjUwUW5PQi02UmJjUjFZQ0JBd2VkS1Z4cV9ZTGFaZndPc2h0djRLb3lxc1dFeXNEamtYdnN4c21PRko5VlhRUW9L?oc=5",
+       "source": "IPC종합뉴스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 신곡 ‘SALT & PEPPER’ 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EUUtHRnpFbjRCY3VlOWYxQXpuam5wUHo1Q0JiVXF1WTJyX0pQbUIyVDJHMmFkVm1RWGw3VVEwbGw4WVg0R0tKTWR4ZXk2TGdZVFY4OUx6bHlFdlZqZHhZeDM1ek5URWd0cDk40gFvQVVfeXFMUEloUHV0LVlkdFVycEpaOTJRcE5mVVEyNC1pMFczYlI0YU9GcXNMU3M3UWFqczFCbFRhdlBpV1djRDZ4dGFXd3Q1b0wtb0g3N1hvWElmSUJfOFVoN0wwODRpMFBuVTJGTWtRT2hicFVB?oc=5",
+       "source": "빛가람뉴스"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 15년 함께한 사이가 소금과 후추라니…신곡 MV 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU20wVWR5a21LVjk5dnBkTExPa1gyUmlYeVlOZDJWUENqWEc1eWR0eXR0UmJUSVB0ZHF4UGROS2JiWXMtdG5POV84bm5ERk91Q0VSY1kyM0JkNFk?oc=5",
+       "source": "텐아시아"
+      },
+      {
+       "title": "슈퍼주니어-D&E, 15년 호흡 담은 신곡…'솔트 앤 페퍼' 티저 공개",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SN2U5OTJvb2hxeUhXWkttbmRsSW1LTExNZXZvQ3lmYlFQd1gzRWNLWnVUUTVqMzZLd1YtTldHUE96MkJIUGFYVmtaVTNlZklzQ2V0Tg?oc=5",
+       "source": "www.xportsnews.com"
+      }
+     ]
+    },
+    {
+     "title": "로즈 퍼레이드 연기에 고교 밴드 지원 요청",
+     "summary": "폭풍과 기상 악화로 로즈 퍼레이드가 연기되면서 참가 고등학교 밴드들이 도움을 요청하고 나섰다. 로즈 퍼레이드에 참가한 유일한 텍사스주 고등학교 밴드이자 북텍사스 고등학교 밴드는 체류 일정을 연장하기 위해 지원을 요청했다. 한편 로즈마운트 고등학교(Rosemount High School) 밴드는 행사 지연 후에도 로즈 퍼레이드 참가를 진행할 예정이다.",
+     "ai": true,
+     "article_count": 6,
+     "source_count": 6,
+     "links": [
+      {
+       "title": "Only Texas high school band in Rose Parade asks for help as storm postpones event",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRNUpLam5jRkhtal9McW1udGZMbVQ3cVlFSjIxYTBDakhJNUVDeC1aay1jU0t2ZW1WZFVseXpPMWRqaHRqdTBLTjJiVVFLYUFwUmZHS0dtSjhhZWQzSW1lOHZWdWV0OGpsTlp4M2NhdC1pX2hRLVhFV0thSUjSAXxBVV95cUxPTlhpdnhrNGNudXFEZzZoOVhJZjhCZHlleHRURlM1bVRmM3JydVZVWGJzY0FfVnNtREx4a0oxYzd2UEd2M0FUSWxBRW51OVRPSG1xeUpxR1Z5MXlKN0hkX1VUekZUY0R5RXNCV3pNaHpIellXQU9CVGJXX1Vx?oc=5",
+       "source": "Fort Worth Star-Telegram"
+      },
+      {
+       "title": "Only Texas high school band in Rose Parade asks for help as storm postpones event",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORFBOekF0N2xTemhmaVBZZzNkRHFuZ3d4dXdnUnBSNGJEc0sySVBNUWIwT0FQYWJnN213eDV2WnBTdmQ0Q0FEY3ZuRlNjeHpSQ3B1MHBHbURGdWkyR0VocHBKUzBnX0tWMDBua2c3V2tzTHhXUUFQU3piU1g3VkU4cTBXS3RYN0xZSGlTUjFrUmYzNGJoeVBiZkdEc282UktVR3lSSm9MeVNSa0I0eWEtZVExalpuN2R6MTdDYVotMEswYjhYOWVPOUN6dWVIY0pkR2tWSUVrcEsxUFdpRGZpMkJERFVFaXIz?oc=5",
+       "source": "NewsBreak: Local News & Alerts"
+      },
+      {
+       "title": "Texas’ only high school band in Rose Parade seeks help after weather delay",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTJJbktfa2NoZ21rZDBPRnpuYlVKOFV3VDBmVzlOWURZbEFpVFJRVWstMHh4VzI4WkZ0TXZfZXRDOUlkMDA5T1oyOXFYeGF6eXFmS0c2MGItblNPbUg0UUlVUHJiVk9iVmNLdGxETzgzVm96bVlaaHFfV05HS2hYVjZOMWhuSU5YRnM3RmtwTk9SOTY0TnF3?oc=5",
+       "source": "Dallas News"
+      },
+      {
+       "title": "North Texas High School band asks for help after Rose Parade weather delay",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMF9UODUyanBQaW5nS3FlLWNGWC1WZkR5S3VGUFFSVWNSODNxalgyWXZNSU9DUEg4UGJWVHZBR0NLbW1QeThhcTRqdDlaSUtJZGI3djdtbzZzakNVMmU1Qk54cnd3bS1RWFkyY2FZOFV4NzMzdUJiZmpJYlMwcFRRVkgybTRkMzNKNUtlZ1U3aW1CVDhKdzJRaERNYnViTVlXYkFwdjZLZXJkTkdhVk4wVQ?oc=5",
+       "source": "CBS News"
+      },
+      {
+       "title": "North Texas high school band scrambles to extend stay after Rose Parade delay",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1JHaDZKT1V6SVo0alFFcWhCQlo1LVlvX1p1UDVrMC1Ma19ldXZfOTFrYTNvNE9NSFdhdWRIRUxDdmVta040SngzT2NkZlZFT0RlMWZERjd0UGNhcHJabVM3bXNNTEhvaHN6R1ZybE15YjZoMDBrMFo1U3VEd3lBS3F6bU1JWWIxQ3hCWTVqWXdJSzUtRFlPTnZsQVRoQUM2M2hfblZVYm1Uemk2RVFxbW53OEozVW5tRDNhS3lpaGpsdE1R0gHMAUFVX3lxTE1nTExSTWQ0VlB4cVBtUGdGZjYyVkczdGpsYnl5VFdKWm1kdXV6YmVtbzNPTzMtNEloSzl2c05MWHFhdlZDX0Z2YjRIY1MyMEU4ek9VbDlVLU5lSmd4VkcyajBiNkVfVi12Y1lNY29sWlFEV3lKVTJXaHNyWGV0ZC15OEwtNzZaUEJpMjhGS2U4RUJYbHlOZkxzaDF2bTJSSHlPLU1VQ2VuR1NKc0UyZktqQkZ1YU9FeVBIbm9JdFozNkt3Zmt2cDc2MzN5Sg?oc=5",
+       "source": "NBC 5 Dallas-Fort Worth"
+      }
+     ]
+    },
+    {
+     "title": "클로비스 고교 밴드 로즈 퍼레이드 지원금 확보",
+     "summary": "로즈 퍼레이드가 연기된 후 클로비스 고등학교 밴드가 남부 캘리포니아 체류를 연장하기 위해 기부금을 요청했다. 해당 밴드는 5만 달러 규모의 기부를 요청했으며 익명의 기부를 받아 목표액을 달성했다. 목표를 달성한 클로비스 고등학교 밴드는 로즈 퍼레이드에 참가할 예정이다. 아울러 조지아주의 한 고등학교 밴드도 로즈 퍼레이드 연기 이후 지원을 요청했다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Clovis High Band Seeks Donations After Rose Parade Postponement",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBQVWlsUDRTeFoybTUwbEJhc2hfYUg3NVRWa2hCNlBJUHdEVjl4YXlhSnp5MUx6bHdMay1TQmM1MEZ2OS1GMVlJZUJ3N3NNVEJNMVdMb3BfZ0NhV2dfYW1jZndXQjRvc1Bsa3RZVVFLblNaUUVpdzZQNGhWaDVna2VyQWZ0YUgteHRJZE1nLVlWU3dWbHEwYXZn?oc=5",
+       "source": "GV Wire"
+      },
+      {
+       "title": "Clovis High band seeks $50K in donations after Rose Parade postponement",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVdZYU16YzJ3UzlEVE1kOE1CT1h5NnJnYjhtZ3NheFJVZmoyckwzV241aXJ3ZnpJdERDQWZVbkRyM25QQ21mVmpQa09wTG9hZS1YTW0zdGQxd3lfT2U2VVgxRUNZbUpBcXR0bHRSRGZOVFQza210aDVlVXhkQ09VMWY5MVoxUQ?oc=5",
+       "source": "The Business Journal"
+      },
+      {
+       "title": "Clovis High band ‘will fulfill its dream’ at the Rose Parade after donations goal reached",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3A4dWFIeV9hS0JwRS1Fbl84dE96TzA4MmFZbEhnTVp6LVZ4U0x4NzM0eXpXMWYyRnVqS0hQUG11dHhKVmUzVDVCdmFHWGVLWWtBbHpJeElndDNqdFN3MmtkWkRtazFDTFgwVGdBMmY0b2dlUjFsSjBxNXhoVEZPVVFLenY1SE1j0gGOAUFVX3lxTE5xd1NjN1VBNEVOc2ZEWENWMUJSa0wxMWJ0Mm1pN0tnQzZHNTdWeTJPWDAtaTB6N2R1bHJBNHY5ZVA4VXI1OUdyWllTajRvbGVjSGNIWndOWTU5cFp4aVRWcmp3a19pV3RWM1JwWU1iSlZsUUpKU2FHT3UwMi1pQkFnc2wxUjdXamtwUFlPSWc?oc=5",
+       "source": "YourCentralValley.com"
+      },
+      {
+       "title": "Georgia high school band seeks support after Rose Parade postponement",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY3NPYnl1dVAzNHhPblc1TTZOS3B3WTJncFZyTWI3b3NSaklPUVFUbXZQV3MwQXo2WUJkQm1Zc3NEdG1xbzh5LW1yckdaZkhoc1Vsczg0aGZxT01zZnBHektKVUNYa3VWbW5XYmlMXzdIWi1SNnl5UWc1MXp0enZvVVd3a2pSNlR1enJ3ZzhsQjZRY2N2Mk50MFFGRE9FZjJVdmdiS0t4cC1DcEJVdXNJT3hYejJ4Nk0wNkhObHVxSVFMVHN6bGtFUUF2TVhLU0hJRFZ3aGlZS1llcHRGZWJTYi1SOEd5UlltQVE?oc=5",
+       "source": "11Alive.com"
+      },
+      {
+       "title": "Clovis High band gets anonymous donations to extend SoCal trip for Rose Parade",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN1J0UVlaRElXempEUGtsX015SUllR2M3Wm9OYklOV1RJeXA0empXb3duVkpqNEVDMWJtSzVpcFRSdl80Y25rbzY4cWVjbTl2c3kzeGc5WjA5RWk5RjZXVHN0clM5a0lJVWlFZFVHM2VCSHQwR0xoM0FXa0Y2Vjd2QUZhN0Z2NFBRdU0wbkRIZ1BMX1ljTFJjWkN2eDYxcUNWSWdXVWtpZ1BrbElUakRKVTVZZFE1cGvSAbwBQVVfeXFMT2txS2NiazdmQ2RtWnk2QmFZZDFsa0Jhc3ZhaUdaSGhWWEhMdHEwcE54djBtajZSLTZ2V3NFN0M1YWQtY3k1c3BLV3FFWEhGNUZGWjNJczVnNHlUNG9JNVN2SDhuUXhNNnItREhsdlJPMHlqV25ISTZTaklhNnBLZ2h1SG0zRWRVRzlLckZRMjlnRUhQcmxaT0xfeUVtQW9IQ0ZPa1dLYlRsY0VSY3NISmY1b3FzQUVySXAxdTM?oc=5",
+       "source": "ABC30 Fresno"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 글로릴라 포사이스 카운티서 마약 혐의 기소",
+     "summary": "래퍼 글로릴라(GloRilla)가 포사이스 카운티에서 중범죄 마약 혐의로 기소됐다. 기록에 따르면 글로릴라는 포사이스 카운티 자택에서 발생한 절도 사건 이후 마약 혐의를 받게 됐다. 글로릴라는 약 3파운드의 마리화나를 소지한 혐의를 받고 있다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Rapper GloRilla indicted on drug charge in Forsyth County",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODROZ1dsdGVOMUZRTloyQ2piY3JQQk4yOGNsY0d1azJOV1BkVkdpRDlKM2JiNEYyLW9VY192MFdKLTQwMzRGNGFhTzBjQ3lhZlYzRms2dXg4YzdLUEZsOW1PbkpPMDhVZlB0c25abHNDalFXRlV1b2xfd0VrcnNFR2ttUjY1OFBHdGQzR29LeXBqYllfSkxOMTJROGE?oc=5",
+       "source": "Atlanta News First"
+      },
+      {
+       "title": "Rapper GloRilla indicted on drug charge in Forsyth County",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdLclBuRDVaY2xGbjZlcTczVjVOUUtUVVRkUHBGYnBfdVNpRWJPSExNZ3F3NU92aWN6WURDTzRTTlREV2pCUXh3ZTRHZlIzLWxTMEpXTDdvTEtGQnpPdW5zQ0sxeDVwbEJ5ZGtjcFdqSlBfU0JmX3FtTU5NcHBEOGdGR0tzbzZYRFBHYQ?oc=5",
+       "source": "WALB"
+      },
+      {
+       "title": "Rapper GloRilla indicted on felony drug charge, records show",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeFZpQW9SdHhqYkxpUFBWN0s4eXFXRjhBS05HdjJhRUJuSzdadmxad3dMS3ZmRlJ2a3V4R3RhQUpHVUluME01ZkYxdW81dFZLTVpHZ0tmV29abjhEdlpzVmpxdEtlWXZwbU9ZbHlnRVp5RTcyMmppcGZkZEF0UDVHRWRzMmsyYXQ1ZXBIckZUQ0RNYVRG0gGaAUFVX3lxTE1KRUZIWXV5ZGs1VF9iSHRVM0dENXY3Ulh5bzZNLUY4Y3Q5Rm5ZS3NRTkpjUVZfVjVRYk5KdEs2bE9JNVY0SVNJSDc2RTFiZU83WVpEeTltWWJxTEZuUWxVekFMYjl4OEJiWDFNMEl2U19TanBSV3NtM1lTa09ETC1SanhldnF5aS12QW43bFBTR213WlBIMGVKNHc?oc=5",
+       "source": "FOX 5 Atlanta"
+      },
+      {
+       "title": "Rapper GloRilla charged with drug felony after burglary at Forsyth County home",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3Q4dUpHY3FMSWMzMVRFUzM4MGJyLVNNbUpXMV9DWE85b3B1M1FYN0ozZnI2eHRvcmtNYUpEX2tpckpldWFucUJSYjRzNFZJVHZDdWltV21HdDgxN2NJMkVBMEZyUU5ycXVWUkxDUS03cEpCQzVmUGJwVDdCcjh6R3BMT2ZGUVBnc3NUX3d4VXVzXzRsTUhv?oc=5",
+       "source": "The Atlanta Journal-Constitution"
+      },
+      {
+       "title": "Rapper GloRilla indicted on felony charge in Forsyth County for allegedly possessing nearly 3 pounds of marijuana",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTUtNZGJTWFJ4S24yajl5aHkyczdTQnBtUlFBb3NuSUVHdWdVSGJITThBUnExVkNSZzhwTzQ3WDQ0QkZGaGVsXzAycHpuZTctVHAxN0hUd2Q2NThrZ3N3b3B4RW5wSkpwSHY4NVVYbDNhQ0Q5dmNwNGprVkNUMXF0akRrUkxqOTFEay1oaHAzQmk1YWxKTVZZWWVBT0Rta2NCLUhSUGhHeVM2ampsV0x2WFFhSVdXdHdkdll1RzlvX1NudkpHc0hBWnlzYnZxT0VNWTMwTUV2X1J1Z0tteHBkdlFoMlVoQi00SHNCdmkzVzdVZw?oc=5",
+       "source": "Forsyth County News"
+      }
+     ]
+    },
+    {
+     "title": "래퍼 솔자 보이, 조지아주서 마약 혐의로 체포돼",
+     "summary": "래퍼 솔자 보이(Soulja Boy)가 조지아주에서 마약 혐의로 체포됐다. 미시시피 출신인 그는 중범죄에 해당하는 마약 혐의를 받고 있다. 유죄가 인정될 경우 최대 10년의 징역형에 처해질 수 있다. 현지 여러 매체를 통해 그의 체포 및 혐의 사실이 보도됐다.",
+     "ai": true,
+     "article_count": 5,
+     "source_count": 5,
+     "links": [
+      {
+       "title": "Rapper Soulja Boy arrested, could face decade in prison",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkFzSEtMY3AyMDRaQTRVVW5TWGEwZGJ1TU5vZ0dvWFliQUNvN0NNTTBBaWV2aWNTOXBROHhlUFliNUdzaHVnZVZoalVPUzFVZnlnWHZ1djFNZWN2QzhYVGlZdHpSUWp6cUZYRUlqSUl1dk5QT3RwbENNY3BBeWJmc01XN3hxLWdVYnJmNTNOaGdEOWw4aHNkU1RySEN2RzVpS05QeW44OXNfbG5Pd3JZMHJLd21oNGFLcW9KemozTndLdlVTRV9COVVn?oc=5",
+       "source": "WACH.com"
+      },
+      {
+       "title": "Rapper Soulja Boy arrested, could face decade in prison",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVzFreGxiaEp0WHhUQllSRjNIMF9Wd1hCZ1pOQl85a29OYWNhLUFVNUZaaWctdUV4MTQyV0tGQ1FlUkdhMHpzSXp6ejEzbGg0ekhxbElMNkdwQ2ZzcENvaWl4SVZLUTd2ODEyeUdNNHJSM1F5dnlTMV90Y3poZ3IwazNkMUJzTVR2OG00R0wwVlc4Z2FpME1QMDlqRnlZcVg4djFPVDlpcW52NHl1VHIwcUVfY3BJTEFndG91ZjdUWXJxVnFaazE5WXpLWlk?oc=5",
+       "source": "WCTI"
+      },
+      {
+       "title": "Mississippi rapper Soulja Boy arrested on drug charges in Georgia",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYXdBTjVVUk5JNlVfcE00YmxKZXNQU1FDd1N2SmlpUE1EajNGUXJXODk4VXE0YWNtLXdfb1FyVWZrZzJQeGllck9pSE83QUlGWG5xZHp3cnRSMDVwaU1RSlhoQnZVSGJoR0laeTVFOXktV2FxdFg0d04zNnJxWk51VTNYcmpDRno5aEpYeXY4Y211SzNmLVE?oc=5",
+       "source": "SuperTalk Mississippi Media"
+      },
+      {
+       "title": "Rapper Soulja Boy arrested, could face decade in prison",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSG9ENjFMR2lIZ0FNcUdjN3hOSFh0WGJQQzZpcTlVMS1BSzRONDlFYUJraUp5cmd1TXR1VEc0ZGZrZjdaYVF6VTRhY2pVMHE4RndZVWN4RVF3OXpWMlNGLTVsVTRBOXhBTFd1aGg1RjJ1S3dEZDZ3RTROWmFMd19wdUdzU08xa0ZYNGhkT0RPUEYzX05GZ0lZdkRYbmx2VkFsRkk4Yk5LVk9HNVpXZ1pjVm9GeEluNVBCX29pckkxUDR4bU1JQzEtUFZNOVhUUQ?oc=5",
+       "source": "WKRC"
+      },
+      {
+       "title": "Rapper Soulja Boy faces felony drug charges after Georgia arrest",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWczYzVlTDF3VnlqQTlBaE9PYW13eE1qUlJaYkRsX3lJaDVySmRHM0pGdXg0Z0hfT3pOeS00RGFHeXdYM1h1RVd6V19IQmpOdlRpdVRkUG9pYnVQOGdRY0hnbERRaHBxOU44NHhPQk1PeHdxbW5sVnJlQ0xzc2M5YnlpQTZLVGtMLTZlZEtXeHY4ZUZ3MG9QM05RTkFVb0xoa01TYjNpUkZXV2cxMmhqZWVfRlYtV3Q3SUFtVWR6MEd0N3J2S25DbWRTcTBpR2dwSEZuZDBCUnVVZVU?oc=5",
+       "source": "cbs19.tv"
+      }
+     ]
+    },
+    {
+     "title": "아우라, 인도 국제 페스티벌 헤드라이너로 2만 관객 동원",
+     "summary": "가수 아우라가 인도 국제 페스티벌에 헤드라이너로 무대에 올랐다. 현장에는 2만 명의 관객이 참여해 떼창을 하며 호응했다. 아우라는 인도 대형 페스티벌의 헤드라이너를 장식했다. 이를 통해 2026년의 피날레 무대를 마무리했다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "아우라, 인도 국제 페스티벌 헤드라이너 출격…2만 관객 떼창",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iQkJDR3NYcEhoS3NVTWI1QUtyWGM5VHpfV0E0blJiVHNKRk40bV9NVV9VY1pZbU1NcWFxamsxVGgtaVB4SnhFZVMxRHlPNWVwelNGRUxjSXVlQ2hqemJfdFRR?oc=5",
+       "source": "스포츠월드"
+      },
+      {
+       "title": "아우라, 2만 인도 관객 홀린 특급 무대..페스티벌 헤드라이너",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JM1lmQ09tLVVDbkNTdTc4NnQxcmQxLXFuRGZBVG1rWW1hajE5NkR3M19WaHA4Nk9VVDU4ZkpOT05QRnhvUTVRSE9BUXRURF9BWXBmZw?oc=5",
+       "source": "OSEN"
+      },
+      {
+       "title": "아우라, 2만 관객 참여 인도 페스티벌 헤드라이너 장식",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jSHJkeDBMTWxNcXhKN0cyMFFXal9RRHliMWhYcGRqdUxJRVB6N19GWkMwV0MtazRDYUJKYUN6RjBrXzFWMm1ja0kyX25OUDZxLUI0Qw?oc=5",
+       "source": "JTBC"
+      },
+      {
+       "title": "아우라, 인도 대형 페스티벌 헤드라이너로 2026년 화려한 피날레",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVYS0zcDJURXhVTUtPQ3V4OWh5U3k3LXVtdGxQX0N2SnM2NzcydVF3VlBEWW93RUVZTENRV0gwVFNzN2dlRnlYM1RQdEpDcktkMUtNcmVQanptTm90cjc4SU12OGJiZDRhY2YtM2pYay0?oc=5",
+       "source": "SPOTV NEWS"
+      }
+     ]
+    },
+    {
+     "title": "가수 비, 유엔 인권 특별보고관 만류에도 미얀마 공연 강행",
+     "summary": "가수 비가 미얀마에서 무대에 오르며 공연을 강행했다. 그는 공연에 앞서 유엔 인권 특별보고관으로부터 만류와 경고를 받았다. 특별보고관은 피 묻은 돈이라며 기부라도 하라는 취지로 비판을 제기했다. 비는 공연 중 관객들을 향해 새해 복 많이 받으시라는 인사를 건넸다.",
+     "ai": true,
+     "article_count": 4,
+     "source_count": 4,
+     "links": [
+      {
+       "title": "[속보] “새해 복 많이 받으시고요” 가수 비, 유엔 인권 특별보고관 만류에도 미얀마 공연 강행",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5TUl5eXBWbUlIRDR3djNNSXVMNms0dmdoTC1CQmN0Qm5wYkMtSzBvQzJ1bDJlbnBXVktINUpCN0RLdk1hVW9aWkVJV05jMldYZWM5ZjNEZ0k?oc=5",
+       "source": "스포츠서울"
+      },
+      {
+       "title": "\"피 묻은 돈\" 경고에도…가수 비, 미얀마 무대 올라 \"새해 복 많이 받으시고요\"",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GMUJVRmdSbUZvcTNZX0NMbzhTSi1Tc0FwMmtVN3VEWmdTTHU3Y1pHUFhhTUQtYmVzRnFDSklNUDhBVlNxTVhXQndwMTlkcVU1bGRBMFUzZ2ozZmg3dTJ1a2VB?oc=5",
+       "source": "매일신문"
+      },
+      {
+       "title": "가수 비 미얀마 공연 강행…유엔 특별보고관 비판",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tRTFwbERENnJ5NXNwSFNhak1MN0FFQ3VNSU1tc2dJd3lwQ2hFemNCY3BaVThWVlRsekJEZ2NiSXctUGVzTlRVU2pqZw?oc=5",
+       "source": "재경일보"
+      },
+      {
+       "title": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9heGNtdXFSVWF1T1RnTkczWVY3VTRFRVp0aHlHQ0o4aTRFMTRDY1pCcE92WVBlSnE0d1NjRVVVT0FXUjBpck9nMUJpWDhZa1lkN2dINUlLY3BuSVcyMGlXTHd2aHNJa05uOUxjUDFwVG5SQQ?oc=5",
+       "source": "한겨레"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
